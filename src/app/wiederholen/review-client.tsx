@@ -44,7 +44,7 @@ export function ReviewClient({ glossary }: { glossary: Course["glossary"] }) {
           ) : null}
         </div>
       ) : null}
-      <p className="muted">{Object.keys(glossary).length} Wortformen sind für die Einstiegssitzungen hinterlegt.</p>
+      <p className="muted">{Object.keys(glossary).length} Wortformen sind hinterlegt.</p>
     </div>
   );
 

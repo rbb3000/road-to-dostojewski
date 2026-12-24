@@ -13,7 +13,7 @@ export default function RomanPage() {
   return (
     <div className="stack">
       <h1>Roman</h1>
-      <p className="muted">Russische Ausgabe. Deutsch nur als Hilfe in Buch I, Kapitel 1.</p>
+      <p className="muted">Russische Ausgabe. Deutsch nur als Hilfe in Buch I.</p>
       <ul className="list">
         {units.map((unit) => (
           <li key={unit.unitId}>

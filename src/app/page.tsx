@@ -10,7 +10,15 @@ export default function HeutePage() {
   const texts = Object.fromEntries(
     Object.entries(paragraphMap(ru)).filter(([id]) => needed.has(id)),
   );
-  const first = alignment.passages[0];
-  const germanHelp = first?.de[0] ? de.paragraphs.find((p) => p.id === first.de[0].paragraphId)?.text ?? null : null;
-  return <TodayClient course={course} texts={texts} germanHelp={germanHelp} />;
+  const germanByParagraph: Record<string, string> = {};
+  for (const passage of alignment.passages) {
+    const ruId = passage.ru[0]?.paragraphId;
+    if (!ruId) continue;
+    const text = passage.de
+      .map((span) => de.paragraphs.find((p) => p.id === span.paragraphId)?.text)
+      .filter(Boolean)
+      .join("\n\n");
+    if (text) germanByParagraph[ruId] = text;
+  }
+  return <TodayClient course={course} texts={texts} germanByParagraph={germanByParagraph} />;
 }

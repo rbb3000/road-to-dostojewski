@@ -35,11 +35,34 @@ export function loadAlignment() {
     note: string;
     passages: {
       id: string;
+      chapter?: number;
       ru: { paragraphId: string }[];
       de: { paragraphId: string }[];
       alignment: string;
     }[];
-  }>("alignment-b1c1.json");
+  }>("alignment-book1.json");
+}
+
+export function loadCoverage() {
+  return readJson<{
+    note: string;
+    book2Started: boolean;
+    totals: {
+      ruParagraphs: number;
+      openAlignments: number;
+      missingAlignments: number;
+      uncheckedExercises: number;
+      uncoveredParagraphs: number;
+    };
+    chapters: {
+      chapter: number;
+      ruParagraphs: number;
+      alignedMissing: number;
+      openAlignments: { id: string; alignment: string; deCount: number }[];
+      uncheckedExercises: { day: number; title: string; status: string }[];
+      uncoveredParagraphs: string[];
+    }[];
+  }>("book1-coverage.json");
 }
 
 export function paragraphMap(edition: EditionFile) {

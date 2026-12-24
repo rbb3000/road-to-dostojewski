@@ -5,8 +5,9 @@ import { readFileSync } from "node:fs";
 const ru = JSON.parse(readFileSync(new URL("../content/ru.json", import.meta.url)));
 const de = JSON.parse(readFileSync(new URL("../content/de.json", import.meta.url)));
 const report = JSON.parse(readFileSync(new URL("../content/import-report.json", import.meta.url)));
-const alignment = JSON.parse(readFileSync(new URL("../content/alignment-b1c1.json", import.meta.url)));
+const alignment = JSON.parse(readFileSync(new URL("../content/alignment-book1.json", import.meta.url)));
 const course = JSON.parse(readFileSync(new URL("../content/course.json", import.meta.url)));
+const coverage = JSON.parse(readFileSync(new URL("../content/book1-coverage.json", import.meta.url)));
 
 test("beide Ausgaben sind versioniert und die russische ist maßgeblich", () => {
   assert.equal(ru.role, "source");
@@ -21,12 +22,34 @@ test("Bericht nennt fehlende deutsche Stellen und keine Doppelungen", () => {
   assert.ok(report.missing.some((item) => item.edition === "de" && item.unit === "dedication"));
 });
 
-test("Buch I Kapitel 1 folgt der russischen Absatzfolge", () => {
-  const ruParas = ru.paragraphs.filter((p) => p.book === 1 && p.chapter === 1);
-  assert.equal(ruParas.length, 3);
-  assert.equal(alignment.passages.length, 3);
-  assert.equal(alignment.passages[2].de.length, 2);
-  assert.equal(alignment.passages[0].alignment, "context");
+test("jeder russische Absatz von Buch I ist als Kontext zugeordnet oder fehlend", () => {
+  const ruParas = ru.paragraphs.filter((p) => p.book === 1 && p.chapter);
+  assert.equal(ruParas.length, 30);
+  assert.equal(alignment.passages.length, 30);
+  assert.equal(alignment.scope, "book-1");
+  const seen = new Set();
+  for (const passage of alignment.passages) {
+    assert.ok(passage.alignment === "context" || passage.alignment === "missing");
+    assert.notEqual(passage.alignment, "verified");
+    const ruId = passage.ru[0].paragraphId;
+    assert.ok(ruParas.some((p) => p.id === ruId));
+    assert.equal(seen.has(ruId), false);
+    seen.add(ruId);
+    if (passage.alignment === "missing") assert.equal(passage.de.length, 0);
+    else assert.ok(passage.de.length >= 1);
+    for (const span of passage.de) {
+      const dePara = de.paragraphs.find((p) => p.id === span.paragraphId);
+      assert.ok(dePara);
+      assert.equal(dePara.book, 1);
+      assert.equal(dePara.chapter, passage.chapter);
+    }
+  }
+  assert.equal(seen.size, 30);
+  const chapter1 = alignment.passages.filter((p) => p.chapter === 1);
+  assert.equal(chapter1.length, 3);
+  assert.equal(chapter1[2].de.length, 2);
+  const chapter5 = alignment.passages.filter((p) => p.chapter === 5);
+  assert.equal(chapter5[3].de.length, 3);
   const first = ruParas[0].text.slice(0, "Алексей Федорович Карамазов был третьим сыном".length);
   assert.equal(first, "Алексей Федорович Карамазов был третьим сыном");
 });
@@ -39,13 +62,35 @@ test("jede Kursmarkierung lässt sich aus der Quelle rekonstruieren", () => {
       assert.ok(text, span.paragraphId);
       assert.equal(text.slice(span.start, span.end).length, span.end - span.start);
       assert.ok(text.slice(span.start, span.end).length > 0);
+      const paragraph = ru.paragraphs.find((p) => p.id === span.paragraphId);
+      if (session.day > 12) assert.equal(paragraph.book, 1);
     }
   }
-  assert.equal(course.sessions.length, 12);
+  assert.equal(course.sessions.filter((session) => session.day <= 12).length, 12);
+  assert.ok(course.sessions.some((session) => session.day === 13 && session.module === "A"));
   assert.ok(course.learningTexts.every((item) => item.kind === "lerntext"));
+  assert.ok(course.sessions.filter((session) => session.day > 12).every((session) => session.closing.status === "review"));
 });
 
 test("alle 33 Buchstaben kommen in den Einführungen vor", () => {
   const letters = course.sessions.flatMap((session) => session.letters);
   assert.equal(new Set(letters).size, 33);
+});
+
+test("der Bericht nennt offene Zuordnung, ungeprüfte Aufgaben und ungelesene Lektionsabsätze", () => {
+  assert.equal(coverage.book2Started, false);
+  assert.equal(coverage.totals.ruParagraphs, 30);
+  assert.equal(coverage.totals.openAlignments, 30);
+  assert.equal(coverage.totals.missingAlignments, 0);
+  assert.equal(coverage.totals.uncheckedExercises, 7);
+  assert.ok(coverage.totals.uncoveredParagraphs > 0);
+  assert.equal(coverage.chapters.length, 5);
+  const covered = new Set(course.sessions.flatMap((session) => session.sourceSpans.map((span) => span.paragraphId)));
+  for (const chapter of coverage.chapters) {
+    const ids = ru.paragraphs.filter((p) => p.book === 1 && p.chapter === chapter.chapter).map((p) => p.id);
+    assert.deepEqual(
+      chapter.uncoveredParagraphs,
+      ids.filter((id) => !covered.has(id)),
+    );
+  }
 });
