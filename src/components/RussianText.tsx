@@ -13,6 +13,7 @@ export function RussianText({
   markTargets,
   selectedMarks,
   onToggleMark,
+  gloss = true,
 }: {
   text: string;
   introduced: string[];
@@ -21,6 +22,7 @@ export function RussianText({
   markTargets?: string[];
   selectedMarks?: string[];
   onToggleMark?: (word: string) => void;
+  gloss?: boolean;
 }) {
   const known = useMemo(() => introducedSet(introduced), [introduced]);
   const [open, setOpen] = useState<{ index: number; word: string } | null>(null);
@@ -41,7 +43,7 @@ export function RussianText({
               className={`word${marked ? " marked" : ""}`}
               onClick={() => {
                 if (markable && onToggleMark && bare) onToggleMark(bare);
-                setOpen({ index, word: bare || token });
+                if (gloss) setOpen({ index, word: bare || token });
               }}
             >
               {[...token].map((ch, charIndex) => (
@@ -56,7 +58,7 @@ export function RussianText({
           );
         })}
       </p>
-      {open ? (
+      {gloss && open ? (
         <p className="gloss">
           {explain(open.word, glossary)}
           {showTranslit ? ` · Umschrift: ${transliterate(open.word)}` : ""}

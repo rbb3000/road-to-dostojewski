@@ -39,25 +39,25 @@
     {
       "id": "lt-mini-1",
       "kind": "lerntext",
-      "text": "Это мать. Она дома.",
+      "text": "Это Нина. Она дома.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-2",
       "kind": "lerntext",
-      "text": "Дмитрий — первый сын.",
+      "text": "Борис — первый сын.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-3",
       "kind": "lerntext",
-      "text": "Иван был вторым сыном.",
+      "text": "Павел был вторым сыном.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-4",
       "kind": "lerntext",
-      "text": "Отец не был дома.",
+      "text": "Антон не был дома.",
       "note": "Lerntext. Kein Romantext."
     },
     {
@@ -296,6 +296,71 @@
       "meaning": "nicht",
       "pos": "Partikel"
     },
+    "дома": {
+      "lemma": "дома",
+      "meaning": "zu Hause",
+      "pos": "Adverb"
+    },
+    "там": {
+      "lemma": "там",
+      "meaning": "dort",
+      "pos": "Adverb"
+    },
+    "первый": {
+      "lemma": "первый",
+      "meaning": "erster",
+      "pos": "Zahlwort"
+    },
+    "второй": {
+      "lemma": "второй",
+      "meaning": "zweiten",
+      "pos": "Zahlwort"
+    },
+    "третий": {
+      "lemma": "третий",
+      "meaning": "dritter",
+      "pos": "Zahlwort"
+    },
+    "вторым": {
+      "lemma": "второй",
+      "meaning": "zweiter, Form nach был",
+      "pos": "Zahlwort"
+    },
+    "помещик": {
+      "lemma": "помещик",
+      "meaning": "Gutsbesitzer, historisches Wort",
+      "pos": "Nomen"
+    },
+    "и": {
+      "lemma": "и",
+      "meaning": "und",
+      "pos": "Konjunktion"
+    },
+    "нина": {
+      "lemma": "Нина",
+      "meaning": "Vorname",
+      "pos": "Name"
+    },
+    "борис": {
+      "lemma": "Борис",
+      "meaning": "Vorname",
+      "pos": "Name"
+    },
+    "павел": {
+      "lemma": "Павел",
+      "meaning": "Vorname",
+      "pos": "Name"
+    },
+    "антон": {
+      "lemma": "Антон",
+      "meaning": "Vorname",
+      "pos": "Name"
+    },
+    "анна": {
+      "lemma": "Анна",
+      "meaning": "Vorname",
+      "pos": "Name"
+    },
     "у": {
       "lemma": "у",
       "meaning": "bei; у него было: er hatte",
@@ -339,11 +404,6 @@
     "первой": {
       "lemma": "первый",
       "meaning": "ersten",
-      "pos": "Zahlwort"
-    },
-    "второй": {
-      "lemma": "второй",
-      "meaning": "zweiten",
       "pos": "Zahlwort"
     },
     "вторую": {
@@ -671,7 +731,12 @@
         "В"
       ],
       "letterNotes": {
+        "А": "А klingt wie a.",
+        "К": "К klingt wie k.",
+        "М": "М klingt wie m.",
+        "О": "О klingt wie o.",
         "Р": "Р klingt wie r.",
+        "З": "З klingt wie stimmhaftes s.",
         "В": "В klingt wie deutsches w."
       },
       "introduce": [
@@ -695,14 +760,10 @@
         "Карамазов",
         "Ка-ра-ма-зов"
       ],
+      "reviewMeaningDe": "Familienname",
       "closing": {
-        "kind": "select",
-        "promptDe": "Lies Карамазов ohne Umschrift. Welche Schreibweise ist der Familienname aus dem Roman?",
-        "choices": [
-          "Карамазов",
-          "Карамазоф",
-          "Карамасов"
-        ],
+        "kind": "checks",
+        "promptDe": "Welche Schreibweise ist der Familienname aus dem gelesenen Wort?",
         "answer": "Карамазов",
         "evidence": [
           {
@@ -712,7 +773,21 @@
             "end": 27
           }
         ],
-        "explanationDe": "Im ersten Absatz von Buch I, Kapitel 1 steht Карамазов."
+        "hintDe": "Lies die drei Schreibweisen Zeichen für Zeichen.",
+        "explanationDe": "Im ersten Absatz von Buch I, Kapitel 1 steht Карамазов.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Welche Schreibweise ist der Familienname aus dem gelesenen Wort?",
+            "choices": [
+              "Карамазов",
+              "Камаразов",
+              "Карамавоз"
+            ],
+            "answer": "Карамазов",
+            "show": "none"
+          }
+        ]
       }
     },
     {
@@ -727,8 +802,12 @@
         "Н"
       ],
       "letterNotes": {
+        "Л": "Л klingt wie l.",
+        "Е": "Е klingt wie je oder e.",
         "С": "С klingt wie stimmloses s.",
-        "Н": "Н ist n."
+        "Й": "Й klingt wie kurzes j.",
+        "И": "И klingt wie i.",
+        "Н": "Н klingt wie n."
       },
       "introduce": [
         "Л л",
@@ -756,17 +835,10 @@
         "Алексей",
         "Иван"
       ],
+      "reviewMeaningDe": "Vorname",
       "closing": {
-        "kind": "select",
-        "promptDe": "Höre zuerst Алексей, dann Иван. Welcher Name war der erste?",
-        "audioChoices": [
-          "Алексей",
-          "Иван"
-        ],
-        "choices": [
-          "Алексей",
-          "Иван"
-        ],
+        "kind": "checks",
+        "promptDe": "Welcher Name war zuerst zu hören?",
         "answer": "Алексей",
         "evidence": [
           {
@@ -782,7 +854,24 @@
             "end": 115
           }
         ],
-        "explanationDe": "Алексей steht am Satzanfang. Иван steht im zweiten Absatz."
+        "hintDe": "Höre beide Namen und vergleiche sie mit den Schreibweisen.",
+        "explanationDe": "Алексей steht am Satzanfang. Иван steht im zweiten Absatz.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Welcher Name war zuerst zu hören?",
+            "audioChoices": [
+              "Алексей",
+              "Иван"
+            ],
+            "choices": [
+              "Алексей",
+              "Иван"
+            ],
+            "answer": "Алексей",
+            "show": "none"
+          }
+        ]
       }
     },
     {
@@ -797,7 +886,12 @@
         "Я"
       ],
       "letterNotes": {
-        "Ь": "Ь hat keinen eigenen Laut."
+        "Б": "Б klingt wie b.",
+        "Т": "Т klingt wie t.",
+        "Ы": "Ы klingt wie dumpfes i.",
+        "Д": "Д klingt wie d.",
+        "Ь": "Ь klingt wie kein eigener Laut.",
+        "Я": "Я klingt wie ja."
       },
       "introduce": [
         "Б б",
@@ -807,6 +901,18 @@
         "Ь ь",
         "Я я"
       ],
+      "forms": [
+        "брат",
+        "братья",
+        "сын",
+        "сыном"
+      ],
+      "formNotes": {
+        "брат": "Bruder",
+        "братья": "Brüder",
+        "сын": "Sohn",
+        "сыном": "Sohn, Form nach был"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -826,15 +932,11 @@
         "братья",
         "сын"
       ],
+      "reviewMeaningDe": "Brüder",
       "closing": {
-        "kind": "select",
-        "promptDe": "Welches Wort im Titel nennt die Brüder?",
-        "choices": [
-          "Братья",
-          "Карамазовы",
-          "Алексей"
-        ],
-        "answer": "Братья",
+        "kind": "checks",
+        "promptDe": "Welches Wort bedeutet Brüder? Tippe danach im Titel das Wort an, das die Brüder nennt.",
+        "answer": "братья",
         "evidence": [
           {
             "editionId": "ru-ca608a634523f1e2",
@@ -843,8 +945,31 @@
             "end": 6
           }
         ],
-        "explanationDe": "Der Titel der russischen Ausgabe lautet Братья Карамазовы.",
-        "extraPromptDe": "Unterscheide брат, братья und сын. сын steht im ersten Absatz als сыном."
+        "hintDe": "Vergleiche die drei Wortformen und lies dann den Titel.",
+        "explanationDe": "брат heißt Bruder, братья heißt Brüder, сын heißt Sohn. Im Titel steht Братья.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet Brüder?",
+            "choices": [
+              "брат",
+              "братья",
+              "сын"
+            ],
+            "answer": "братья",
+            "show": "none"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Tippe im Titel das Wort an, das die Brüder nennt.",
+            "text": "Братья Карамазовы",
+            "targets": [
+              "Братья"
+            ],
+            "answer": "Братья",
+            "show": "none"
+          }
+        ]
       }
     },
     {
@@ -857,7 +982,13 @@
         "Ч",
         "У"
       ],
-      "letterNotes": {},
+      "letterNotes": {
+        "Ф": "Ф klingt wie f.",
+        "Ё": "Ё klingt wie jo.",
+        "П": "П klingt wie p.",
+        "Ч": "Ч klingt wie tsch.",
+        "У": "У klingt wie u."
+      },
       "introduce": [
         "Ф ф",
         "Ё ё",
@@ -877,15 +1008,11 @@
         "Федор",
         "Павлович"
       ],
+      "reviewMeaningDe": "Vorname und Vatersname",
       "closing": {
-        "kind": "select",
-        "promptDe": "Die Quelle schreibt Федор Павлович. Was ist Павлович?",
-        "choices": [
-          "Vatersname",
-          "Vorname",
-          "Familienname"
-        ],
-        "answer": "Vatersname",
+        "kind": "checks",
+        "promptDe": "Zerlege den Namen und erkenne die Schreibweise der Quelle.",
+        "answer": "Федор",
         "evidence": [
           {
             "editionId": "ru-ca608a634523f1e2",
@@ -894,7 +1021,42 @@
             "end": 95
           }
         ],
-        "explanationDe": "In der Quelle steht Федор ohne ё. Фёдор ist dieselbe Person in einer anderen Schreibweise. Павлович ist der Vatersname."
+        "hintDe": "Lies beide Namensteile und vergleiche е und ё.",
+        "explanationDe": "Федор ist der Vorname, Павлович der Vatersname. Die Quelle schreibt Федор ohne ё. Фёдор ist dieselbe Person.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort ist der Vorname?",
+            "choices": [
+              "Федор",
+              "Павлович"
+            ],
+            "answer": "Федор",
+            "show": "none",
+            "text": "Федор Павлович"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort ist der Vatersname?",
+            "choices": [
+              "Федор",
+              "Павлович"
+            ],
+            "answer": "Павлович",
+            "show": "none",
+            "text": "Федор Павлович"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Schreibweise steht in der Quelle?",
+            "choices": [
+              "Федор",
+              "Фёдор"
+            ],
+            "answer": "Федор",
+            "show": "none"
+          }
+        ]
       }
     },
     {
@@ -907,7 +1069,13 @@
         "Ц",
         "Х"
       ],
-      "letterNotes": {},
+      "letterNotes": {
+        "Г": "Г klingt wie g.",
+        "Ж": "Ж klingt wie stimmhaftes sch.",
+        "Ш": "Ш klingt wie sch.",
+        "Ц": "Ц klingt wie z.",
+        "Х": "Х klingt wie ch."
+      },
       "introduce": [
         "Г г",
         "Ж ж",
@@ -915,6 +1083,16 @@
         "Ц ц",
         "Х х"
       ],
+      "forms": [
+        "был",
+        "сын",
+        "сыном"
+      ],
+      "formNotes": {
+        "был": "war",
+        "сын": "Sohn",
+        "сыном": "Sohn, Form nach был"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -929,15 +1107,10 @@
         "сыном"
       ],
       "learningTextId": "lt-three-sons",
+      "reviewMeaningDe": "war der dritte Sohn",
       "closing": {
-        "kind": "mark",
-        "promptDe": "Markiere im Satzanfang был, сын und сыном. сын kommt hier als сыном vor.",
-        "markParagraphId": "ru-ca608a634523f1e2:p:10",
-        "markText": "Алексей Федорович Карамазов был третьим сыном",
-        "targets": [
-          "был",
-          "сыном"
-        ],
+        "kind": "checks",
+        "promptDe": "Markiere im Satzanfang das Wort für die Vergangenheit und die Form von Sohn.",
         "answer": "был|сыном",
         "evidence": [
           {
@@ -953,7 +1126,21 @@
             "end": 45
           }
         ],
-        "explanationDe": "был zeigt die Vergangenheit. сыном ist die Form von сын nach был."
+        "hintDe": "Suche die Vergangenheit und die Form nach diesem Wort.",
+        "explanationDe": "был zeigt die Vergangenheit. сын steht hier als сыном. был третьим сыном ist die Einheit.",
+        "checks": [
+          {
+            "kind": "mark",
+            "promptDe": "Markiere im Satzanfang das Wort für die Vergangenheit und die Form von Sohn.",
+            "text": "Алексей Федорович Карамазов был третьим сыном",
+            "targets": [
+              "был",
+              "сыном"
+            ],
+            "answer": "был|сыном",
+            "show": "source"
+          }
+        ]
       }
     },
     {
@@ -966,7 +1153,10 @@
         "Ъ"
       ],
       "letterNotes": {
-        "Ъ": "Ъ trennt, hat aber keinen eigenen Laut wie ein Vokal."
+        "Э": "Э klingt wie e.",
+        "Ю": "Ю klingt wie ju.",
+        "Щ": "Щ klingt wie langes sch.",
+        "Ъ": "Ъ klingt wie Trennzeichen, kein Vokal."
       },
       "introduce": [
         "Э э",
@@ -992,16 +1182,18 @@
         "Алексей",
         "Иван"
       ],
+      "reviewMeaningDe": "zwei Vornamen",
       "closing": {
-        "kind": "select",
-        "promptDe": "Ohne Umschrift: Welcher Name ist Иван?",
-        "choices": [
-          "Иван",
-          "Алексей",
-          "Федор"
-        ],
-        "answer": "Иван",
+        "kind": "checks",
+        "promptDe": "Lies ohne Umschrift zwei Namen und drei Silben.",
+        "answer": "Iwan",
         "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:10",
+            "start": 0,
+            "end": 27
+          },
           {
             "editionId": "ru-ca608a634523f1e2",
             "paragraphId": "ru-ca608a634523f1e2:p:11",
@@ -1009,12 +1201,74 @@
             "end": 115
           }
         ],
-        "explanationDe": "Иван steht im zweiten Absatz. Verwechslungen speicherst du für die Wiederholung.",
-        "saveConfusions": true,
-        "syllables": [
-          "ма",
-          "зо",
-          "ты"
+        "hintDe": "Lies jedes Zeichen und setze die Silbe zusammen.",
+        "explanationDe": "Алексей liest sich Aleksej, Иван liest sich Iwan. ма, зо und ты lesen sich ma, so, ty.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du diesen Namen?",
+            "choices": [
+              "Aleksej",
+              "Iwan",
+              "Fjodor"
+            ],
+            "answer": "Aleksej",
+            "show": "none",
+            "text": "Алексей",
+            "saveConfusions": true
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du diesen Namen?",
+            "choices": [
+              "Aleksej",
+              "Iwan",
+              "Fjodor"
+            ],
+            "answer": "Iwan",
+            "show": "none",
+            "text": "Иван",
+            "saveConfusions": true
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du diese Silbe?",
+            "choices": [
+              "ma",
+              "so",
+              "ty"
+            ],
+            "answer": "ma",
+            "show": "none",
+            "text": "ма",
+            "saveConfusions": true
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du diese Silbe?",
+            "choices": [
+              "ma",
+              "so",
+              "ty"
+            ],
+            "answer": "so",
+            "show": "none",
+            "text": "зо",
+            "saveConfusions": true
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du diese Silbe?",
+            "choices": [
+              "ma",
+              "so",
+              "ty"
+            ],
+            "answer": "ty",
+            "show": "none",
+            "text": "ты",
+            "saveConfusions": true
+          }
         ]
       }
     },
@@ -1030,6 +1284,13 @@
         "отец",
         "мать"
       ],
+      "formNotes": {
+        "это": "das ist / dies",
+        "он": "er",
+        "она": "sie",
+        "отец": "Vater",
+        "мать": "Mutter"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -1039,18 +1300,29 @@
         }
       ],
       "learningTextId": "lt-ivan-brother",
+      "reviewMeaningDe": "Iwan und Alexej",
       "closing": {
-        "kind": "select",
-        "promptDe": "Lerntext: Это Иван. Он брат Алексея. Wer ist wessen Bruder?",
-        "choices": [
-          "Иван ist der Bruder von Алексей",
-          "Алексей ist die Mutter",
-          "Иван ist der Vater"
-        ],
+        "kind": "checks",
+        "promptDe": "Wer ist wessen Bruder?",
         "answer": "Иван ist der Bruder von Алексей",
         "evidence": [],
         "learningTextId": "lt-ivan-brother",
-        "explanationDe": "Он bezieht sich auf Иван. Im Russischen fehlt hier das deutsche „ist“."
+        "hintDe": "Achte darauf, auf wen sich das Pronomen bezieht.",
+        "explanationDe": "Он bezieht sich auf Иван. Im Russischen fehlt hier das deutsche „ist“.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Wer ist wessen Bruder?",
+            "choices": [
+              "Иван ist der Bruder von Алексей",
+              "Алексей ist der Bruder von Иван",
+              "Иван ist der Bruder von Отец"
+            ],
+            "answer": "Иван ist der Bruder von Алексей",
+            "show": "lerntext",
+            "learningTextId": "lt-ivan-brother"
+          }
+        ]
       }
     },
     {
@@ -1058,6 +1330,11 @@
       "title": "Namensformen",
       "letters": [],
       "introduce": [],
+      "forms": [
+        "Алексей",
+        "Алеша",
+        "Алексей Федорович"
+      ],
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -1078,28 +1355,10 @@
           "end": 64
         }
       ],
-      "nameForms": [
-        {
-          "form": "Алексей",
-          "role": "Vollform"
-        },
-        {
-          "form": "Алеша",
-          "role": "Kurzform in dieser Ausgabe"
-        },
-        {
-          "form": "Алексей Федорович",
-          "role": "Anrede mit Vatersname"
-        }
-      ],
+      "reviewMeaningDe": "Namensformen von Alexej",
       "closing": {
-        "kind": "select",
-        "promptDe": "Welche Form ist die Kurzform in dieser Ausgabe? Федорович ist Vatersname, Карамазов Familienname.",
-        "choices": [
-          "Алексей",
-          "Алеша",
-          "Алексей Федорович"
-        ],
+        "kind": "checks",
+        "promptDe": "Weise die drei Formen zu und unterscheide Vatersname und Familienname.",
         "answer": "Алеша",
         "evidence": [
           {
@@ -1121,7 +1380,70 @@
             "end": 27
           }
         ],
-        "explanationDe": "Федорович ist der Vatersname. Карамазов ist der Familienname. Die Quelle schreibt Алеша ohne ё."
+        "hintDe": "Vergleiche die Länge der Formen und die beiden hinteren Namensteile.",
+        "explanationDe": "Алексей ist die Vollform, Алеша die Kurzform, Алексей Федорович die Anrede. Федорович ist der Vatersname, Карамазов der Familienname.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Welche Rolle hat diese Form?",
+            "choices": [
+              "Vollform",
+              "Kurzform",
+              "Anrede mit Vatersname"
+            ],
+            "answer": "Vollform",
+            "show": "none",
+            "text": "Алексей"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Rolle hat diese Form?",
+            "choices": [
+              "Vollform",
+              "Kurzform",
+              "Anrede mit Vatersname"
+            ],
+            "answer": "Kurzform",
+            "show": "none",
+            "text": "Алеша"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Rolle hat diese Form?",
+            "choices": [
+              "Vollform",
+              "Kurzform",
+              "Anrede mit Vatersname"
+            ],
+            "answer": "Anrede mit Vatersname",
+            "show": "none",
+            "text": "Алексей Федорович"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort ist der Vatersname?",
+            "choices": [
+              "Алексей",
+              "Федорович",
+              "Карамазов"
+            ],
+            "answer": "Федорович",
+            "show": "none",
+            "text": "Алексей Федорович Карамазов"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort ist der Familienname?",
+            "choices": [
+              "Алексей",
+              "Федорович",
+              "Карамазов"
+            ],
+            "answer": "Карамазов",
+            "show": "none",
+            "text": "Алексей Федорович Карамазов"
+          }
+        ]
       }
     },
     {
@@ -1136,6 +1458,13 @@
         "сын",
         "сыном"
       ],
+      "formNotes": {
+        "первый": "erster",
+        "второй": "zweiter",
+        "третий": "dritter",
+        "сын": "Sohn",
+        "сыном": "Sohn, Form nach был"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -1145,15 +1474,10 @@
         }
       ],
       "learningTextId": "lt-anton",
+      "reviewMeaningDe": "dritter Sohn",
       "closing": {
-        "kind": "mark",
-        "promptDe": "Markiere die zwei Wörter, die belegen, der wievielte Sohn Алексей war.",
-        "markParagraphId": "ru-ca608a634523f1e2:p:10",
-        "markText": "Алексей Федорович Карамазов был третьим сыном",
-        "targets": [
-          "третьим",
-          "сыном"
-        ],
+        "kind": "checks",
+        "promptDe": "Markiere die zwei Wörter, die belegen, der wievielte Sohn er war.",
         "answer": "третьим|сыном",
         "evidence": [
           {
@@ -1163,7 +1487,21 @@
             "end": 45
           }
         ],
-        "explanationDe": "третьим сыном belegt „dritter Sohn“. был zeigt die Vergangenheit."
+        "hintDe": "Suche die Ordnungszahl und das Wort für Sohn.",
+        "explanationDe": "третьим сыном belegt „dritter Sohn“. был zeigt die Vergangenheit.",
+        "checks": [
+          {
+            "kind": "mark",
+            "promptDe": "Markiere die zwei Wörter, die belegen, der wievielte Sohn er war.",
+            "text": "Алексей Федорович Карамазов был третьим сыном",
+            "targets": [
+              "третьим",
+              "сыном"
+            ],
+            "answer": "третьим|сыном",
+            "show": "source"
+          }
+        ]
       }
     },
     {
@@ -1171,35 +1509,26 @@
       "title": "Федора und помещик",
       "letters": [],
       "introduce": [],
+      "forms": [
+        "помещик",
+        "Федора"
+      ],
+      "formNotes": {
+        "помещик": "Gutsbesitzer, historisches Wort",
+        "Федора": "Zugehörigkeitsform zu Федор"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 45
-        },
-        {
-          "editionId": "ru-ca608a634523f1e2",
-          "paragraphId": "ru-ca608a634523f1e2:p:10",
-          "start": 68,
           "end": 95
-        },
-        {
-          "editionId": "ru-ca608a634523f1e2",
-          "paragraphId": "ru-ca608a634523f1e2:p:10",
-          "start": 46,
-          "end": 54
         }
       ],
+      "reviewMeaningDe": "Sohn und Vater im Satzanfang",
       "closing": {
-        "kind": "mark",
-        "promptDe": "Markiere im Satzanfang den Sohn und den Vater. Vergleiche danach die Endungen Карамазов und Карамазова.",
-        "markParagraphId": "ru-ca608a634523f1e2:p:10",
-        "markText": "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова",
-        "targets": [
-          "Алексей",
-          "Федора"
-        ],
+        "kind": "checks",
+        "promptDe": "Markiere im Satzanfang den Sohn und den Vater. Vergleiche danach die beiden Familiennamen.",
         "answer": "Алексей|Федора",
         "evidence": [
           {
@@ -1227,7 +1556,32 @@
             "end": 95
           }
         ],
-        "explanationDe": "Федора ist die Zugehörigkeitsform zu Федор. помещик ist ein historisches Wort für einen Gutsbesitzer. Карамазов und Карамазова sind derselbe Familienname mit verschiedener Endung."
+        "hintDe": "Lies den Satzanfang von vorn und dann die Angabe nach помещика.",
+        "explanationDe": "Федора ist die Zugehörigkeitsform zu Федор. помещика ist die Form von помещик. Карамазов und Карамазова sind derselbe Familienname mit verschiedener Endung.",
+        "checks": [
+          {
+            "kind": "mark",
+            "promptDe": "Markiere im Satzanfang den Sohn und den Vater.",
+            "text": "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова",
+            "targets": [
+              "Алексей",
+              "Федора"
+            ],
+            "answer": "Алексей|Федора",
+            "show": "source"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Sind die beiden Familiennamen derselbe Name?",
+            "choices": [
+              "ja, nur die Endung ist anders",
+              "nein, es sind zwei Familien"
+            ],
+            "answer": "ja, nur die Endung ist anders",
+            "show": "none",
+            "text": "Карамазов Карамазова"
+          }
+        ]
       }
     },
     {
@@ -1239,8 +1593,18 @@
         "был",
         "была",
         "были",
-        "не"
+        "не",
+        "дома",
+        "там"
       ],
+      "formNotes": {
+        "был": "war",
+        "была": "war, weiblich",
+        "были": "waren",
+        "не": "nicht",
+        "дома": "zu Hause",
+        "там": "dort"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -1250,18 +1614,53 @@
         }
       ],
       "learningTextId": "lt-was-not",
+      "reviewMeaningDe": "war, war nicht",
       "closing": {
-        "kind": "select",
-        "promptDe": "Lerntext: Иван был дома. Мать была там. Отец не был там. Wer war ausdrücklich nicht dort?",
-        "choices": [
-          "Отец",
-          "Иван",
-          "Мать"
-        ],
+        "kind": "checks",
+        "promptDe": "Wer war wo, und wer war ausdrücklich nicht dort?",
         "answer": "Отец",
         "evidence": [],
         "learningTextId": "lt-was-not",
-        "explanationDe": "не был heißt: war nicht. был, была und были sind Vergangenheitsformen."
+        "hintDe": "Lies, wer war, und wo die Verneinung steht.",
+        "explanationDe": "Иван war zu Hause, die Mutter war dort, der Vater war ausdrücklich nicht dort. не был heißt: war nicht.",
+        "checks": [
+          {
+            "kind": "select",
+            "promptDe": "Wer war zu Hause?",
+            "choices": [
+              "Иван",
+              "Мать",
+              "Отец"
+            ],
+            "answer": "Иван",
+            "show": "lerntext",
+            "learningTextId": "lt-was-not"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer war dort?",
+            "choices": [
+              "Иван",
+              "Мать",
+              "Отец"
+            ],
+            "answer": "Мать",
+            "show": "lerntext",
+            "learningTextId": "lt-was-not"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer war ausdrücklich nicht dort?",
+            "choices": [
+              "Иван",
+              "Мать",
+              "Отец"
+            ],
+            "answer": "Отец",
+            "show": "lerntext",
+            "learningTextId": "lt-was-not"
+          }
+        ]
       }
     },
     {
@@ -1284,14 +1683,10 @@
         "lt-mini-4",
         "lt-mini-5"
       ],
+      "reviewMeaningDe": "Satzanfang über den dritten Sohn",
       "closing": {
-        "kind": "select",
-        "promptDe": "Lies zuerst den Satzanfang erneut. Dann: Lerntext „Иван был вторым сыном.“ Der wievielte Sohn?",
-        "choices": [
-          "zweiter Sohn",
-          "dritter Sohn",
-          "erster Sohn"
-        ],
+        "kind": "checks",
+        "promptDe": "Lies den Satzanfang erneut. Löse danach die fünf Lerntexte.",
         "answer": "zweiter Sohn",
         "evidence": [
           {
@@ -1301,28 +1696,78 @@
             "end": 45
           }
         ],
-        "learningTextId": "lt-mini-3",
-        "explanationDe": "вторым сыном heißt zweiter Sohn. Das ist ein Lerntext, nicht der Romansatz über Алексей.",
-        "miniChecks": [
+        "hintDe": "Lies jeden Lerntext für sich. Die Romanhandlung beantwortet diese Sätze nicht.",
+        "explanationDe": "Der Satzanfang nennt den dritten Sohn. Die fünf Lerntexte gelten anderen Personen.",
+        "checks": [
           {
-            "textId": "lt-mini-1",
+            "kind": "select",
+            "promptDe": "Lies den Satzanfang. Der wievielte Sohn ist genannt?",
+            "choices": [
+              "der erste",
+              "der zweite",
+              "der dritte"
+            ],
+            "answer": "der dritte",
+            "show": "source"
+          },
+          {
+            "kind": "select",
             "promptDe": "Wer ist zu Hause?",
-            "answer": "die Mutter"
+            "choices": [
+              "die Mutter",
+              "der Vater",
+              "der Sohn"
+            ],
+            "answer": "die Mutter",
+            "show": "lerntext",
+            "learningTextId": "lt-mini-1"
           },
           {
-            "textId": "lt-mini-2",
-            "promptDe": "Der wievielte Sohn ist Дмитрий laut Lerntext?",
-            "answer": "der erste"
+            "kind": "select",
+            "promptDe": "Der wievielte Sohn ist genannt?",
+            "choices": [
+              "der erste",
+              "der zweite",
+              "der dritte"
+            ],
+            "answer": "der erste",
+            "show": "lerntext",
+            "learningTextId": "lt-mini-2"
           },
           {
-            "textId": "lt-mini-4",
-            "promptDe": "War der Vater zu Hause?",
-            "answer": "nein"
+            "kind": "select",
+            "promptDe": "Der wievielte Sohn ist genannt?",
+            "choices": [
+              "der erste",
+              "der zweite",
+              "der dritte"
+            ],
+            "answer": "der zweite",
+            "show": "lerntext",
+            "learningTextId": "lt-mini-3"
           },
           {
-            "textId": "lt-mini-5",
-            "promptDe": "Wer war Анна laut Lerntext?",
-            "answer": "die Mutter"
+            "kind": "select",
+            "promptDe": "War die genannte Person zu Hause?",
+            "choices": [
+              "ja",
+              "nein"
+            ],
+            "answer": "nein",
+            "show": "lerntext",
+            "learningTextId": "lt-mini-4"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer ist die genannte Person?",
+            "choices": [
+              "die Mutter",
+              "der Vater",
+              "der Sohn"
+            ],
+            "answer": "die Mutter",
+            "show": "lerntext",
+            "learningTextId": "lt-mini-5"
           }
         ]
       }

@@ -36,13 +36,27 @@ export type LearningText = {
   note: string;
 };
 
+export type CloseCheck = {
+  kind: "select" | "mark";
+  promptDe: string;
+  choices?: string[];
+  answer: string;
+  audioChoices?: string[];
+  show?: "none" | "source" | "lerntext";
+  learningTextId?: string;
+  text?: string;
+  targets?: string[];
+  saveConfusions?: boolean;
+};
+
 export type Closing = {
-  kind: "select" | "match" | "mark";
+  kind: "select" | "match" | "mark" | "checks";
   promptDe: string;
   choices?: string[];
   answer: string;
   evidence: Span[];
   explanationDe: string;
+  hintDe?: string;
   status?: "draft" | "ready" | "review";
   hintLevel?: string;
   learningTextId?: string;
@@ -54,6 +68,7 @@ export type Closing = {
   markText?: string;
   targets?: string[];
   miniChecks?: { textId: string; promptDe: string; answer: string }[];
+  checks?: CloseCheck[];
 };
 
 export type SessionDef = {
@@ -64,11 +79,13 @@ export type SessionDef = {
   letterNotes?: Record<string, string>;
   introduce: string[];
   forms?: string[];
+  formNotes?: Record<string, string>;
   sourceSpans: Span[];
   audio?: string[];
   learningTextId?: string;
   learningTextIds?: string[];
   nameForms?: { form: string; role: string }[];
+  reviewMeaningDe?: string;
   sceneId?: string;
   closing: Closing;
 };
@@ -88,6 +105,8 @@ export type Card = {
   id: string;
   prompt: string;
   answer: string;
+  ask?: "sound" | "meaning";
+  choices?: string[];
   due: string;
   intervalIndex: number;
   errorStreak: number;
@@ -118,4 +137,6 @@ export type ProgressState = {
   }[];
   lastAidReset: boolean;
   solvedDay: number | null;
+  closeIndex: number;
+  reviewClearedOn: string | null;
 };

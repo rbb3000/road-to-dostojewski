@@ -75,5 +75,15 @@ button.quiet { background: transparent; }
 }
 .letters { font-size: 1.4rem; letter-spacing: 0.08em; }
 .letters .word { margin-right: 0.55rem; text-decoration-color: var(--line); }
+.letter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.letter-pair { font-size: 1.45rem; letter-spacing: 0.12em; }
+.form-row { display: flex; flex-direction: column; gap: 2px; }
 .list { padding-left: 1.1rem; }
 .list a { color: inherit; }
