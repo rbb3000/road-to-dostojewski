@@ -1,4 +1,5 @@
 const LETTER_PAIR = /^([А-Яа-яЁё])\s+([А-Яа-яЁё])$/;
+const SINGLE_LETTER = /^[А-Яа-яЁё]$/;
 
 export const SPEECH_LANG = "ru-RU";
 export const PRE_ROLL_MS = 220;
@@ -23,6 +24,11 @@ export function listenUtterance(text: string): string {
   const pair = LETTER_PAIR.exec(trimmed);
   if (pair && pair[1].toLocaleLowerCase("ru-RU") === pair[2].toLocaleLowerCase("ru-RU")) {
     return pair[2];
+  }
+  // A lone capital is announced as the character name ("Cyrillic capital letter …").
+  // The lowercase form is spoken as the letter itself.
+  if (SINGLE_LETTER.test(trimmed)) {
+    return trimmed.toLocaleLowerCase("ru-RU");
   }
   return trimmed;
 }
