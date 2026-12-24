@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { introducedSet, isCyrillicLetter, normalizeKey, transliterate } from "@/lib/cyrillic";
-import { listenUtterance, pickRussianVoice } from "@/lib/speech";
+import { listenUtterance, pickRussianVoice, readVoices, waitForVoices } from "@/lib/speech";
 
 type Glossary = Record<string, { lemma: string; meaning: string; pos: string }>;
 
@@ -77,18 +77,53 @@ function explain(word: string, glossary: Glossary) {
   return `${word}: ${hit.meaning}. Grundform ${hit.lemma}.`;
 }
 
+function speechSynth(): SpeechSynthesis | null {
+  if (typeof window === "undefined") return null;
+  try {
+    return window.speechSynthesis ?? null;
+  } catch {
+    return null;
+  }
+}
+
+export function primeSpeechVoices() {
+  const synth = speechSynth();
+  if (!synth) return;
+  readVoices(synth);
+}
+
 if (typeof window !== "undefined") {
-  window.speechSynthesis?.getVoices();
+  primeSpeechVoices();
 }
 
 export function speak(text: string) {
-  if (typeof window === "undefined" || !window.speechSynthesis) return;
+  const synth = speechSynth();
+  if (!synth) return;
   const spoken = listenUtterance(text);
   if (!spoken) return;
-  window.speechSynthesis.cancel();
-  const utter = new SpeechSynthesisUtterance(spoken);
-  utter.lang = "ru-RU";
-  const voice = pickRussianVoice(window.speechSynthesis.getVoices());
-  if (voice) utter.voice = voice;
-  window.speechSynthesis.speak(utter);
+  const voices = readVoices(synth);
+  if (voices.length) {
+    speakNow(synth, spoken, voices);
+    return;
+  }
+  void waitForVoices(synth).then((ready) => speakNow(synth, spoken, ready));
+}
+
+function speakNow(synth: SpeechSynthesis, spoken: string, voices: SpeechSynthesisVoice[] | ReturnType<typeof readVoices>) {
+  try {
+    synth.cancel();
+    const utter = new SpeechSynthesisUtterance(spoken);
+    utter.lang = "ru-RU";
+    const voice = pickRussianVoice(voices);
+    if (voice) {
+      try {
+        utter.voice = voice as SpeechSynthesisVoice;
+      } catch {
+        // Keep lang=ru-RU if the engine rejects the chosen voice object.
+      }
+    }
+    synth.speak(utter);
+  } catch {
+    // Speech can fail if the engine is unavailable; the lesson stays usable.
+  }
 }
