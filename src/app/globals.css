@@ -29,6 +29,7 @@ h1 { font-size: 1.25rem; font-weight: 650; margin: 0 0 12px; }
 h2 { font-size: 1rem; margin: 16px 0 8px; }
 p { line-height: 1.45; }
 .muted { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.92rem; }
+.note { color: var(--ink); font-family: system-ui, sans-serif; font-size: 0.98rem; margin: 0; }
 .stack { display: flex; flex-direction: column; gap: 10px; }
 .row { display: flex; gap: 8px; flex-wrap: wrap; }
 
@@ -85,5 +86,8 @@ button.quiet { background: transparent; }
 }
 .letter-pair { font-size: 1.45rem; letter-spacing: 0.12em; }
 .form-row { display: flex; flex-direction: column; gap: 2px; }
+.spoken-words { font-size: 1.35rem; line-height: 1.5; margin: 0; color: var(--ink); }
+.letter-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.letter-choice { font-size: 1.6rem; min-height: 3.2rem; }
 .list { padding-left: 1.1rem; }
 .list a { color: inherit; }

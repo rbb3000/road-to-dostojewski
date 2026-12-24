@@ -35,6 +35,7 @@ export function emptyProgress(): ProgressState {
     lastAidReset: false,
     solvedDay: null,
     closeIndex: 0,
+    practiceIndex: 0,
     reviewClearedOn: null,
   };
 }
@@ -65,6 +66,7 @@ export function normalizeProgress(value: unknown): ProgressState {
     lastAidReset: booleanOr(parsed.lastAidReset, empty.lastAidReset),
     solvedDay: parsed.solvedDay === null || typeof parsed.solvedDay === "number" ? parsed.solvedDay : empty.solvedDay,
     closeIndex: numberOr(parsed.closeIndex, empty.closeIndex),
+    practiceIndex: numberOr(parsed.practiceIndex, empty.practiceIndex),
     reviewClearedOn:
       parsed.reviewClearedOn === null || typeof parsed.reviewClearedOn === "string"
         ? parsed.reviewClearedOn

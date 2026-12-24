@@ -152,7 +152,7 @@ export function LaterLesson({
           </p>
           {session.letters.map((letter) =>
             session.letterNotes?.[letter] ? (
-              <p key={letter} className="muted">{letter}: {session.letterNotes[letter]}</p>
+              <p key={letter}>{letter}: {session.letterNotes[letter]}</p>
             ) : null,
           )}
           <p className="muted">Tippe ein Zeichen zum Hören.</p>
@@ -183,7 +183,7 @@ export function LaterLesson({
             </p>
           ))}
           {session.nameForms?.map((item) => (
-            <p key={item.form} className="muted">{item.form}: {item.role}</p>
+            <p key={item.form}>{item.form}: {item.role}</p>
           ))}
         </div>
       ) : null}
@@ -215,7 +215,7 @@ export function LaterLesson({
                   {item}
                 </button>
               ))
-            : <p className="muted">Tippe die Wörter im Satz an.</p>}
+            : <p>Tippe die Wörter im Satz an.</p>}
           {session.closing.audioChoices ? (
             <div className="row">
               {session.closing.audioChoices.map((item, index) => (
