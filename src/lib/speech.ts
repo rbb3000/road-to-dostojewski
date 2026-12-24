@@ -1,11 +1,21 @@
 const LETTER_PAIR = /^([А-Яа-яЁё])\s+([А-Яа-яЁё])$/;
 
+export const SPEECH_LANG = "ru-RU";
+export const PRE_ROLL_MS = 220;
+export const POST_ROLL_MS = 180;
+
 export type VoiceLike = {
   name: string;
   lang: string;
   localService?: boolean;
   voiceURI?: string;
   default?: boolean;
+};
+
+export type SpeechEnv = {
+  userAgent?: string;
+  platform?: string;
+  maxTouchPoints?: number;
 };
 
 export function listenUtterance(text: string): string {
@@ -17,10 +27,31 @@ export function listenUtterance(text: string): string {
   return trimmed;
 }
 
+export function usesSystemLanguageVoice(env: SpeechEnv = readSpeechEnv()): boolean {
+  const ua = env.userAgent ?? "";
+  const platform = env.platform ?? "";
+  const touches = env.maxTouchPoints ?? 0;
+  if (/iP(hone|ad|od)/.test(ua)) return true;
+  if (platform === "MacIntel" && touches > 1) return true;
+  return false;
+}
+
 export function pickRussianVoice<T extends VoiceLike>(voices: T[]): T | undefined {
   const russian = voices.filter((voice) => isRussianVoice(voice));
   if (!russian.length) return undefined;
   return [...russian].sort((left, right) => scoreVoice(right) - scoreVoice(left))[0];
+}
+
+export function liveRussianVoice<T extends VoiceLike>(
+  voices: T[],
+  chosen: VoiceLike | undefined,
+): T | undefined {
+  if (!chosen) return undefined;
+  return (
+    voices.find((voice) => chosen.voiceURI && voice.voiceURI === chosen.voiceURI) ??
+    voices.find((voice) => voice.name === chosen.name && voice.lang === chosen.lang) ??
+    pickRussianVoice(voices)
+  );
 }
 
 export function readVoices(synth: { getVoices?: () => VoiceLike[] } | null | undefined): VoiceLike[] {
@@ -39,25 +70,49 @@ export function waitForVoices(
     removeEventListener?: (type: string, listener: () => void) => void;
   },
   timeoutMs = 1200,
+  ready: (voices: VoiceLike[]) => boolean = (voices) => voices.length > 0,
 ): Promise<VoiceLike[]> {
   const current = readVoices(synth);
-  if (current.length) return Promise.resolve(current);
+  if (ready(current)) return Promise.resolve(current);
   return new Promise((resolve) => {
     let settled = false;
     const finish = () => {
       if (settled) return;
       settled = true;
-      synth.removeEventListener?.("voiceschanged", finish);
+      synth.removeEventListener?.("voiceschanged", onChange);
       resolve(readVoices(synth));
     };
+    const onChange = () => {
+      if (ready(readVoices(synth))) finish();
+    };
     try {
-      synth.addEventListener?.("voiceschanged", finish);
+      synth.addEventListener?.("voiceschanged", onChange);
     } catch {
       finish();
       return;
     }
     setTimeout(finish, timeoutMs);
   });
+}
+
+export function waitForRussianVoices(
+  synth: {
+    getVoices?: () => VoiceLike[];
+    addEventListener?: (type: string, listener: () => void) => void;
+    removeEventListener?: (type: string, listener: () => void) => void;
+  },
+  timeoutMs = 1200,
+): Promise<VoiceLike[]> {
+  return waitForVoices(synth, timeoutMs, (voices) => Boolean(pickRussianVoice(voices)));
+}
+
+function readSpeechEnv(): SpeechEnv {
+  if (typeof navigator === "undefined") return {};
+  return {
+    userAgent: navigator.userAgent,
+    platform: navigator.platform,
+    maxTouchPoints: navigator.maxTouchPoints,
+  };
 }
 
 function isRussianVoice(voice: VoiceLike): boolean {

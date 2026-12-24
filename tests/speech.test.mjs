@@ -1,6 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { listenUtterance, pickRussianVoice, waitForVoices } from "../src/lib/speech.ts";
+import {
+  listenUtterance,
+  pickRussianVoice,
+  usesSystemLanguageVoice,
+  waitForRussianVoices,
+  waitForVoices,
+} from "../src/lib/speech.ts";
 
 test("Hören spricht nur den Buchstaben oder das Wort", () => {
   assert.equal(listenUtterance("А"), "А");
@@ -56,6 +62,37 @@ test("eine lokale russische Stimme geht einer entfernten vor, bleibt aber hinter
   );
 });
 
+test("iPhone und iPad nutzen die Systemstimme der Ausgabesprache", () => {
+  assert.equal(
+    usesSystemLanguageVoice({
+      userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+    }),
+    true,
+  );
+  assert.equal(
+    usesSystemLanguageVoice({
+      userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Brave/1.0 Mobile/15E148 Safari/604.1",
+    }),
+    true,
+  );
+  assert.equal(
+    usesSystemLanguageVoice({
+      userAgent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15",
+      platform: "MacIntel",
+      maxTouchPoints: 5,
+    }),
+    true,
+  );
+  assert.equal(
+    usesSystemLanguageVoice({
+      userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      platform: "Linux x86_64",
+      maxTouchPoints: 0,
+    }),
+    false,
+  );
+});
+
 test("eine leere Stimmenliste wartet auf voiceschanged", async () => {
   let voices = [];
   const listeners = new Set();
@@ -69,4 +106,22 @@ test("eine leere Stimmenliste wartet auf voiceschanged", async () => {
   for (const listener of listeners) listener();
   const ready = await pending;
   assert.equal(ready[0]?.name, "Milena");
+});
+
+test("Hören wartet, bis eine russische Stimme in der Liste steht", async () => {
+  let voices = [{ name: "Anna", lang: "de-DE", localService: true }];
+  const listeners = new Set();
+  const synth = {
+    getVoices: () => voices,
+    addEventListener: (_type, listener) => listeners.add(listener),
+    removeEventListener: (_type, listener) => listeners.delete(listener),
+  };
+  const pending = waitForRussianVoices(synth, 300);
+  voices = [
+    { name: "Anna", lang: "de-DE", localService: true },
+    { name: "Milena", lang: "ru-RU", localService: true },
+  ];
+  for (const listener of listeners) listener();
+  const ready = await pending;
+  assert.equal(pickRussianVoice(ready)?.name, "Milena");
 });

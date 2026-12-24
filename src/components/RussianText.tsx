@@ -2,7 +2,17 @@
 
 import { useMemo, useState } from "react";
 import { introducedSet, isCyrillicLetter, normalizeKey, transliterate } from "@/lib/cyrillic";
-import { listenUtterance, pickRussianVoice, readVoices, waitForVoices } from "@/lib/speech";
+import {
+  listenUtterance,
+  liveRussianVoice,
+  pickRussianVoice,
+  POST_ROLL_MS,
+  PRE_ROLL_MS,
+  readVoices,
+  SPEECH_LANG,
+  usesSystemLanguageVoice,
+  waitForRussianVoices,
+} from "@/lib/speech";
 
 type Glossary = Record<string, { lemma: string; meaning: string; pos: string }>;
 
@@ -96,34 +106,120 @@ if (typeof window !== "undefined") {
   primeSpeechVoices();
 }
 
+let speakGeneration = 0;
+let heldUtterances: SpeechSynthesisUtterance[] = [];
+let pendingTimers: number[] = [];
+
 export function speak(text: string) {
   const synth = speechSynth();
   if (!synth) return;
   const spoken = listenUtterance(text);
   if (!spoken) return;
+  const generation = ++speakGeneration;
+  clearPendingTimers();
+  startPreRoll(synth);
   const voices = readVoices(synth);
-  if (voices.length) {
-    speakNow(synth, spoken, voices);
+  if (usesSystemLanguageVoice() || pickRussianVoice(voices)) {
+    scheduleWord(synth, spoken, voices, generation);
     return;
   }
-  void waitForVoices(synth).then((ready) => speakNow(synth, spoken, ready));
+  void waitForRussianVoices(synth).then((ready) => {
+    if (generation !== speakGeneration) return;
+    scheduleWord(synth, spoken, ready, generation);
+  });
 }
 
-function speakNow(synth: SpeechSynthesis, spoken: string, voices: SpeechSynthesisVoice[] | ReturnType<typeof readVoices>) {
+function startPreRoll(synth: SpeechSynthesis) {
   try {
-    synth.cancel();
-    const utter = new SpeechSynthesisUtterance(spoken);
-    utter.lang = "ru-RU";
-    const voice = pickRussianVoice(voices);
-    if (voice) {
-      try {
-        utter.voice = voice as SpeechSynthesisVoice;
-      } catch {
-        // Keep lang=ru-RU if the engine rejects the chosen voice object.
-      }
+    if (synth.speaking || synth.pending) synth.cancel();
+    try {
+      synth.resume();
+    } catch {
+      // Some engines reject resume when idle.
     }
+    heldUtterances = [];
+    const pre = rollUtterance(synth);
+    heldUtterances.push(pre);
+    synth.speak(pre);
+  } catch {
+    // A later speak in the same tap can still succeed.
+  }
+}
+
+function scheduleWord(
+  synth: SpeechSynthesis,
+  spoken: string,
+  voices: ReturnType<typeof readVoices>,
+  generation: number,
+) {
+  schedule(PRE_ROLL_MS, () => {
+    if (generation !== speakGeneration) return;
+    speakNow(synth, spoken, voices, generation);
+  });
+}
+
+function speakNow(
+  synth: SpeechSynthesis,
+  spoken: string,
+  voices: ReturnType<typeof readVoices>,
+  generation: number,
+) {
+  try {
+    const utter = new SpeechSynthesisUtterance(spoken);
+    utter.lang = SPEECH_LANG;
+    assignListenVoice(utter, synth, voices);
+    heldUtterances.push(utter);
+    let rolled = false;
+    const finish = () => {
+      if (rolled || generation !== speakGeneration) return;
+      rolled = true;
+      const post = rollUtterance(synth, voices);
+      heldUtterances.push(post);
+      try {
+        synth.speak(post);
+      } catch {
+        // The lesson stays usable if the post-roll cannot start.
+      }
+    };
+    utter.onend = finish;
+    utter.onerror = finish;
     synth.speak(utter);
+    schedule(Math.max(POST_ROLL_MS, spoken.length * 280) + PRE_ROLL_MS, finish);
   } catch {
     // Speech can fail if the engine is unavailable; the lesson stays usable.
   }
+}
+
+function rollUtterance(synth: SpeechSynthesis, voices: ReturnType<typeof readVoices> = readVoices(synth)) {
+  const utter = new SpeechSynthesisUtterance(" ");
+  utter.lang = SPEECH_LANG;
+  utter.volume = 0;
+  utter.rate = 1;
+  assignListenVoice(utter, synth, voices);
+  return utter;
+}
+
+function assignListenVoice(
+  utter: SpeechSynthesisUtterance,
+  synth: SpeechSynthesis,
+  voices: ReturnType<typeof readVoices>,
+) {
+  if (usesSystemLanguageVoice()) return;
+  const live = liveRussianVoice(readVoices(synth), pickRussianVoice(voices));
+  if (!live) return;
+  try {
+    utter.voice = live as SpeechSynthesisVoice;
+  } catch {
+    // Keep lang=ru-RU if the engine rejects the chosen voice object.
+  }
+}
+
+function schedule(ms: number, fn: () => void) {
+  const id = window.setTimeout(fn, ms) as unknown as number;
+  pendingTimers.push(id);
+}
+
+function clearPendingTimers() {
+  for (const id of pendingTimers) window.clearTimeout(id);
+  pendingTimers = [];
 }
