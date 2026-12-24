@@ -1,0 +1,6 @@
+node_modules
+.next
+.import-tmp
+out
+*.tsbuildinfo
+next-env.d.ts
