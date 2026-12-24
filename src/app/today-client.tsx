@@ -20,14 +20,16 @@ const AID_LABELS: Record<string, string> = {
 export function TodayClient({
   course,
   texts,
-  germanHelp,
+  germanByParagraph,
 }: {
   course: Course;
   texts: Record<string, string>;
-  germanHelp: string | null;
+  germanByParagraph: Record<string, string>;
 }) {
   const { progress, setProgress, ready } = useProgress();
   const session = course.sessions.find((s) => s.day === progress.day) ?? course.sessions[0];
+  const lastDay = course.sessions[course.sessions.length - 1]?.day ?? 12;
+  const germanHelp = germanByParagraph[session.sourceSpans[0]?.paragraphId] ?? null;
   const steps = useMemo(() => buildSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
   const [choice, setChoice] = useState<string | null>(null);
@@ -90,9 +92,11 @@ export function TodayClient({
         cards: upsertCards(prev.cards, session, today),
         translitOn: session.day >= 7 ? false : prev.translitOn,
         scenesNoted:
-          session.day >= 5 && !prev.scenesNoted.includes("b1c1-opening")
-            ? [...prev.scenesNoted, "b1c1-opening"]
-            : prev.scenesNoted,
+          session.sceneId && !prev.scenesNoted.includes(session.sceneId)
+            ? [...prev.scenesNoted, session.sceneId]
+            : session.day >= 5 && session.day <= 12 && !prev.scenesNoted.includes("b1c1-opening")
+              ? [...prev.scenesNoted, "b1c1-opening"]
+              : prev.scenesNoted,
         attempts,
         solvedDay: session.day,
       };
@@ -106,7 +110,7 @@ export function TodayClient({
     setFeedback(null);
     setProgress((prev) => ({
       ...prev,
-      day: Math.min(12, prev.day + 1),
+      day: Math.min(lastDay, prev.day + 1),
       step: 0,
       hintLevel: 0,
       showTranslit: false,
@@ -116,7 +120,10 @@ export function TodayClient({
 
   return (
     <div className="stack">
-      <p className="muted">Tag {session.day} · {session.title}</p>
+      <p className="muted">
+        Tag {session.day}
+        {session.module ? ` · Modul ${session.module}` : ""} · {session.title}
+      </p>
       <h1>{step.title}</h1>
 
       {step.kind === "letters" ? (
@@ -217,7 +224,7 @@ export function TodayClient({
           )}
           {shownFeedback ? <p>{shownFeedback}</p> : null}
           {shownFeedback === "Richtig." ? <p className="muted">{session.closing.explanationDe}</p> : null}
-          {shownFeedback === "Richtig." && progress.day < 12 ? (
+          {shownFeedback === "Richtig." && progress.day < lastDay ? (
             <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
           ) : null}
         </div>

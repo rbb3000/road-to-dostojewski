@@ -2,11 +2,11 @@
   "scope": "book-1-chapter-1",
   "canonical": "ru",
   "help": "de",
-  "note": "Deutsche Stellen sind Kontext einer freien Übersetzung, keine wortgenaue Entsprechung.",
+  "note": "Deutsche Stellen sind Kontext einer freien Übersetzung, keine wortgenaue Entsprechung. Stand context heißt: zugeordnet, aber nicht als wortgenau geprüft.",
   "passages": [
     {
       "id": "b1c1-p1",
-      "sceneId": "b1c1-opening",
+      "sceneId": "b1c1",
       "order": 1,
       "ru": [
         {
@@ -30,7 +30,7 @@
     },
     {
       "id": "b1c1-p2",
-      "sceneId": "b1c1-opening",
+      "sceneId": "b1c1",
       "order": 2,
       "ru": [
         {
@@ -54,7 +54,7 @@
     },
     {
       "id": "b1c1-p3",
-      "sceneId": "b1c1-opening",
+      "sceneId": "b1c1",
       "order": 3,
       "ru": [
         {

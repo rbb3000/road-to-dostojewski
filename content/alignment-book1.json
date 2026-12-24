@@ -1,0 +1,850 @@
+{
+  "scope": "book-1",
+  "canonical": "ru",
+  "help": "de",
+  "sourceEditionId": "ru-ca608a634523f1e2",
+  "helpEditionId": "de-c5dff8beca6f4c91",
+  "note": "Deutsche Stellen sind Kontext einer freien Übersetzung, keine wortgenaue Entsprechung. Stand context heißt: zugeordnet, aber nicht als wortgenau geprüft.",
+  "chapters": [
+    {
+      "chapter": 1,
+      "ruParagraphs": 3,
+      "deParagraphs": 4,
+      "context": 3,
+      "missing": 0,
+      "verified": 0
+    },
+    {
+      "chapter": 2,
+      "ruParagraphs": 2,
+      "deParagraphs": 2,
+      "context": 2,
+      "missing": 0,
+      "verified": 0
+    },
+    {
+      "chapter": 3,
+      "ruParagraphs": 7,
+      "deParagraphs": 7,
+      "context": 7,
+      "missing": 0,
+      "verified": 0
+    },
+    {
+      "chapter": 4,
+      "ruParagraphs": 11,
+      "deParagraphs": 11,
+      "context": 11,
+      "missing": 0,
+      "verified": 0
+    },
+    {
+      "chapter": 5,
+      "ruParagraphs": 7,
+      "deParagraphs": 9,
+      "context": 7,
+      "missing": 0,
+      "verified": 0
+    }
+  ],
+  "passages": [
+    {
+      "id": "b1c1-p1",
+      "sceneId": "b1c1",
+      "order": 1,
+      "chapter": 1,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 1176
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:8",
+          "start": 0,
+          "end": 1343
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c1-p2",
+      "sceneId": "b1c1",
+      "order": 2,
+      "chapter": 1,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 2730
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:9",
+          "start": 0,
+          "end": 3014
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c1-p3",
+      "sceneId": "b1c1",
+      "order": 3,
+      "chapter": 1,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:12",
+          "start": 0,
+          "end": 3586
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:10",
+          "start": 0,
+          "end": 1618
+        },
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:11",
+          "start": 0,
+          "end": 2287
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Ein russischer Absatz, mehrere deutsche Absätze. Nur Kontext."
+    },
+    {
+      "id": "b1c2-p1",
+      "sceneId": "b1c2",
+      "order": 4,
+      "chapter": 2,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:13",
+          "start": 0,
+          "end": 4587
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:12",
+          "start": 0,
+          "end": 5130
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c2-p2",
+      "sceneId": "b1c2",
+      "order": 5,
+      "chapter": 2,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:14",
+          "start": 0,
+          "end": 2513
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:13",
+          "start": 0,
+          "end": 2827
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c3-p1",
+      "sceneId": "b1c3",
+      "order": 6,
+      "chapter": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:15",
+          "start": 0,
+          "end": 3980
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:14",
+          "start": 0,
+          "end": 4473
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c3-p2",
+      "sceneId": "b1c3",
+      "order": 7,
+      "chapter": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:16",
+          "start": 0,
+          "end": 1248
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:15",
+          "start": 0,
+          "end": 1442
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c3-p3",
+      "sceneId": "b1c3",
+      "order": 8,
+      "chapter": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:17",
+          "start": 0,
+          "end": 5804
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:16",
+          "start": 0,
+          "end": 6095
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c3-p4",
+      "sceneId": "b1c3",
+      "order": 9,
+      "chapter": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:18",
+          "start": 0,
+          "end": 1806
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:17",
+          "start": 0,
+          "end": 2056
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c3-p5",
+      "sceneId": "b1c3",
+      "order": 10,
+      "chapter": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:19",
+          "start": 0,
+          "end": 608
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:18",
+          "start": 0,
+          "end": 560
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c3-p6",
+      "sceneId": "b1c3",
+      "order": 11,
+      "chapter": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:20",
+          "start": 0,
+          "end": 190
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:19",
+          "start": 0,
+          "end": 252
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c3-p7",
+      "sceneId": "b1c3",
+      "order": 12,
+      "chapter": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:21",
+          "start": 0,
+          "end": 741
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:20",
+          "start": 0,
+          "end": 791
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p1",
+      "sceneId": "b1c4",
+      "order": 13,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:22",
+          "start": 0,
+          "end": 3601
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:21",
+          "start": 0,
+          "end": 4084
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p2",
+      "sceneId": "b1c4",
+      "order": 14,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:23",
+          "start": 0,
+          "end": 3331
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:22",
+          "start": 0,
+          "end": 3399
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p3",
+      "sceneId": "b1c4",
+      "order": 15,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:24",
+          "start": 0,
+          "end": 2109
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:23",
+          "start": 0,
+          "end": 2193
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p4",
+      "sceneId": "b1c4",
+      "order": 16,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:25",
+          "start": 0,
+          "end": 1274
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:24",
+          "start": 0,
+          "end": 1450
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p5",
+      "sceneId": "b1c4",
+      "order": 17,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:26",
+          "start": 0,
+          "end": 3397
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:25",
+          "start": 0,
+          "end": 3952
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p6",
+      "sceneId": "b1c4",
+      "order": 18,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:27",
+          "start": 0,
+          "end": 1022
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:26",
+          "start": 0,
+          "end": 1056
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p7",
+      "sceneId": "b1c4",
+      "order": 19,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:28",
+          "start": 0,
+          "end": 401
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:27",
+          "start": 0,
+          "end": 422
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p8",
+      "sceneId": "b1c4",
+      "order": 20,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:29",
+          "start": 0,
+          "end": 2605
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:28",
+          "start": 0,
+          "end": 3301
+        }
+      ],
+      "alignment": "context",
+      "register": "dialogue",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p9",
+      "sceneId": "b1c4",
+      "order": 21,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:30",
+          "start": 0,
+          "end": 80
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:29",
+          "start": 0,
+          "end": 105
+        }
+      ],
+      "alignment": "context",
+      "register": "dialogue",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p10",
+      "sceneId": "b1c4",
+      "order": 22,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:31",
+          "start": 0,
+          "end": 897
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:30",
+          "start": 0,
+          "end": 1158
+        }
+      ],
+      "alignment": "context",
+      "register": "dialogue",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c4-p11",
+      "sceneId": "b1c4",
+      "order": 23,
+      "chapter": 4,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:32",
+          "start": 0,
+          "end": 72
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:31",
+          "start": 0,
+          "end": 77
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c5-p1",
+      "sceneId": "b1c5",
+      "order": 24,
+      "chapter": 5,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:33",
+          "start": 0,
+          "end": 1617
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:32",
+          "start": 0,
+          "end": 1793
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c5-p2",
+      "sceneId": "b1c5",
+      "order": 25,
+      "chapter": 5,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:34",
+          "start": 0,
+          "end": 2495
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:33",
+          "start": 0,
+          "end": 2922
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c5-p3",
+      "sceneId": "b1c5",
+      "order": 26,
+      "chapter": 5,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:35",
+          "start": 0,
+          "end": 5631
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:34",
+          "start": 0,
+          "end": 6530
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c5-p4",
+      "sceneId": "b1c5",
+      "order": 27,
+      "chapter": 5,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:36",
+          "start": 0,
+          "end": 5466
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:35",
+          "start": 0,
+          "end": 605
+        },
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:36",
+          "start": 0,
+          "end": 3567
+        },
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:37",
+          "start": 0,
+          "end": 1896
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Ein russischer Absatz, mehrere deutsche Absätze. Nur Kontext."
+    },
+    {
+      "id": "b1c5-p5",
+      "sceneId": "b1c5",
+      "order": 28,
+      "chapter": 5,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:37",
+          "start": 0,
+          "end": 2077
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:38",
+          "start": 0,
+          "end": 2121
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c5-p6",
+      "sceneId": "b1c5",
+      "order": 29,
+      "chapter": 5,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:38",
+          "start": 0,
+          "end": 2254
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:39",
+          "start": 0,
+          "end": 2580
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    },
+    {
+      "id": "b1c5-p7",
+      "sceneId": "b1c5",
+      "order": 30,
+      "chapter": 5,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:39",
+          "start": 0,
+          "end": 1658
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:40",
+          "start": 0,
+          "end": 1955
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false,
+      "note": "Nur Kontext, keine wortgenaue Entsprechung."
+    }
+  ]
+}

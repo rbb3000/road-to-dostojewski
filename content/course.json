@@ -1,5 +1,5 @@
 {
-  "courseVersion": 1,
+  "courseVersion": 2,
   "sourceEditionId": "ru-ca608a634523f1e2",
   "helpEditionId": "de-c5dff8beca6f4c91",
   "aidOrder": [
@@ -65,6 +65,66 @@
       "kind": "lerntext",
       "text": "Анна была мать.",
       "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-three-sons",
+      "kind": "lerntext",
+      "text": "У Федора три сына. Дмитрий — старший сын.",
+      "note": "Lerntext. Vereinfachung, kein Romantext."
+    },
+    {
+      "id": "lt-a-mother",
+      "kind": "lerntext",
+      "text": "Аделаида — мать Дмитрия. Софья — мать Ивана и Алексея.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-house",
+      "kind": "lerntext",
+      "text": "У Григория есть изба. У Мити нет своего дома.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-ages",
+      "kind": "lerntext",
+      "text": "Алексею двадцать лет. Ивану двадцать четыре года. Дмитрию двадцать восемь лет.",
+      "note": "Lerntext. Die Altersangaben folgen dem Kapitelanfang, die Sätze sind vereinfacht."
+    },
+    {
+      "id": "lt-a-money",
+      "kind": "lerntext",
+      "text": "У Федора есть деньги. У Мити нет имения.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-proof-1",
+      "kind": "lerntext",
+      "text": "Иван — брат Алексея. Они сыновья Софьи.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-proof-2",
+      "kind": "lerntext",
+      "text": "Дмитрий — сын Аделаиды. Федор — его отец.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-proof-3",
+      "kind": "lerntext",
+      "text": "У Софьи нет дома у генеральши.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-proof-4",
+      "kind": "lerntext",
+      "text": "У Алексея есть братья. Матери у него нет.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-a-proof-5",
+      "kind": "lerntext",
+      "text": "Григорий — слуга. Он не отец Мити.",
+      "note": "Lerntext. Kein Romantext."
     }
   ],
   "glossary": {
@@ -90,7 +150,7 @@
     },
     "алексея": {
       "lemma": "Алексей",
-      "meaning": "Vorname, Wenfall oder Zugehörigkeit",
+      "meaning": "Alexej, Wenfall oder Zugehörigkeit",
       "pos": "Name"
     },
     "федорович": {
@@ -170,7 +230,7 @@
     },
     "сына": {
       "lemma": "сын",
-      "meaning": "Sohnes / Sohn",
+      "meaning": "Sohnes / Sohn, hier nach три",
       "pos": "Nomen"
     },
     "помещика": {
@@ -217,6 +277,191 @@
       "lemma": "не",
       "meaning": "nicht",
       "pos": "Partikel"
+    },
+    "у": {
+      "lemma": "у",
+      "meaning": "bei; у него было: er hatte",
+      "pos": "Präposition"
+    },
+    "него": {
+      "lemma": "он",
+      "meaning": "ihm / ihn, nach у",
+      "pos": "Pronomen"
+    },
+    "было": {
+      "lemma": "быть",
+      "meaning": "war / es gab",
+      "pos": "Verb"
+    },
+    "сыновей": {
+      "lemma": "сын",
+      "meaning": "Söhne",
+      "pos": "Nomen"
+    },
+    "старший": {
+      "lemma": "старший",
+      "meaning": "ältester",
+      "pos": "Adjektiv"
+    },
+    "супруги": {
+      "lemma": "супруга",
+      "meaning": "Ehefrau, Genitiv",
+      "pos": "Nomen"
+    },
+    "супруга": {
+      "lemma": "супруга",
+      "meaning": "Ehefrau",
+      "pos": "Nomen"
+    },
+    "первой": {
+      "lemma": "первый",
+      "meaning": "ersten",
+      "pos": "Zahlwort"
+    },
+    "второй": {
+      "lemma": "второй",
+      "meaning": "zweiten",
+      "pos": "Zahlwort"
+    },
+    "остальные": {
+      "lemma": "остальной",
+      "meaning": "die übrigen",
+      "pos": "Adjektiv"
+    },
+    "женат": {
+      "lemma": "женатый",
+      "meaning": "verheiratet, männlich",
+      "pos": "Adjektiv"
+    },
+    "раза": {
+      "lemma": "раз",
+      "meaning": "Male",
+      "pos": "Nomen"
+    },
+    "митю": {
+      "lemma": "Митя",
+      "meaning": "Kurzform von Дмитрий, Wenfall",
+      "pos": "Name"
+    },
+    "митя": {
+      "lemma": "Митя",
+      "meaning": "Kurzform von Дмитрий",
+      "pos": "Name"
+    },
+    "трехлетнего": {
+      "lemma": "трехлетний",
+      "meaning": "dreijährigen",
+      "pos": "Adjektiv"
+    },
+    "мальчика": {
+      "lemma": "мальчик",
+      "meaning": "Jungen",
+      "pos": "Nomen"
+    },
+    "григорий": {
+      "lemma": "Григорий",
+      "meaning": "Diener im Haus",
+      "pos": "Name"
+    },
+    "слуга": {
+      "lemma": "слуга",
+      "meaning": "Diener",
+      "pos": "Nomen"
+    },
+    "попечение": {
+      "lemma": "попечение",
+      "meaning": "Obhut",
+      "pos": "Nomen"
+    },
+    "родила": {
+      "lemma": "родить",
+      "meaning": "gebar",
+      "pos": "Verb"
+    },
+    "ивана": {
+      "lemma": "Иван",
+      "meaning": "Iwan, Wenfall",
+      "pos": "Name"
+    },
+    "лет": {
+      "lemma": "год",
+      "meaning": "Jahre, Altersangabe",
+      "pos": "Nomen"
+    },
+    "год": {
+      "lemma": "год",
+      "meaning": "Jahr",
+      "pos": "Nomen"
+    },
+    "двадцать": {
+      "lemma": "двадцать",
+      "meaning": "zwanzig",
+      "pos": "Zahlwort"
+    },
+    "четвертый": {
+      "lemma": "четвертый",
+      "meaning": "vierter",
+      "pos": "Zahlwort"
+    },
+    "восьмой": {
+      "lemma": "восьмой",
+      "meaning": "achter",
+      "pos": "Zahlwort"
+    },
+    "нет": {
+      "lemma": "нет",
+      "meaning": "es gibt nicht / kein",
+      "pos": "Partikel"
+    },
+    "ничего": {
+      "lemma": "ничто",
+      "meaning": "nichts",
+      "pos": "Pronomen"
+    },
+    "есть": {
+      "lemma": "есть",
+      "meaning": "es gibt / ist vorhanden",
+      "pos": "Verb"
+    },
+    "оказалось": {
+      "lemma": "оказаться",
+      "meaning": "es stellte sich heraus / es fanden sich",
+      "pos": "Verb"
+    },
+    "тысяч": {
+      "lemma": "тысяча",
+      "meaning": "tausend",
+      "pos": "Zahlwort"
+    },
+    "рублей": {
+      "lemma": "рубль",
+      "meaning": "Rubel",
+      "pos": "Nomen"
+    },
+    "братом": {
+      "lemma": "брат",
+      "meaning": "Bruder, Form nach с",
+      "pos": "Nomen"
+    },
+    "сошелся": {
+      "lemma": "сойтись",
+      "meaning": "kam näher / fand Anschluss",
+      "pos": "Verb"
+    },
+    "аделаида": {
+      "lemma": "Аделаида",
+      "meaning": "erste Frau von Fjodor",
+      "pos": "Name"
+    },
+    "софья": {
+      "lemma": "Софья",
+      "meaning": "zweite Frau von Fjodor",
+      "pos": "Name"
+    },
+    "софьи": {
+      "lemma": "Софья",
+      "meaning": "Sofja, Zugehörigkeit",
+      "pos": "Name"
     }
   },
   "sessions": [
@@ -888,6 +1133,343 @@
           }
         ]
       }
+    },
+    {
+      "day": 13,
+      "module": "A",
+      "title": "три сына",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "у",
+        "было",
+        "сына",
+        "старший",
+        "супруги"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        }
+      ],
+      "learningTextId": "lt-a-three-sons",
+      "sceneId": "b1c1-sons",
+      "closing": {
+        "kind": "mark",
+        "status": "review",
+        "promptDe": "Markiere den ältesten Sohn und die erste Frau.",
+        "markParagraphId": "ru-ca608a634523f1e2:p:11",
+        "markText": "Он был женат два раза, и у него было три сына: старший, Дмитрий Федорович, от первой супруги, а остальные два, Иван и Алексей, от второй.",
+        "targets": [
+          "Дмитрий",
+          "первой"
+        ],
+        "answer": "Дмитрий|первой",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:11",
+            "start": 56,
+            "end": 63
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:11",
+            "start": 78,
+            "end": 92
+          }
+        ],
+        "explanationDe": "Дмитрий ist der älteste Sohn, от первой супруги. Иван und Алексей stammen von der zweiten Frau. у него было heißt: er hatte."
+      }
+    },
+    {
+      "day": 14,
+      "module": "A",
+      "title": "Митя bleibt zurück",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "трехлетнего",
+        "Митю"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:12",
+          "start": 1512,
+          "end": 1562
+        }
+      ],
+      "learningTextId": "lt-a-mother",
+      "sceneId": "b1c1-adelaida",
+      "closing": {
+        "kind": "select",
+        "status": "review",
+        "promptDe": "Wen lässt Аделаида bei Федор Павлович zurück?",
+        "choices": [
+          "den dreijährigen Mitja",
+          "Iwan und Alexej",
+          "Grigori"
+        ],
+        "answer": "den dreijährigen Mitja",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:12",
+            "start": 1512,
+            "end": 1562
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:12",
+            "start": 1558,
+            "end": 1562
+          }
+        ],
+        "explanationDe": "трехлетнего Митю: der dreijährige Mitja. Das ist die Kurzform von Дмитрий."
+      }
+    },
+    {
+      "day": 15,
+      "module": "A",
+      "title": "Григорий und das Kind",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "слуга",
+        "попечение"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:13",
+          "start": 443,
+          "end": 524
+        }
+      ],
+      "sceneId": "b1c2-grigori",
+      "closing": {
+        "kind": "mark",
+        "status": "review",
+        "promptDe": "Markiere, wer den dreijährigen Mitja in seine Obhut nahm.",
+        "markParagraphId": "ru-ca608a634523f1e2:p:13",
+        "markText": "трехлетнего мальчика Митю взял на свое попечение верный слуга этого дома Григорий",
+        "targets": [
+          "Григорий"
+        ],
+        "answer": "Григорий",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:13",
+            "start": 516,
+            "end": 524
+          }
+        ],
+        "explanationDe": "Григорий ist der Diener. Er ist nicht der Vater. Der Vater hatte das Kind vergessen."
+      }
+    },
+    {
+      "day": 16,
+      "module": "A",
+      "title": "Иван und Алексей",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "родила",
+        "сыновей",
+        "второй"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:15",
+          "start": 3065,
+          "end": 3134
+        }
+      ],
+      "learningTextId": "lt-a-mother",
+      "sceneId": "b1c3-sofya",
+      "closing": {
+        "kind": "select",
+        "status": "review",
+        "promptDe": "Wessen Söhne sind Иван und Алексей laut dieser Stelle?",
+        "choices": [
+          "Söhne von Sofja und Fjodor",
+          "Söhne von Adelaida",
+          "Söhne von Grigori"
+        ],
+        "answer": "Söhne von Sofja und Fjodor",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:15",
+            "start": 3065,
+            "end": 3134
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:15",
+            "start": 3119,
+            "end": 3124
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:15",
+            "start": 3127,
+            "end": 3134
+          }
+        ],
+        "explanationDe": "Родила она ... Федору Павловичу двух сыновей, Ивана и Алексея. она ist Sofja Iwanowna, die zweite Frau."
+      }
+    },
+    {
+      "day": 17,
+      "module": "A",
+      "title": "Alter der Brüder",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "лет",
+        "год",
+        "двадцать"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:22",
+          "start": 0,
+          "end": 135
+        }
+      ],
+      "learningTextId": "lt-a-ages",
+      "sceneId": "b1c4-ages",
+      "closing": {
+        "kind": "select",
+        "status": "review",
+        "promptDe": "Wie alt ist der älteste Bruder an dieser Stelle?",
+        "choices": [
+          "28",
+          "24",
+          "20"
+        ],
+        "answer": "28",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:22",
+            "start": 0,
+            "end": 135
+          }
+        ],
+        "explanationDe": "Alexej ist zwanzig, Iwan im vierundzwanzigsten Jahr, Dmitri achtundzwanzig. лет und год sind Altersangaben."
+      }
+    },
+    {
+      "day": 18,
+      "module": "A",
+      "title": "Besitz und нет",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "есть",
+        "нет",
+        "оказалось"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 856,
+          "end": 909
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:14",
+          "start": 1782,
+          "end": 1809
+        }
+      ],
+      "learningTextId": "lt-a-money",
+      "sceneId": "b1c2-property",
+      "closing": {
+        "kind": "select",
+        "status": "review",
+        "promptDe": "Was sagt die zweite Stelle über Mitjas Vermögen?",
+        "choices": [
+          "Er hat gar nichts mehr",
+          "Er hat hunderttausend Rubel",
+          "Er hat das Haus der Mutter"
+        ],
+        "answer": "Er hat gar nichts mehr",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:14",
+            "start": 1782,
+            "end": 1809
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:10",
+            "start": 856,
+            "end": 909
+          }
+        ],
+        "explanationDe": "нет ничего heißt: es ist nichts da. Die erste Stelle sagt, dass Fjodor bei seinem Tod Geld hatte. Besitz und Fehlen stehen hier getrennt."
+      }
+    },
+    {
+      "day": 19,
+      "module": "A",
+      "title": "Familienverhältnisse",
+      "letters": [],
+      "introduce": [],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:37",
+          "start": 119,
+          "end": 174
+        }
+      ],
+      "learningTextIds": [
+        "lt-a-proof-1",
+        "lt-a-proof-2",
+        "lt-a-proof-3",
+        "lt-a-proof-4",
+        "lt-a-proof-5"
+      ],
+      "sceneId": "b1-family-check",
+      "closing": {
+        "kind": "select",
+        "status": "review",
+        "promptDe": "Lies die fünf Lerntexte. Welche vier Verhältnisse stimmen zusammen?",
+        "choices": [
+          "Iwan und Alexej: Söhne Sofjas; Dmitri: Sohn Adelaidas; Alexej: Brüder ja, Mutter nein; Grigori: Diener, nicht Vater",
+          "Dmitri und Iwan: Söhne Sofjas; Grigori: Vater Mitjas",
+          "Alexej: Sohn Adelaidas; Sofja: Mutter Dmitris"
+        ],
+        "answer": "Iwan und Alexej: Söhne Sofjas; Dmitri: Sohn Adelaidas; Alexej: Brüder ja, Mutter nein; Grigori: Diener, nicht Vater",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:11",
+            "start": 0,
+            "end": 137
+          }
+        ],
+        "explanationDe": "Die Lerntexte sind keine Romanstellen. Im Original steht, dass Dmitri von der ersten Frau stammt und Iwan und Alexej von der zweiten. Grigori ist der Diener. Die Prüfung bleibt ungeprüft, bis jemand die Aufgabe gegen den Text gelesen hat."
+      }
     }
   ],
   "figures": [
@@ -926,6 +1508,42 @@
         "Федор Павлович"
       ],
       "note": "Die Quelle schreibt Федор. Фёдор ist eine Schreibvariante."
+    },
+    {
+      "id": "adelaida",
+      "name": "Аделаида Ивановна Миусова",
+      "forms": [
+        "Аделаида",
+        "Аделаиды"
+      ],
+      "note": "Erste Frau. Mutter von Дмитрий."
+    },
+    {
+      "id": "sofya",
+      "name": "Софья Ивановна",
+      "forms": [
+        "Софья",
+        "Софьи"
+      ],
+      "note": "Zweite Frau. Mutter von Иван und Алексей."
+    },
+    {
+      "id": "grigori",
+      "name": "Григорий",
+      "forms": [
+        "Григорий"
+      ],
+      "note": "Diener. Nahm den kleinen Mitja auf."
+    },
+    {
+      "id": "mitja",
+      "name": "Митя",
+      "forms": [
+        "Митя",
+        "Митю",
+        "Дмитрий"
+      ],
+      "note": "Kurzform von Дмитрий in Buch I."
     }
   ]
 }

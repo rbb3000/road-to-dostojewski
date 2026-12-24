@@ -7,11 +7,15 @@ import type { Course } from "@/lib/types";
 
 export function RomanReader({
   unitId,
+  heading,
+  bookOne,
   paragraphs,
   glossary,
   german,
 }: {
   unitId: string;
+  heading: string;
+  bookOne: boolean;
   paragraphs: { id: string; text: string }[];
   glossary: Course["glossary"];
   german: { ruId?: string; de: string; alignment: string }[];
@@ -32,7 +36,7 @@ export function RomanReader({
 
   return (
     <div className="stack">
-      <h1>Roman</h1>
+      <h1>{heading}</h1>
       <p className="muted">Original. Unbekannte Zeichen bleiben blass.</p>
       {paragraphs.map((paragraph) => {
         const help = german.find((g) => g.ruId === paragraph.id);
@@ -44,21 +48,23 @@ export function RomanReader({
               glossary={glossary}
               showTranslit={progress.showTranslit}
             />
-            {help ? (
+            {bookOne ? (
               <button type="button" className="quiet" onClick={() => setHelpFor(helpFor === paragraph.id ? null : paragraph.id)}>
                 {helpFor === paragraph.id ? "Deutsche Hilfe schließen" : "Deutsche Hilfe"}
               </button>
             ) : null}
-            {help && helpFor === paragraph.id ? (
+            {bookOne && helpFor === paragraph.id ? (
               <div className="help">
                 <p className="muted">
                   Deutsche Hilfe, nicht der Originaltext.
-                  {help.alignment === "missing" ? " Keine deutsche Stelle." : " Nur Kontext, keine wortgenaue Entsprechung."}
+                  {!help || help.alignment === "missing" || !help.de
+                    ? " Keine deutsche Stelle."
+                    : " Nur Kontext, keine wortgenaue Entsprechung."}
                 </p>
-                <p>{help.de}</p>
+                {help?.de ? <p>{help.de}</p> : null}
               </div>
             ) : null}
-            {unitId === "book-1-ch-1" ? (
+            {bookOne ? (
               <button
                 type="button"
                 onClick={() =>

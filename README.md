@@ -15,8 +15,9 @@ npm run dev
 ## Erster Stand
 
 - Import beider Ausgaben mit Bericht über fehlende und doppelte Abschnitte
-- Zuordnung nur für Buch I, Kapitel 1; russische Absatzfolge ist maßgeblich
-- Zwölf Einstiegssitzungen
+- Zuordnung aller russischen Absätze von Buch I als Kontext; russische Absatzfolge ist maßgeblich
+- Zwölf Einstiegssitzungen, danach Modul A mit Familienstellen aus Buch I
 - Ansichten Heute, Roman, Wiederholen, Figuren, Fortschritt
+- Bericht über offene Zuordnungen, ungeprüfte Aufgaben und Absätze, die noch in keiner Lektion stehen
 
 Umschrift erscheint nur auf Abruf. Lerntexte sind als Lerntext gekennzeichnet.

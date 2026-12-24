@@ -43,6 +43,7 @@ export type Closing = {
   answer: string;
   evidence: Span[];
   explanationDe: string;
+  status?: "draft" | "ready" | "review";
   learningTextId?: string;
   extraPromptDe?: string;
   audioChoices?: string[];
@@ -56,6 +57,7 @@ export type Closing = {
 
 export type SessionDef = {
   day: number;
+  module?: string;
   title: string;
   letters: string[];
   letterNotes?: Record<string, string>;
@@ -66,6 +68,7 @@ export type SessionDef = {
   learningTextId?: string;
   learningTextIds?: string[];
   nameForms?: { form: string; role: string }[];
+  sceneId?: string;
   closing: Closing;
 };
 
