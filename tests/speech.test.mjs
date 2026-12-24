@@ -9,12 +9,17 @@ import {
 } from "../src/lib/speech.ts";
 
 test("Hören spricht nur den Buchstaben oder das Wort", () => {
-  assert.equal(listenUtterance("А"), "А");
+  assert.equal(listenUtterance("А"), "а");
   assert.equal(listenUtterance("а"), "а");
+  assert.equal(listenUtterance("О"), "о");
+  assert.equal(listenUtterance("Л"), "л");
+  assert.equal(listenUtterance("Е"), "е");
+  assert.equal(listenUtterance("Й"), "й");
   assert.equal(listenUtterance("А а"), "а");
   assert.equal(listenUtterance("К к"), "к");
   assert.equal(listenUtterance("Карамазов"), "Карамазов");
   assert.equal(listenUtterance("Ка-ра-ма-зов"), "Ка-ра-ма-зов");
+  assert.equal(listenUtterance("Алексей"), "Алексей");
   assert.equal(listenUtterance("  Иван  "), "Иван");
 });
 
