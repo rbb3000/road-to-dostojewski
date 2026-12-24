@@ -1,0 +1,86 @@
+{
+  "scope": "book-1-chapter-1",
+  "canonical": "ru",
+  "help": "de",
+  "note": "Deutsche Stellen sind Kontext einer freien Übersetzung, keine wortgenaue Entsprechung.",
+  "passages": [
+    {
+      "id": "b1c1-p1",
+      "sceneId": "b1c1-opening",
+      "order": 1,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 1176
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:8",
+          "start": 0,
+          "end": 1343
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false
+    },
+    {
+      "id": "b1c1-p2",
+      "sceneId": "b1c1-opening",
+      "order": 2,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 2730
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:9",
+          "start": 0,
+          "end": 3014
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false
+    },
+    {
+      "id": "b1c1-p3",
+      "sceneId": "b1c1-opening",
+      "order": 3,
+      "ru": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:12",
+          "start": 0,
+          "end": 3586
+        }
+      ],
+      "de": [
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:10",
+          "start": 0,
+          "end": 1618
+        },
+        {
+          "editionId": "de-c5dff8beca6f4c91",
+          "paragraphId": "de-c5dff8beca6f4c91:p:11",
+          "start": 0,
+          "end": 2287
+        }
+      ],
+      "alignment": "context",
+      "register": "narration",
+      "reservedForTest": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-24T07:57:09.760Z",
+  "editions": {
+    "ru": {
+      "editionId": "ru-ca608a634523f1e2",
+      "sha256": "ca608a634523f1e2b698d8231797bc7522812f2f7e562c9856759d2f0e2783dc",
+      "paragraphs": 5190,
+      "footnotes": 57
+    },
+    "de": {
+      "editionId": "de-c5dff8beca6f4c91",
+      "sha256": "c5dff8beca6f4c91c9fecdae9fdfa7a8f9b5143c45682bf4fabab6720134d3aa",
+      "paragraphs": 5319,
+      "footnotes": 96
+    }
+  },
+  "structure": {
+    "ruAuthorNoteParagraphs": 6,
+    "deAuthorNoteParagraphs": 7,
+    "ruNovelParagraphs": 5180,
+    "deNovelParagraphs": 5309,
+    "expectedChapters": 96,
+    "ruChaptersFound": 96,
+    "deChaptersFound": 95
+  },
+  "missing": [
+    {
+      "edition": "de",
+      "unit": "4:7",
+      "reason": "Kapitel in der deutschen Ausgabe nicht gefunden"
+    },
+    {
+      "edition": "de",
+      "unit": "dedication",
+      "reason": "Widmung in der deutschen Ausgabe nicht gefunden"
+    }
+  ],
+  "duplicates": [],
+  "notes": [
+    "Das deutsche Epigraph steht am Ende des Epilogs, nicht vor der Vorbemerkung.",
+    "Fußnoten an Überschriften, nicht im Absatztext: 16.",
+    "Die russische Ausgabe verwendet keine vorreformierten Zeichen ѣ, і, ѳ, ѵ. Eine zusätzliche moderne Leseansicht ist für diese Datei nicht nötig.",
+    "Die russische Ausgabe ist maßgeblich. Die deutsche Ausgabe ist nur Hilfe.",
+    "Russische Fußnoten getrennt: 57. Deutsche Fußnoten und Tooltips getrennt: 96."
+  ]
+}

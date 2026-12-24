@@ -1,0 +1,117 @@
+export type Span = {
+  editionId: string;
+  paragraphId: string;
+  start: number;
+  end: number;
+};
+
+export type Paragraph = {
+  id: string;
+  editionId: string;
+  order: number;
+  section?: number;
+  unitId: string;
+  kind: string;
+  part: string | null;
+  book: number | null;
+  chapter: number | null;
+  text: string;
+  footnoteRefs?: { note: number; section: number }[];
+  dialogue: boolean;
+};
+
+export type EditionFile = {
+  editionId: string;
+  language: string;
+  role: string;
+  title: string;
+  paragraphs: Paragraph[];
+  footnotes: { id: string; number?: number; text: string; paragraphId?: string; kind?: string; word?: string }[];
+};
+
+export type LearningText = {
+  id: string;
+  kind: "lerntext";
+  text: string;
+  note: string;
+};
+
+export type Closing = {
+  kind: "select" | "match" | "mark";
+  promptDe: string;
+  choices?: string[];
+  answer: string;
+  evidence: Span[];
+  explanationDe: string;
+  learningTextId?: string;
+  extraPromptDe?: string;
+  audioChoices?: string[];
+  saveConfusions?: boolean;
+  syllables?: string[];
+  markParagraphId?: string;
+  markText?: string;
+  targets?: string[];
+  miniChecks?: { textId: string; promptDe: string; answer: string }[];
+};
+
+export type SessionDef = {
+  day: number;
+  title: string;
+  letters: string[];
+  letterNotes?: Record<string, string>;
+  introduce: string[];
+  forms?: string[];
+  sourceSpans: Span[];
+  audio?: string[];
+  learningTextId?: string;
+  learningTextIds?: string[];
+  nameForms?: { form: string; role: string }[];
+  closing: Closing;
+};
+
+export type Course = {
+  courseVersion: number;
+  sourceEditionId: string;
+  helpEditionId: string;
+  aidOrder: string[];
+  learningTexts: LearningText[];
+  glossary: Record<string, { lemma: string; meaning: string; pos: string }>;
+  sessions: SessionDef[];
+  figures: { id: string; name: string; forms: string[]; note: string }[];
+};
+
+export type Card = {
+  id: string;
+  prompt: string;
+  answer: string;
+  due: string;
+  intervalIndex: number;
+  errorStreak: number;
+};
+
+export type ProgressState = {
+  day: number;
+  step: number;
+  completedDays: number[];
+  introduced: string[];
+  translitOn: boolean;
+  showTranslit: boolean;
+  hintLevel: number;
+  hintLog: { day: number; step: number; hint: string; at: string }[];
+  cards: Card[];
+  confusions: string[];
+  romanUnit: string;
+  romanParagraphId: string | null;
+  originalConfirmed: string[];
+  scenesNoted: string[];
+  independentChecks: number;
+  attempts: {
+    day: number;
+    at: string;
+    result: "correct" | "wrong";
+    hints: string[];
+    firstExposure: boolean;
+  }[];
+  lastAidReset: boolean;
+  solvedDay: number | null;
+};

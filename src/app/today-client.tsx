@@ -1,0 +1,438 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { RussianText, speak } from "@/components/RussianText";
+import { useProgress } from "@/components/ProgressProvider";
+import { transliterate } from "@/lib/cyrillic";
+import { scheduleCard, todayIso } from "@/lib/progress";
+import type { Course, SessionDef, Span } from "@/lib/types";
+
+const AID_LABELS: Record<string, string> = {
+  audio: "Audio und Betonung",
+  meaning: "Wortbedeutung",
+  lemma: "Grundform und Endung",
+  syntax: "Satzglieder",
+  lerntext: "Lerntext",
+  erklaerung: "Deutsche Erklärung",
+  deutsch: "Deutsche Buchstelle",
+};
+
+export function TodayClient({
+  course,
+  texts,
+  germanHelp,
+}: {
+  course: Course;
+  texts: Record<string, string>;
+  germanHelp: string | null;
+}) {
+  const { progress, setProgress, ready } = useProgress();
+  const session = course.sessions.find((s) => s.day === progress.day) ?? course.sessions[0];
+  const steps = useMemo(() => buildSteps(session), [session]);
+  const step = steps[Math.min(progress.step, steps.length - 1)];
+  const [choice, setChoice] = useState<string | null>(null);
+  const [marks, setMarks] = useState<string[]>([]);
+  const [feedback, setFeedback] = useState<string | null>(null);
+  const solved = progress.solvedDay === session.day;
+  const shownFeedback = feedback ?? (solved ? "Richtig." : null);
+
+  if (!ready) return <p className="muted">Laden …</p>;
+
+  const introduced = [...progress.introduced, ...session.introduce];
+  const showTranslit = progress.showTranslit;
+
+  function go(nextStep: number) {
+    setChoice(null);
+    setMarks([]);
+    setFeedback(null);
+    setProgress((prev) => ({ ...prev, step: nextStep, hintLevel: 0, showTranslit: false }));
+  }
+
+  function revealAid() {
+    const next = Math.min(progress.hintLevel + 1, course.aidOrder.length);
+    const hint = course.aidOrder[next - 1];
+    setProgress((prev) => ({
+      ...prev,
+      hintLevel: next,
+      hintLog: [...prev.hintLog, { day: prev.day, step: prev.step, hint, at: new Date().toISOString() }],
+    }));
+  }
+
+  function finishSession(correct: boolean) {
+    const today = todayIso();
+    setProgress((prev) => {
+      const attempts = [
+        ...prev.attempts,
+        {
+          day: session.day,
+          at: new Date().toISOString(),
+          result: correct ? ("correct" as const) : ("wrong" as const),
+          hints: prev.hintLog.filter((h) => h.day === session.day).map((h) => h.hint),
+          firstExposure: !prev.attempts.some((a) => a.day === session.day),
+        },
+      ];
+      if (!correct) {
+        return {
+          ...prev,
+          attempts,
+          confusions: session.closing.saveConfusions
+            ? unique([...prev.confusions, choice || "unsicher"])
+            : prev.confusions,
+        };
+      }
+      const completed = prev.completedDays.includes(session.day)
+        ? prev.completedDays
+        : [...prev.completedDays, session.day];
+      return {
+        ...prev,
+        completedDays: completed,
+        introduced: unique([...prev.introduced, ...session.introduce, ...(session.forms ?? [])]),
+        cards: upsertCards(prev.cards, session, today),
+        translitOn: session.day >= 7 ? false : prev.translitOn,
+        scenesNoted:
+          session.day >= 5 && !prev.scenesNoted.includes("b1c1-opening")
+            ? [...prev.scenesNoted, "b1c1-opening"]
+            : prev.scenesNoted,
+        attempts,
+        solvedDay: session.day,
+      };
+    });
+    setFeedback(correct ? "Richtig." : "Noch nicht. Die Stelle bleibt.");
+  }
+
+  function goNextDay() {
+    setChoice(null);
+    setMarks([]);
+    setFeedback(null);
+    setProgress((prev) => ({
+      ...prev,
+      day: Math.min(12, prev.day + 1),
+      step: 0,
+      hintLevel: 0,
+      showTranslit: false,
+      solvedDay: null,
+    }));
+  }
+
+  return (
+    <div className="stack">
+      <p className="muted">Tag {session.day} · {session.title}</p>
+      <h1>{step.title}</h1>
+
+      {step.kind === "letters" ? (
+        <div className="stack">
+          <p className="letters" lang="ru">
+            {session.introduce.map((pair) => (
+              <button key={pair} type="button" className="word letters" onClick={() => speak(pair)}>
+                {pair}{" "}
+              </button>
+            ))}
+          </p>
+          {session.letters.map((letter) =>
+            session.letterNotes?.[letter] ? (
+              <p key={letter} className="muted">{letter}: {session.letterNotes[letter]}</p>
+            ) : null,
+          )}
+          <p className="muted">Tippe ein Zeichen zum Hören.</p>
+        </div>
+      ) : null}
+
+      {step.kind === "source" || step.kind === "close" ? (
+        <SourceBlock
+          session={session}
+          texts={texts}
+          introduced={introduced}
+          glossary={course.glossary}
+          showTranslit={showTranslit}
+          marks={marks}
+          onToggleMark={(word) =>
+            setMarks((prev) => (prev.includes(word) ? prev.filter((w) => w !== word) : [...prev, word]))
+          }
+          marking={step.kind === "close" && session.closing.kind === "mark"}
+        />
+      ) : null}
+
+      {step.kind === "forms" ? (
+        <div className="stack">
+          {(session.forms ?? session.nameForms?.map((n) => n.form) ?? []).map((form) => (
+            <p key={form} lang="ru">
+              {form}{" "}
+              <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
+            </p>
+          ))}
+          {session.nameForms?.map((item) => (
+            <p key={item.form} className="muted">{item.form}: {item.role}</p>
+          ))}
+        </div>
+      ) : null}
+
+      {session.learningTextId && (step.kind === "source" || step.kind === "close") ? (
+        <Lerntext course={course} id={session.learningTextId} introduced={introduced} showTranslit={showTranslit} />
+      ) : null}
+
+      {step.kind === "close" && session.closing.learningTextId && session.closing.learningTextId !== session.learningTextId ? (
+        <Lerntext course={course} id={session.closing.learningTextId} introduced={introduced} showTranslit={showTranslit} />
+      ) : null}
+
+      {step.kind === "close" && session.learningTextIds ? (
+        session.learningTextIds.map((id) => (
+          <Lerntext key={id} course={course} id={id} introduced={introduced} showTranslit={showTranslit} />
+        ))
+      ) : null}
+
+      {step.kind === "close" ? (
+        <div className="stack">
+          <p>{session.closing.promptDe}</p>
+          {session.closing.extraPromptDe ? <p className="muted">{session.closing.extraPromptDe}</p> : null}
+          {session.closing.syllables ? (
+            <p lang="ru">Silben: {session.closing.syllables.join(" · ")}</p>
+          ) : null}
+          {session.closing.kind !== "mark"
+            ? session.closing.choices?.map((item) => (
+                <button key={item} type="button" className={choice === item ? "choice primary" : "choice"} onClick={() => setChoice(item)}>
+                  {item}
+                </button>
+              ))
+            : <p className="muted">Tippe die Wörter im Satz an.</p>}
+          {session.closing.audioChoices ? (
+            <div className="row">
+              {session.closing.audioChoices.map((item, index) => (
+                <button key={item} type="button" onClick={() => speak(item)}>
+                  {index + 1}. hören
+                </button>
+              ))}
+            </div>
+          ) : null}
+          {solved ? null : (
+            <button
+              type="button"
+              className="primary"
+              onClick={() => {
+                const correct = checkAnswer(session, choice, marks);
+                finishSession(correct);
+              }}
+            >
+              Prüfen
+            </button>
+          )}
+          {shownFeedback ? <p>{shownFeedback}</p> : null}
+          {shownFeedback === "Richtig." ? <p className="muted">{session.closing.explanationDe}</p> : null}
+          {shownFeedback === "Richtig." && progress.day < 12 ? (
+            <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
+          ) : null}
+        </div>
+      ) : null}
+
+      {progress.hintLevel > 0 ? (
+        <AidPanel
+          level={progress.hintLevel}
+          order={course.aidOrder}
+          session={session}
+          course={course}
+          texts={texts}
+          germanHelp={germanHelp}
+          introduced={introduced}
+        />
+      ) : null}
+
+      <div className="row">
+        {progress.step > 0 ? (
+          <button type="button" onClick={() => go(progress.step - 1)}>Zurück</button>
+        ) : null}
+        {step.kind !== "close" ? (
+          <button
+            type="button"
+            className="primary"
+            onClick={() => {
+              if (step.kind === "letters") {
+                setProgress((prev) => ({
+                  ...prev,
+                  introduced: unique([...prev.introduced, ...session.introduce]),
+                }));
+              }
+              go(progress.step + 1);
+            }}
+          >
+            Weiter
+          </button>
+        ) : null}
+        <button type="button" onClick={revealAid}>Hilfe</button>
+        <button
+          type="button"
+          className="quiet"
+          onClick={() => setProgress((prev) => ({ ...prev, showTranslit: !prev.showTranslit }))}
+        >
+          {showTranslit ? "Umschrift aus" : "Umschrift"}
+        </button>
+      </div>
+      {showTranslit && step.kind === "letters" ? (
+        <p className="muted">Umschrift: {session.introduce.map((pair) => transliterate(pair)).join(" · ")}</p>
+      ) : null}
+      {progress.hintLevel >= course.aidOrder.length ? (
+        <button type="button" className="quiet" onClick={() => setProgress((prev) => ({ ...prev, hintLevel: 0 }))}>
+          Wieder nur Original
+        </button>
+      ) : null}
+    </div>
+  );
+}
+
+function SourceBlock({
+  session,
+  texts,
+  introduced,
+  glossary,
+  showTranslit,
+  marks,
+  onToggleMark,
+  marking,
+}: {
+  session: SessionDef;
+  texts: Record<string, string>;
+  introduced: string[];
+  glossary: Course["glossary"];
+  showTranslit: boolean;
+  marks: string[];
+  onToggleMark: (word: string) => void;
+  marking: boolean;
+}) {
+  return (
+    <div className="stack">
+      {session.sourceSpans.map((sp, i) => (
+        <RussianText
+          key={`${sp.paragraphId}-${i}`}
+          text={sliceSpan(texts, sp)}
+          introduced={introduced}
+          glossary={glossary}
+          showTranslit={showTranslit}
+          markTargets={marking ? session.closing.targets : undefined}
+          selectedMarks={marks}
+          onToggleMark={onToggleMark}
+        />
+      ))}
+      {session.audio?.map((item) => (
+        <button key={item} type="button" className="quiet" onClick={() => speak(item)}>
+          {item} hören
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function Lerntext({
+  course,
+  id,
+  introduced,
+  showTranslit,
+}: {
+  course: Course;
+  id: string;
+  introduced: string[];
+  showTranslit: boolean;
+}) {
+  const item = course.learningTexts.find((t) => t.id === id);
+  if (!item) return null;
+  return (
+    <div className="lern">
+      <p className="muted">Lerntext</p>
+      <RussianText text={item.text} introduced={introduced} glossary={course.glossary} showTranslit={showTranslit} />
+      <p className="muted">{item.note}</p>
+    </div>
+  );
+}
+
+function AidPanel({
+  level,
+  order,
+  session,
+  course,
+  texts,
+  germanHelp,
+  introduced,
+}: {
+  level: number;
+  order: string[];
+  session: SessionDef;
+  course: Course;
+  texts: Record<string, string>;
+  germanHelp: string | null;
+  introduced: string[];
+}) {
+  const shown = order.slice(0, level);
+  return (
+    <div className="help stack">
+      {shown.map((aid) => (
+        <div key={aid}>
+          <p className="muted">{AID_LABELS[aid]}</p>
+          {aid === "audio" ? (
+            <button type="button" onClick={() => speak(sliceSpan(texts, session.sourceSpans[0]))}>Anfang hören</button>
+          ) : null}
+          {aid === "meaning" ? <p>Tippe ein Wort an. Die Erklärung steht unter der Zeile.</p> : null}
+          {aid === "lemma" ? <p>Achte auf die Endung. Die Grundform erscheint beim Antippen.</p> : null}
+          {aid === "syntax" ? <p>Suche zuerst, wer handelt, dann die Ergänzung.</p> : null}
+          {aid === "lerntext" && session.learningTextId ? (
+            <Lerntext course={course} id={session.learningTextId} introduced={introduced} showTranslit={false} />
+          ) : null}
+          {aid === "lerntext" && !session.learningTextId ? <p className="muted">Für diese Stelle gibt es noch keinen Lerntext.</p> : null}
+          {aid === "erklaerung" ? <p>{session.closing.explanationDe}</p> : null}
+          {aid === "deutsch" ? (
+            germanHelp ? (
+              <div>
+                <p className="muted">Deutsche Hilfe, nicht der Originaltext.</p>
+                <p>{germanHelp}</p>
+              </div>
+            ) : (
+              <p className="muted">Keine deutsche Stelle zugeordnet.</p>
+            )
+          ) : null}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function buildSteps(session: SessionDef) {
+  const steps = [];
+  if (session.introduce.length) steps.push({ kind: "letters" as const, title: "Zeichen" });
+  if (session.forms?.length || session.nameForms?.length) steps.push({ kind: "forms" as const, title: "Formen" });
+  steps.push({ kind: "source" as const, title: "Original" });
+  steps.push({ kind: "close" as const, title: "Abschluss" });
+  return steps;
+}
+
+function sliceSpan(texts: Record<string, string>, sp: Span) {
+  const text = texts[sp.paragraphId] ?? "";
+  return text.slice(sp.start, sp.end);
+}
+
+function checkAnswer(session: SessionDef, choice: string | null, marks: string[]) {
+  if (session.closing.kind === "mark") {
+    const need = session.closing.answer.split("|");
+    return need.every((item) => marks.includes(item));
+  }
+  return choice === session.closing.answer;
+}
+
+function unique(items: string[]) {
+  return [...new Set(items)];
+}
+
+function upsertCards(cards: Course extends never ? never : import("@/lib/types").Card[], session: SessionDef, today: string) {
+  const next = [...cards];
+  const entries = [
+    ...session.introduce.map((pair) => ({ id: `letter:${pair}`, prompt: pair, answer: pair })),
+    ...session.sourceSpans.map((sp, i) => ({ id: `span:${session.day}:${i}`, prompt: sp.paragraphId, answer: session.title })),
+  ];
+  for (const entry of entries) {
+    if (next.some((c) => c.id === entry.id)) continue;
+    next.push({
+      id: entry.id,
+      prompt: entry.prompt,
+      answer: entry.answer,
+      due: today,
+      intervalIndex: 0,
+      errorStreak: 0,
+    });
+  }
+  return next.map((card) => (card.due <= today && entries.some((e) => e.id === card.id) ? scheduleCard(card, true, false, today) : card));
+}
