@@ -28,28 +28,7 @@
           "deCount": 2
         }
       ],
-      "uncheckedExercises": [
-        {
-          "day": 13,
-          "title": "три сына",
-          "status": "review"
-        },
-        {
-          "day": 14,
-          "title": "Митя bleibt zurück",
-          "status": "review"
-        },
-        {
-          "day": 18,
-          "title": "Besitz und нет",
-          "status": "review"
-        },
-        {
-          "day": 19,
-          "title": "Familienverhältnisse",
-          "status": "review"
-        }
-      ],
+      "uncheckedExercises": [],
       "uncoveredParagraphs": [],
       "readableInRoman": true
     },
@@ -72,18 +51,7 @@
           "deCount": 1
         }
       ],
-      "uncheckedExercises": [
-        {
-          "day": 15,
-          "title": "Григорий und das Kind",
-          "status": "review"
-        },
-        {
-          "day": 18,
-          "title": "Besitz und нет",
-          "status": "review"
-        }
-      ],
+      "uncheckedExercises": [],
       "uncoveredParagraphs": [],
       "readableInRoman": true
     },
@@ -136,21 +104,8 @@
           "deCount": 1
         }
       ],
-      "uncheckedExercises": [
-        {
-          "day": 16,
-          "title": "Иван und Алексей",
-          "status": "review"
-        }
-      ],
-      "uncoveredParagraphs": [
-        "ru-ca608a634523f1e2:p:16",
-        "ru-ca608a634523f1e2:p:17",
-        "ru-ca608a634523f1e2:p:18",
-        "ru-ca608a634523f1e2:p:19",
-        "ru-ca608a634523f1e2:p:20",
-        "ru-ca608a634523f1e2:p:21"
-      ],
+      "uncheckedExercises": [],
+      "uncoveredParagraphs": [],
       "readableInRoman": true
     },
     {
@@ -226,25 +181,8 @@
           "deCount": 1
         }
       ],
-      "uncheckedExercises": [
-        {
-          "day": 17,
-          "title": "Alter der Brüder",
-          "status": "review"
-        }
-      ],
-      "uncoveredParagraphs": [
-        "ru-ca608a634523f1e2:p:23",
-        "ru-ca608a634523f1e2:p:24",
-        "ru-ca608a634523f1e2:p:25",
-        "ru-ca608a634523f1e2:p:26",
-        "ru-ca608a634523f1e2:p:27",
-        "ru-ca608a634523f1e2:p:28",
-        "ru-ca608a634523f1e2:p:29",
-        "ru-ca608a634523f1e2:p:30",
-        "ru-ca608a634523f1e2:p:31",
-        "ru-ca608a634523f1e2:p:32"
-      ],
+      "uncheckedExercises": [],
+      "uncoveredParagraphs": [],
       "readableInRoman": true
     },
     {
@@ -296,21 +234,8 @@
           "deCount": 1
         }
       ],
-      "uncheckedExercises": [
-        {
-          "day": 19,
-          "title": "Familienverhältnisse",
-          "status": "review"
-        }
-      ],
-      "uncoveredParagraphs": [
-        "ru-ca608a634523f1e2:p:33",
-        "ru-ca608a634523f1e2:p:34",
-        "ru-ca608a634523f1e2:p:35",
-        "ru-ca608a634523f1e2:p:36",
-        "ru-ca608a634523f1e2:p:38",
-        "ru-ca608a634523f1e2:p:39"
-      ],
+      "uncheckedExercises": [],
+      "uncoveredParagraphs": [],
       "readableInRoman": true
     }
   ],
@@ -318,7 +243,7 @@
     "ruParagraphs": 30,
     "openAlignments": 30,
     "missingAlignments": 0,
-    "uncheckedExercises": 7,
-    "uncoveredParagraphs": 22
+    "uncheckedExercises": 0,
+    "uncoveredParagraphs": 0
   }
 }

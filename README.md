@@ -17,6 +17,7 @@ npm run dev
 - Import beider Ausgaben mit Bericht über fehlende und doppelte Abschnitte
 - Zuordnung aller russischen Absätze von Buch I als Kontext; russische Absatzfolge ist maßgeblich
 - Zwölf Einstiegssitzungen, danach Modul A mit Familienstellen aus Buch I
+- Jeder russische Absatz von Buch I steht in einer Lektion. Erzeugte Sätze bleiben Lerntext.
 - Ansichten Heute, Roman, Wiederholen, Figuren, Fortschritt
 - Bericht über offene Zuordnungen, ungeprüfte Aufgaben und Absätze, die noch in keiner Lektion stehen
 

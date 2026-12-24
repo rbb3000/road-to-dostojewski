@@ -44,6 +44,7 @@ export type Closing = {
   evidence: Span[];
   explanationDe: string;
   status?: "draft" | "ready" | "review";
+  hintLevel?: string;
   learningTextId?: string;
   extraPromptDe?: string;
   audioChoices?: string[];

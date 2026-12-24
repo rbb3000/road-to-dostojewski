@@ -65,11 +65,29 @@ test("jede Kursmarkierung lässt sich aus der Quelle rekonstruieren", () => {
       const paragraph = ru.paragraphs.find((p) => p.id === span.paragraphId);
       if (session.day > 12) assert.equal(paragraph.book, 1);
     }
+    if (session.day > 12) {
+      assert.ok(session.closing.answer);
+      assert.ok(session.closing.explanationDe);
+      assert.ok(session.closing.hintLevel);
+      assert.ok(session.closing.evidence.length > 0);
+      const shown = session.sourceSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
+      for (const target of session.closing.targets ?? []) {
+        assert.ok(shown.includes(target), `${session.day} ${target}`);
+      }
+    }
   }
   assert.equal(course.sessions.filter((session) => session.day <= 12).length, 12);
-  assert.ok(course.sessions.some((session) => session.day === 13 && session.module === "A"));
+  for (const day of [13, 14, 15, 16, 17, 18, 19]) {
+    assert.ok(course.sessions.some((session) => session.day === day && session.module === "A"));
+  }
   assert.ok(course.learningTexts.every((item) => item.kind === "lerntext"));
-  assert.ok(course.sessions.filter((session) => session.day > 12).every((session) => session.closing.status === "review"));
+  const day16 = course.sessions.find((session) => session.day === 16);
+  const day16Text = day16.sourceSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
+  assert.ok(day16Text.includes("Софью"));
+  const day18 = course.sessions.find((session) => session.day === 18);
+  const day18Text = day18.sourceSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
+  assert.ok(day18Text.includes("Митя"));
+  assert.ok(day18Text.includes("нет ничего"));
 });
 
 test("alle 33 Buchstaben kommen in den Einführungen vor", () => {
@@ -77,13 +95,21 @@ test("alle 33 Buchstaben kommen in den Einführungen vor", () => {
   assert.equal(new Set(letters).size, 33);
 });
 
+test("jeder russische Absatz von Buch I steht in einer Lektion", () => {
+  const covered = new Set(course.sessions.flatMap((session) => session.sourceSpans.map((span) => span.paragraphId)));
+  const book1 = ru.paragraphs.filter((p) => p.book === 1 && p.chapter);
+  assert.equal(book1.length, 30);
+  for (const paragraph of book1) {
+    assert.ok(covered.has(paragraph.id), paragraph.id);
+  }
+});
+
 test("der Bericht nennt offene Zuordnung, ungeprüfte Aufgaben und ungelesene Lektionsabsätze", () => {
   assert.equal(coverage.book2Started, false);
   assert.equal(coverage.totals.ruParagraphs, 30);
   assert.equal(coverage.totals.openAlignments, 30);
   assert.equal(coverage.totals.missingAlignments, 0);
-  assert.equal(coverage.totals.uncheckedExercises, 7);
-  assert.ok(coverage.totals.uncoveredParagraphs > 0);
+  assert.equal(coverage.totals.uncoveredParagraphs, 0);
   assert.equal(coverage.chapters.length, 5);
   const covered = new Set(course.sessions.flatMap((session) => session.sourceSpans.map((span) => span.paragraphId)));
   for (const chapter of coverage.chapters) {
@@ -93,4 +119,6 @@ test("der Bericht nennt offene Zuordnung, ungeprüfte Aufgaben und ungelesene Le
       ids.filter((id) => !covered.has(id)),
     );
   }
+  const reviewDays = course.sessions.filter((session) => session.day > 12 && session.closing.status === "review");
+  assert.equal(coverage.totals.uncheckedExercises, reviewDays.length);
 });
