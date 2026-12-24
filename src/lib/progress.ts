@@ -34,6 +34,8 @@ export function emptyProgress(): ProgressState {
     attempts: [],
     lastAidReset: false,
     solvedDay: null,
+    closeIndex: 0,
+    reviewClearedOn: null,
   };
 }
 

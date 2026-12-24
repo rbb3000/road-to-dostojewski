@@ -90,6 +90,47 @@ test("jede Kursmarkierung lässt sich aus der Quelle rekonstruieren", () => {
   assert.ok(day18Text.includes("нет ничего"));
 });
 
+test("Tage 1 bis 12 folgen dem Lektionsablauf", () => {
+  const intro = course.sessions.filter((session) => session.day <= 12);
+  assert.equal(intro.length, 12);
+  for (const session of intro) {
+    for (const letter of session.letters) {
+      assert.ok(session.letterNotes?.[letter], `Laut fehlt: Tag ${session.day} ${letter}`);
+    }
+    for (const form of session.forms ?? []) {
+      if (session.day === 8) continue;
+      assert.ok(session.formNotes?.[form], `Bedeutung fehlt: Tag ${session.day} ${form}`);
+    }
+    assert.equal(session.closing.kind, "checks");
+    assert.ok(session.closing.checks?.length);
+    assert.ok(session.closing.hintDe);
+    assert.equal(session.closing.explanationDe.includes(session.closing.hintDe), false);
+    for (const check of session.closing.checks) {
+      assert.equal(check.promptDe.includes(check.answer), false, `Antwort in der Frage: Tag ${session.day}`);
+      assert.equal(session.closing.hintDe.includes(check.answer), false, `Antwort im Hinweis: Tag ${session.day}`);
+      if (check.kind === "select") assert.ok(check.choices?.includes(check.answer));
+    }
+  }
+  const day1 = intro[0].closing.checks[0];
+  assert.equal(day1.promptDe.includes("Карамазов"), false);
+  assert.deepEqual(day1.choices, ["Карамазов", "Камаразов", "Карамавоз"]);
+  const day5 = intro[4].closing.checks[0];
+  assert.equal(day5.promptDe.includes("был"), false);
+  assert.equal(day5.promptDe.includes("сыном"), false);
+  const day7 = intro[6].closing.checks[0];
+  assert.equal(day7.promptDe.includes("брат"), false);
+  assert.equal(day7.show, "lerntext");
+  const day12 = intro[11];
+  assert.equal(day12.closing.checks.length, 6);
+  assert.equal(day12.closing.checks.filter((check) => check.show === "lerntext").length, 5);
+  const mini = course.learningTexts.filter((item) => item.id.startsWith("lt-mini-")).map((item) => item.text).join(" ");
+  assert.equal(mini.includes("Иван"), false);
+  assert.equal(mini.includes("Дмитрий"), false);
+  assert.ok(course.glossary.дома);
+  assert.ok(course.glossary.вторым);
+  assert.ok(course.glossary.первый);
+});
+
 test("alle 33 Buchstaben kommen in den Einführungen vor", () => {
   const letters = course.sessions.flatMap((session) => session.letters);
   assert.equal(new Set(letters).size, 33);
