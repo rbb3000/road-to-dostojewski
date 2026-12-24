@@ -78,6 +78,13 @@ export type ReviewItem = {
   choices?: string[];
 };
 
+export type PracticeItem = {
+  promptDe: string;
+  choices: string[];
+  answer: string;
+  speak: string;
+};
+
 export type SessionDef = {
   day: number;
   module?: string;
@@ -88,6 +95,7 @@ export type SessionDef = {
   forms?: string[];
   formNotes?: Record<string, string>;
   sourceSpans: Span[];
+  practice?: PracticeItem[];
   audio?: string[];
   learningTextId?: string;
   learningTextIds?: string[];
@@ -149,5 +157,6 @@ export type ProgressState = {
   lastAidReset: boolean;
   solvedDay: number | null;
   closeIndex: number;
+  practiceIndex: number;
   reviewClearedOn: string | null;
 };

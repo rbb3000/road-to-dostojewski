@@ -114,6 +114,22 @@ test("Tage 1 bis 12 folgen dem Lektionsablauf", () => {
   const day1 = intro[0].closing.checks[0];
   assert.equal(day1.promptDe.includes("Карамазов"), false);
   assert.deepEqual(day1.choices, ["Карамазов", "Камаразов", "Карамавоз"]);
+  for (const day of [1, 2, 3]) {
+    const session = intro[day - 1];
+    assert.ok(session.practice?.length, `Übung fehlt: Tag ${day}`);
+    for (const item of session.practice) {
+      assert.equal(item.choices.includes(item.answer), true);
+      assert.equal(new Set(item.choices).size, item.choices.length);
+      assert.equal(item.speak, item.answer);
+    }
+  }
+  const day2 = intro[1].closing.checks;
+  assert.deepEqual(day2[0].choices, ["Алексей", "Алексеи", "Алексйе", "Иван"]);
+  assert.deepEqual(day2[1].choices, ["Иван", "Инан", "Ивав", "Алексей"]);
+  const day3 = intro[2].closing.checks;
+  assert.deepEqual(day3[0].choices, ["братья", "брать", "брат"]);
+  assert.deepEqual(day3[1].choices, ["сын", "сыны", "сыном"]);
+  assert.equal(day3[2].text, "Братья Карамазовы");
   const day5 = intro[4].closing.checks[0];
   assert.equal(day5.promptDe.includes("был"), false);
   assert.equal(day5.promptDe.includes("сыном"), false);

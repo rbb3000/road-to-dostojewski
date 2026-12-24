@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
+import { speak } from "@/components/RussianText";
 import { prepareCard, ReviewPrompt } from "@/app/intro-lesson";
 import { dueCards, scheduleCard, todayIso } from "@/lib/progress";
 import { syncReviewCards } from "@/lib/review";
@@ -74,6 +75,9 @@ export function ReviewClient({ course }: { course: Course }) {
               setChoice(null);
               setMarks([]);
               setFeedback(correct ? "Richtig." : WRONG_FEEDBACK);
+              if (correct && (card.ask === "sound" || card.id.startsWith("letter:"))) {
+                speak(card.prompt.split(" ")[0]);
+              }
             }}
           >
             Prüfen

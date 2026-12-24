@@ -753,6 +753,78 @@
         "З з",
         "В в"
       ],
+      "practice": [
+        {
+          "promptDe": "Tippe das Zeichen für r.",
+          "choices": [
+            "Р",
+            "В",
+            "З"
+          ],
+          "answer": "Р",
+          "speak": "Р"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für deutsches w.",
+          "choices": [
+            "В",
+            "Р",
+            "З"
+          ],
+          "answer": "В",
+          "speak": "В"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für stimmhaftes s.",
+          "choices": [
+            "З",
+            "В",
+            "Р"
+          ],
+          "answer": "З",
+          "speak": "З"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für o.",
+          "choices": [
+            "О",
+            "А",
+            "В"
+          ],
+          "answer": "О",
+          "speak": "О"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für a.",
+          "choices": [
+            "А",
+            "О",
+            "М"
+          ],
+          "answer": "А",
+          "speak": "А"
+        },
+        {
+          "promptDe": "Welches Zeichen steht am Anfang von Карамазов?",
+          "choices": [
+            "К",
+            "М",
+            "Р"
+          ],
+          "answer": "К",
+          "speak": "К"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für m.",
+          "choices": [
+            "М",
+            "К",
+            "Р"
+          ],
+          "answer": "М",
+          "speak": "М"
+        }
+      ],
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -828,6 +900,68 @@
         "И и",
         "Н н"
       ],
+      "practice": [
+        {
+          "promptDe": "Tippe das Zeichen für n.",
+          "choices": [
+            "Н",
+            "И",
+            "Л"
+          ],
+          "answer": "Н",
+          "speak": "Н"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für i.",
+          "choices": [
+            "И",
+            "Н",
+            "Й"
+          ],
+          "answer": "И",
+          "speak": "И"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für kurzes j.",
+          "choices": [
+            "Й",
+            "И",
+            "Л"
+          ],
+          "answer": "Й",
+          "speak": "Й"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für stimmloses s.",
+          "choices": [
+            "С",
+            "О",
+            "Е"
+          ],
+          "answer": "С",
+          "speak": "С"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für je oder e.",
+          "choices": [
+            "Е",
+            "С",
+            "З"
+          ],
+          "answer": "Е",
+          "speak": "Е"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für l.",
+          "choices": [
+            "Л",
+            "И",
+            "Н"
+          ],
+          "answer": "Л",
+          "speak": "Л"
+        }
+      ],
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -849,7 +983,7 @@
       "reviewMeaningDe": "Vorname",
       "closing": {
         "kind": "checks",
-        "promptDe": "Welcher Name war zuerst zu hören?",
+        "promptDe": "Welche Schreibweise war zuerst zu hören?",
         "answer": "Алексей",
         "evidence": [
           {
@@ -870,16 +1004,34 @@
         "checks": [
           {
             "kind": "select",
-            "promptDe": "Welcher Name war zuerst zu hören?",
+            "promptDe": "Welche Schreibweise war zuerst zu hören?",
             "audioChoices": [
               "Алексей",
               "Иван"
             ],
             "choices": [
               "Алексей",
+              "Алексеи",
+              "Алексйе",
               "Иван"
             ],
             "answer": "Алексей",
+            "show": "none"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Schreibweise war danach zu hören?",
+            "audioChoices": [
+              "Алексей",
+              "Иван"
+            ],
+            "choices": [
+              "Иван",
+              "Инан",
+              "Ивав",
+              "Алексей"
+            ],
+            "answer": "Иван",
             "show": "none"
           }
         ]
@@ -921,6 +1073,68 @@
         "Д д",
         "Ь ь",
         "Я я"
+      ],
+      "practice": [
+        {
+          "promptDe": "Tippe das Zeichen für b.",
+          "choices": [
+            "Б",
+            "В",
+            "Д"
+          ],
+          "answer": "Б",
+          "speak": "Б"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für dumpfes i.",
+          "choices": [
+            "Ы",
+            "Ь",
+            "И"
+          ],
+          "answer": "Ы",
+          "speak": "Ы"
+        },
+        {
+          "promptDe": "Tippe das Zeichen ohne eigenen Laut.",
+          "choices": [
+            "Ь",
+            "Ы",
+            "Т"
+          ],
+          "answer": "Ь",
+          "speak": "Ь"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für ja.",
+          "choices": [
+            "Я",
+            "Р",
+            "А"
+          ],
+          "answer": "Я",
+          "speak": "Я"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für d.",
+          "choices": [
+            "Д",
+            "А",
+            "Б"
+          ],
+          "answer": "Д",
+          "speak": "Д"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für t.",
+          "choices": [
+            "Т",
+            "Д",
+            "Ь"
+          ],
+          "answer": "Т",
+          "speak": "Т"
+        }
       ],
       "forms": [
         "брат",
@@ -966,23 +1180,34 @@
             "end": 6
           }
         ],
-        "hintDe": "Vergleiche die drei Wortformen und lies dann den Titel.",
-        "explanationDe": "брат heißt Bruder, братья heißt Brüder, сын heißt Sohn. Im Titel steht Братья.",
+        "hintDe": "Vergleiche die ähnlichen Wortformen. Der Buchtitel steht getrennt von der Stelle über den Sohn.",
+        "explanationDe": "брат heißt Bruder, братья heißt Brüder, сын heißt Sohn. Im Titel steht Братья. сыном steht im ersten Satz.",
         "checks": [
           {
             "kind": "select",
             "promptDe": "Welches Wort bedeutet Brüder?",
             "choices": [
-              "брат",
               "братья",
-              "сын"
+              "брать",
+              "брат"
             ],
             "answer": "братья",
             "show": "none"
           },
           {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet Sohn?",
+            "choices": [
+              "сын",
+              "сыны",
+              "сыном"
+            ],
+            "answer": "сын",
+            "show": "none"
+          },
+          {
             "kind": "mark",
-            "promptDe": "Tippe im Titel das Wort an, das die Brüder nennt.",
+            "promptDe": "Tippe im Buchtitel das Wort an, das die Brüder nennt.",
             "text": "Братья Карамазовы",
             "targets": [
               "Братья"

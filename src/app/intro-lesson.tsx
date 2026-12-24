@@ -16,7 +16,7 @@ import {
   todayIso,
   upsertMissedCheck,
 } from "@/lib/progress";
-import type { Card, CloseCheck, Course, SessionDef, Span } from "@/lib/types";
+import type { Card, CloseCheck, Course, PracticeItem, SessionDef, Span } from "@/lib/types";
 
 const WRONG_FEEDBACK = "Falsch.";
 
@@ -80,7 +80,7 @@ export function IntroLesson({
     setChoice(null);
     setMarks([]);
     setFeedback(null);
-    setProgress((prev) => ({ ...prev, step: nextStep, hintLevel: 0, showTranslit: false, closeIndex: 0 }));
+    setProgress((prev) => ({ ...prev, step: nextStep, hintLevel: 0, showTranslit: false, closeIndex: 0, practiceIndex: 0 }));
   }
 
   function revealAid() {
@@ -97,6 +97,9 @@ export function IntroLesson({
     setReviewChoice(null);
     setReviewMarks([]);
     setReviewFeedback(correct ? "Richtig." : WRONG_FEEDBACK);
+    if (correct && (card.ask === "sound" || card.id.startsWith("letter:"))) {
+      speak(card.prompt.split(" ")[0]);
+    }
     setProgress((prev) => {
       const cards = prev.cards.map((item) => (item.id === card.id ? scheduleCard(item, correct, false) : item));
       const stillDue = dueCards(cards).length > 0;
@@ -135,6 +138,7 @@ export function IntroLesson({
       solvedDay: session.day,
       hintLevel: 0,
       showTranslit: false,
+      practiceIndex: 0,
     }));
     setFeedback("Richtig.");
   }
@@ -177,6 +181,7 @@ export function IntroLesson({
         closeIndex: prev.closeIndex + 1,
         hintLevel: 0,
         showTranslit: false,
+        practiceIndex: 0,
       }));
       return;
     }
@@ -195,6 +200,7 @@ export function IntroLesson({
       showTranslit: false,
       solvedDay: null,
       closeIndex: 0,
+      practiceIndex: 0,
       reviewClearedOn: null,
       cards: prev.cards.map((card) => (card.due > todayIso() ? { ...card, due: todayIso() } : card)),
     }));
@@ -250,7 +256,7 @@ export function IntroLesson({
             showTranslit={false}
           />
         ))}
-        <p className="muted">{session.closing.explanationDe}</p>
+        <p>{session.closing.explanationDe}</p>
         {progress.day < lastDay ? (
           <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
         ) : null}
@@ -271,9 +277,8 @@ export function IntroLesson({
               <div key={pair} className="letter-row">
                 <div>
                   <p className="letter-pair" lang="ru">{pair}</p>
-                  <p className="muted">{session.letterNotes?.[letter] ?? `${letter} klingt wie ${LETTER_SOUNDS[letter]}.`}</p>
+                  <p className="note">{session.letterNotes?.[letter] ?? `${letter} klingt wie ${LETTER_SOUNDS[letter]}.`}</p>
                 </div>
-                <button type="button" className="quiet" onClick={() => speak(letter)}>Hören</button>
               </div>
             );
           })}
@@ -288,29 +293,38 @@ export function IntroLesson({
                 {form}{" "}
                 <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
               </p>
-              {session.formNotes?.[form] ? <p className="muted">{session.formNotes[form]}</p> : null}
+              {session.formNotes?.[form] ? <p className="note">{session.formNotes[form]}</p> : null}
             </div>
           ))}
         </div>
       ) : null}
 
+      {step.kind === "practice" ? (
+        <PracticeView
+          item={session.practice?.[Math.min(progress.practiceIndex, (session.practice?.length ?? 1) - 1)]}
+          total={session.practice?.length ?? 0}
+          index={progress.practiceIndex}
+          feedback={feedback}
+          onPick={(value) => {
+            const item = session.practice?.[progress.practiceIndex];
+            if (!item) return;
+            if (value !== item.answer) {
+              setFeedback(WRONG_FEEDBACK);
+              return;
+            }
+            speak(item.speak);
+            setFeedback(null);
+            if (progress.practiceIndex + 1 < (session.practice?.length ?? 0)) {
+              setProgress((prev) => ({ ...prev, practiceIndex: prev.practiceIndex + 1 }));
+              return;
+            }
+            go(progress.step + 1);
+          }}
+        />
+      ) : null}
+
       {step.kind === "source" ? (
-        <div className="stack">
-          {session.sourceSpans.map((span, index) => (
-            <RussianText
-              key={`${span.paragraphId}-${index}`}
-              text={sliceSpan(texts, span)}
-              introduced={introduced}
-              glossary={course.glossary}
-              showTranslit={progress.showTranslit}
-            />
-          ))}
-          {session.audio?.map((item, index) => (
-            <button key={item} type="button" className="quiet" onClick={() => speak(item)}>
-              {index + 1} hören
-            </button>
-          ))}
-        </div>
+        <SourceView session={session} texts={texts} course={course} introduced={introduced} showTranslit={progress.showTranslit} />
       ) : null}
 
       {step.kind === "close" && check ? (
@@ -351,7 +365,7 @@ export function IntroLesson({
         {progress.step > 0 ? (
           <button type="button" onClick={() => go(progress.step - 1)}>Zurück</button>
         ) : null}
-        {step.kind !== "close" ? (
+        {step.kind !== "close" && step.kind !== "practice" ? (
           <button
             type="button"
             className="primary"
@@ -450,7 +464,7 @@ function CloseView({
               {item}
             </button>
           ))
-        : <p className="muted">Tippe die Wörter an.</p>}
+        : <p className="note">Tippe die Wörter an.</p>}
     </div>
   );
 }
@@ -508,9 +522,98 @@ function AidPanel({
   );
 }
 
+function PracticeView({
+  item,
+  total,
+  index,
+  feedback,
+  onPick,
+}: {
+  item?: PracticeItem;
+  total: number;
+  index: number;
+  feedback: string | null;
+  onPick: (value: string) => void;
+}) {
+  if (!item) return null;
+  return (
+    <div className="stack">
+      <p className="note">{index + 1} von {total}</p>
+      <p>{item.promptDe}</p>
+      <div className="letter-choices">
+        {rotate(item.choices, item.promptDe).map((choice) => (
+          <button key={choice} type="button" className="letter-choice" lang="ru" onClick={() => onPick(choice)}>
+            {choice}
+          </button>
+        ))}
+      </div>
+      {feedback ? <p>{feedback}</p> : null}
+    </div>
+  );
+}
+
+function SourceView({
+  session,
+  texts,
+  course,
+  introduced,
+  showTranslit,
+}: {
+  session: SessionDef;
+  texts: Record<string, string>;
+  course: Course;
+  introduced: string[];
+  showTranslit: boolean;
+}) {
+  const titleSpan = session.sourceSpans.find((span) => span.paragraphId.endsWith(":title"));
+  const otherSpans = session.sourceSpans.filter((span) => span !== titleSpan);
+  const sourceText = session.sourceSpans.map((span) => sliceSpan(texts, span)).join(" ");
+  const spokenWords = (session.audio ?? []).filter((item) => !sourceText.includes(item));
+  return (
+    <div className="stack">
+      {titleSpan ? (
+        <div className="stack">
+          <p className="note">Buchtitel</p>
+          <RussianText
+            text={sliceSpan(texts, titleSpan)}
+            introduced={introduced}
+            glossary={course.glossary}
+            showTranslit={showTranslit}
+          />
+        </div>
+      ) : null}
+      {otherSpans.length ? (
+        <div className="stack">
+          {titleSpan ? <p className="note">Stelle aus Kapitel 1</p> : null}
+          {otherSpans.map((span, index) => (
+            <RussianText
+              key={`${span.paragraphId}-${index}`}
+              text={sliceSpan(texts, span)}
+              introduced={introduced}
+              glossary={course.glossary}
+              showTranslit={showTranslit}
+            />
+          ))}
+        </div>
+      ) : null}
+      {session.audio?.length ? (
+        <div className="stack">
+          {spokenWords.length ? <p lang="ru" className="spoken-words">{spokenWords.join(" · ")}</p> : null}
+          {session.audio.map((item, index) => (
+            <button key={item} type="button" className="quiet" onClick={() => speak(item)}>
+              {index + 1} hören
+            </button>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 function buildSteps(session: SessionDef) {
   const steps = [];
   if (session.introduce.length) steps.push({ kind: "letters" as const, title: "Zeichen" });
+  if (session.practice?.length) steps.push({ kind: "practice" as const, title: "Zeichen üben" });
   if (session.forms?.length) steps.push({ kind: "forms" as const, title: "Formen" });
   steps.push({ kind: "source" as const, title: "Original" });
   steps.push({ kind: "close" as const, title: "Abschluss" });
@@ -684,12 +787,14 @@ export function ReviewPrompt({
             <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
           ) : null}
           <p>{prepared.question ?? prepared.prompt}</p>
-          {prepared.kind === "mark" ? <p className="muted">Tippe die Wörter an.</p> : null}
+          {prepared.kind === "mark" ? <p className="note">Tippe die Wörter an.</p> : null}
         </>
       ) : (
         <>
           <p lang="ru" className="letters">{prepared.prompt}</p>
-          <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
+          {prepared.ask === "sound" ? null : (
+            <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
+          )}
           <p>{prepared.question ?? (prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?")}</p>
         </>
       )}
