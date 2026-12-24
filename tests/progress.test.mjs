@@ -1,6 +1,16 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { emptyProgress, normalizeProgress } from "../src/lib/progress.ts";
+import {
+  addDays,
+  dueCards,
+  emptyProgress,
+  missedCheckCard,
+  normalizeProgress,
+  recoverCheckCard,
+  scheduleCard,
+  todayIso,
+  upsertMissedCheck,
+} from "../src/lib/progress.ts";
 
 test("fehlende oder ungültige Speicherfelder ergeben einen startbaren Stand", () => {
   const empty = emptyProgress();
@@ -25,4 +35,59 @@ test("ein gespeicherter Stand behält den Lerntag", () => {
   assert.equal(loaded.step, 2);
   assert.deepEqual(loaded.introduced, ["А а"]);
   assert.deepEqual(loaded.cards, []);
+});
+
+test("eine falsche Karte ist früher fällig und bleibt schwerer als eine richtige", () => {
+  const today = "2026-12-24";
+  const fresh = {
+    id: "letter:А а",
+    prompt: "А а",
+    answer: "a",
+    due: today,
+    intervalIndex: 0,
+    errorStreak: 0,
+  };
+  const missed = scheduleCard(fresh, false, false, today);
+  const known = scheduleCard(fresh, true, false, today);
+  assert.equal(missed.due, today);
+  assert.equal(known.due, addDays(today, 1));
+  assert.ok(missed.due < known.due);
+  assert.equal(missed.errorStreak, 1);
+  assert.equal(known.errorStreak, 0);
+  const again = scheduleCard(missed, true, false, today);
+  assert.equal(again.due, addDays(today, 1));
+  assert.equal(again.intervalIndex, 0);
+  const later = scheduleCard({ ...again, errorStreak: 0, intervalIndex: 1 }, true, false, today);
+  assert.equal(later.due, addDays(today, 3));
+});
+
+test("eine verfehlte Abschlusskarte steht in der Wiederholung vor leichteren Karten", () => {
+  const today = todayIso();
+  const missed = missedCheckCard({
+    day: 1,
+    index: 0,
+    prompt: "Welche Schreibweise ist der Familienname aus dem gelesenen Wort?",
+    question: "Welche Schreibweise ist der Familienname aus dem gelesenen Wort?",
+    answer: "Карамазов",
+    kind: "select",
+    choices: ["Карамазов", "Камаразов", "Карамавоз"],
+    today,
+  });
+  const easy = {
+    id: "letter:А а",
+    prompt: "А а",
+    answer: "a",
+    due: today,
+    intervalIndex: 0,
+    errorStreak: 0,
+  };
+  const cards = upsertMissedCheck([easy], missed, today);
+  const due = dueCards(cards, today);
+  assert.equal(due[0].id, "check:1:0");
+  assert.equal(due[0].errorStreak, 1);
+  assert.equal(due[0].due, today);
+  const recovered = recoverCheckCard(cards, "check:1:0", false, today);
+  const check = recovered.find((card) => card.id === "check:1:0");
+  assert.equal(check?.due, addDays(today, 1));
+  assert.equal(check?.errorStreak, 0);
 });

@@ -105,8 +105,11 @@ export type Card = {
   id: string;
   prompt: string;
   answer: string;
-  ask?: "sound" | "meaning";
+  ask?: "sound" | "meaning" | "check";
+  kind?: "select" | "mark";
+  question?: string;
   choices?: string[];
+  targets?: string[];
   due: string;
   intervalIndex: number;
   errorStreak: number;
