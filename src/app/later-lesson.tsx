@@ -4,8 +4,10 @@ import { useMemo, useState } from "react";
 import { RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
-import { addDays, todayIso } from "@/lib/progress";
+import { addDays, checkCardId, missedCheckCard, recoverCheckCard, todayIso, upsertMissedCheck } from "@/lib/progress";
 import type { Card, Course, SessionDef, Span } from "@/lib/types";
+
+const WRONG_FEEDBACK = "Falsch.";
 
 const AID_LABELS: Record<string, string> = {
   audio: "Audio und Betonung",
@@ -81,6 +83,7 @@ export function LaterLesson({
         return {
           ...prev,
           attempts,
+          cards: upsertMissedCheck(prev.cards, laterCheckCard(session, texts, today)),
           confusions: session.closing.saveConfusions
             ? unique([...prev.confusions, choice || "unsicher"])
             : prev.confusions,
@@ -93,7 +96,13 @@ export function LaterLesson({
         ...prev,
         completedDays: completed,
         introduced: unique([...prev.introduced, ...session.introduce, ...(session.forms ?? [])]),
-        cards: upsertCards(prev.cards, session, texts, course, today),
+        cards: upsertCards(
+          recoverCheckCard(prev.cards, checkCardId(session.day, 0), prev.hintLevel > 0, today),
+          session,
+          texts,
+          course,
+          today,
+        ),
         translitOn: session.day >= 7 ? false : prev.translitOn,
         scenesNoted:
           session.sceneId && !prev.scenesNoted.includes(session.sceneId)
@@ -105,7 +114,7 @@ export function LaterLesson({
         solvedDay: session.day,
       };
     });
-    setFeedback(correct ? "Richtig." : "Noch nicht. Die Stelle bleibt.");
+    setFeedback(correct ? "Richtig." : WRONG_FEEDBACK);
   }
 
   function goNextDay() {
@@ -427,6 +436,23 @@ function checkAnswer(session: SessionDef, choice: string | null, marks: string[]
 
 function unique(items: string[]) {
   return [...new Set(items)];
+}
+
+function laterCheckCard(session: SessionDef, texts: Record<string, string>, today: string) {
+  const source = session.sourceSpans.map((span) => sliceSpan(texts, span)).join(" ");
+  const kind = session.closing.kind === "mark" ? "mark" : "select";
+  const prompt = session.closing.markText || source || session.closing.promptDe;
+  return missedCheckCard({
+    day: session.day,
+    index: 0,
+    prompt,
+    question: session.closing.promptDe,
+    answer: session.closing.answer,
+    kind,
+    choices: session.closing.choices,
+    targets: session.closing.targets,
+    today,
+  });
 }
 
 function upsertCards(

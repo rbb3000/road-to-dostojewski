@@ -94,14 +94,66 @@ export function saveProgress(state: ProgressState) {
 
 export function scheduleCard(card: Card, correct: boolean, usedHelp: boolean, today = todayIso()): Card {
   if (!correct) {
-    return { ...card, intervalIndex: 0, errorStreak: card.errorStreak + 1, due: addDays(today, 1) };
+    return { ...card, intervalIndex: 0, errorStreak: card.errorStreak + 1, due: today };
   }
-  if (usedHelp) {
-    return { ...card, errorStreak: 0, due: addDays(today, 1) };
+  if (usedHelp || card.errorStreak > 0) {
+    return {
+      ...card,
+      intervalIndex: 0,
+      errorStreak: Math.max(0, card.errorStreak - (usedHelp ? 0 : 1)),
+      due: addDays(today, 1),
+    };
   }
   const nextIndex = Math.min(card.intervalIndex + 1, INTERVALS.length - 1);
   const days = INTERVALS[Math.min(card.intervalIndex, INTERVALS.length - 1)];
   return { ...card, intervalIndex: nextIndex, errorStreak: 0, due: addDays(today, days) };
+}
+
+export function dueCards(cards: Card[], today = todayIso()): Card[] {
+  return cards
+    .filter((card) => card.due <= today)
+    .sort((a, b) => b.errorStreak - a.errorStreak || a.due.localeCompare(b.due) || a.id.localeCompare(b.id));
+}
+
+export function checkCardId(day: number, index: number): string {
+  return `check:${day}:${index}`;
+}
+
+export function missedCheckCard(input: {
+  day: number;
+  index: number;
+  prompt: string;
+  question: string;
+  answer: string;
+  kind: "select" | "mark";
+  choices?: string[];
+  targets?: string[];
+  today?: string;
+}): Card {
+  const today = input.today ?? todayIso();
+  return {
+    id: checkCardId(input.day, input.index),
+    prompt: input.prompt,
+    question: input.question,
+    answer: input.answer,
+    ask: "check",
+    kind: input.kind,
+    choices: input.choices,
+    targets: input.targets,
+    due: today,
+    intervalIndex: 0,
+    errorStreak: 1,
+  };
+}
+
+export function upsertMissedCheck(cards: Card[], card: Card, today = todayIso()): Card[] {
+  const existing = cards.find((item) => item.id === card.id);
+  if (!existing) return [...cards, { ...card, due: today, intervalIndex: 0, errorStreak: Math.max(1, card.errorStreak) }];
+  return cards.map((item) => (item.id === card.id ? scheduleCard(item, false, false, today) : item));
+}
+
+export function recoverCheckCard(cards: Card[], id: string, usedHelp: boolean, today = todayIso()): Card[] {
+  return cards.map((item) => (item.id === id ? scheduleCard(item, true, usedHelp, today) : item));
 }
 
 function arrayOr<T>(value: T[] | null | undefined, fallback: T[]): T[] {

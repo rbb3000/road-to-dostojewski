@@ -5,8 +5,19 @@ import { RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
-import { addDays, scheduleCard, todayIso } from "@/lib/progress";
+import {
+  addDays,
+  checkCardId,
+  dueCards,
+  missedCheckCard,
+  recoverCheckCard,
+  scheduleCard,
+  todayIso,
+  upsertMissedCheck,
+} from "@/lib/progress";
 import type { Card, CloseCheck, Course, SessionDef, Span } from "@/lib/types";
+
+const WRONG_FEEDBACK = "Falsch.";
 
 const AID_LABELS: Record<string, string> = {
   audio: "Audio und Betonung",
@@ -38,10 +49,18 @@ export function IntroLesson({
   const [marks, setMarks] = useState<string[]>([]);
   const [feedback, setFeedback] = useState<string | null>(null);
   const [reviewChoice, setReviewChoice] = useState<string | null>(null);
+  const [reviewMarks, setReviewMarks] = useState<string[]>([]);
+  const [reviewFeedback, setReviewFeedback] = useState<string | null>(null);
   const solved = progress.solvedDay === session.day;
   const today = todayIso();
-  const due = progress.cards.filter((card) => card.due <= today);
-  const reviewing = due.length > 0 && progress.reviewClearedOn !== today;
+  const due = dueCards(progress.cards, today);
+  const attemptedToday = progress.attempts.some((item) => item.day === session.day);
+  const reviewing =
+    due.length > 0 &&
+    progress.reviewClearedOn !== today &&
+    progress.step === 0 &&
+    !attemptedToday &&
+    progress.solvedDay !== session.day;
 
   if (!ready) return <p className="muted">Laden …</p>;
 
@@ -67,9 +86,11 @@ export function IntroLesson({
 
   function gradeReview(card: Card, correct: boolean) {
     setReviewChoice(null);
+    setReviewMarks([]);
+    setReviewFeedback(correct ? "Richtig." : WRONG_FEEDBACK);
     setProgress((prev) => {
       const cards = prev.cards.map((item) => (item.id === card.id ? scheduleCard(item, correct, false) : item));
-      const stillDue = cards.some((item) => item.due <= todayIso());
+      const stillDue = dueCards(cards).length > 0;
       return { ...prev, cards, reviewClearedOn: stillDue ? prev.reviewClearedOn : todayIso() };
     });
   }
@@ -80,7 +101,13 @@ export function IntroLesson({
       ...prev,
       completedDays: prev.completedDays.includes(session.day) ? prev.completedDays : [...prev.completedDays, session.day],
       introduced: unique([...prev.introduced, ...session.introduce, ...(session.forms ?? [])]),
-      cards: upsertCards(prev.cards, session, texts, course, stamp),
+      cards: upsertCards(
+        recoverCheckCard(prev.cards, checkCardId(session.day, prev.closeIndex), prev.hintLevel > 0, stamp),
+        session,
+        texts,
+        course,
+        stamp,
+      ),
       translitOn: session.day >= 7 ? false : prev.translitOn,
       scenesNoted:
         session.day >= 5 && !prev.scenesNoted.includes("b1c1-opening")
@@ -110,8 +137,10 @@ export function IntroLesson({
         ? (check.answer.split("|")).every((item) => marks.includes(item))
         : choice === check.answer;
     if (!correct) {
+      const missed = lessonCheckCard(session, check, progress.closeIndex, texts);
       setProgress((prev) => ({
         ...prev,
+        cards: upsertMissedCheck(prev.cards, missed),
         attempts: [
           ...prev.attempts,
           {
@@ -124,14 +153,22 @@ export function IntroLesson({
         ],
         confusions: check.saveConfusions ? unique([...prev.confusions, choice || "unsicher"]) : prev.confusions,
       }));
-      setFeedback("Noch nicht. Die Stelle bleibt.");
+      setFeedback(WRONG_FEEDBACK);
       return;
     }
+    const recoveredId = checkCardId(session.day, progress.closeIndex);
+    const usedHelp = progress.hintLevel > 0;
     if (progress.closeIndex + 1 < checks.length) {
       setChoice(null);
       setMarks([]);
       setFeedback(null);
-      setProgress((prev) => ({ ...prev, closeIndex: prev.closeIndex + 1, hintLevel: 0, showTranslit: false }));
+      setProgress((prev) => ({
+        ...prev,
+        cards: recoverCheckCard(prev.cards, recoveredId, usedHelp),
+        closeIndex: prev.closeIndex + 1,
+        hintLevel: 0,
+        showTranslit: false,
+      }));
       return;
     }
     finishSession();
@@ -157,14 +194,18 @@ export function IntroLesson({
   if (reviewing) {
     const card = due[0];
     const prepared = prepareCard(card, course);
+    const reviewCorrect =
+      prepared.kind === "mark"
+        ? prepared.answer.split("|").every((item) => reviewMarks.includes(item))
+        : reviewChoice === prepared.answer;
     return (
       <div className="stack">
         <p className="muted">Tag {session.day} · Wiederholung</p>
         <h1>Wiederholen</h1>
-        <p lang="ru" className="letters">{prepared.prompt}</p>
-        <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
-        <p>{prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?"}</p>
-        {prepared.choices.map((item) => (
+        <ReviewPrompt prepared={prepared} course={course} introduced={introduced} marks={reviewMarks} onToggleMark={(word) =>
+          setReviewMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
+        } />
+        {prepared.kind === "mark" ? null : prepared.choices.map((item) => (
           <button
             key={item}
             type="button"
@@ -177,10 +218,11 @@ export function IntroLesson({
         <button
           type="button"
           className="primary"
-          onClick={() => gradeReview(card, reviewChoice === prepared.answer)}
+          onClick={() => gradeReview(card, reviewCorrect)}
         >
           Prüfen
         </button>
+        {reviewFeedback ? <p>{reviewFeedback}</p> : null}
       </div>
     );
   }
@@ -524,6 +566,18 @@ function meaningChoices(answer: string) {
 }
 
 export function prepareCard(card: Card, course: Course) {
+  if (card.ask === "check" || card.id.startsWith("check:")) {
+    const kind = card.kind ?? (card.targets?.length ? "mark" : "select");
+    return {
+      prompt: card.prompt,
+      question: card.question ?? card.prompt,
+      answer: card.answer,
+      ask: "check" as const,
+      kind,
+      choices: kind === "mark" ? [] : rotate(card.choices?.length ? card.choices : [card.answer], card.id),
+      targets: card.targets,
+    };
+  }
   if (card.prompt.startsWith("letter:") || card.id.startsWith("letter:")) {
     const letter = card.prompt.split(" ")[0];
     const answer = LETTER_SOUNDS[letter] ?? card.answer;
@@ -531,6 +585,9 @@ export function prepareCard(card: Card, course: Course) {
       prompt: card.prompt.startsWith("ru-") ? letter : card.prompt,
       answer,
       ask: "sound" as const,
+      kind: "select" as const,
+      question: undefined as string | undefined,
+      targets: undefined as string[] | undefined,
       choices: rotate(card.choices?.length ? card.choices : soundChoices(letter), card.id),
     };
   }
@@ -540,11 +597,80 @@ export function prepareCard(card: Card, course: Course) {
     prompt: card.prompt.startsWith("ru-") ? card.answer : card.prompt,
     answer: answer === card.prompt ? "Bedeutung aus der Lektion" : answer,
     ask: (card.ask ?? "meaning") as "sound" | "meaning",
+    kind: "select" as const,
+    question: undefined as string | undefined,
+    targets: undefined as string[] | undefined,
     choices: rotate(
       card.choices?.length ? card.choices : meaningChoices(answer === card.prompt ? "Bedeutung aus der Lektion" : answer),
       card.id,
     ),
   };
+}
+
+function lessonCheckCard(session: SessionDef, check: CloseCheck, index: number, texts: Record<string, string>) {
+  const source = session.sourceSpans.map((span) => sliceSpan(texts, span)).join(" ");
+  const prompt = check.text || (check.show === "source" ? source : "") || check.promptDe;
+  return missedCheckCard({
+    day: session.day,
+    index,
+    prompt,
+    question: check.promptDe,
+    answer: check.answer,
+    kind: check.kind,
+    choices: check.choices,
+    targets: check.targets,
+  });
+}
+
+export function ReviewPrompt({
+  prepared,
+  course,
+  introduced,
+  marks,
+  onToggleMark,
+}: {
+  prepared: ReturnType<typeof prepareCard>;
+  course: Course;
+  introduced: string[];
+  marks: string[];
+  onToggleMark: (word: string) => void;
+}) {
+  const showRussian = /[А-Яа-яЁё]/.test(prepared.prompt) && prepared.prompt !== prepared.question;
+  return (
+    <>
+      {prepared.ask === "check" ? (
+        <>
+          {showRussian ? (
+            prepared.kind === "mark" ? (
+              <RussianText
+                text={prepared.prompt}
+                introduced={introduced}
+                glossary={course.glossary}
+                showTranslit={false}
+                gloss={false}
+                markTargets={prepared.targets}
+                selectedMarks={marks}
+                onToggleMark={onToggleMark}
+              />
+            ) : (
+              <p lang="ru" className="letters">{prepared.prompt}</p>
+            )
+          ) : null}
+          {showRussian ? (
+            <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
+          ) : null}
+          <p>{prepared.question ?? prepared.prompt}</p>
+          {prepared.kind === "mark" ? <p className="muted">Tippe die Wörter an.</p> : null}
+        </>
+      ) : (
+        <>
+          <p lang="ru" className="letters">{prepared.prompt}</p>
+          <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
+          <p>{prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?"}</p>
+        </>
+      )}
+    </>
+  );
 }
 
 function rotate(items: string[], seed: string) {

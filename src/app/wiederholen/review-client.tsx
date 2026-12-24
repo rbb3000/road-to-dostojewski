@@ -2,20 +2,23 @@
 
 import { useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
-import { speak } from "@/components/RussianText";
-import { prepareCard } from "@/app/intro-lesson";
-import { scheduleCard, todayIso } from "@/lib/progress";
+import { prepareCard, ReviewPrompt } from "@/app/intro-lesson";
+import { dueCards, scheduleCard, todayIso } from "@/lib/progress";
 import type { Course } from "@/lib/types";
+
+const WRONG_FEEDBACK = "Falsch.";
 
 export function ReviewClient({ course }: { course: Course }) {
   const { progress, setProgress, ready } = useProgress();
   const [choice, setChoice] = useState<string | null>(null);
+  const [marks, setMarks] = useState<string[]>([]);
   const [feedback, setFeedback] = useState<string | null>(null);
   if (!ready) return <p className="muted">Laden …</p>;
 
-  const due = progress.cards.filter((card) => card.due <= todayIso());
+  const due = dueCards(progress.cards, todayIso());
   const card = due[0];
   const prepared = card ? prepareCard(card, course) : null;
+  const introduced = progress.introduced;
 
   return (
     <div className="stack">
@@ -27,30 +30,42 @@ export function ReviewClient({ course }: { course: Course }) {
       {card && prepared ? (
         <div className="stack">
           <p className="muted">{due.length} fällig</p>
-          <p lang="ru" className="letters">{prepared.prompt}</p>
-          <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
-          <p>{prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?"}</p>
-          {prepared.choices.map((item) => (
-            <button
-              key={item}
-              type="button"
-              className={choice === item ? "choice primary" : "choice"}
-              onClick={() => setChoice(item)}
-            >
-              {item}
-            </button>
-          ))}
+          <ReviewPrompt
+            prepared={prepared}
+            course={course}
+            introduced={introduced}
+            marks={marks}
+            onToggleMark={(word) =>
+              setMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
+            }
+          />
+          {prepared.kind === "mark"
+            ? null
+            : prepared.choices.map((item) => (
+                <button
+                  key={item}
+                  type="button"
+                  className={choice === item ? "choice primary" : "choice"}
+                  onClick={() => setChoice(item)}
+                >
+                  {item}
+                </button>
+              ))}
           <button
             type="button"
             className="primary"
             onClick={() => {
-              const correct = choice === prepared.answer;
+              const correct =
+                prepared.kind === "mark"
+                  ? prepared.answer.split("|").every((item) => marks.includes(item))
+                  : choice === prepared.answer;
               setProgress((prev) => ({
                 ...prev,
                 cards: prev.cards.map((item) => (item.id === card.id ? scheduleCard(item, correct, false) : item)),
               }));
               setChoice(null);
-              setFeedback(correct ? "Richtig." : "Nochmal am nächsten Tag.");
+              setMarks([]);
+              setFeedback(correct ? "Richtig." : WRONG_FEEDBACK);
             }}
           >
             Prüfen
