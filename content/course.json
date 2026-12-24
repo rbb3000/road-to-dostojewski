@@ -1,5 +1,5 @@
 {
-  "courseVersion": 3,
+  "courseVersion": 4,
   "sourceEditionId": "ru-ca608a634523f1e2",
   "helpEditionId": "de-c5dff8beca6f4c91",
   "aidOrder": [
@@ -566,6 +566,11 @@
       "meaning": "Sofja, Wenfall",
       "pos": "Name"
     },
+    "ивановну": {
+      "lemma": "Ивановна",
+      "meaning": "Vatersname, weiblich, Wenfall",
+      "pos": "Name"
+    },
     "генеральша": {
       "lemma": "генеральша",
       "meaning": "Generalin, hier die Wohltäterin Sofjas",
@@ -788,7 +793,13 @@
             "show": "none"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Карамазов",
+          "answer": "Familienname"
+        }
+      ]
     },
     {
       "day": 2,
@@ -872,7 +883,17 @@
             "show": "none"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Алексей",
+          "answer": "Vorname"
+        },
+        {
+          "prompt": "Иван",
+          "answer": "Vorname"
+        }
+      ]
     },
     {
       "day": 3,
@@ -970,7 +991,21 @@
             "show": "none"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Братья",
+          "answer": "Brüder"
+        },
+        {
+          "prompt": "Карамазовы",
+          "answer": "Familienname"
+        },
+        {
+          "prompt": "сыном",
+          "answer": "Sohn, Form nach был"
+        }
+      ]
     },
     {
       "day": 4,
@@ -1057,7 +1092,21 @@
             "show": "none"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Федора",
+          "answer": "Vorname"
+        },
+        {
+          "prompt": "Павловича",
+          "answer": "Vatersname"
+        },
+        {
+          "prompt": "Карамазова",
+          "answer": "Familienname"
+        }
+      ]
     },
     {
       "day": 5,
@@ -1141,7 +1190,13 @@
             "show": "source"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Алексей Федорович Карамазов был третьим сыном",
+          "answer": "war der dritte Sohn"
+        }
+      ]
     },
     {
       "day": 6,
@@ -1270,7 +1325,25 @@
             "saveConfusions": true
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Алексей",
+          "answer": "Vorname"
+        },
+        {
+          "prompt": "Федорович",
+          "answer": "Vatersname"
+        },
+        {
+          "prompt": "Карамазов",
+          "answer": "Familienname"
+        },
+        {
+          "prompt": "Иван",
+          "answer": "Vorname"
+        }
+      ]
     },
     {
       "day": 7,
@@ -1315,7 +1388,7 @@
             "promptDe": "Wer ist wessen Bruder?",
             "choices": [
               "Иван ist der Bruder von Алексей",
-              "Алексей ist der Bruder von Иван",
+              "Иван ist der Vater von Алексей",
               "Иван ist der Bruder von Отец"
             ],
             "answer": "Иван ist der Bruder von Алексей",
@@ -1323,7 +1396,13 @@
             "learningTextId": "lt-ivan-brother"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Иван и Алексей",
+          "answer": "Iwan und Alexej"
+        }
+      ]
     },
     {
       "day": 8,
@@ -1444,7 +1523,32 @@
             "text": "Алексей Федорович Карамазов"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Алексей",
+          "answer": "Vollform",
+          "question": "Welche Rolle hat diese Form?"
+        },
+        {
+          "prompt": "Алеша",
+          "answer": "Kurzform",
+          "question": "Welche Rolle hat diese Form?"
+        },
+        {
+          "prompt": "Алексей Федорович",
+          "answer": "Anrede mit Vatersname",
+          "question": "Welche Rolle hat diese Form?"
+        },
+        {
+          "prompt": "Федорович",
+          "answer": "Vatersname"
+        },
+        {
+          "prompt": "Карамазов",
+          "answer": "Familienname"
+        }
+      ]
     },
     {
       "day": 9,
@@ -1502,7 +1606,13 @@
             "show": "source"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Алексей Федорович Карамазов был третьим сыном",
+          "answer": "dritter Sohn"
+        }
+      ]
     },
     {
       "day": 10,
@@ -1528,7 +1638,7 @@
       "reviewMeaningDe": "Sohn und Vater im Satzanfang",
       "closing": {
         "kind": "checks",
-        "promptDe": "Markiere im Satzanfang den Sohn und den Vater. Vergleiche danach die beiden Familiennamen.",
+        "promptDe": "Markiere den Vornamen des Sohnes und den Vornamen des Vaters. Vergleiche danach die beiden Familiennamen.",
         "answer": "Алексей|Федора",
         "evidence": [
           {
@@ -1561,7 +1671,7 @@
         "checks": [
           {
             "kind": "mark",
-            "promptDe": "Markiere im Satzanfang den Sohn und den Vater.",
+            "promptDe": "Markiere den Vornamen des Sohnes und den Vornamen des Vaters.",
             "text": "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова",
             "targets": [
               "Алексей",
@@ -1582,7 +1692,13 @@
             "text": "Карамазов Карамазова"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова",
+          "answer": "Sohn und Vater im Satzanfang"
+        }
+      ]
     },
     {
       "day": 11,
@@ -1661,7 +1777,13 @@
             "learningTextId": "lt-was-not"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "был",
+          "answer": "war"
+        }
+      ]
     },
     {
       "day": 12,
@@ -1770,7 +1892,13 @@
             "learningTextId": "lt-mini-5"
           }
         ]
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Алексей Федорович Карамазов был третьим сыном",
+          "answer": "Satzanfang über den dritten Sohn"
+        }
+      ]
     },
     {
       "day": 13,
@@ -1828,7 +1956,13 @@
           }
         ],
         "explanationDe": "Дмитрий ist der älteste Sohn, от первой супруги. Иван und Алексей stammen von der zweiten Frau. у него было heißt: er hatte."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Он был женат два раза, и у него было три сына: старший, Дмитрий Федорович, от первой супруги, а остальные два, Иван и Алексей, от второй.",
+          "answer": "drei Söhne, Dmitri von der ersten Frau"
+        }
+      ]
     },
     {
       "day": 14,
@@ -1876,7 +2010,13 @@
           }
         ],
         "explanationDe": "трехлетнего Митю: der dreijährige Mitja. Das ist die Kurzform von Дмитрий. она meint hier die Frau, die das Haus verlässt."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "оставив Федору Павловичу на руках трехлетнего Митю",
+          "answer": "Mitja bleibt beim Vater zurück"
+        }
+      ]
     },
     {
       "day": 15,
@@ -1917,7 +2057,13 @@
           }
         ],
         "explanationDe": "Григорий ist der Diener. Er ist nicht der Vater. Der Vater hatte das Kind vergessen."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Григорий",
+          "answer": "Diener, der Mitja aufnahm"
+        }
+      ]
     },
     {
       "day": 16,
@@ -1984,7 +2130,21 @@
           }
         ],
         "explanationDe": "Die erste Stelle nennt Софью Ивановну als zweite Frau. Родила она ... Федору Павловичу двух сыновей, Ивана и Алексея. она ist Sofja."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Софью",
+          "answer": "Vorname"
+        },
+        {
+          "prompt": "Ивановну",
+          "answer": "Vatersname"
+        },
+        {
+          "prompt": "Ивана и Алексея",
+          "answer": "die beiden jüngeren Söhne"
+        }
+      ]
     },
     {
       "day": 17,
@@ -2027,7 +2187,13 @@
           }
         ],
         "explanationDe": "Алексей ist zwanzig, Иван im vierundzwanzigsten Jahr, Дмитрий im achtundzwanzigsten. двадцать восьмой ist eine Ordnungszahl, keine Kardinalzahl."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "двадцать восьмой",
+          "answer": "achtundzwanzigstes Lebensjahr"
+        }
+      ]
     },
     {
       "day": 18,
@@ -2082,7 +2248,17 @@
           }
         ],
         "explanationDe": "Die zweite Stelle nennt Митя und sagt: у него уже ровно нет ничего. нет ничего heißt: es ist nichts da. Die erste Stelle sagt, dass Fjodor bei seinem Tod Geld hatte."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "до ста тысяч рублей",
+          "answer": "etwa hunderttausend Rubel"
+        },
+        {
+          "prompt": "нет ничего",
+          "answer": "gar nichts mehr"
+        }
+      ]
     },
     {
       "day": 19,
@@ -2150,7 +2326,25 @@
           }
         ],
         "explanationDe": "Die Lerntexte sind keine Romanstellen. Im Original stammt Дмитрий von der ersten Frau, Иван und Алексей von der zweiten, also von Sofja. Sofja ist nicht die Mutter Dmitris."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "Дмитрий",
+          "answer": "Vorname"
+        },
+        {
+          "prompt": "Федорович",
+          "answer": "Vatersname"
+        },
+        {
+          "prompt": "Ивана и Алексея",
+          "answer": "die beiden jüngeren Söhne"
+        },
+        {
+          "prompt": "Григорий",
+          "answer": "Diener, der Mitja aufnahm"
+        }
+      ]
     },
     {
       "day": 20,
@@ -2204,7 +2398,17 @@
           }
         ],
         "explanationDe": "увозит обоих детей к себе: sie nimmt beide Kinder mit. Die erste Stelle nennt den Zeitpunkt: drei Monate nach Sofjas Tod."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "генеральша вдруг явилась в наш город",
+          "answer": "die Generalin kam in die Stadt"
+        },
+        {
+          "prompt": "увозит обоих детей к себе",
+          "answer": "beide Kinder werden mitgenommen"
+        }
+      ]
     },
     {
       "day": 21,
@@ -2257,7 +2461,17 @@
           }
         ],
         "explanationDe": "особенно полюбил младшего из них, Алексея. Die erste Stelle nennt je tausend Rubel für die beiden Kleinen."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "по тысяче рублей каждому",
+          "answer": "je tausend Rubel"
+        },
+        {
+          "prompt": "Алексея",
+          "answer": "Vorname"
+        }
+      ]
     },
     {
       "day": 22,
@@ -2310,7 +2524,17 @@
           }
         ],
         "explanationDe": "по просьбе и по делам своего старшего брата, Дмитрия Федоровича. Die erste Stelle sagt nur, dass er im Haus des Vaters wohnt."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "поселяется в доме такого отца",
+          "answer": "wohnt im Haus des Vaters"
+        },
+        {
+          "prompt": "по делам своего старшего брата",
+          "answer": "in Angelegenheiten des ältesten Bruders"
+        }
+      ]
     },
     {
       "day": 23,
@@ -2375,7 +2599,21 @@
           }
         ],
         "explanationDe": "проживал он тогда в нашем монастыре. Die Familie war damals zum ersten Mal zusammen. Иван wirkte als Vermittler zwischen Vater und Дмитрий."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "вид посредника и примирителя",
+          "answer": "Vermittler zwischen Vater und Bruder"
+        },
+        {
+          "prompt": "в первый раз в жизни",
+          "answer": "zum ersten Mal zusammen"
+        },
+        {
+          "prompt": "в нашем монастыре",
+          "answer": "im Kloster"
+        }
+      ]
     },
     {
       "day": 24,
@@ -2428,7 +2666,17 @@
           }
         ],
         "explanationDe": "считали там как бы за родное дитя. Die erste Stelle sagt, dass alle diesen Jüngling liebten."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "все этого юношу любили",
+          "answer": "alle liebten den Jüngling"
+        },
+        {
+          "prompt": "как бы за родное дитя",
+          "answer": "wie ein eigenes Kind"
+        }
+      ]
     },
     {
       "day": 25,
@@ -2481,7 +2729,17 @@
           }
         ],
         "explanationDe": "никогда не заботился, на чьи средства живет. Nach Jefims Tod blieb Aljoscha noch zwei Jahre auf dem Gymnasium."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "два года еще пробыл в губернской гимназии",
+          "answer": "blieb zwei Jahre am Gymnasium"
+        },
+        {
+          "prompt": "на чьи средства живет",
+          "answer": "auf wessen Kosten er lebte"
+        }
+      ]
     },
     {
       "day": 26,
@@ -2547,7 +2805,25 @@
           }
         ],
         "explanationDe": "Могилку указал ... лакей Григорий. Федор Павлович konnte das Grab nicht zeigen. Алеша suchte могилу своей матери."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "могилу своей матери",
+          "answer": "das Grab der Mutter"
+        },
+        {
+          "prompt": "Федор",
+          "answer": "Vorname"
+        },
+        {
+          "prompt": "Павлович",
+          "answer": "Vatersname"
+        },
+        {
+          "prompt": "лакей Григорий",
+          "answer": "der Diener zeigte das Grab"
+        }
+      ]
     },
     {
       "day": 27,
@@ -2600,7 +2876,17 @@
           }
         ],
         "explanationDe": "хочет поступить в монастырь ... допустить его послушником. Die erste Stelle beschreibt nur das aufgedunsene Gesicht des Vaters."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "он очень обрюзг",
+          "answer": "das Gesicht war aufgedunsen"
+        },
+        {
+          "prompt": "поступить в монастырь",
+          "answer": "ins Kloster eintreten"
+        }
+      ]
     },
     {
       "day": 28,
@@ -2665,7 +2951,25 @@
           }
         ],
         "explanationDe": "Да, там нет крючьев. нет verneint. Der Vater spricht danach von Schatten der Haken."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "самый честный монах",
+          "answer": "der ehrlichste Mönch"
+        },
+        {
+          "prompt": "там нет крючьев",
+          "answer": "dort gibt es keine Haken"
+        },
+        {
+          "prompt": "тени крючьев",
+          "answer": "Schatten der Haken"
+        },
+        {
+          "prompt": "Он был зол и сентиментален",
+          "answer": "böse und sentimental"
+        }
+      ]
     },
     {
       "day": 29,
@@ -2718,7 +3022,17 @@
           }
         ],
         "explanationDe": "девятнадцатилетний heißt neunzehnjährig. Die zweite Stelle sagt, dass er den Kurs nicht beendet hatte, aber nicht dumm war. Die Altersangabe folgt dieser Stelle, nicht dem Kapitelanfang von Kapitel 4."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "девятнадцатилетний подросток",
+          "answer": "neunzehnjährig"
+        },
+        {
+          "prompt": "не кончил курса",
+          "answer": "hat den Kurs nicht beendet"
+        }
+      ]
     },
     {
       "day": 30,
@@ -2783,7 +3097,21 @@
           }
         ],
         "explanationDe": "лет шестидесяти пяти heißt ungefähr fünfundsechzig. Алеша lebte in der Zelle des Starez. Ein Starez nimmt Seele und Willen des anderen auf."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "берущий вашу душу",
+          "answer": "nimmt die Seele auf"
+        },
+        {
+          "prompt": "лет шестидесяти пяти",
+          "answer": "ungefähr fünfundsechzig"
+        },
+        {
+          "prompt": "в самой келье старца",
+          "answer": "in der Zelle des Starez"
+        }
+      ]
     },
     {
       "day": 31,
@@ -2849,7 +3177,21 @@
           }
         ],
         "explanationDe": "семейная сходка ... в келье старца. Алеша war bestürzt. Seine größte Sorge galt dem Starez."
-      }
+      },
+      "reviewItems": [
+        {
+          "prompt": "в келье старца",
+          "answer": "in der Zelle des Starez"
+        },
+        {
+          "prompt": "Алеша очень смутился",
+          "answer": "Aljoscha wurde bestürzt"
+        },
+        {
+          "prompt": "забота его была о старце",
+          "answer": "Sorge um den Starez"
+        }
+      ]
     }
   ],
   "figures": [

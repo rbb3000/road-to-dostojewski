@@ -1,10 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
+import { makeReviewCard, meaningChoices, preparedReview, resolvedReviewItems, reviewQuestion, syncReviewCards } from "@/lib/review";
 import {
   addDays,
   checkCardId,
@@ -61,6 +62,14 @@ export function IntroLesson({
     progress.step === 0 &&
     !attemptedToday &&
     progress.solvedDay !== session.day;
+
+  useEffect(() => {
+    if (!ready) return;
+    setProgress((prev) => {
+      const cards = syncReviewCards(prev.cards, course, todayIso());
+      return cards === prev.cards ? prev : { ...prev, cards };
+    });
+  }, [ready, course, setProgress]);
 
   if (!ready) return <p className="muted">Laden …</p>;
 
@@ -539,43 +548,42 @@ function upsertCards(cards: Card[], session: SessionDef, texts: Record<string, s
         errorStreak: 0,
       };
     }),
-    ...session.sourceSpans.map((span, index) => {
-      const prompt = sliceSpan(texts, span) || session.title;
-      const answer = session.reviewMeaningDe ?? course.glossary[prompt.toLowerCase()]?.meaning ?? "Bedeutung aus der Lektion";
-      return {
-        id: `span:${session.day}:${index}`,
-        prompt,
-        answer: answer === prompt ? "Bedeutung aus der Lektion" : answer,
-        ask: "meaning" as const,
-        choices: meaningChoices(answer === prompt ? "Bedeutung aus der Lektion" : answer),
-        due,
-        intervalIndex: 0,
-        errorStreak: 0,
-      };
-    }),
+    ...resolvedReviewItems(session, course).map((item, index) => makeReviewCard(session, item, index, due)),
   ];
+  const kept = next.filter((card) => !card.id.startsWith(`span:${session.day}:`));
   for (const entry of entries) {
-    if (!next.some((card) => card.id === entry.id)) next.push(entry);
+    const existing = kept.find((card) => card.id === entry.id);
+    if (!existing) kept.push(entry);
+    else {
+      kept[kept.indexOf(existing)] = {
+        ...existing,
+        prompt: entry.prompt,
+        answer: entry.answer,
+        question: entry.question,
+        choices: entry.choices,
+        ask: entry.ask,
+      };
+    }
   }
-  return next;
-}
-
-function meaningChoices(answer: string) {
-  const pool = ["Familienname", "Vorname", "Bruder", "Sohn", "Vater", "Mutter"];
-  return [answer, ...pool.filter((item) => item !== answer).slice(0, 2)];
+  return kept;
 }
 
 export function prepareCard(card: Card, course: Course) {
   if (card.ask === "check" || card.id.startsWith("check:")) {
-    const kind = card.kind ?? (card.targets?.length ? "mark" : "select");
+    const current = currentCheck(card, course);
+    const kind = current?.kind ?? card.kind ?? (card.targets?.length ? "mark" : "select");
+    const answer = current?.answer ?? card.answer;
+    const question = current?.promptDe ?? card.question ?? card.prompt;
+    const choices = current?.choices ?? card.choices;
+    const targets = current?.targets ?? card.targets;
     return {
-      prompt: card.prompt,
-      question: card.question ?? card.prompt,
-      answer: card.answer,
+      prompt: current?.text ?? card.prompt,
+      question,
+      answer,
       ask: "check" as const,
       kind,
-      choices: kind === "mark" ? [] : rotate(card.choices?.length ? card.choices : [card.answer], card.id),
-      targets: card.targets,
+      choices: kind === "mark" ? [] : rotate(choices?.length ? choices : [answer], card.id),
+      targets,
     };
   }
   if (card.prompt.startsWith("letter:") || card.id.startsWith("letter:")) {
@@ -591,19 +599,35 @@ export function prepareCard(card: Card, course: Course) {
       choices: rotate(card.choices?.length ? card.choices : soundChoices(letter), card.id),
     };
   }
-  const glossaryHit = course.glossary[card.prompt.toLowerCase()]?.meaning;
-  const answer = card.answer !== card.prompt ? card.answer : glossaryHit ?? "Bedeutung aus der Lektion";
+  const refreshed = preparedReview(card, course);
+  const answer = refreshed?.answer ?? (card.answer !== card.prompt ? card.answer : course.glossary[card.prompt.toLowerCase()]?.meaning ?? "Bedeutung aus der Lektion");
+  const prompt = refreshed?.prompt ?? (card.prompt.startsWith("ru-") ? card.answer : card.prompt);
+  const question = refreshed?.question ?? reviewQuestion(answer, card.question);
+  const choices = refreshed?.choices ?? meaningChoices(answer, prompt, course);
   return {
-    prompt: card.prompt.startsWith("ru-") ? card.answer : card.prompt,
-    answer: answer === card.prompt ? "Bedeutung aus der Lektion" : answer,
+    prompt,
+    answer,
     ask: (card.ask ?? "meaning") as "sound" | "meaning",
     kind: "select" as const,
-    question: undefined as string | undefined,
+    question,
     targets: undefined as string[] | undefined,
-    choices: rotate(
-      card.choices?.length ? card.choices : meaningChoices(answer === card.prompt ? "Bedeutung aus der Lektion" : answer),
-      card.id,
-    ),
+    choices: rotate(choices, card.id),
+  };
+}
+
+function currentCheck(card: Card, course: Course) {
+  const match = /^check:(\d+):(\d+)$/.exec(card.id);
+  if (!match) return null;
+  const session = course.sessions.find((item) => item.day === Number(match[1]));
+  if (!session) return null;
+  if (session.closing.checks?.length) return session.closing.checks[Number(match[2])] ?? null;
+  return {
+    kind: session.closing.kind === "mark" ? ("mark" as const) : ("select" as const),
+    promptDe: session.closing.promptDe,
+    choices: session.closing.choices,
+    answer: session.closing.answer,
+    targets: session.closing.targets,
+    text: session.closing.markText,
   };
 }
 
@@ -666,7 +690,7 @@ export function ReviewPrompt({
         <>
           <p lang="ru" className="letters">{prepared.prompt}</p>
           <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
-          <p>{prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?"}</p>
+          <p>{prepared.question ?? (prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?")}</p>
         </>
       )}
     </>

@@ -5,6 +5,7 @@ import { RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { addDays, checkCardId, missedCheckCard, recoverCheckCard, todayIso, upsertMissedCheck } from "@/lib/progress";
+import { makeReviewCard, resolvedReviewItems } from "@/lib/review";
 import type { Card, Course, SessionDef, Span } from "@/lib/types";
 
 const WRONG_FEEDBACK = "Falsch.";
@@ -473,18 +474,22 @@ function upsertCards(
       intervalIndex: 0,
       errorStreak: 0,
     })),
-    ...session.sourceSpans.map((sp, i) => ({
-      id: `span:${session.day}:${i}`,
-      prompt: sliceSpan(texts, sp) || session.title,
-      answer: course.glossary[sliceSpan(texts, sp).toLowerCase()]?.meaning ?? "Bedeutung aus der Lektion",
-      due,
-      intervalIndex: 0,
-      errorStreak: 0,
-    })),
+    ...resolvedReviewItems(session, course).map((item, index) => makeReviewCard(session, item, index, due)),
   ];
+  const kept = next.filter((card) => !card.id.startsWith(`span:${session.day}:`));
   for (const entry of entries) {
-    if (next.some((card) => card.id === entry.id)) continue;
-    next.push(entry);
+    const existing = kept.find((card) => card.id === entry.id);
+    if (!existing) kept.push(entry);
+    else {
+      kept[kept.indexOf(existing)] = {
+        ...existing,
+        prompt: entry.prompt,
+        answer: entry.answer,
+        question: entry.question,
+        choices: entry.choices,
+        ask: entry.ask,
+      };
+    }
   }
-  return next;
+  return kept;
 }

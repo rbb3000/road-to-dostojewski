@@ -588,6 +588,91 @@ const sessions = [
   },
 ];
 
+const reviewByDay = {
+  13: [{
+    prompt: "Он был женат два раза, и у него было три сына: старший, Дмитрий Федорович, от первой супруги, а остальные два, Иван и Алексей, от второй.",
+    answer: "drei Söhne, Dmitri von der ersten Frau",
+  }],
+  14: [{ prompt: "оставив Федору Павловичу на руках трехлетнего Митю", answer: "Mitja bleibt beim Vater zurück" }],
+  15: [{ prompt: "Григорий", answer: "Diener, der Mitja aufnahm" }],
+  16: [
+    { prompt: "Софью", answer: "Vorname" },
+    { prompt: "Ивановну", answer: "Vatersname" },
+    { prompt: "Ивана и Алексея", answer: "die beiden jüngeren Söhne" },
+  ],
+  17: [{ prompt: "двадцать восьмой", answer: "achtundzwanzigstes Lebensjahr" }],
+  18: [
+    { prompt: "до ста тысяч рублей", answer: "etwa hunderttausend Rubel" },
+    { prompt: "нет ничего", answer: "gar nichts mehr" },
+  ],
+  19: [
+    { prompt: "Дмитрий", answer: "Vorname" },
+    { prompt: "Федорович", answer: "Vatersname" },
+    { prompt: "Ивана и Алексея", answer: "die beiden jüngeren Söhne" },
+    { prompt: "Григорий", answer: "Diener, der Mitja aufnahm" },
+  ],
+  20: [
+    { prompt: "генеральша вдруг явилась в наш город", answer: "die Generalin kam in die Stadt" },
+    { prompt: "увозит обоих детей к себе", answer: "beide Kinder werden mitgenommen" },
+  ],
+  21: [
+    { prompt: "по тысяче рублей каждому", answer: "je tausend Rubel" },
+    { prompt: "Алексея", answer: "Vorname" },
+  ],
+  22: [
+    { prompt: "поселяется в доме такого отца", answer: "wohnt im Haus des Vaters" },
+    { prompt: "по делам своего старшего брата", answer: "in Angelegenheiten des ältesten Bruders" },
+  ],
+  23: [
+    { prompt: "вид посредника и примирителя", answer: "Vermittler zwischen Vater und Bruder" },
+    { prompt: "в первый раз в жизни", answer: "zum ersten Mal zusammen" },
+    { prompt: "в нашем монастыре", answer: "im Kloster" },
+  ],
+  24: [
+    { prompt: "все этого юношу любили", answer: "alle liebten den Jüngling" },
+    { prompt: "как бы за родное дитя", answer: "wie ein eigenes Kind" },
+  ],
+  25: [
+    { prompt: "два года еще пробыл в губернской гимназии", answer: "blieb zwei Jahre am Gymnasium" },
+    { prompt: "на чьи средства живет", answer: "auf wessen Kosten er lebte" },
+  ],
+  26: [
+    { prompt: "могилу своей матери", answer: "das Grab der Mutter" },
+    { prompt: "Федор", answer: "Vorname" },
+    { prompt: "Павлович", answer: "Vatersname" },
+    { prompt: "лакей Григорий", answer: "der Diener zeigte das Grab" },
+  ],
+  27: [
+    { prompt: "он очень обрюзг", answer: "das Gesicht war aufgedunsen" },
+    { prompt: "поступить в монастырь", answer: "ins Kloster eintreten" },
+  ],
+  28: [
+    { prompt: "самый честный монах", answer: "der ehrlichste Mönch" },
+    { prompt: "там нет крючьев", answer: "dort gibt es keine Haken" },
+    { prompt: "тени крючьев", answer: "Schatten der Haken" },
+    { prompt: "Он был зол и сентиментален", answer: "böse und sentimental" },
+  ],
+  29: [
+    { prompt: "девятнадцатилетний подросток", answer: "neunzehnjährig" },
+    { prompt: "не кончил курса", answer: "hat den Kurs nicht beendet" },
+  ],
+  30: [
+    { prompt: "берущий вашу душу", answer: "nimmt die Seele auf" },
+    { prompt: "лет шестидесяти пяти", answer: "ungefähr fünfundsechzig" },
+    { prompt: "в самой келье старца", answer: "in der Zelle des Starez" },
+  ],
+  31: [
+    { prompt: "в келье старца", answer: "in der Zelle des Starez" },
+    { prompt: "Алеша очень смутился", answer: "Aljoscha wurde bestürzt" },
+    { prompt: "забота его была о старце", answer: "Sorge um den Starez" },
+  ],
+};
+
+for (const session of sessions) {
+  session.reviewItems = reviewByDay[session.day];
+  if (!session.reviewItems?.length) throw new Error(`Wiederholung fehlt: Tag ${session.day}`);
+}
+
 const glossaryAdd = {
   у: { lemma: "у", meaning: "bei; у него было: er hatte", pos: "Präposition" },
   него: { lemma: "он", meaning: "ihm / ihn, nach у", pos: "Pronomen" },
@@ -636,6 +721,7 @@ const glossaryAdd = {
   софья: { lemma: "Софья", meaning: "zweite Frau von Fjodor", pos: "Name" },
   софьи: { lemma: "Софья", meaning: "Sofja, Zugehörigkeit", pos: "Name" },
   софью: { lemma: "Софья", meaning: "Sofja, Wenfall", pos: "Name" },
+  ивановну: { lemma: "Ивановна", meaning: "Vatersname, weiblich, Wenfall", pos: "Name" },
   генеральша: { lemma: "генеральша", meaning: "Generalin, hier die Wohltäterin Sofjas", pos: "Nomen" },
   детей: { lemma: "дети", meaning: "Kinder", pos: "Nomen" },
   обоих: { lemma: "оба", meaning: "beide", pos: "Zahlwort" },
@@ -684,7 +770,7 @@ const existingLearning = course.learningTexts.filter((item) => !item.id.startsWi
 const addedFigureIds = new Set(figuresAdd.map((item) => item.id));
 const nextCourse = {
   ...course,
-  courseVersion: 3,
+  courseVersion: 4,
   learningTexts: [...existingLearning, ...learningTexts],
   glossary: { ...course.glossary, ...glossaryAdd },
   sessions: [...intro, ...sessions],
