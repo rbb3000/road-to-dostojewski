@@ -114,15 +114,23 @@ test("Tage 1 bis 12 folgen dem Lektionsablauf", () => {
   const day1 = intro[0].closing.checks[0];
   assert.equal(day1.promptDe.includes("Карамазов"), false);
   assert.deepEqual(day1.choices, ["Карамазов", "Камаразов", "Карамавоз"]);
-  for (const day of [1, 2, 3]) {
+  for (const day of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) {
     const session = intro[day - 1];
     assert.ok(session.practice?.length, `Übung fehlt: Tag ${day}`);
+    assert.ok(session.practice.length >= (day <= 3 ? 12 : 5), `Übung zu kurz: Tag ${day}`);
     for (const item of session.practice) {
       assert.equal(item.choices.includes(item.answer), true);
       assert.equal(new Set(item.choices).size, item.choices.length);
       assert.equal(item.speak, item.answer);
+      if (item.text) assert.equal(item.promptDe.includes(item.answer) && item.text === item.answer, false);
     }
   }
+  const paragraphText = Object.fromEntries(ru.paragraphs.map((paragraph) => [paragraph.id, paragraph.text]));
+  assert.ok(intro[0].forms.includes("мама"));
+  assert.ok(intro[0].sourceSpans.some((span) => paragraphText[span.paragraphId].slice(span.start, span.end).includes("Карамазов")));
+  assert.ok(intro[0].closing.checks.length >= 4);
+  assert.ok(intro[9].closing.checks.length >= 6);
+  assert.ok(intro[9].sourceSpans.some((span) => paragraphText[span.paragraphId].slice(span.start, span.end).includes("известного")));
   const day2 = intro[1].closing.checks;
   assert.deepEqual(day2[0].choices, ["Алексей", "Алексеи", "Алексйе", "Иван"]);
   assert.deepEqual(day2[1].choices, ["Иван", "Инан", "Ивав", "Алексей"]);
@@ -137,7 +145,7 @@ test("Tage 1 bis 12 folgen dem Lektionsablauf", () => {
   assert.equal(day7.promptDe.includes("брат"), false);
   assert.equal(day7.show, "lerntext");
   const day12 = intro[11];
-  assert.equal(day12.closing.checks.length, 6);
+  assert.ok(day12.closing.checks.length >= 6);
   assert.equal(day12.closing.checks.filter((check) => check.show === "lerntext").length, 5);
   const mini = course.learningTexts.filter((item) => item.id.startsWith("lt-mini-")).map((item) => item.text).join(" ");
   assert.equal(mini.includes("Иван"), false);

@@ -770,7 +770,7 @@ const existingLearning = course.learningTexts.filter((item) => !item.id.startsWi
 const addedFigureIds = new Set(figuresAdd.map((item) => item.id));
 const nextCourse = {
   ...course,
-  courseVersion: 4,
+  courseVersion: 5,
   learningTexts: [...existingLearning, ...learningTexts],
   glossary: { ...course.glossary, ...glossaryAdd },
   sessions: [...intro, ...sessions],

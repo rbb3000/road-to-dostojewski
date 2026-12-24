@@ -40,9 +40,10 @@ test("jede Abschlusswahl hat genau eine richtige Antwort", () => {
 test("Namensfragen nennen Vorname, Vatersname oder Familienname", () => {
   const day4 = course.sessions.find((session) => session.day === 4);
   assert.deepEqual(
-    day4.closing.checks.map((check) => check.promptDe),
+    day4.closing.checks.slice(0, 3).map((check) => check.promptDe),
     ["Welches Wort ist der Vorname?", "Welches Wort ist der Vatersname?", "Welche Schreibweise steht in der Quelle?"],
   );
+  assert.ok(day4.closing.checks[0].choices.length >= 3);
   const day8 = course.sessions.find((session) => session.day === 8);
   assert.equal(day8.closing.checks.some((check) => check.promptDe === "Welches Wort ist der Vatersname?"), true);
   assert.equal(day8.closing.checks.some((check) => check.promptDe === "Welches Wort ist der Familienname?"), true);

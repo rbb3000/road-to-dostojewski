@@ -536,17 +536,27 @@ function PracticeView({
   onPick: (value: string) => void;
 }) {
   if (!item) return null;
+  const compact = item.choices.every((choice) => choice.length <= 2);
   return (
     <div className="stack">
       <p className="note">{index + 1} von {total}</p>
+      {item.text ? <p className="practice-text" lang="ru">{item.text}</p> : null}
       <p>{item.promptDe}</p>
-      <div className="letter-choices">
-        {rotate(item.choices, item.promptDe).map((choice) => (
-          <button key={choice} type="button" className="letter-choice" lang="ru" onClick={() => onPick(choice)}>
+      {compact ? (
+        <div className="letter-choices">
+          {rotate(item.choices, item.promptDe + (item.text ?? "")).map((choice) => (
+            <button key={choice} type="button" className="letter-choice" lang="ru" onClick={() => onPick(choice)}>
+              {choice}
+            </button>
+          ))}
+        </div>
+      ) : (
+        rotate(item.choices, item.promptDe + (item.text ?? "")).map((choice) => (
+          <button key={choice} type="button" className="choice" lang="ru" onClick={() => onPick(choice)}>
             {choice}
           </button>
-        ))}
-      </div>
+        ))
+      )}
       {feedback ? <p>{feedback}</p> : null}
     </div>
   );
@@ -613,7 +623,7 @@ function SourceView({
 function buildSteps(session: SessionDef) {
   const steps = [];
   if (session.introduce.length) steps.push({ kind: "letters" as const, title: "Zeichen" });
-  if (session.practice?.length) steps.push({ kind: "practice" as const, title: "Zeichen üben" });
+  if (session.practice?.length) steps.push({ kind: "practice" as const, title: "Üben" });
   if (session.forms?.length) steps.push({ kind: "forms" as const, title: "Formen" });
   steps.push({ kind: "source" as const, title: "Original" });
   steps.push({ kind: "close" as const, title: "Abschluss" });

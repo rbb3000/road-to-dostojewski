@@ -83,6 +83,7 @@ export type PracticeItem = {
   choices: string[];
   answer: string;
   speak: string;
+  text?: string;
 };
 
 export type SessionDef = {

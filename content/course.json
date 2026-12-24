@@ -1,5 +1,5 @@
 {
-  "courseVersion": 4,
+  "courseVersion": 5,
   "sourceEditionId": "ru-ca608a634523f1e2",
   "helpEditionId": "de-c5dff8beca6f4c91",
   "aidOrder": [
@@ -13,57 +13,105 @@
   ],
   "learningTexts": [
     {
+      "id": "lt-d1-words",
+      "kind": "lerntext",
+      "text": "мама. рама. рак. Карамазов. зов.",
+      "note": "Lerntext. Kurze Wörter mit den ersten Zeichen, kein Romantext."
+    },
+    {
+      "id": "lt-d2-words",
+      "kind": "lerntext",
+      "text": "Иван. Алексей. сила. село. нос.",
+      "note": "Lerntext. Neue kurze Wörter, kein Romantext."
+    },
+    {
+      "id": "lt-d3-phrase",
+      "kind": "lerntext",
+      "text": "брат и сын. братья. там сын. да, ты и я.",
+      "note": "Lerntext. Kurze Wendungen, kein Romantext."
+    },
+    {
+      "id": "lt-d4-words",
+      "kind": "lerntext",
+      "text": "папа. час. Федор Павлович.",
+      "note": "Lerntext. Neue Wörter nach den Zeichen Ф П У, kein Romantext."
+    },
+    {
+      "id": "lt-d5-words",
+      "kind": "lerntext",
+      "text": "жена. хорошо. был сыном.",
+      "note": "Lerntext. Neue Wörter, kein Romantext."
+    },
+    {
+      "id": "lt-d6-words",
+      "kind": "lerntext",
+      "text": "юг. эхо. щи. это съезд.",
+      "note": "Lerntext. Wörter mit den letzten Zeichen, kein Romantext."
+    },
+    {
       "id": "lt-ivan-brother",
       "kind": "lerntext",
-      "text": "Это Иван. Он брат Алексея.",
+      "text": "Это Иван. Он брат Алексея. Иван и Алексей — братья. Их отец — Федор. Мать Ивана дома.",
       "note": "Lerntext. Vereinfachung, kein Romantext."
+    },
+    {
+      "id": "lt-ivan-mother",
+      "kind": "lerntext",
+      "text": "Это мать. Она дома. Отец не дома. Иван — сын, он брат Алексея.",
+      "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-three-sons",
       "kind": "lerntext",
-      "text": "У Фёдора три сына. Алексей — третий сын.",
+      "text": "У Фёдора три сына. Алексей — третий сын. Иван — второй сын. Дмитрий — первый сын.",
       "note": "Lerntext. Vereinfachung, kein Romantext."
     },
     {
       "id": "lt-anton",
       "kind": "lerntext",
-      "text": "Антон был вторым сыном.",
+      "text": "Антон был вторым сыном. Борис был первым сыном. Нина не была сыном.",
       "note": "Lerntext. Erfundener Prüfsatz, kein Romantext."
     },
     {
       "id": "lt-was-not",
       "kind": "lerntext",
-      "text": "Иван был дома. Мать была там. Отец не был там.",
+      "text": "Иван был дома. Мать была там. Отец не был там. Братья были дома, а отец не был дома.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-was-who",
+      "kind": "lerntext",
+      "text": "Алексей был третьим сыном. Мать была дома. Братья были в городе. Отец не был в городе.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-1",
       "kind": "lerntext",
-      "text": "Это Нина. Она дома.",
+      "text": "Это Нина. Она дома, и ее мать тоже дома. Отец Нины не был дома.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-2",
       "kind": "lerntext",
-      "text": "Борис — первый сын.",
+      "text": "Борис — первый сын. Его брат Павел — второй сын. Их отец был дома.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-3",
       "kind": "lerntext",
-      "text": "Павел был вторым сыном.",
+      "text": "Павел был вторым сыном. Он брат Бориса. Их мать была там, а отец не был там.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-4",
       "kind": "lerntext",
-      "text": "Антон не был дома.",
+      "text": "Антон не был дома. Его мать была дома. Антон был в городе, и его брат тоже был там.",
       "note": "Lerntext. Kein Romantext."
     },
     {
       "id": "lt-mini-5",
       "kind": "lerntext",
-      "text": "Анна была мать.",
+      "text": "Анна была мать. Она была дома. Ее сын не был дома, он был в городе.",
       "note": "Lerntext. Kein Romantext."
     },
     {
@@ -251,6 +299,11 @@
       "meaning": "Sohnes / Sohn, hier nach три",
       "pos": "Nomen"
     },
+    "сыны": {
+      "lemma": "сын",
+      "meaning": "Söhne",
+      "pos": "Nomen"
+    },
     "помещика": {
       "lemma": "помещик",
       "meaning": "Gutsbesitzer, historisches Wort",
@@ -281,6 +334,11 @@
       "meaning": "sie",
       "pos": "Pronomen"
     },
+    "они": {
+      "lemma": "они",
+      "meaning": "sie, Mehrzahl",
+      "pos": "Pronomen"
+    },
     "отец": {
       "lemma": "отец",
       "meaning": "Vater",
@@ -309,6 +367,11 @@
     "первый": {
       "lemma": "первый",
       "meaning": "erster",
+      "pos": "Zahlwort"
+    },
+    "первым": {
+      "lemma": "первый",
+      "meaning": "erster, Form nach был",
       "pos": "Zahlwort"
     },
     "второй": {
@@ -361,20 +424,185 @@
       "meaning": "Vorname",
       "pos": "Name"
     },
-    "у": {
-      "lemma": "у",
-      "meaning": "bei; у него было: er hatte",
-      "pos": "Präposition"
+    "мама": {
+      "lemma": "мама",
+      "meaning": "Mutter",
+      "pos": "Nomen"
+    },
+    "рама": {
+      "lemma": "рама",
+      "meaning": "Rahmen",
+      "pos": "Nomen"
+    },
+    "рак": {
+      "lemma": "рак",
+      "meaning": "Krebs",
+      "pos": "Nomen"
+    },
+    "зов": {
+      "lemma": "зов",
+      "meaning": "Ruf",
+      "pos": "Nomen"
+    },
+    "сила": {
+      "lemma": "сила",
+      "meaning": "Kraft",
+      "pos": "Nomen"
+    },
+    "село": {
+      "lemma": "село",
+      "meaning": "Dorf",
+      "pos": "Nomen"
+    },
+    "нос": {
+      "lemma": "нос",
+      "meaning": "Nase",
+      "pos": "Nomen"
+    },
+    "да": {
+      "lemma": "да",
+      "meaning": "ja",
+      "pos": "Partikel"
+    },
+    "ты": {
+      "lemma": "ты",
+      "meaning": "du",
+      "pos": "Pronomen"
+    },
+    "я": {
+      "lemma": "я",
+      "meaning": "ich",
+      "pos": "Pronomen"
+    },
+    "папа": {
+      "lemma": "папа",
+      "meaning": "Papa",
+      "pos": "Nomen"
+    },
+    "час": {
+      "lemma": "час",
+      "meaning": "Stunde",
+      "pos": "Nomen"
+    },
+    "жена": {
+      "lemma": "жена",
+      "meaning": "Ehefrau",
+      "pos": "Nomen"
+    },
+    "хорошо": {
+      "lemma": "хорошо",
+      "meaning": "gut",
+      "pos": "Adverb"
+    },
+    "юг": {
+      "lemma": "юг",
+      "meaning": "Süden",
+      "pos": "Nomen"
+    },
+    "эхо": {
+      "lemma": "эхо",
+      "meaning": "Echo",
+      "pos": "Nomen"
+    },
+    "щи": {
+      "lemma": "щи",
+      "meaning": "Kohlsuppe",
+      "pos": "Nomen"
+    },
+    "съезд": {
+      "lemma": "съезд",
+      "meaning": "Kongress",
+      "pos": "Nomen"
+    },
+    "их": {
+      "lemma": "их",
+      "meaning": "ihr / ihre",
+      "pos": "Pronomen"
+    },
+    "нашего": {
+      "lemma": "наш",
+      "meaning": "unseres",
+      "pos": "Pronomen"
+    },
+    "уезда": {
+      "lemma": "уезд",
+      "meaning": "des Kreises, Verwaltungsbezirk",
+      "pos": "Nomen"
+    },
+    "известного": {
+      "lemma": "известный",
+      "meaning": "bekannten",
+      "pos": "Adjektiv"
+    },
+    "свое": {
+      "lemma": "свой",
+      "meaning": "seine",
+      "pos": "Pronomen"
+    },
+    "время": {
+      "lemma": "время",
+      "meaning": "Zeit",
+      "pos": "Nomen"
+    },
+    "столь": {
+      "lemma": "столь",
+      "meaning": "so, derart",
+      "pos": "Adverb"
+    },
+    "городе": {
+      "lemma": "город",
+      "meaning": "in der Stadt",
+      "pos": "Nomen"
+    },
+    "тоже": {
+      "lemma": "тоже",
+      "meaning": "auch",
+      "pos": "Adverb"
+    },
+    "его": {
+      "lemma": "его",
+      "meaning": "sein / ihn",
+      "pos": "Pronomen"
+    },
+    "ее": {
+      "lemma": "ее",
+      "meaning": "ihr / sie",
+      "pos": "Pronomen"
+    },
+    "три": {
+      "lemma": "три",
+      "meaning": "drei",
+      "pos": "Zahlwort"
+    },
+    "два": {
+      "lemma": "два",
+      "meaning": "zwei",
+      "pos": "Zahlwort"
+    },
+    "женат": {
+      "lemma": "женатый",
+      "meaning": "verheiratet, männlich",
+      "pos": "Adjektiv"
+    },
+    "раза": {
+      "lemma": "раз",
+      "meaning": "Male",
+      "pos": "Nomen"
+    },
+    "было": {
+      "lemma": "быть",
+      "meaning": "war / es gab",
+      "pos": "Verb"
     },
     "него": {
       "lemma": "он",
       "meaning": "ihm / ihn, nach у",
       "pos": "Pronomen"
     },
-    "было": {
-      "lemma": "быть",
-      "meaning": "war / es gab",
-      "pos": "Verb"
+    "у": {
+      "lemma": "у",
+      "meaning": "bei; у него было: er hatte",
+      "pos": "Präposition"
     },
     "сыновей": {
       "lemma": "сын",
@@ -415,16 +643,6 @@
       "lemma": "остальной",
       "meaning": "die übrigen",
       "pos": "Adjektiv"
-    },
-    "женат": {
-      "lemma": "женатый",
-      "meaning": "verheiratet, männlich",
-      "pos": "Adjektiv"
-    },
-    "раза": {
-      "lemma": "раз",
-      "meaning": "Male",
-      "pos": "Nomen"
     },
     "митю": {
       "lemma": "Митя",
@@ -823,20 +1041,120 @@
           ],
           "answer": "М",
           "speak": "М"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ма",
+            "ра",
+            "ка"
+          ],
+          "answer": "ма",
+          "speak": "ма",
+          "text": "ма"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ра",
+            "ма",
+            "зо"
+          ],
+          "answer": "ра",
+          "speak": "ра",
+          "text": "ра"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ка",
+            "ва",
+            "ма"
+          ],
+          "answer": "ка",
+          "speak": "ка",
+          "text": "ка"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "зо",
+            "за",
+            "во"
+          ],
+          "answer": "зо",
+          "speak": "зо",
+          "text": "зо"
+        },
+        {
+          "promptDe": "Welches Wort setzt sich aus ма und ма zusammen?",
+          "choices": [
+            "мама",
+            "рама",
+            "кара"
+          ],
+          "answer": "мама",
+          "speak": "мама"
+        },
+        {
+          "promptDe": "Welches Wort setzt sich aus ра und ма zusammen?",
+          "choices": [
+            "рама",
+            "мама",
+            "комар"
+          ],
+          "answer": "рама",
+          "speak": "рама"
+        },
+        {
+          "promptDe": "Tippe das kurze Wort für Krebs.",
+          "choices": [
+            "рак",
+            "мак",
+            "вор"
+          ],
+          "answer": "рак",
+          "speak": "рак"
         }
       ],
+      "forms": [
+        "ка",
+        "ра",
+        "ма",
+        "зо",
+        "ва",
+        "мама",
+        "рама",
+        "рак",
+        "Карамазов"
+      ],
+      "formNotes": {
+        "ка": "Silbe ka",
+        "ра": "Silbe ra",
+        "ма": "Silbe ma",
+        "зо": "Silbe so, mit stimmhaftem s",
+        "ва": "Silbe wa",
+        "мама": "Mutter",
+        "рама": "Rahmen",
+        "рак": "Krebs",
+        "Карамазов": "Familienname aus dem Roman"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
-          "start": 18,
+          "start": 0,
           "end": 27
         }
       ],
       "audio": [
         "Карамазов",
-        "Ка-ра-ма-зов"
+        "Ка-ра-ма-зов",
+        "мама",
+        "рама",
+        "рак"
       ],
+      "learningTextId": "lt-d1-words",
       "reviewMeaningDe": "Familienname",
       "closing": {
         "kind": "checks",
@@ -851,7 +1169,7 @@
           }
         ],
         "hintDe": "Lies die drei Schreibweisen Zeichen für Zeichen.",
-        "explanationDe": "Im ersten Absatz von Buch I, Kapitel 1 steht Карамазов.",
+        "explanationDe": "Im ersten Absatz von Buch I, Kapitel 1 steht Карамазов. Die Silben ка, ра, ма und зов bauen diesen Namen.",
         "checks": [
           {
             "kind": "select",
@@ -863,6 +1181,51 @@
             ],
             "answer": "Карамазов",
             "show": "none"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Silbe steht am Anfang des gelesenen Familiennamens?",
+            "choices": [
+              "Ка",
+              "Ма",
+              "Ра"
+            ],
+            "answer": "Ка",
+            "show": "none",
+            "text": "Карамазов"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches kurze Wort bedeutet Mutter?",
+            "choices": [
+              "мама",
+              "рама",
+              "рак"
+            ],
+            "answer": "мама",
+            "show": "lerntext",
+            "learningTextId": "lt-d1-words"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches kurze Wort bedeutet Rahmen?",
+            "choices": [
+              "рама",
+              "мама",
+              "рак"
+            ],
+            "answer": "рама",
+            "show": "none"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Tippe in der gelesenen Namenszeile den Familiennamen an.",
+            "text": "Алексей Федорович Карамазов",
+            "targets": [
+              "Карамазов"
+            ],
+            "answer": "Карамазов",
+            "show": "source"
           }
         ]
       },
@@ -870,6 +1233,22 @@
         {
           "prompt": "Карамазов",
           "answer": "Familienname"
+        },
+        {
+          "prompt": "мама",
+          "answer": "Mutter"
+        },
+        {
+          "prompt": "рама",
+          "answer": "Rahmen"
+        },
+        {
+          "prompt": "рак",
+          "answer": "Krebs"
+        },
+        {
+          "prompt": "зов",
+          "answer": "Ruf"
         }
       ]
     },
@@ -960,14 +1339,121 @@
           ],
           "answer": "Л",
           "speak": "Л"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ле",
+            "се",
+            "не"
+          ],
+          "answer": "ле",
+          "speak": "ле",
+          "text": "ле"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "се",
+            "ле",
+            "си"
+          ],
+          "answer": "се",
+          "speak": "се",
+          "text": "се"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ни",
+            "ли",
+            "си"
+          ],
+          "answer": "ни",
+          "speak": "ни",
+          "text": "ни"
+        },
+        {
+          "promptDe": "Tippe das Wort für Kraft.",
+          "choices": [
+            "сила",
+            "село",
+            "соль"
+          ],
+          "answer": "сила",
+          "speak": "сила"
+        },
+        {
+          "promptDe": "Tippe das Wort für Dorf.",
+          "choices": [
+            "село",
+            "сила",
+            "слон"
+          ],
+          "answer": "село",
+          "speak": "село"
+        },
+        {
+          "promptDe": "Tippe das Wort für Nase.",
+          "choices": [
+            "нос",
+            "сон",
+            "лес"
+          ],
+          "answer": "нос",
+          "speak": "нос"
+        },
+        {
+          "promptDe": "Welcher Vorname steht hier?",
+          "choices": [
+            "Иван",
+            "Инан",
+            "Ивав"
+          ],
+          "answer": "Иван",
+          "speak": "Иван",
+          "text": "Иван"
+        },
+        {
+          "promptDe": "Welcher Vorname steht hier?",
+          "choices": [
+            "Алексей",
+            "Алексеи",
+            "Алексйе"
+          ],
+          "answer": "Алексей",
+          "speak": "Алексей",
+          "text": "Алексей"
         }
       ],
+      "forms": [
+        "ле",
+        "се",
+        "ни",
+        "он",
+        "нос",
+        "сила",
+        "село",
+        "Иван",
+        "Алексей"
+      ],
+      "formNotes": {
+        "ле": "Silbe le",
+        "се": "Silbe se",
+        "ни": "Silbe ni",
+        "он": "er",
+        "нос": "Nase",
+        "сила": "Kraft",
+        "село": "Dorf",
+        "Иван": "Vorname",
+        "Алексей": "Vorname"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 7
+          "end": 27
         },
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -978,8 +1464,13 @@
       ],
       "audio": [
         "Алексей",
-        "Иван"
+        "Иван",
+        "сила",
+        "село",
+        "нос",
+        "он"
       ],
+      "learningTextId": "lt-d2-words",
       "reviewMeaningDe": "Vorname",
       "closing": {
         "kind": "checks",
@@ -1000,7 +1491,7 @@
           }
         ],
         "hintDe": "Höre beide Namen und vergleiche sie mit den Schreibweisen.",
-        "explanationDe": "Алексей steht am Satzanfang. Иван steht im zweiten Absatz.",
+        "explanationDe": "Алексей steht am Satzanfang. Иван steht im zweiten Absatz. сила, село und нос sind neue kurze Wörter mit den heutigen Zeichen.",
         "checks": [
           {
             "kind": "select",
@@ -1033,6 +1524,50 @@
             ],
             "answer": "Иван",
             "show": "none"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet Kraft?",
+            "choices": [
+              "сила",
+              "село",
+              "нос"
+            ],
+            "answer": "сила",
+            "show": "lerntext",
+            "learningTextId": "lt-d2-words"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet Dorf?",
+            "choices": [
+              "село",
+              "сила",
+              "лес"
+            ],
+            "answer": "село",
+            "show": "none"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet er?",
+            "choices": [
+              "он",
+              "нос",
+              "лес"
+            ],
+            "answer": "он",
+            "show": "none"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Tippe in der Namenszeile den Vornamen an.",
+            "text": "Алексей Федорович Карамазов",
+            "targets": [
+              "Алексей"
+            ],
+            "answer": "Алексей",
+            "show": "source"
           }
         ]
       },
@@ -1044,6 +1579,18 @@
         {
           "prompt": "Иван",
           "answer": "Vorname"
+        },
+        {
+          "prompt": "сила",
+          "answer": "Kraft"
+        },
+        {
+          "prompt": "село",
+          "answer": "Dorf"
+        },
+        {
+          "prompt": "нос",
+          "answer": "Nase"
         }
       ]
     },
@@ -1134,19 +1681,110 @@
           ],
           "answer": "Т",
           "speak": "Т"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "бра",
+            "тра",
+            "дра"
+          ],
+          "answer": "бра",
+          "speak": "бра",
+          "text": "бра"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ты",
+            "ти",
+            "ть"
+          ],
+          "answer": "ты",
+          "speak": "ты",
+          "text": "ты"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "дя",
+            "да",
+            "тя"
+          ],
+          "answer": "дя",
+          "speak": "дя",
+          "text": "дя"
+        },
+        {
+          "promptDe": "Tippe das Wort für Bruder.",
+          "choices": [
+            "брат",
+            "брать",
+            "братья"
+          ],
+          "answer": "брат",
+          "speak": "брат"
+        },
+        {
+          "promptDe": "Tippe das Wort für Brüder.",
+          "choices": [
+            "братья",
+            "брать",
+            "брат"
+          ],
+          "answer": "братья",
+          "speak": "братья"
+        },
+        {
+          "promptDe": "Tippe das Wort für Sohn.",
+          "choices": [
+            "сын",
+            "сыны",
+            "сыном"
+          ],
+          "answer": "сын",
+          "speak": "сын"
+        },
+        {
+          "promptDe": "Tippe das Wort für dort.",
+          "choices": [
+            "там",
+            "дам",
+            "нам"
+          ],
+          "answer": "там",
+          "speak": "там"
+        },
+        {
+          "promptDe": "Tippe das Wort für ja.",
+          "choices": [
+            "да",
+            "дя",
+            "та"
+          ],
+          "answer": "да",
+          "speak": "да"
         }
       ],
       "forms": [
         "брат",
         "братья",
         "сын",
-        "сыном"
+        "сыном",
+        "там",
+        "да",
+        "ты",
+        "я"
       ],
       "formNotes": {
         "брат": "Bruder",
         "братья": "Brüder",
         "сын": "Sohn",
-        "сыном": "Sohn, Form nach был"
+        "сыном": "Sohn, Form nach был",
+        "там": "dort",
+        "да": "ja",
+        "ты": "du",
+        "я": "ich"
       },
       "sourceSpans": [
         {
@@ -1158,15 +1796,18 @@
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
-          "start": 40,
+          "start": 0,
           "end": 45
         }
       ],
       "audio": [
         "брат",
         "братья",
-        "сын"
+        "сын",
+        "там",
+        "да"
       ],
+      "learningTextId": "lt-d3-phrase",
       "reviewMeaningDe": "Brüder",
       "closing": {
         "kind": "checks",
@@ -1214,6 +1855,40 @@
             ],
             "answer": "Братья",
             "show": "none"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet dort?",
+            "choices": [
+              "там",
+              "да",
+              "ты"
+            ],
+            "answer": "там",
+            "show": "lerntext",
+            "learningTextId": "lt-d3-phrase"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche kurze Wendung nennt Bruder und Sohn?",
+            "choices": [
+              "брат и сын",
+              "братья и там",
+              "да и ты"
+            ],
+            "answer": "брат и сын",
+            "show": "lerntext",
+            "learningTextId": "lt-d3-phrase"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Tippe im Satzanfang die Form von Sohn an.",
+            "text": "Алексей Федорович Карамазов был третьим сыном",
+            "targets": [
+              "сыном"
+            ],
+            "answer": "сыном",
+            "show": "source"
           }
         ]
       },
@@ -1229,6 +1904,14 @@
         {
           "prompt": "сыном",
           "answer": "Sohn, Form nach был"
+        },
+        {
+          "prompt": "брат",
+          "answer": "Bruder"
+        },
+        {
+          "prompt": "там",
+          "answer": "dort"
         }
       ]
     },
@@ -1256,17 +1939,157 @@
         "Ч ч",
         "У у"
       ],
+      "practice": [
+        {
+          "promptDe": "Tippe das Zeichen für f.",
+          "choices": [
+            "Ф",
+            "В",
+            "П"
+          ],
+          "answer": "Ф",
+          "speak": "Ф"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für jo.",
+          "choices": [
+            "Ё",
+            "Е",
+            "О"
+          ],
+          "answer": "Ё",
+          "speak": "Ё"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für p.",
+          "choices": [
+            "П",
+            "Р",
+            "Ф"
+          ],
+          "answer": "П",
+          "speak": "П"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für tsch.",
+          "choices": [
+            "Ч",
+            "Ц",
+            "Ш"
+          ],
+          "answer": "Ч",
+          "speak": "Ч"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für u.",
+          "choices": [
+            "У",
+            "О",
+            "Ю"
+          ],
+          "answer": "У",
+          "speak": "У"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "па",
+            "фа",
+            "ча"
+          ],
+          "answer": "па",
+          "speak": "па",
+          "text": "па"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "фу",
+            "пу",
+            "чу"
+          ],
+          "answer": "фу",
+          "speak": "фу",
+          "text": "фу"
+        },
+        {
+          "promptDe": "Tippe das Wort für Papa.",
+          "choices": [
+            "папа",
+            "мама",
+            "рама"
+          ],
+          "answer": "папа",
+          "speak": "папа"
+        },
+        {
+          "promptDe": "Tippe das Wort für Stunde.",
+          "choices": [
+            "час",
+            "нас",
+            "вас"
+          ],
+          "answer": "час",
+          "speak": "час"
+        },
+        {
+          "promptDe": "Welcher Vorname steht hier?",
+          "choices": [
+            "Федор",
+            "Фёдор",
+            "Федот"
+          ],
+          "answer": "Федор",
+          "speak": "Федор",
+          "text": "Федор"
+        },
+        {
+          "promptDe": "Welcher Vatersname steht hier?",
+          "choices": [
+            "Павлович",
+            "Петрович",
+            "Федорович"
+          ],
+          "answer": "Павлович",
+          "speak": "Павлович",
+          "text": "Павлович"
+        }
+      ],
+      "forms": [
+        "папа",
+        "час",
+        "Федор",
+        "Фёдор",
+        "Павлович",
+        "Федор Павлович"
+      ],
+      "formNotes": {
+        "папа": "Papa",
+        "час": "Stunde",
+        "Федор": "Vorname. Schreibweise der Quelle.",
+        "Фёдор": "Dieselbe Person, mit ё geschrieben.",
+        "Павлович": "Vatersname: Sohn des Павел",
+        "Федор Павлович": "Vorname und Vatersname des Vaters"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 68,
           "end": 95
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 45
         }
       ],
       "audio": [
         "Федор",
-        "Павлович"
+        "Павлович",
+        "папа",
+        "час"
       ],
       "reviewMeaningDe": "Vorname und Vatersname",
       "closing": {
@@ -1289,32 +2112,56 @@
             "promptDe": "Welches Wort ist der Vorname?",
             "choices": [
               "Федор",
-              "Павлович"
+              "Павлович",
+              "Карамазов"
             ],
             "answer": "Федор",
             "show": "none",
-            "text": "Федор Павлович"
+            "text": "Федор Павлович Карамазов"
           },
           {
             "kind": "select",
             "promptDe": "Welches Wort ist der Vatersname?",
             "choices": [
               "Федор",
-              "Павлович"
+              "Павлович",
+              "Карамазов"
             ],
             "answer": "Павлович",
             "show": "none",
-            "text": "Федор Павлович"
+            "text": "Федор Павлович Карамазов"
           },
           {
             "kind": "select",
             "promptDe": "Welche Schreibweise steht in der Quelle?",
             "choices": [
               "Федор",
-              "Фёдор"
+              "Фёдор",
+              "Федот"
             ],
             "answer": "Федор",
             "show": "none"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet Stunde?",
+            "choices": [
+              "час",
+              "папа",
+              "сын"
+            ],
+            "answer": "час",
+            "show": "none"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Tippe in der Vaterzeile den Familiennamen an.",
+            "text": "Федора Павловича Карамазова",
+            "targets": [
+              "Карамазова"
+            ],
+            "answer": "Карамазова",
+            "show": "source"
           }
         ]
       },
@@ -1330,6 +2177,14 @@
         {
           "prompt": "Карамазова",
           "answer": "Familienname"
+        },
+        {
+          "prompt": "час",
+          "answer": "Stunde"
+        },
+        {
+          "prompt": "папа",
+          "answer": "Papa"
         }
       ]
     },
@@ -1357,15 +2212,124 @@
         "Ц ц",
         "Х х"
       ],
+      "practice": [
+        {
+          "promptDe": "Tippe das Zeichen für g.",
+          "choices": [
+            "Г",
+            "К",
+            "Х"
+          ],
+          "answer": "Г",
+          "speak": "Г"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für stimmhaftes sch.",
+          "choices": [
+            "Ж",
+            "Ш",
+            "Щ"
+          ],
+          "answer": "Ж",
+          "speak": "Ж"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für sch.",
+          "choices": [
+            "Ш",
+            "Ж",
+            "Щ"
+          ],
+          "answer": "Ш",
+          "speak": "Ш"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für z.",
+          "choices": [
+            "Ц",
+            "С",
+            "Ч"
+          ],
+          "answer": "Ц",
+          "speak": "Ц"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für ch.",
+          "choices": [
+            "Х",
+            "К",
+            "Г"
+          ],
+          "answer": "Х",
+          "speak": "Х"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ша",
+            "жа",
+            "ха"
+          ],
+          "answer": "ша",
+          "speak": "ша",
+          "text": "ша"
+        },
+        {
+          "promptDe": "Tippe das Wort für gut.",
+          "choices": [
+            "хорошо",
+            "плохо",
+            "скоро"
+          ],
+          "answer": "хорошо",
+          "speak": "хорошо"
+        },
+        {
+          "promptDe": "Tippe das Wort für Frau, Ehefrau.",
+          "choices": [
+            "жена",
+            "мать",
+            "дочь"
+          ],
+          "answer": "жена",
+          "speak": "жена"
+        },
+        {
+          "promptDe": "Tippe das Wort für war.",
+          "choices": [
+            "был",
+            "сын",
+            "час"
+          ],
+          "answer": "был",
+          "speak": "был"
+        },
+        {
+          "promptDe": "Tippe die Form von Sohn nach был.",
+          "choices": [
+            "сыном",
+            "сын",
+            "сына"
+          ],
+          "answer": "сыном",
+          "speak": "сыном"
+        }
+      ],
       "forms": [
         "был",
         "сын",
-        "сыном"
+        "сыном",
+        "жена",
+        "хорошо",
+        "третьим"
       ],
       "formNotes": {
         "был": "war",
         "сын": "Sohn",
-        "сыном": "Sohn, Form nach был"
+        "сыном": "Sohn, Form nach был",
+        "жена": "Ehefrau",
+        "хорошо": "gut",
+        "третьим": "dritter, Form nach был"
       },
       "sourceSpans": [
         {
@@ -1378,7 +2342,9 @@
       "audio": [
         "был",
         "сын",
-        "сыном"
+        "сыном",
+        "жена",
+        "хорошо"
       ],
       "learningTextId": "lt-three-sons",
       "reviewMeaningDe": "war der dritte Sohn",
@@ -1400,7 +2366,7 @@
             "end": 45
           }
         ],
-        "hintDe": "Suche die Vergangenheit und die Form nach diesem Wort.",
+        "hintDe": "Suche das Wort für die Zeitform und die Form danach.",
         "explanationDe": "был zeigt die Vergangenheit. сын steht hier als сыном. был третьим сыном ist die Einheit.",
         "checks": [
           {
@@ -1413,6 +2379,41 @@
             ],
             "answer": "был|сыном",
             "show": "source"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Was zeigt das erste der beiden markierten Wörter?",
+            "choices": [
+              "Vergangenheit",
+              "Vorname",
+              "Familienname"
+            ],
+            "answer": "Vergangenheit",
+            "show": "source",
+            "text": "Алексей Федорович Карамазов был третьим сыном"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Stellung hat Алексей unter den Söhnen?",
+            "choices": [
+              "der dritte",
+              "der erste",
+              "der zweite"
+            ],
+            "answer": "der dritte",
+            "show": "lerntext",
+            "learningTextId": "lt-three-sons"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welches Wort bedeutet Ehefrau?",
+            "choices": [
+              "жена",
+              "мать",
+              "час"
+            ],
+            "answer": "жена",
+            "show": "none"
           }
         ]
       },
@@ -1420,6 +2421,14 @@
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном",
           "answer": "war der dritte Sohn"
+        },
+        {
+          "prompt": "жена",
+          "answer": "Ehefrau"
+        },
+        {
+          "prompt": "хорошо",
+          "answer": "gut"
         }
       ]
     },
@@ -1444,6 +2453,127 @@
         "Щ щ",
         "Ъ ъ"
       ],
+      "practice": [
+        {
+          "promptDe": "Tippe das Zeichen für e ohne j.",
+          "choices": [
+            "Э",
+            "Е",
+            "Ы"
+          ],
+          "answer": "Э",
+          "speak": "Э"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für ju.",
+          "choices": [
+            "Ю",
+            "У",
+            "Я"
+          ],
+          "answer": "Ю",
+          "speak": "Ю"
+        },
+        {
+          "promptDe": "Tippe das Zeichen für langes sch.",
+          "choices": [
+            "Щ",
+            "Ш",
+            "Ж"
+          ],
+          "answer": "Щ",
+          "speak": "Щ"
+        },
+        {
+          "promptDe": "Tippe das Trennzeichen ohne eigenen Vokal.",
+          "choices": [
+            "Ъ",
+            "Ь",
+            "Ы"
+          ],
+          "answer": "Ъ",
+          "speak": "Ъ"
+        },
+        {
+          "promptDe": "Tippe das Wort für Süden.",
+          "choices": [
+            "юг",
+            "яд",
+            "ель"
+          ],
+          "answer": "юг",
+          "speak": "юг"
+        },
+        {
+          "promptDe": "Tippe das Wort für Echo.",
+          "choices": [
+            "эхо",
+            "ухо",
+            "это"
+          ],
+          "answer": "эхо",
+          "speak": "эхо"
+        },
+        {
+          "promptDe": "Tippe das Wort für Kohlsuppe.",
+          "choices": [
+            "щи",
+            "суп",
+            "чай"
+          ],
+          "answer": "щи",
+          "speak": "щи"
+        },
+        {
+          "promptDe": "Tippe die Silbe, die hier steht.",
+          "choices": [
+            "ща",
+            "ша",
+            "ча"
+          ],
+          "answer": "ща",
+          "speak": "ща",
+          "text": "ща"
+        },
+        {
+          "promptDe": "Tippe das kurze Wort, das hier steht.",
+          "choices": [
+            "это",
+            "эхо",
+            "еще"
+          ],
+          "answer": "это",
+          "speak": "это",
+          "text": "это"
+        },
+        {
+          "promptDe": "Welcher Vatersname steht hier?",
+          "choices": [
+            "Федорович",
+            "Павлович",
+            "Иванович"
+          ],
+          "answer": "Федорович",
+          "speak": "Федорович",
+          "text": "Федорович"
+        }
+      ],
+      "forms": [
+        "юг",
+        "эхо",
+        "щи",
+        "это",
+        "Федорович",
+        "съезд"
+      ],
+      "formNotes": {
+        "юг": "Süden",
+        "эхо": "Echo",
+        "щи": "Kohlsuppe",
+        "это": "das ist / dies",
+        "Федорович": "Vatersname: Sohn des Федор",
+        "съезд": "Kongress; ъ trennt die Vorsilbe"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -1456,11 +2586,21 @@
           "paragraphId": "ru-ca608a634523f1e2:p:11",
           "start": 111,
           "end": 115
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 45
         }
       ],
       "audio": [
         "Алексей",
-        "Иван"
+        "Иван",
+        "юг",
+        "эхо",
+        "щи",
+        "это"
       ],
       "reviewMeaningDe": "zwei Vornamen",
       "closing": {
@@ -1482,7 +2622,7 @@
           }
         ],
         "hintDe": "Lies jedes Zeichen und setze die Silbe zusammen.",
-        "explanationDe": "Алексей liest sich Aleksej, Иван liest sich Iwan. ма, зо und ты lesen sich ma, so, ty.",
+        "explanationDe": "Алексей liest sich Aleksej, Иван liest sich Iwan. ма, зо und ты lesen sich ma, so, ty. юг, эхо und щи üben die letzten Zeichen.",
         "checks": [
           {
             "kind": "select",
@@ -1548,6 +2688,45 @@
             "show": "none",
             "text": "ты",
             "saveConfusions": true
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du dieses Wort?",
+            "choices": [
+              "jug",
+              "jad",
+              "el"
+            ],
+            "answer": "jug",
+            "show": "none",
+            "text": "юг",
+            "saveConfusions": true
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du dieses Wort?",
+            "choices": [
+              "echo",
+              "ucho",
+              "eto"
+            ],
+            "answer": "echo",
+            "show": "none",
+            "text": "эхо",
+            "saveConfusions": true
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie liest du dieses Wort?",
+            "choices": [
+              "schtschi",
+              "schi",
+              "tschi"
+            ],
+            "answer": "schtschi",
+            "show": "none",
+            "text": "щи",
+            "saveConfusions": true
           }
         ]
       },
@@ -1567,6 +2746,14 @@
         {
           "prompt": "Иван",
           "answer": "Vorname"
+        },
+        {
+          "prompt": "юг",
+          "answer": "Süden"
+        },
+        {
+          "prompt": "щи",
+          "answer": "Kohlsuppe"
         }
       ]
     },
@@ -1575,21 +2762,81 @@
       "title": "Это, он, она",
       "letters": [],
       "introduce": [],
+      "practice": [
+        {
+          "promptDe": "Welches Wort bedeutet das ist?",
+          "choices": [
+            "это",
+            "эхо",
+            "еще"
+          ],
+          "answer": "это",
+          "speak": "это"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet sie?",
+          "choices": [
+            "она",
+            "он",
+            "они"
+          ],
+          "answer": "она",
+          "speak": "она"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet Vater?",
+          "choices": [
+            "отец",
+            "мать",
+            "брат"
+          ],
+          "answer": "отец",
+          "speak": "отец"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet Mutter?",
+          "choices": [
+            "мать",
+            "отец",
+            "жена"
+          ],
+          "answer": "мать",
+          "speak": "мать"
+        },
+        {
+          "promptDe": "Welche Wendung nennt den Bruder?",
+          "choices": [
+            "Он брат Алексея.",
+            "Она мать Ивана.",
+            "Это отец."
+          ],
+          "answer": "Он брат Алексея.",
+          "speak": "Он брат Алексея."
+        }
+      ],
       "forms": [
         "это",
         "он",
         "она",
         "отец",
-        "мать"
+        "мать",
+        "их"
       ],
       "formNotes": {
         "это": "das ist / dies",
         "он": "er",
         "она": "sie",
         "отец": "Vater",
-        "мать": "Mutter"
+        "мать": "Mutter",
+        "их": "ihr / ihre"
       },
       "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 94,
+          "end": 136
+        },
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:11",
@@ -1597,13 +2844,27 @@
           "end": 125
         }
       ],
+      "audio": [
+        "это",
+        "он",
+        "она",
+        "отец",
+        "мать"
+      ],
       "learningTextId": "lt-ivan-brother",
       "reviewMeaningDe": "Iwan und Alexej",
       "closing": {
         "kind": "checks",
         "promptDe": "Wer ist wessen Bruder?",
         "answer": "Иван ist der Bruder von Алексей",
-        "evidence": [],
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:11",
+            "start": 111,
+            "end": 125
+          }
+        ],
         "learningTextId": "lt-ivan-brother",
         "hintDe": "Achte darauf, auf wen sich das Pronomen bezieht.",
         "explanationDe": "Он bezieht sich auf Иван. Im Russischen fehlt hier das deutsche „ist“.",
@@ -1619,6 +2880,53 @@
             "answer": "Иван ist der Bruder von Алексей",
             "show": "lerntext",
             "learningTextId": "lt-ivan-brother"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer ist im zweiten Lerntext zu Hause?",
+            "choices": [
+              "die Mutter",
+              "der Vater",
+              "der Sohn"
+            ],
+            "answer": "die Mutter",
+            "show": "lerntext",
+            "learningTextId": "lt-ivan-mother"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer ist im zweiten Lerntext nicht zu Hause?",
+            "choices": [
+              "der Vater",
+              "die Mutter",
+              "der Sohn"
+            ],
+            "answer": "der Vater",
+            "show": "lerntext",
+            "learningTextId": "lt-ivan-mother"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche zwei Vornamen stehen in der Originalstelle beieinander?",
+            "choices": [
+              "Иван и Алексей",
+              "Алексей и Дмитрий",
+              "Федор и Иван"
+            ],
+            "answer": "Иван и Алексей",
+            "show": "source"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer ist laut Lerntext der Vater der beiden Brüder?",
+            "choices": [
+              "Федор",
+              "Иван",
+              "Алексей"
+            ],
+            "answer": "Федор",
+            "show": "lerntext",
+            "learningTextId": "lt-ivan-brother"
           }
         ]
       },
@@ -1626,6 +2934,18 @@
         {
           "prompt": "Иван и Алексей",
           "answer": "Iwan und Alexej"
+        },
+        {
+          "prompt": "отец",
+          "answer": "Vater"
+        },
+        {
+          "prompt": "мать",
+          "answer": "Mutter"
+        },
+        {
+          "prompt": "она",
+          "answer": "sie"
         }
       ]
     },
@@ -1634,11 +2954,72 @@
       "title": "Namensformen",
       "letters": [],
       "introduce": [],
+      "practice": [
+        {
+          "promptDe": "Welche Form ist die Kurzform?",
+          "choices": [
+            "Алеша",
+            "Алексей",
+            "Алексей Федорович"
+          ],
+          "answer": "Алеша",
+          "speak": "Алеша"
+        },
+        {
+          "promptDe": "Welche Form ist die Vollform?",
+          "choices": [
+            "Алексей",
+            "Алеша",
+            "Карамазов"
+          ],
+          "answer": "Алексей",
+          "speak": "Алексей"
+        },
+        {
+          "promptDe": "Welches Wort ist der Vatersname?",
+          "choices": [
+            "Федорович",
+            "Алексей",
+            "Карамазов"
+          ],
+          "answer": "Федорович",
+          "speak": "Федорович"
+        },
+        {
+          "promptDe": "Welches Wort ist der Familienname?",
+          "choices": [
+            "Карамазов",
+            "Федорович",
+            "Алексей"
+          ],
+          "answer": "Карамазов",
+          "speak": "Карамазов"
+        },
+        {
+          "promptDe": "Welche Form ist die Anrede mit Vatersname?",
+          "choices": [
+            "Алексей Федорович",
+            "Алеша",
+            "Алексей"
+          ],
+          "answer": "Алексей Федорович",
+          "speak": "Алексей Федорович"
+        }
+      ],
       "forms": [
         "Алексей",
         "Алеша",
-        "Алексей Федорович"
+        "Алексей Федорович",
+        "Федорович",
+        "Карамазов"
       ],
+      "formNotes": {
+        "Алексей": "Vollform des Vornamens",
+        "Алеша": "Kurzform von Алексей in dieser Ausgabe",
+        "Алексей Федорович": "Anrede mit Vatersname",
+        "Федорович": "Vatersname",
+        "Карамазов": "Familienname"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
@@ -1658,6 +3039,11 @@
           "start": 35,
           "end": 64
         }
+      ],
+      "audio": [
+        "Алексей",
+        "Алеша",
+        "Алексей Федорович"
       ],
       "reviewMeaningDe": "Namensformen von Alexej",
       "closing": {
@@ -1746,6 +3132,18 @@
             "answer": "Карамазов",
             "show": "none",
             "text": "Алексей Федорович Карамазов"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Form steht in der Vorbemerkung in der gebeugten Namenszeile?",
+            "choices": [
+              "Алексея Федоровича Карамазова",
+              "Алеша",
+              "Иван"
+            ],
+            "answer": "Алексея Федоровича Карамазова",
+            "show": "source",
+            "text": "Алексея Федоровича Карамазова"
           }
         ]
       },
@@ -1780,10 +3178,63 @@
       "title": "третий сын",
       "letters": [],
       "introduce": [],
+      "practice": [
+        {
+          "promptDe": "Welches Wort bedeutet erster?",
+          "choices": [
+            "первый",
+            "второй",
+            "третий"
+          ],
+          "answer": "первый",
+          "speak": "первый"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet zweiter?",
+          "choices": [
+            "второй",
+            "первый",
+            "третий"
+          ],
+          "answer": "второй",
+          "speak": "второй"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet dritter?",
+          "choices": [
+            "третий",
+            "первый",
+            "второй"
+          ],
+          "answer": "третий",
+          "speak": "третий"
+        },
+        {
+          "promptDe": "Welche Form steht nach был im Satzanfang?",
+          "choices": [
+            "третьим",
+            "третий",
+            "третьего"
+          ],
+          "answer": "третьим",
+          "speak": "третьим"
+        },
+        {
+          "promptDe": "Welche Form von Sohn steht nach был?",
+          "choices": [
+            "сыном",
+            "сын",
+            "сына"
+          ],
+          "answer": "сыном",
+          "speak": "сыном"
+        }
+      ],
       "forms": [
         "первый",
         "второй",
         "третий",
+        "третьим",
         "сын",
         "сыном"
       ],
@@ -1791,6 +3242,7 @@
         "первый": "erster",
         "второй": "zweiter",
         "третий": "dritter",
+        "третьим": "dritter, Form nach был",
         "сын": "Sohn",
         "сыном": "Sohn, Form nach был"
       },
@@ -1798,6 +3250,12 @@
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 45
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
           "start": 0,
           "end": 45
         }
@@ -1817,7 +3275,7 @@
           }
         ],
         "hintDe": "Suche die Ordnungszahl und das Wort für Sohn.",
-        "explanationDe": "третьим сыном belegt „dritter Sohn“. был zeigt die Vergangenheit.",
+        "explanationDe": "третьим сыном belegt „dritter Sohn“. был zeigt die Vergangenheit. Im Prüfsatz ist Антон der zweite Sohn, nicht der dritte.",
         "checks": [
           {
             "kind": "mark",
@@ -1829,6 +3287,53 @@
             ],
             "answer": "третьим|сыном",
             "show": "source"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Der wievielte Sohn ist Антон im Prüfsatz?",
+            "choices": [
+              "der zweite",
+              "der erste",
+              "der dritte"
+            ],
+            "answer": "der zweite",
+            "show": "lerntext",
+            "learningTextId": "lt-anton"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Der wievielte Sohn ist Борис im Prüfsatz?",
+            "choices": [
+              "der erste",
+              "der zweite",
+              "der dritte"
+            ],
+            "answer": "der erste",
+            "show": "lerntext",
+            "learningTextId": "lt-anton"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wie viele Söhne nennt die zweite Originalstelle?",
+            "choices": [
+              "drei",
+              "zwei",
+              "einen"
+            ],
+            "answer": "drei",
+            "show": "source",
+            "text": "Он был женат два раза, и у него было три сына"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Markiere in der zweiten Originalstelle die Zahl der Söhne.",
+            "text": "Он был женат два раза, и у него было три сына",
+            "targets": [
+              "три",
+              "сына"
+            ],
+            "answer": "три|сына",
+            "show": "source"
           }
         ]
       },
@@ -1836,6 +3341,18 @@
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном",
           "answer": "dritter Sohn"
+        },
+        {
+          "prompt": "первый",
+          "answer": "erster"
+        },
+        {
+          "prompt": "второй",
+          "answer": "zweiter"
+        },
+        {
+          "prompt": "третий",
+          "answer": "dritter"
         }
       ]
     },
@@ -1844,21 +3361,89 @@
       "title": "Федора und помещик",
       "letters": [],
       "introduce": [],
+      "practice": [
+        {
+          "promptDe": "Welches Wort ist die Zugehörigkeitsform des Vornamens?",
+          "choices": [
+            "Федора",
+            "Федор",
+            "Федорович"
+          ],
+          "answer": "Федора",
+          "speak": "Федора"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet Gutsbesitzer?",
+          "choices": [
+            "помещика",
+            "уезда",
+            "сына"
+          ],
+          "answer": "помещика",
+          "speak": "помещика"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet unseres?",
+          "choices": [
+            "нашего",
+            "свое",
+            "его"
+          ],
+          "answer": "нашего",
+          "speak": "нашего"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet des Kreises?",
+          "choices": [
+            "уезда",
+            "помещика",
+            "сына"
+          ],
+          "answer": "уезда",
+          "speak": "уезда"
+        },
+        {
+          "promptDe": "Welche Form des Familiennamens steht beim Vater?",
+          "choices": [
+            "Карамазова",
+            "Карамазов",
+            "Карамазовы"
+          ],
+          "answer": "Карамазова",
+          "speak": "Карамазова"
+        }
+      ],
       "forms": [
         "помещик",
-        "Федора"
+        "помещика",
+        "Федора",
+        "нашего",
+        "уезда",
+        "Павловича",
+        "Карамазова"
       ],
       "formNotes": {
         "помещик": "Gutsbesitzer, historisches Wort",
-        "Федора": "Zugehörigkeitsform zu Федор"
+        "помещика": "Gutsbesitzer, Zugehörigkeitsform",
+        "Федора": "Zugehörigkeitsform zu Федор",
+        "нашего": "unseres",
+        "уезда": "des Kreises, Verwaltungsbezirk",
+        "Павловича": "Vatersname, gebeugte Form",
+        "Карамазова": "Familienname, Zugehörigkeitsform"
       },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 95
+          "end": 126
         }
+      ],
+      "audio": [
+        "помещика",
+        "Федора",
+        "уезда",
+        "Карамазова"
       ],
       "reviewMeaningDe": "Sohn und Vater im Satzanfang",
       "closing": {
@@ -1892,7 +3477,7 @@
           }
         ],
         "hintDe": "Lies den Satzanfang von vorn und dann die Angabe nach помещика.",
-        "explanationDe": "Федора ist die Zugehörigkeitsform zu Федор. помещика ist die Form von помещик. Карамазов und Карамазова sind derselbe Familienname mit verschiedener Endung.",
+        "explanationDe": "Федора ist die Zugehörigkeitsform zu Федор. помещика ist die Form von помещик. Карамазов und Карамазова sind derselbe Familienname mit verschiedener Endung. уезда nennt den Kreis.",
         "checks": [
           {
             "kind": "mark",
@@ -1907,14 +3492,69 @@
           },
           {
             "kind": "select",
-            "promptDe": "Sind die beiden Familiennamen derselbe Name?",
+            "promptDe": "Was bedeuten die beiden Familiennamen im Satz?",
             "choices": [
-              "ja, nur die Endung ist anders",
-              "nein, es sind zwei Familien"
+              "derselbe Name, nur die Endung ist anders",
+              "zwei verschiedene Familien",
+              "Vorname und Familienname"
             ],
-            "answer": "ja, nur die Endung ist anders",
+            "answer": "derselbe Name, nur die Endung ist anders",
             "show": "none",
             "text": "Карамазов Карамазова"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Was bedeutet помещика in diesem Satz?",
+            "choices": [
+              "des Gutsbesitzers",
+              "des Sohnes",
+              "des Kreises"
+            ],
+            "answer": "des Gutsbesitzers",
+            "show": "source"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Markiere das Wort für den Kreis.",
+            "text": "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова",
+            "targets": [
+              "уезда"
+            ],
+            "answer": "уезда",
+            "show": "source"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Welche Form des Familiennamens steht beim Vater?",
+            "choices": [
+              "Карамазова",
+              "Карамазов",
+              "Карамазовы"
+            ],
+            "answer": "Карамазова",
+            "show": "source"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer wird im Satzanfang als dritter Sohn genannt?",
+            "choices": [
+              "Алексей Федорович Карамазов",
+              "Федора Павловича Карамазова",
+              "Дмитрий Федорович"
+            ],
+            "answer": "Алексей Федорович Карамазов",
+            "show": "source"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Was sagt die Fortsetzung über den Vater?",
+            "choices": [
+              "er war seinerzeit bekannt",
+              "er war der dritte Sohn",
+              "er lebte im Kloster"
+            ],
+            "answer": "er war seinerzeit bekannt",
+            "show": "source"
           }
         ]
       },
@@ -1922,6 +3562,18 @@
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова",
           "answer": "Sohn und Vater im Satzanfang"
+        },
+        {
+          "prompt": "помещика",
+          "answer": "Gutsbesitzer, historisches Wort"
+        },
+        {
+          "prompt": "уезда",
+          "answer": "des Kreises, Verwaltungsbezirk"
+        },
+        {
+          "prompt": "нашего",
+          "answer": "unseres"
         }
       ]
     },
@@ -1930,13 +3582,76 @@
       "title": "был, была, были, не",
       "letters": [],
       "introduce": [],
+      "practice": [
+        {
+          "promptDe": "Welche Form bedeutet war, männlich?",
+          "choices": [
+            "был",
+            "была",
+            "были"
+          ],
+          "answer": "был",
+          "speak": "был"
+        },
+        {
+          "promptDe": "Welche Form bedeutet war, weiblich?",
+          "choices": [
+            "была",
+            "был",
+            "были"
+          ],
+          "answer": "была",
+          "speak": "была"
+        },
+        {
+          "promptDe": "Welche Form bedeutet waren?",
+          "choices": [
+            "были",
+            "был",
+            "была"
+          ],
+          "answer": "были",
+          "speak": "были"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet nicht?",
+          "choices": [
+            "не",
+            "нет",
+            "ни"
+          ],
+          "answer": "не",
+          "speak": "не"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet zu Hause?",
+          "choices": [
+            "дома",
+            "там",
+            "тут"
+          ],
+          "answer": "дома",
+          "speak": "дома"
+        },
+        {
+          "promptDe": "Welche Wendung verneint das Sein?",
+          "choices": [
+            "не был",
+            "был дома",
+            "были там"
+          ],
+          "answer": "не был",
+          "speak": "не был"
+        }
+      ],
       "forms": [
         "был",
         "была",
         "были",
         "не",
         "дома",
-        "там"
+        "там",
+        "городе"
       ],
       "formNotes": {
         "был": "war",
@@ -1944,15 +3659,28 @@
         "были": "waren",
         "не": "nicht",
         "дома": "zu Hause",
-        "там": "dort"
+        "там": "dort",
+        "городе": "in der Stadt, Form nach в"
       },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
-          "start": 28,
-          "end": 31
+          "start": 0,
+          "end": 45
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 45
         }
+      ],
+      "audio": [
+        "был",
+        "была",
+        "были",
+        "не был"
       ],
       "learningTextId": "lt-was-not",
       "reviewMeaningDe": "war, war nicht",
@@ -1960,7 +3688,14 @@
         "kind": "checks",
         "promptDe": "Wer war wo, und wer war ausdrücklich nicht dort?",
         "answer": "Отец",
-        "evidence": [],
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:10",
+            "start": 28,
+            "end": 31
+          }
+        ],
         "learningTextId": "lt-was-not",
         "hintDe": "Lies, wer war, und wo die Verneinung steht.",
         "explanationDe": "Иван war zu Hause, die Mutter war dort, der Vater war ausdrücklich nicht dort. не был heißt: war nicht.",
@@ -2000,6 +3735,52 @@
             "answer": "Отец",
             "show": "lerntext",
             "learningTextId": "lt-was-not"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wo waren die Brüder laut erstem Lerntext?",
+            "choices": [
+              "zu Hause",
+              "dort",
+              "in der Stadt"
+            ],
+            "answer": "zu Hause",
+            "show": "lerntext",
+            "learningTextId": "lt-was-not"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer war im zweiten Lerntext in der Stadt?",
+            "choices": [
+              "die Brüder",
+              "die Mutter",
+              "der Vater"
+            ],
+            "answer": "die Brüder",
+            "show": "lerntext",
+            "learningTextId": "lt-was-who"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Wer war im zweiten Lerntext nicht in der Stadt?",
+            "choices": [
+              "der Vater",
+              "die Mutter",
+              "die Brüder"
+            ],
+            "answer": "der Vater",
+            "show": "lerntext",
+            "learningTextId": "lt-was-who"
+          },
+          {
+            "kind": "mark",
+            "promptDe": "Markiere im Satzanfang das Wort für die Vergangenheit.",
+            "text": "Алексей Федорович Карамазов был третьим сыном",
+            "targets": [
+              "был"
+            ],
+            "answer": "был",
+            "show": "source"
           }
         ]
       },
@@ -2007,6 +3788,18 @@
         {
           "prompt": "был",
           "answer": "war"
+        },
+        {
+          "prompt": "была",
+          "answer": "war, weiblich"
+        },
+        {
+          "prompt": "были",
+          "answer": "waren"
+        },
+        {
+          "prompt": "дома",
+          "answer": "zu Hause"
         }
       ]
     },
@@ -2015,12 +3808,76 @@
       "title": "Satzanfang und neue Sätze",
       "letters": [],
       "introduce": [],
+      "practice": [
+        {
+          "promptDe": "Welche Form nennt den dritten Sohn im Satzanfang?",
+          "choices": [
+            "третьим сыном",
+            "вторым сыном",
+            "первым сыном"
+          ],
+          "answer": "третьим сыном",
+          "speak": "третьим сыном"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet Stadt, in der Form nach в?",
+          "choices": [
+            "городе",
+            "дома",
+            "там"
+          ],
+          "answer": "городе",
+          "speak": "городе"
+        },
+        {
+          "promptDe": "Welche Wendung sagt, dass jemand nicht zu Hause war?",
+          "choices": [
+            "не был дома",
+            "был дома",
+            "были дома"
+          ],
+          "answer": "не был дома",
+          "speak": "не был дома"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet auch?",
+          "choices": [
+            "тоже",
+            "там",
+            "тут"
+          ],
+          "answer": "тоже",
+          "speak": "тоже"
+        },
+        {
+          "promptDe": "Welches Wort bedeutet sein?",
+          "choices": [
+            "его",
+            "ее",
+            "их"
+          ],
+          "answer": "его",
+          "speak": "его"
+        }
+      ],
+      "forms": [
+        "городе",
+        "тоже",
+        "его",
+        "ее"
+      ],
+      "formNotes": {
+        "городе": "in der Stadt",
+        "тоже": "auch",
+        "его": "sein / ihn",
+        "ее": "ihr / sie"
+      },
       "sourceSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 45
+          "end": 126
         }
       ],
       "learningTextIds": [
@@ -2040,7 +3897,7 @@
             "editionId": "ru-ca608a634523f1e2",
             "paragraphId": "ru-ca608a634523f1e2:p:10",
             "start": 0,
-            "end": 45
+            "end": 126
           }
         ],
         "hintDe": "Lies jeden Lerntext für sich. Die Romanhandlung beantwortet diese Sätze nicht.",
@@ -2059,62 +3916,74 @@
           },
           {
             "kind": "select",
-            "promptDe": "Wer ist zu Hause?",
+            "promptDe": "Wer ist zu Hause, und wer war nicht zu Hause?",
             "choices": [
-              "die Mutter",
-              "der Vater",
-              "der Sohn"
+              "Нина und ihre Mutter sind zu Hause, der Vater war es nicht",
+              "nur der Vater ist zu Hause",
+              "niemand ist zu Hause"
             ],
-            "answer": "die Mutter",
+            "answer": "Нина und ihre Mutter sind zu Hause, der Vater war es nicht",
             "show": "lerntext",
             "learningTextId": "lt-mini-1"
           },
           {
             "kind": "select",
-            "promptDe": "Der wievielte Sohn ist genannt?",
+            "promptDe": "Der wievielte Sohn ist Борис, und wo war der Vater?",
             "choices": [
-              "der erste",
-              "der zweite",
-              "der dritte"
+              "erster Sohn, der Vater war zu Hause",
+              "zweiter Sohn, der Vater war in der Stadt",
+              "dritter Sohn, der Vater war dort"
             ],
-            "answer": "der erste",
+            "answer": "erster Sohn, der Vater war zu Hause",
             "show": "lerntext",
             "learningTextId": "lt-mini-2"
           },
           {
             "kind": "select",
-            "promptDe": "Der wievielte Sohn ist genannt?",
+            "promptDe": "Der wievielte Sohn ist genannt, und wer war nicht dort?",
             "choices": [
-              "der erste",
-              "der zweite",
-              "der dritte"
+              "der zweite Sohn, der Vater war nicht dort",
+              "der erste Sohn, die Mutter war nicht dort",
+              "der dritte Sohn, der Bruder war nicht dort"
             ],
-            "answer": "der zweite",
+            "answer": "der zweite Sohn, der Vater war nicht dort",
             "show": "lerntext",
             "learningTextId": "lt-mini-3"
           },
           {
             "kind": "select",
-            "promptDe": "War die genannte Person zu Hause?",
+            "promptDe": "War die zuerst genannte Person zu Hause, und wo war sie?",
             "choices": [
-              "ja",
-              "nein"
+              "nein, sie war in der Stadt",
+              "ja, sie war zu Hause",
+              "nein, sie war dort mit der Mutter"
             ],
-            "answer": "nein",
+            "answer": "nein, sie war in der Stadt",
             "show": "lerntext",
             "learningTextId": "lt-mini-4"
           },
           {
             "kind": "select",
-            "promptDe": "Wer ist die genannte Person?",
+            "promptDe": "Wer ist die zuerst genannte Person, und wo war ihr Sohn?",
             "choices": [
-              "die Mutter",
-              "der Vater",
-              "der Sohn"
+              "die Mutter, ihr Sohn war in der Stadt",
+              "der Vater, der Sohn war zu Hause",
+              "der Sohn, die Mutter war in der Stadt"
             ],
-            "answer": "die Mutter",
+            "answer": "die Mutter, ihr Sohn war in der Stadt",
             "show": "lerntext",
             "learningTextId": "lt-mini-5"
+          },
+          {
+            "kind": "select",
+            "promptDe": "Was sagt die Fortsetzung über den Vater nach dem Familiennamen?",
+            "choices": [
+              "er war seinerzeit bekannt",
+              "er war der zweite Sohn",
+              "er war zu Hause"
+            ],
+            "answer": "er war seinerzeit bekannt",
+            "show": "source"
           }
         ]
       },
@@ -2122,6 +3991,10 @@
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном",
           "answer": "Satzanfang über den dritten Sohn"
+        },
+        {
+          "prompt": "Анна была мать.",
+          "answer": "die Mutter war zu Hause"
         }
       ]
     },
