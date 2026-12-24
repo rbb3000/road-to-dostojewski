@@ -4,11 +4,11 @@ Russische Absätze sind maßgeblich. Deutsche Stellen sind nur Kontext.
 
 | Kapitel | Russische Absätze | Offene Zuordnung | Fehlend | Ungeprüfte Aufgaben | Nicht in Lektionen |
 |---|---:|---:|---:|---:|---:|
-| 1 | 3 | 3 | 0 | 4 | 0 |
-| 2 | 2 | 2 | 0 | 2 | 0 |
-| 3 | 7 | 7 | 0 | 1 | 6 |
-| 4 | 11 | 11 | 0 | 1 | 10 |
-| 5 | 7 | 7 | 0 | 1 | 6 |
+| 1 | 3 | 3 | 0 | 0 | 0 |
+| 2 | 2 | 2 | 0 | 0 | 0 |
+| 3 | 7 | 7 | 0 | 0 | 0 |
+| 4 | 11 | 11 | 0 | 0 | 0 |
+| 5 | 7 | 7 | 0 | 0 | 0 |
 
 ## Offene Zuordnungen
 
@@ -45,39 +45,14 @@ Russische Absätze sind maßgeblich. Deutsche Stellen sind nur Kontext.
 
 ## Ungeprüfte Aufgaben
 
-- Tag 13: три сына (review)
-- Tag 14: Митя bleibt zurück (review)
-- Tag 15: Григорий und das Kind (review)
-- Tag 16: Иван und Алексей (review)
-- Tag 17: Alter der Brüder (review)
-- Tag 18: Besitz und нет (review)
-- Tag 19: Familienverhältnisse (review)
+- keine
 
 ## Russische Absätze noch nicht in einer Lektion
 
 - Kapitel 1: keine
 - Kapitel 2: keine
-- Kapitel 3: ru-ca608a634523f1e2:p:16
-- Kapitel 3: ru-ca608a634523f1e2:p:17
-- Kapitel 3: ru-ca608a634523f1e2:p:18
-- Kapitel 3: ru-ca608a634523f1e2:p:19
-- Kapitel 3: ru-ca608a634523f1e2:p:20
-- Kapitel 3: ru-ca608a634523f1e2:p:21
-- Kapitel 4: ru-ca608a634523f1e2:p:23
-- Kapitel 4: ru-ca608a634523f1e2:p:24
-- Kapitel 4: ru-ca608a634523f1e2:p:25
-- Kapitel 4: ru-ca608a634523f1e2:p:26
-- Kapitel 4: ru-ca608a634523f1e2:p:27
-- Kapitel 4: ru-ca608a634523f1e2:p:28
-- Kapitel 4: ru-ca608a634523f1e2:p:29
-- Kapitel 4: ru-ca608a634523f1e2:p:30
-- Kapitel 4: ru-ca608a634523f1e2:p:31
-- Kapitel 4: ru-ca608a634523f1e2:p:32
-- Kapitel 5: ru-ca608a634523f1e2:p:33
-- Kapitel 5: ru-ca608a634523f1e2:p:34
-- Kapitel 5: ru-ca608a634523f1e2:p:35
-- Kapitel 5: ru-ca608a634523f1e2:p:36
-- Kapitel 5: ru-ca608a634523f1e2:p:38
-- Kapitel 5: ru-ca608a634523f1e2:p:39
+- Kapitel 3: keine
+- Kapitel 4: keine
+- Kapitel 5: keine
 
 Alle Kapitel von Buch I sind in Roman lesbar. Buch II ist nicht begonnen.

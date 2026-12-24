@@ -29,7 +29,11 @@ export function TodayClient({
   const { progress, setProgress, ready } = useProgress();
   const session = course.sessions.find((s) => s.day === progress.day) ?? course.sessions[0];
   const lastDay = course.sessions[course.sessions.length - 1]?.day ?? 12;
-  const germanHelp = germanByParagraph[session.sourceSpans[0]?.paragraphId] ?? null;
+  const germanHelp =
+    [...new Set(session.sourceSpans.map((span) => span.paragraphId))]
+      .map((id) => germanByParagraph[id])
+      .filter(Boolean)
+      .join("\n\n") || null;
   const steps = useMemo(() => buildSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
   const [choice, setChoice] = useState<string | null>(null);

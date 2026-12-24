@@ -1,5 +1,5 @@
 {
-  "courseVersion": 2,
+  "courseVersion": 3,
   "sourceEditionId": "ru-ca608a634523f1e2",
   "helpEditionId": "de-c5dff8beca6f4c91",
   "aidOrder": [
@@ -88,7 +88,7 @@
       "id": "lt-a-ages",
       "kind": "lerntext",
       "text": "Алексею двадцать лет. Ивану двадцать четыре года. Дмитрию двадцать восемь лет.",
-      "note": "Lerntext. Die Altersangaben folgen dem Kapitelanfang, die Sätze sind vereinfacht."
+      "note": "Lerntext. Die Altersangaben folgen dem Kapitelanfang. Im Original steht двадцать восьмой, nicht двадцать восемь лет."
     },
     {
       "id": "lt-a-money",
@@ -111,8 +111,8 @@
     {
       "id": "lt-a-proof-3",
       "kind": "lerntext",
-      "text": "У Софьи нет дома у генеральши.",
-      "note": "Lerntext. Kein Romantext."
+      "text": "Софья — мать Дмитрия.",
+      "note": "Lerntext. Kein Romantext. Diese Angabe widerspricht dem Roman."
     },
     {
       "id": "lt-a-proof-4",
@@ -124,6 +124,24 @@
       "id": "lt-a-proof-5",
       "kind": "lerntext",
       "text": "Григорий — слуга. Он не отец Мити.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-b1-general",
+      "kind": "lerntext",
+      "text": "Генеральша берет Ивана и Алексея к себе.",
+      "note": "Lerntext. Vereinfachung, kein Romantext."
+    },
+    {
+      "id": "lt-b1-grave",
+      "kind": "lerntext",
+      "text": "Алеша ищет могилу матери. Григорий показывает ее.",
+      "note": "Lerntext. Kein Romantext."
+    },
+    {
+      "id": "lt-b1-cell",
+      "kind": "lerntext",
+      "text": "Семья встречается в келье старца.",
       "note": "Lerntext. Kein Romantext."
     }
   ],
@@ -313,6 +331,11 @@
       "meaning": "Ehefrau",
       "pos": "Nomen"
     },
+    "супругу": {
+      "lemma": "супруга",
+      "meaning": "Ehefrau, Wenfall",
+      "pos": "Nomen"
+    },
     "первой": {
       "lemma": "первый",
       "meaning": "ersten",
@@ -321,6 +344,11 @@
     "второй": {
       "lemma": "второй",
       "meaning": "zweiten",
+      "pos": "Zahlwort"
+    },
+    "вторую": {
+      "lemma": "второй",
+      "meaning": "zweite, Wenfall",
       "pos": "Zahlwort"
     },
     "остальные": {
@@ -365,6 +393,11 @@
     },
     "слуга": {
       "lemma": "слуга",
+      "meaning": "Diener",
+      "pos": "Nomen"
+    },
+    "лакей": {
+      "lemma": "лакей",
       "meaning": "Diener",
       "pos": "Nomen"
     },
@@ -433,6 +466,11 @@
       "meaning": "tausend",
       "pos": "Zahlwort"
     },
+    "тысяче": {
+      "lemma": "тысяча",
+      "meaning": "tausend, Form nach по",
+      "pos": "Zahlwort"
+    },
     "рублей": {
       "lemma": "рубль",
       "meaning": "Rubel",
@@ -461,6 +499,161 @@
     "софьи": {
       "lemma": "Софья",
       "meaning": "Sofja, Zugehörigkeit",
+      "pos": "Name"
+    },
+    "софью": {
+      "lemma": "Софья",
+      "meaning": "Sofja, Wenfall",
+      "pos": "Name"
+    },
+    "генеральша": {
+      "lemma": "генеральша",
+      "meaning": "Generalin, hier die Wohltäterin Sofjas",
+      "pos": "Nomen"
+    },
+    "детей": {
+      "lemma": "дети",
+      "meaning": "Kinder",
+      "pos": "Nomen"
+    },
+    "обоих": {
+      "lemma": "оба",
+      "meaning": "beide",
+      "pos": "Zahlwort"
+    },
+    "младшего": {
+      "lemma": "младший",
+      "meaning": "jüngeren",
+      "pos": "Adjektiv"
+    },
+    "поселяется": {
+      "lemma": "поселяться",
+      "meaning": "lässt sich nieder / wohnt",
+      "pos": "Verb"
+    },
+    "просьбе": {
+      "lemma": "просьба",
+      "meaning": "Bitte",
+      "pos": "Nomen"
+    },
+    "посредника": {
+      "lemma": "посредник",
+      "meaning": "Vermittler",
+      "pos": "Nomen"
+    },
+    "монастыре": {
+      "lemma": "монастырь",
+      "meaning": "Kloster, Ortsform",
+      "pos": "Nomen"
+    },
+    "монастырь": {
+      "lemma": "монастырь",
+      "meaning": "Kloster",
+      "pos": "Nomen"
+    },
+    "любили": {
+      "lemma": "любить",
+      "meaning": "liebten",
+      "pos": "Verb"
+    },
+    "родное": {
+      "lemma": "родной",
+      "meaning": "eigenes / verwandtes",
+      "pos": "Adjektiv"
+    },
+    "дитя": {
+      "lemma": "дитя",
+      "meaning": "Kind",
+      "pos": "Nomen"
+    },
+    "средства": {
+      "lemma": "средство",
+      "meaning": "Mittel; на чьи средства: auf wessen Kosten",
+      "pos": "Nomen"
+    },
+    "заботился": {
+      "lemma": "заботиться",
+      "meaning": "kümmerte sich",
+      "pos": "Verb"
+    },
+    "могилу": {
+      "lemma": "могила",
+      "meaning": "Grab, Wenfall",
+      "pos": "Nomen"
+    },
+    "могилку": {
+      "lemma": "могилка",
+      "meaning": "kleines Grab",
+      "pos": "Nomen"
+    },
+    "кладбище": {
+      "lemma": "кладбище",
+      "meaning": "Friedhof",
+      "pos": "Nomen"
+    },
+    "послушником": {
+      "lemma": "послушник",
+      "meaning": "Novize, Form nach допустить",
+      "pos": "Nomen"
+    },
+    "крючьев": {
+      "lemma": "крюк",
+      "meaning": "Haken, Mehrzahl Genitiv",
+      "pos": "Nomen"
+    },
+    "старец": {
+      "lemma": "старец",
+      "meaning": "Starez, geistlicher Vater im Kloster",
+      "pos": "Nomen"
+    },
+    "старца": {
+      "lemma": "старец",
+      "meaning": "Starez, Zugehörigkeit oder Wenfall",
+      "pos": "Nomen"
+    },
+    "девятнадцатилетний": {
+      "lemma": "девятнадцатилетний",
+      "meaning": "neunzehnjährig",
+      "pos": "Adjektiv"
+    },
+    "курса": {
+      "lemma": "курс",
+      "meaning": "Kurs / Lehrgang",
+      "pos": "Nomen"
+    },
+    "шестидесяти": {
+      "lemma": "шестьдесят",
+      "meaning": "sechzig",
+      "pos": "Zahlwort"
+    },
+    "пяти": {
+      "lemma": "пять",
+      "meaning": "fünf",
+      "pos": "Zahlwort"
+    },
+    "келье": {
+      "lemma": "келья",
+      "meaning": "Zelle, Ortsform",
+      "pos": "Nomen"
+    },
+    "сходка": {
+      "lemma": "сходка",
+      "meaning": "Zusammenkunft",
+      "pos": "Nomen"
+    },
+    "смутился": {
+      "lemma": "смутиться",
+      "meaning": "wurde bestürzt",
+      "pos": "Verb"
+    },
+    "зосима": {
+      "lemma": "Зосима",
+      "meaning": "Starez im Kloster",
+      "pos": "Name"
+    },
+    "ефим": {
+      "lemma": "Ефим",
+      "meaning": "Vorname des Wohltäters",
       "pos": "Name"
     }
   },
@@ -1158,16 +1351,17 @@
       "learningTextId": "lt-a-three-sons",
       "sceneId": "b1c1-sons",
       "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "mark",
-        "status": "review",
-        "promptDe": "Markiere den ältesten Sohn und die erste Frau.",
+        "status": "ready",
+        "promptDe": "Markiere den ältesten Sohn und das Wort für die Ehefrau in «от первой супруги».",
         "markParagraphId": "ru-ca608a634523f1e2:p:11",
         "markText": "Он был женат два раза, и у него было три сына: старший, Дмитрий Федорович, от первой супруги, а остальные два, Иван и Алексей, от второй.",
         "targets": [
           "Дмитрий",
-          "первой"
+          "супруги"
         ],
-        "answer": "Дмитрий|первой",
+        "answer": "Дмитрий|супруги",
         "evidence": [
           {
             "editionId": "ru-ca608a634523f1e2",
@@ -1179,6 +1373,12 @@
             "editionId": "ru-ca608a634523f1e2",
             "paragraphId": "ru-ca608a634523f1e2:p:11",
             "start": 78,
+            "end": 92
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:11",
+            "start": 85,
             "end": 92
           }
         ],
@@ -1199,16 +1399,17 @@
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:12",
-          "start": 1512,
-          "end": 1562
+          "start": 1406,
+          "end": 1563
         }
       ],
       "learningTextId": "lt-a-mother",
       "sceneId": "b1c1-adelaida",
       "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
-        "status": "review",
-        "promptDe": "Wen lässt Аделаида bei Федор Павлович zurück?",
+        "status": "ready",
+        "promptDe": "Wen lässt sie bei Федор Павлович zurück?",
         "choices": [
           "den dreijährigen Mitja",
           "Iwan und Alexej",
@@ -1219,8 +1420,8 @@
           {
             "editionId": "ru-ca608a634523f1e2",
             "paragraphId": "ru-ca608a634523f1e2:p:12",
-            "start": 1512,
-            "end": 1562
+            "start": 1406,
+            "end": 1563
           },
           {
             "editionId": "ru-ca608a634523f1e2",
@@ -1229,7 +1430,7 @@
             "end": 1562
           }
         ],
-        "explanationDe": "трехлетнего Митю: der dreijährige Mitja. Das ist die Kurzform von Дмитрий."
+        "explanationDe": "трехлетнего Митю: der dreijährige Mitja. Das ist die Kurzform von Дмитрий. она meint hier die Frau, die das Haus verlässt."
       }
     },
     {
@@ -1252,8 +1453,9 @@
       ],
       "sceneId": "b1c2-grigori",
       "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "mark",
-        "status": "review",
+        "status": "ready",
         "promptDe": "Markiere, wer den dreijährigen Mitja in seine Obhut nahm.",
         "markParagraphId": "ru-ca608a634523f1e2:p:13",
         "markText": "трехлетнего мальчика Митю взял на свое попечение верный слуга этого дома Григорий",
@@ -1287,6 +1489,12 @@
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:15",
+          "start": 140,
+          "end": 217
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:15",
           "start": 3065,
           "end": 3134
         }
@@ -1294,8 +1502,9 @@
       "learningTextId": "lt-a-mother",
       "sceneId": "b1c3-sofya",
       "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
-        "status": "review",
+        "status": "ready",
         "promptDe": "Wessen Söhne sind Иван und Алексей laut dieser Stelle?",
         "choices": [
           "Söhne von Sofja und Fjodor",
@@ -1304,6 +1513,12 @@
         ],
         "answer": "Söhne von Sofja und Fjodor",
         "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:15",
+            "start": 140,
+            "end": 217
+          },
           {
             "editionId": "ru-ca608a634523f1e2",
             "paragraphId": "ru-ca608a634523f1e2:p:15",
@@ -1323,7 +1538,7 @@
             "end": 3134
           }
         ],
-        "explanationDe": "Родила она ... Федору Павловичу двух сыновей, Ивана и Алексея. она ist Sofja Iwanowna, die zweite Frau."
+        "explanationDe": "Die erste Stelle nennt Софью Ивановну als zweite Frau. Родила она ... Федору Павловичу двух сыновей, Ивана и Алексея. она ist Sofja."
       }
     },
     {
@@ -1348,15 +1563,16 @@
       "learningTextId": "lt-a-ages",
       "sceneId": "b1c4-ages",
       "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
-        "status": "review",
-        "promptDe": "Wie alt ist der älteste Bruder an dieser Stelle?",
+        "status": "ready",
+        "promptDe": "In welchem Lebensjahr steht Дмитрий laut dieser Stelle?",
         "choices": [
-          "28",
-          "24",
-          "20"
+          "im 28.",
+          "im 24.",
+          "im 20."
         ],
-        "answer": "28",
+        "answer": "im 28.",
         "evidence": [
           {
             "editionId": "ru-ca608a634523f1e2",
@@ -1365,7 +1581,7 @@
             "end": 135
           }
         ],
-        "explanationDe": "Alexej ist zwanzig, Iwan im vierundzwanzigsten Jahr, Dmitri achtundzwanzig. лет und год sind Altersangaben."
+        "explanationDe": "Алексей ist zwanzig, Иван im vierundzwanzigsten Jahr, Дмитрий im achtundzwanzigsten. двадцать восьмой ist eine Ordnungszahl, keine Kardinalzahl."
       }
     },
     {
@@ -1389,15 +1605,16 @@
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:14",
-          "start": 1782,
+          "start": 1626,
           "end": 1809
         }
       ],
       "learningTextId": "lt-a-money",
       "sceneId": "b1c2-property",
       "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
-        "status": "review",
+        "status": "ready",
         "promptDe": "Was sagt die zweite Stelle über Mitjas Vermögen?",
         "choices": [
           "Er hat gar nichts mehr",
@@ -1409,7 +1626,7 @@
           {
             "editionId": "ru-ca608a634523f1e2",
             "paragraphId": "ru-ca608a634523f1e2:p:14",
-            "start": 1782,
+            "start": 1626,
             "end": 1809
           },
           {
@@ -1419,7 +1636,7 @@
             "end": 909
           }
         ],
-        "explanationDe": "нет ничего heißt: es ist nichts da. Die erste Stelle sagt, dass Fjodor bei seinem Tod Geld hatte. Besitz und Fehlen stehen hier getrennt."
+        "explanationDe": "Die zweite Stelle nennt Митя und sagt: у него уже ровно нет ничего. нет ничего heißt: es ist nichts da. Die erste Stelle sagt, dass Fjodor bei seinem Tod Geld hatte."
       }
     },
     {
@@ -1437,6 +1654,18 @@
         },
         {
           "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:15",
+          "start": 3065,
+          "end": 3134
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:13",
+          "start": 443,
+          "end": 524
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:37",
           "start": 119,
           "end": 174
@@ -1451,24 +1680,730 @@
       ],
       "sceneId": "b1-family-check",
       "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
-        "status": "review",
-        "promptDe": "Lies die fünf Lerntexte. Welche vier Verhältnisse stimmen zusammen?",
+        "status": "ready",
+        "promptDe": "Lies die fünf Lerntexte. Welcher widerspricht den Familienverhältnissen im Roman?",
         "choices": [
-          "Iwan und Alexej: Söhne Sofjas; Dmitri: Sohn Adelaidas; Alexej: Brüder ja, Mutter nein; Grigori: Diener, nicht Vater",
-          "Dmitri und Iwan: Söhne Sofjas; Grigori: Vater Mitjas",
-          "Alexej: Sohn Adelaidas; Sofja: Mutter Dmitris"
+          "Sofja ist die Mutter Dmitris",
+          "Iwan und Alexej sind Söhne Sofjas",
+          "Dmitri ist Sohn Adelaidas"
         ],
-        "answer": "Iwan und Alexej: Söhne Sofjas; Dmitri: Sohn Adelaidas; Alexej: Brüder ja, Mutter nein; Grigori: Diener, nicht Vater",
+        "answer": "Sofja ist die Mutter Dmitris",
         "evidence": [
           {
             "editionId": "ru-ca608a634523f1e2",
             "paragraphId": "ru-ca608a634523f1e2:p:11",
             "start": 0,
             "end": 137
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:15",
+            "start": 3065,
+            "end": 3134
           }
         ],
-        "explanationDe": "Die Lerntexte sind keine Romanstellen. Im Original steht, dass Dmitri von der ersten Frau stammt und Iwan und Alexej von der zweiten. Grigori ist der Diener. Die Prüfung bleibt ungeprüft, bis jemand die Aufgabe gegen den Text gelesen hat."
+        "explanationDe": "Die Lerntexte sind keine Romanstellen. Im Original stammt Дмитрий von der ersten Frau, Иван und Алексей von der zweiten, also von Sofja. Sofja ist nicht die Mutter Dmitris."
+      }
+    },
+    {
+      "day": 20,
+      "module": "A",
+      "title": "Генеральша holt die Kinder",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "генеральша",
+        "детей"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:16",
+          "start": 0,
+          "end": 78
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:16",
+          "start": 649,
+          "end": 674
+        }
+      ],
+      "learningTextId": "lt-b1-general",
+      "sceneId": "b1c3-general",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wen nimmt die Generalin laut der zweiten Stelle mit?",
+        "choices": [
+          "beide Kinder",
+          "nur Mitja",
+          "nur Grigori"
+        ],
+        "answer": "beide Kinder",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:16",
+            "start": 649,
+            "end": 674
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:16",
+            "start": 0,
+            "end": 78
+          }
+        ],
+        "explanationDe": "увозит обоих детей к себе: sie nimmt beide Kinder mit. Die erste Stelle nennt den Zeitpunkt: drei Monate nach Sofjas Tod."
+      }
+    },
+    {
+      "day": 21,
+      "module": "A",
+      "title": "Ефим Петрович",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "тысяче",
+        "младшего"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:17",
+          "start": 91,
+          "end": 130
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:17",
+          "start": 901,
+          "end": 942
+        }
+      ],
+      "sceneId": "b1c3-efim",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wen liebte Ефим Петрович besonders?",
+        "choices": [
+          "Alexej",
+          "Iwan",
+          "Mitja"
+        ],
+        "answer": "Alexej",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:17",
+            "start": 901,
+            "end": 942
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:17",
+            "start": 91,
+            "end": 130
+          }
+        ],
+        "explanationDe": "особенно полюбил младшего из них, Алексея. Die erste Stelle nennt je tausend Rubel für die beiden Kleinen."
+      }
+    },
+    {
+      "day": 22,
+      "module": "A",
+      "title": "Иван beim Vater",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "поселяется",
+        "просьбе"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:18",
+          "start": 691,
+          "end": 720
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:19",
+          "start": 37,
+          "end": 132
+        }
+      ],
+      "sceneId": "b1c3-ivan",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Weshalb kam Иван laut der zweiten Stelle?",
+        "choices": [
+          "auf Bitten und in Angelegenheiten Dmitris",
+          "um Geld vom Vater zu holen",
+          "um Mönch zu werden"
+        ],
+        "answer": "auf Bitten und in Angelegenheiten Dmitris",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:19",
+            "start": 37,
+            "end": 132
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:18",
+            "start": 691,
+            "end": 720
+          }
+        ],
+        "explanationDe": "по просьбе и по делам своего старшего брата, Дмитрия Федоровича. Die erste Stelle sagt nur, dass er im Haus des Vaters wohnt."
+      }
+    },
+    {
+      "day": 23,
+      "module": "A",
+      "title": "Familie und Kloster",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "посредника",
+        "монастыре"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:20",
+          "start": 18,
+          "end": 190
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:21",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:21",
+          "start": 637,
+          "end": 686
+        }
+      ],
+      "sceneId": "b1c3-family",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wo lebte Алексей laut der letzten Stelle schon seit etwa einem Jahr?",
+        "choices": [
+          "im Kloster",
+          "bei Jefim",
+          "bei Dmitri"
+        ],
+        "answer": "im Kloster",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:21",
+            "start": 637,
+            "end": 686
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:21",
+            "start": 0,
+            "end": 68
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:20",
+            "start": 18,
+            "end": 190
+          }
+        ],
+        "explanationDe": "проживал он тогда в нашем монастыре. Die Familie war damals zum ersten Mal zusammen. Иван wirkte als Vermittler zwischen Vater und Дмитрий."
+      }
+    },
+    {
+      "day": 24,
+      "module": "A",
+      "title": "Alle liebten Алешу",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "любили",
+        "родное"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:23",
+          "start": 0,
+          "end": 50
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:23",
+          "start": 235,
+          "end": 268
+        }
+      ],
+      "sceneId": "b1c4-loved",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wie galt Алеша im Haus des Wohltäters?",
+        "choices": [
+          "wie ein eigenes Kind",
+          "wie ein Diener",
+          "wie ein Fremder"
+        ],
+        "answer": "wie ein eigenes Kind",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:23",
+            "start": 235,
+            "end": 268
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:23",
+            "start": 0,
+            "end": 50
+          }
+        ],
+        "explanationDe": "считали там как бы за родное дитя. Die erste Stelle sagt, dass alle diesen Jüngling liebten."
+      }
+    },
+    {
+      "day": 25,
+      "module": "A",
+      "title": "Nach Ефим Петрович",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "средства",
+        "заботился"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:24",
+          "start": 0,
+          "end": 73
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:24",
+          "start": 470,
+          "end": 513
+        }
+      ],
+      "sceneId": "b1c4-after-efim",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Worüber kümmerte sich Алеша laut der zweiten Stelle nie?",
+        "choices": [
+          "auf wessen Kosten er lebte",
+          "ob Iwan studierte",
+          "wo Mitja wohnte"
+        ],
+        "answer": "auf wessen Kosten er lebte",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:24",
+            "start": 470,
+            "end": 513
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:24",
+            "start": 0,
+            "end": 73
+          }
+        ],
+        "explanationDe": "никогда не заботился, на чьи средства живет. Nach Jefims Tod blieb Aljoscha noch zwei Jahre auf dem Gymnasium."
+      }
+    },
+    {
+      "day": 26,
+      "module": "A",
+      "title": "Grab der Mutter",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "могилу",
+        "кладбище"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:25",
+          "start": 704,
+          "end": 738
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:25",
+          "start": 1069,
+          "end": 1137
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:26",
+          "start": 1904,
+          "end": 1957
+        }
+      ],
+      "learningTextId": "lt-b1-grave",
+      "sceneId": "b1c4-grave",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wer zeigte Алеша das Grab der Mutter?",
+        "choices": [
+          "Grigori",
+          "Fjodor",
+          "Iwan"
+        ],
+        "answer": "Grigori",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:26",
+            "start": 1904,
+            "end": 1957
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:25",
+            "start": 704,
+            "end": 738
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:25",
+            "start": 1069,
+            "end": 1137
+          }
+        ],
+        "explanationDe": "Могилку указал ... лакей Григорий. Федор Павлович konnte das Grab nicht zeigen. Алеша suchte могилу своей матери."
+      }
+    },
+    {
+      "day": 27,
+      "module": "A",
+      "title": "Wunsch ins Kloster",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "монастырь",
+        "послушником"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:27",
+          "start": 0,
+          "end": 34
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:28",
+          "start": 51,
+          "end": 153
+        }
+      ],
+      "sceneId": "b1c4-ask",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Was will Алеша laut der zweiten Stelle?",
+        "choices": [
+          "ins Kloster eintreten",
+          "nach Italien fahren",
+          "das Gymnasium beenden"
+        ],
+        "answer": "ins Kloster eintreten",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:28",
+            "start": 51,
+            "end": 153
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:27",
+            "start": 0,
+            "end": 34
+          }
+        ],
+        "explanationDe": "хочет поступить в монастырь ... допустить его послушником. Die erste Stelle beschreibt nur das aufgedunsene Gesicht des Vaters."
+      }
+    },
+    {
+      "day": 28,
+      "module": "A",
+      "title": "крючья",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "крючьев",
+        "старец"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:29",
+          "start": 2,
+          "end": 49
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:30",
+          "start": 2,
+          "end": 21
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:31",
+          "start": 12,
+          "end": 36
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:32",
+          "start": 0,
+          "end": 72
+        }
+      ],
+      "sceneId": "b1c4-hooks",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Was sagt Алеша über die крючья?",
+        "choices": [
+          "Dort gibt es keine",
+          "Dort gibt es welche",
+          "Er weiß es nicht"
+        ],
+        "answer": "Dort gibt es keine",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:30",
+            "start": 2,
+            "end": 21
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:31",
+            "start": 12,
+            "end": 36
+          }
+        ],
+        "explanationDe": "Да, там нет крючьев. нет verneint. Der Vater spricht danach von Schatten der Haken."
+      }
+    },
+    {
+      "day": 29,
+      "module": "A",
+      "title": "Алеша nicht kränklich",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "девятнадцатилетний",
+        "курса"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:33",
+          "start": 171,
+          "end": 279
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:34",
+          "start": 73,
+          "end": 184
+        }
+      ],
+      "sceneId": "b1c5-alesha",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wie alt ist Алеша laut der ersten Stelle?",
+        "choices": [
+          "19",
+          "20",
+          "28"
+        ],
+        "answer": "19",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:33",
+            "start": 171,
+            "end": 279
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:34",
+            "start": 73,
+            "end": 184
+          }
+        ],
+        "explanationDe": "девятнадцатилетний heißt neunzehnjährig. Die zweite Stelle sagt, dass er den Kurs nicht beendet hatte, aber nicht dumm war. Die Altersangabe folgt dieser Stelle, nicht dem Kapitelanfang von Kapitel 4."
+      }
+    },
+    {
+      "day": 30,
+      "module": "A",
+      "title": "Старец Зосима",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "старец",
+        "келье"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:35",
+          "start": 2009,
+          "end": 2076
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:36",
+          "start": 0,
+          "end": 38
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:36",
+          "start": 219,
+          "end": 249
+        }
+      ],
+      "sceneId": "b1c5-zosima",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wie alt war Зосима laut der zweiten Stelle ungefähr?",
+        "choices": [
+          "65",
+          "19",
+          "28"
+        ],
+        "answer": "65",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:36",
+            "start": 0,
+            "end": 38
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:36",
+            "start": 219,
+            "end": 249
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:35",
+            "start": 2009,
+            "end": 2076
+          }
+        ],
+        "explanationDe": "лет шестидесяти пяти heißt ungefähr fünfundsechzig. Алеша lebte in der Zelle des Starez. Ein Starez nimmt Seele und Willen des anderen auf."
+      }
+    },
+    {
+      "day": 31,
+      "module": "A",
+      "title": "Семейная сходка",
+      "letters": [],
+      "introduce": [],
+      "forms": [
+        "сходка",
+        "келье"
+      ],
+      "sourceSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:38",
+          "start": 62,
+          "end": 133
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:39",
+          "start": 0,
+          "end": 38
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:39",
+          "start": 750,
+          "end": 788
+        }
+      ],
+      "learningTextId": "lt-b1-cell",
+      "sceneId": "b1c5-meeting",
+      "closing": {
+        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
+        "kind": "select",
+        "status": "ready",
+        "promptDe": "Wo sollte die Familie laut der ersten Stelle zusammenkommen?",
+        "choices": [
+          "in der Zelle des Starez",
+          "im Haus Dmitris",
+          "auf dem Friedhof"
+        ],
+        "answer": "in der Zelle des Starez",
+        "evidence": [
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:38",
+            "start": 62,
+            "end": 133
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:39",
+            "start": 0,
+            "end": 38
+          },
+          {
+            "editionId": "ru-ca608a634523f1e2",
+            "paragraphId": "ru-ca608a634523f1e2:p:39",
+            "start": 750,
+            "end": 788
+          }
+        ],
+        "explanationDe": "семейная сходка ... в келье старца. Алеша war bestürzt. Seine größte Sorge galt dem Starez."
       }
     }
   ],
@@ -1523,7 +2458,8 @@
       "name": "Софья Ивановна",
       "forms": [
         "Софья",
-        "Софьи"
+        "Софьи",
+        "Софью"
       ],
       "note": "Zweite Frau. Mutter von Иван und Алексей."
     },
@@ -1533,7 +2469,7 @@
       "forms": [
         "Григорий"
       ],
-      "note": "Diener. Nahm den kleinen Mitja auf."
+      "note": "Diener. Nahm den kleinen Mitja auf und zeigte später das Grab."
     },
     {
       "id": "mitja",
@@ -1544,6 +2480,23 @@
         "Дмитрий"
       ],
       "note": "Kurzform von Дмитрий in Buch I."
+    },
+    {
+      "id": "efim",
+      "name": "Ефим Петрович Поленов",
+      "forms": [
+        "Ефим",
+        "Ефим Петрович"
+      ],
+      "note": "Wohltäter. Nahm Иван und Алексей auf."
+    },
+    {
+      "id": "zosima",
+      "name": "Зосима",
+      "forms": [
+        "Зосима"
+      ],
+      "note": "Starez im Kloster. Алеша lebte in seiner Zelle."
     }
   ]
 }
