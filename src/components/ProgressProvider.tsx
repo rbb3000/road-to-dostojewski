@@ -17,7 +17,11 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    setProgressState(loadProgress());
+    try {
+      setProgressState(loadProgress());
+    } catch {
+      setProgressState(emptyProgress());
+    }
     setReady(true);
   }, []);
 

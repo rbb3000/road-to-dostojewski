@@ -39,19 +39,57 @@ export function emptyProgress(): ProgressState {
   };
 }
 
+export function normalizeProgress(value: unknown): ProgressState {
+  const empty = emptyProgress();
+  if (!value || typeof value !== "object") return empty;
+  const parsed = value as Partial<ProgressState>;
+  return {
+    ...empty,
+    ...parsed,
+    day: numberOr(parsed.day, empty.day),
+    step: numberOr(parsed.step, empty.step),
+    completedDays: arrayOr(parsed.completedDays, empty.completedDays),
+    introduced: arrayOr(parsed.introduced, empty.introduced),
+    translitOn: booleanOr(parsed.translitOn, empty.translitOn),
+    showTranslit: booleanOr(parsed.showTranslit, empty.showTranslit),
+    hintLevel: numberOr(parsed.hintLevel, empty.hintLevel),
+    hintLog: arrayOr(parsed.hintLog, empty.hintLog),
+    cards: arrayOr(parsed.cards, empty.cards),
+    confusions: arrayOr(parsed.confusions, empty.confusions),
+    romanUnit: typeof parsed.romanUnit === "string" ? parsed.romanUnit : empty.romanUnit,
+    romanParagraphId: typeof parsed.romanParagraphId === "string" ? parsed.romanParagraphId : empty.romanParagraphId,
+    originalConfirmed: arrayOr(parsed.originalConfirmed, empty.originalConfirmed),
+    scenesNoted: arrayOr(parsed.scenesNoted, empty.scenesNoted),
+    independentChecks: numberOr(parsed.independentChecks, empty.independentChecks),
+    attempts: arrayOr(parsed.attempts, empty.attempts),
+    lastAidReset: booleanOr(parsed.lastAidReset, empty.lastAidReset),
+    solvedDay: parsed.solvedDay === null || typeof parsed.solvedDay === "number" ? parsed.solvedDay : empty.solvedDay,
+    closeIndex: numberOr(parsed.closeIndex, empty.closeIndex),
+    reviewClearedOn:
+      parsed.reviewClearedOn === null || typeof parsed.reviewClearedOn === "string"
+        ? parsed.reviewClearedOn
+        : empty.reviewClearedOn,
+  };
+}
+
 export function loadProgress(): ProgressState {
   if (typeof window === "undefined") return emptyProgress();
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) return emptyProgress();
-    return { ...emptyProgress(), ...JSON.parse(raw) };
+    return normalizeProgress(JSON.parse(raw));
   } catch {
     return emptyProgress();
   }
 }
 
 export function saveProgress(state: ProgressState) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch {
+    // Keep the in-memory lesson usable if the browser blocks or fills storage.
+  }
 }
 
 export function scheduleCard(card: Card, correct: boolean, usedHelp: boolean, today = todayIso()): Card {
@@ -64,4 +102,16 @@ export function scheduleCard(card: Card, correct: boolean, usedHelp: boolean, to
   const nextIndex = Math.min(card.intervalIndex + 1, INTERVALS.length - 1);
   const days = INTERVALS[Math.min(card.intervalIndex, INTERVALS.length - 1)];
   return { ...card, intervalIndex: nextIndex, errorStreak: 0, due: addDays(today, days) };
+}
+
+function arrayOr<T>(value: T[] | null | undefined, fallback: T[]): T[] {
+  return Array.isArray(value) ? value : fallback;
+}
+
+function numberOr(value: unknown, fallback: number): number {
+  return typeof value === "number" && Number.isFinite(value) ? value : fallback;
+}
+
+function booleanOr(value: unknown, fallback: boolean): boolean {
+  return typeof value === "boolean" ? value : fallback;
 }
