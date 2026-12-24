@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { introducedSet, isCyrillicLetter, normalizeKey, transliterate } from "@/lib/cyrillic";
+import { listenUtterance, pickRussianVoice } from "@/lib/speech";
 
 type Glossary = Record<string, { lemma: string; meaning: string; pos: string }>;
 
@@ -76,10 +77,18 @@ function explain(word: string, glossary: Glossary) {
   return `${word}: ${hit.meaning}. Grundform ${hit.lemma}.`;
 }
 
+if (typeof window !== "undefined") {
+  window.speechSynthesis?.getVoices();
+}
+
 export function speak(text: string) {
   if (typeof window === "undefined" || !window.speechSynthesis) return;
+  const spoken = listenUtterance(text);
+  if (!spoken) return;
   window.speechSynthesis.cancel();
-  const utter = new SpeechSynthesisUtterance(text);
+  const utter = new SpeechSynthesisUtterance(spoken);
   utter.lang = "ru-RU";
+  const voice = pickRussianVoice(window.speechSynthesis.getVoices());
+  if (voice) utter.voice = voice;
   window.speechSynthesis.speak(utter);
 }

@@ -135,7 +135,7 @@ export function LaterLesson({
         <div className="stack">
           <p className="letters" lang="ru">
             {session.introduce.map((pair) => (
-              <button key={pair} type="button" className="word letters" onClick={() => speak(pair)}>
+              <button key={pair} type="button" className="word letters" onClick={() => speak(pair.split(" ")[0])}>
                 {pair}{" "}
               </button>
             ))}
