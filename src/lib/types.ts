@@ -71,6 +71,13 @@ export type Closing = {
   checks?: CloseCheck[];
 };
 
+export type ReviewItem = {
+  prompt: string;
+  answer: string;
+  question?: string;
+  choices?: string[];
+};
+
 export type SessionDef = {
   day: number;
   module?: string;
@@ -86,6 +93,7 @@ export type SessionDef = {
   learningTextIds?: string[];
   nameForms?: { form: string; role: string }[];
   reviewMeaningDe?: string;
+  reviewItems?: ReviewItem[];
   sceneId?: string;
   closing: Closing;
 };

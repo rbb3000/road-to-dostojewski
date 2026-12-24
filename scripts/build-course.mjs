@@ -410,7 +410,7 @@ const sessions = [
           promptDe: "Wer ist wessen Bruder?",
           choices: [
             "Иван ist der Bruder von Алексей",
-            "Алексей ist der Bruder von Иван",
+            "Иван ist der Vater von Алексей",
             "Иван ist der Bruder von Отец",
           ],
           answer: "Иван ist der Bruder von Алексей",
@@ -519,7 +519,7 @@ const sessions = [
     reviewMeaningDe: "Sohn und Vater im Satzanfang",
     closing: {
       kind: "checks",
-      promptDe: "Markiere im Satzanfang den Sohn und den Vater. Vergleiche danach die beiden Familiennamen.",
+      promptDe: "Markiere den Vornamen des Sohnes und den Vornamen des Vaters. Vergleiche danach die beiden Familiennamen.",
       answer: "Алексей|Федора",
       evidence: [spans.alexey, spans.fedora, spans.surname, spans.familyEnding],
       hintDe: "Lies den Satzanfang von vorn und dann die Angabe nach помещика.",
@@ -527,7 +527,7 @@ const sessions = [
       checks: [
         {
           kind: "mark",
-          promptDe: "Markiere im Satzanfang den Sohn und den Vater.",
+          promptDe: "Markiere den Vornamen des Sohnes und den Vornamen des Vaters.",
           text: p1.text.slice(0, sentenceEnd),
           targets: ["Алексей", "Федора"],
           answer: "Алексей|Федора",
@@ -658,6 +658,48 @@ const sessions = [
   },
 ];
 
+const reviewByDay = {
+  1: [{ prompt: "Карамазов", answer: "Familienname" }],
+  2: [
+    { prompt: "Алексей", answer: "Vorname" },
+    { prompt: "Иван", answer: "Vorname" },
+  ],
+  3: [
+    { prompt: "Братья", answer: "Brüder" },
+    { prompt: "Карамазовы", answer: "Familienname" },
+    { prompt: "сыном", answer: "Sohn, Form nach был" },
+  ],
+  4: [
+    { prompt: "Федора", answer: "Vorname" },
+    { prompt: "Павловича", answer: "Vatersname" },
+    { prompt: "Карамазова", answer: "Familienname" },
+  ],
+  5: [{ prompt: "Алексей Федорович Карамазов был третьим сыном", answer: "war der dritte Sohn" }],
+  6: [
+    { prompt: "Алексей", answer: "Vorname" },
+    { prompt: "Федорович", answer: "Vatersname" },
+    { prompt: "Карамазов", answer: "Familienname" },
+    { prompt: "Иван", answer: "Vorname" },
+  ],
+  7: [{ prompt: "Иван и Алексей", answer: "Iwan und Alexej" }],
+  8: [
+    { prompt: "Алексей", answer: "Vollform", question: "Welche Rolle hat diese Form?" },
+    { prompt: "Алеша", answer: "Kurzform", question: "Welche Rolle hat diese Form?" },
+    { prompt: "Алексей Федорович", answer: "Anrede mit Vatersname", question: "Welche Rolle hat diese Form?" },
+    { prompt: "Федорович", answer: "Vatersname" },
+    { prompt: "Карамазов", answer: "Familienname" },
+  ],
+  9: [{ prompt: "Алексей Федорович Карамазов был третьим сыном", answer: "dritter Sohn" }],
+  10: [{ prompt: slice(sentenceStart), answer: "Sohn und Vater im Satzanfang" }],
+  11: [{ prompt: "был", answer: "war" }],
+  12: [{ prompt: "Алексей Федорович Карамазов был третьим сыном", answer: "Satzanfang über den dritten Sohn" }],
+};
+
+for (const session of sessions) {
+  session.reviewItems = reviewByDay[session.day];
+  if (!session.reviewItems?.length) throw new Error(`Wiederholung fehlt: Tag ${session.day}`);
+}
+
 const glossary = {
   карамазов: { lemma: "Карамазов", meaning: "Familienname", pos: "Name" },
   карамазова: { lemma: "Карамазов", meaning: "Familienname, Zugehörigkeitsform", pos: "Name" },
@@ -705,7 +747,7 @@ const glossary = {
 };
 
 const course = {
-  courseVersion: 1,
+  courseVersion: 4,
   sourceEditionId: manifest.sourceOfTruth,
   helpEditionId: manifest.helpEdition,
   aidOrder: [

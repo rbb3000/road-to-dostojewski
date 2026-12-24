@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { prepareCard, ReviewPrompt } from "@/app/intro-lesson";
 import { dueCards, scheduleCard, todayIso } from "@/lib/progress";
+import { syncReviewCards } from "@/lib/review";
 import type { Course } from "@/lib/types";
 
 const WRONG_FEEDBACK = "Falsch.";
@@ -13,6 +14,13 @@ export function ReviewClient({ course }: { course: Course }) {
   const [choice, setChoice] = useState<string | null>(null);
   const [marks, setMarks] = useState<string[]>([]);
   const [feedback, setFeedback] = useState<string | null>(null);
+  useEffect(() => {
+    if (!ready) return;
+    setProgress((prev) => {
+      const cards = syncReviewCards(prev.cards, course, todayIso());
+      return cards === prev.cards ? prev : { ...prev, cards };
+    });
+  }, [ready, course, setProgress]);
   if (!ready) return <p className="muted">Laden …</p>;
 
   const due = dueCards(progress.cards, todayIso());
