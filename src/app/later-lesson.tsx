@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
@@ -142,6 +143,10 @@ export function LaterLesson({
         {session.module ? ` · Modul ${session.module}` : ""} · {session.title}
       </p>
       <h1>{step.title}</h1>
+
+      {step.kind === "opening" ? (
+        <OpeningPassage session={session} texts={texts} course={course} introduced={introduced} />
+      ) : null}
 
       {step.kind === "letters" ? (
         <div className="stack">

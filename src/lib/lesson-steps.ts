@@ -27,6 +27,7 @@ function syllableSound(form: string): string {
 }
 
 export type LessonStepKind =
+  | "opening"
   | "letters"
   | "letters-practice"
   | "forms"
@@ -91,8 +92,12 @@ export function learnNote(session: SessionDef, form: string, course: Course): st
   return undefined;
 }
 
+export function sessionOpeningSpans(session: SessionDef) {
+  return session.openingSpans?.length ? session.openingSpans : session.sourceSpans;
+}
+
 export function introLessonSteps(session: SessionDef): LessonStep[] {
-  const steps: LessonStep[] = [];
+  const steps: LessonStep[] = [{ kind: "opening", title: "Text" }];
   if (session.introduce.length) steps.push({ kind: "letters", title: "Zeichen" });
   if (letterPracticeItems(session).length) steps.push({ kind: "letters-practice", title: "Üben" });
   if (learnForms(session).length || sessionLearningTextIds(session).length) {
@@ -105,7 +110,7 @@ export function introLessonSteps(session: SessionDef): LessonStep[] {
 }
 
 export function laterLessonSteps(session: SessionDef): LessonStep[] {
-  const steps: LessonStep[] = [];
+  const steps: LessonStep[] = [{ kind: "opening", title: "Text" }];
   if (session.introduce.length) steps.push({ kind: "letters", title: "Zeichen" });
   if (session.forms?.length || session.nameForms?.length || sessionLearningTextIds(session).length) {
     steps.push({

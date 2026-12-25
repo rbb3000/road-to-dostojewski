@@ -7,6 +7,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { attachReviewChoices } from "./review-choices.mjs";
+import { attachOpeningSpans } from "./lesson-openings.mjs";
+import { mergeOpeningGlossary } from "./opening-glossary.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ru = JSON.parse(readFileSync(join(root, "content/ru.json"), "utf8"));
@@ -766,6 +768,8 @@ const figuresAdd = [
 
 const intro = course.sessions.filter((session) => session.day <= 12);
 if (intro.length !== 12) throw new Error("Die zwölf Einstiegssitzungen fehlen.");
+attachOpeningSpans(intro, ru);
+attachOpeningSpans(sessions, ru);
 
 const existingLearning = course.learningTexts.filter((item) => !item.id.startsWith("lt-a-") && !item.id.startsWith("lt-b1-"));
 const addedFigureIds = new Set(figuresAdd.map((item) => item.id));
@@ -773,7 +777,7 @@ const nextCourse = {
   ...course,
   courseVersion: 5,
   learningTexts: [...existingLearning, ...learningTexts],
-  glossary: { ...course.glossary, ...glossaryAdd },
+  glossary: mergeOpeningGlossary({ ...course.glossary, ...glossaryAdd }),
   sessions: [...intro, ...sessions],
   figures: [
     ...course.figures.filter((figure) => !addedFigureIds.has(figure.id)),

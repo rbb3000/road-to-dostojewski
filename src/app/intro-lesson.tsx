@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
 import { isIsolatedLetter } from "@/lib/russian";
 import { useProgress } from "@/components/ProgressProvider";
@@ -280,6 +281,10 @@ export function IntroLesson({
     <div className="stack">
       <p className="muted">Tag {session.day} · {session.title}</p>
       <h1>{step.title}</h1>
+
+      {step.kind === "opening" ? (
+        <OpeningPassage session={session} texts={texts} course={course} introduced={introduced} />
+      ) : null}
 
       {step.kind === "letters" ? (
         <div className="stack">

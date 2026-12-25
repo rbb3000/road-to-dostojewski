@@ -7,6 +7,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { attachReviewChoices } from "./review-choices.mjs";
+import { attachOpeningSpans } from "./lesson-openings.mjs";
+import { mergeOpeningGlossary } from "./opening-glossary.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ru = JSON.parse(readFileSync(join(root, "content/ru.json"), "utf8"));
@@ -1388,6 +1390,7 @@ for (const session of sessions) {
   session.reviewItems = attachReviewChoices(session.day, reviewByDay[session.day]);
   if (!session.reviewItems?.length) throw new Error(`Wiederholung fehlt: Tag ${session.day}`);
 }
+attachOpeningSpans(sessions, ru);
 
 const glossary = {
   карамазов: { lemma: "Карамазов", meaning: "Familienname", pos: "Name" },
@@ -1487,7 +1490,7 @@ const course = {
     "deutsch",
   ],
   learningTexts,
-  glossary,
+  glossary: mergeOpeningGlossary(glossary),
   sessions,
   figures: [
     { id: "alexey", name: "Алексей Федорович Карамазов", forms: ["Алексей", "Алеша", "Алексей Федорович"], note: "In der Quelle ohne ё." },

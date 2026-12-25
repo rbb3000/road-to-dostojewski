@@ -6,7 +6,12 @@ export default function HeutePage() {
   const ru = loadRu();
   const de = loadDe();
   const alignment = loadAlignment();
-  const needed = new Set(course.sessions.flatMap((session) => session.sourceSpans.map((span) => span.paragraphId)));
+  const needed = new Set(
+    course.sessions.flatMap((session) => [
+      ...session.sourceSpans.map((span) => span.paragraphId),
+      ...(session.openingSpans ?? []).map((span) => span.paragraphId),
+    ]),
+  );
   const texts = Object.fromEntries(
     Object.entries(paragraphMap(ru)).filter(([id]) => needed.has(id)),
   );

@@ -599,6 +599,2416 @@
       "meaning": "ihm / ihn, nach у",
       "pos": "Pronomen"
     },
+    "а": {
+      "lemma": "а",
+      "meaning": "aber / und",
+      "pos": "Konjunktion"
+    },
+    "алеше": {
+      "lemma": "Алеша",
+      "meaning": "Aljoscha, Wemfall",
+      "pos": "Name"
+    },
+    "алешу": {
+      "lemma": "Алеша",
+      "meaning": "Aljoscha, Wenfall",
+      "pos": "Name"
+    },
+    "бегал": {
+      "lemma": "бегать",
+      "meaning": "lief",
+      "pos": "Verb"
+    },
+    "белье": {
+      "lemma": "белье",
+      "meaning": "Wäsche",
+      "pos": "Nomen"
+    },
+    "берущий": {
+      "lemma": "брать",
+      "meaning": "der nimmt",
+      "pos": "Partizip"
+    },
+    "благодетеля": {
+      "lemma": "благодетель",
+      "meaning": "Wohltäters",
+      "pos": "Nomen"
+    },
+    "богатого": {
+      "lemma": "богатый",
+      "meaning": "reichen",
+      "pos": "Adjektiv"
+    },
+    "более": {
+      "lemma": "более",
+      "meaning": "mehr",
+      "pos": "Adverb"
+    },
+    "большою": {
+      "lemma": "большой",
+      "meaning": "großen",
+      "pos": "Adjektiv"
+    },
+    "большую": {
+      "lemma": "большой",
+      "meaning": "großen",
+      "pos": "Adjektiv"
+    },
+    "боялся": {
+      "lemma": "бояться",
+      "meaning": "fürchtete",
+      "pos": "Verb"
+    },
+    "брака": {
+      "lemma": "брак",
+      "meaning": "der Ehe",
+      "pos": "Nomen"
+    },
+    "брата": {
+      "lemma": "брат",
+      "meaning": "Bruders",
+      "pos": "Nomen"
+    },
+    "брату": {
+      "lemma": "брат",
+      "meaning": "Bruder, Wemfall",
+      "pos": "Nomen"
+    },
+    "бросила": {
+      "lemma": "бросить",
+      "meaning": "verließ",
+      "pos": "Verb"
+    },
+    "бы": {
+      "lemma": "бы",
+      "meaning": "würde / wohl",
+      "pos": "Partikel"
+    },
+    "бывал": {
+      "lemma": "бывать",
+      "meaning": "war / pflegte zu sein",
+      "pos": "Verb"
+    },
+    "быть": {
+      "lemma": "быть",
+      "meaning": "sein",
+      "pos": "Verb"
+    },
+    "в": {
+      "lemma": "в",
+      "meaning": "in",
+      "pos": "Präposition"
+    },
+    "важному": {
+      "lemma": "важный",
+      "meaning": "wichtigen",
+      "pos": "Adjektiv"
+    },
+    "вашу": {
+      "lemma": "ваш",
+      "meaning": "eure / Ihre",
+      "pos": "Pronomen"
+    },
+    "вдруг": {
+      "lemma": "вдруг",
+      "meaning": "plötzlich",
+      "pos": "Adverb"
+    },
+    "вдумчиво": {
+      "lemma": "вдумчиво",
+      "meaning": "nachdenklich",
+      "pos": "Adverb"
+    },
+    "вежливых": {
+      "lemma": "вежливый",
+      "meaning": "höflichen",
+      "pos": "Adjektiv"
+    },
+    "величайшему": {
+      "lemma": "величайший",
+      "meaning": "größten",
+      "pos": "Adjektiv"
+    },
+    "верный": {
+      "lemma": "верный",
+      "meaning": "treuer",
+      "pos": "Adjektiv"
+    },
+    "вертеп": {
+      "lemma": "вертеп",
+      "meaning": "Lasterhöhle",
+      "pos": "Nomen"
+    },
+    "взгляда": {
+      "lemma": "взгляд",
+      "meaning": "Blicks",
+      "pos": "Nomen"
+    },
+    "взором": {
+      "lemma": "взор",
+      "meaning": "Blick",
+      "pos": "Nomen"
+    },
+    "взял": {
+      "lemma": "взять",
+      "meaning": "nahm",
+      "pos": "Verb"
+    },
+    "вид": {
+      "lemma": "вид",
+      "meaning": "Aussehen / Eindruck",
+      "pos": "Nomen"
+    },
+    "влияние": {
+      "lemma": "влияние",
+      "meaning": "Einfluss",
+      "pos": "Nomen"
+    },
+    "вместе": {
+      "lemma": "вместе",
+      "meaning": "zusammen",
+      "pos": "Adverb"
+    },
+    "вовсе": {
+      "lemma": "вовсе",
+      "meaning": "überhaupt",
+      "pos": "Adverb"
+    },
+    "военным": {
+      "lemma": "военный",
+      "meaning": "Militär / Soldat",
+      "pos": "Nomen"
+    },
+    "волю": {
+      "lemma": "воля",
+      "meaning": "Willen",
+      "pos": "Nomen"
+    },
+    "воспитание": {
+      "lemma": "воспитание",
+      "meaning": "Erziehung",
+      "pos": "Nomen"
+    },
+    "воспитателем": {
+      "lemma": "воспитатель",
+      "meaning": "Erzieher",
+      "pos": "Nomen"
+    },
+    "воспитателя": {
+      "lemma": "воспитатель",
+      "meaning": "Erziehers",
+      "pos": "Nomen"
+    },
+    "вот": {
+      "lemma": "вот",
+      "meaning": "da / siehe",
+      "pos": "Partikel"
+    },
+    "вплоть": {
+      "lemma": "вплоть",
+      "meaning": "bis hin",
+      "pos": "Adverb"
+    },
+    "впоследствии": {
+      "lemma": "впоследствии",
+      "meaning": "später",
+      "pos": "Adverb"
+    },
+    "временными": {
+      "lemma": "временный",
+      "meaning": "zeitweiligen",
+      "pos": "Adjektiv"
+    },
+    "все": {
+      "lemma": "все",
+      "meaning": "alle",
+      "pos": "Pronomen"
+    },
+    "всегда": {
+      "lemma": "всегда",
+      "meaning": "immer",
+      "pos": "Adverb"
+    },
+    "всего": {
+      "lemma": "всего",
+      "meaning": "insgesamt / nur",
+      "pos": "Adverb"
+    },
+    "всем": {
+      "lemma": "весь",
+      "meaning": "allen",
+      "pos": "Pronomen"
+    },
+    "всех": {
+      "lemma": "весь",
+      "meaning": "aller",
+      "pos": "Pronomen"
+    },
+    "вскоре": {
+      "lemma": "вскоре",
+      "meaning": "bald",
+      "pos": "Adverb"
+    },
+    "вступил": {
+      "lemma": "вступить",
+      "meaning": "trat ein",
+      "pos": "Verb"
+    },
+    "вступить": {
+      "lemma": "вступить",
+      "meaning": "eintreten",
+      "pos": "Verb"
+    },
+    "всю": {
+      "lemma": "весь",
+      "meaning": "die ganze",
+      "pos": "Pronomen"
+    },
+    "вся": {
+      "lemma": "весь",
+      "meaning": "die ganze",
+      "pos": "Pronomen"
+    },
+    "второго": {
+      "lemma": "второй",
+      "meaning": "zweiten",
+      "pos": "Zahlwort"
+    },
+    "вывела": {
+      "lemma": "вывести",
+      "meaning": "führte hinaus",
+      "pos": "Verb"
+    },
+    "выговорив": {
+      "lemma": "выговорить",
+      "meaning": "ausbedungen",
+      "pos": "Verb"
+    },
+    "выговорил": {
+      "lemma": "выговорить",
+      "meaning": "sprach aus",
+      "pos": "Verb"
+    },
+    "вымыты": {
+      "lemma": "вымыть",
+      "meaning": "gewaschen",
+      "pos": "Partizip"
+    },
+    "выслушав": {
+      "lemma": "выслушать",
+      "meaning": "nachdem er angehört hatte",
+      "pos": "Verb"
+    },
+    "высылками": {
+      "lemma": "высылка",
+      "meaning": "Zusendungen",
+      "pos": "Nomen"
+    },
+    "вытащишь": {
+      "lemma": "вытащить",
+      "meaning": "herausholst",
+      "pos": "Verb"
+    },
+    "где": {
+      "lemma": "где",
+      "meaning": "wo",
+      "pos": "Adverb"
+    },
+    "героя": {
+      "lemma": "герой",
+      "meaning": "Helden",
+      "pos": "Nomen"
+    },
+    "гимназии": {
+      "lemma": "гимназия",
+      "meaning": "Gymnasium",
+      "pos": "Nomen"
+    },
+    "главная": {
+      "lemma": "главный",
+      "meaning": "wichtigste",
+      "pos": "Adjektiv"
+    },
+    "глуп": {
+      "lemma": "глупый",
+      "meaning": "dumm",
+      "pos": "Adjektiv"
+    },
+    "говорил": {
+      "lemma": "говорить",
+      "meaning": "sagte",
+      "pos": "Verb"
+    },
+    "года": {
+      "lemma": "год",
+      "meaning": "Jahre",
+      "pos": "Nomen"
+    },
+    "город": {
+      "lemma": "город",
+      "meaning": "Stadt",
+      "pos": "Nomen"
+    },
+    "городке": {
+      "lemma": "городок",
+      "meaning": "Städtchen",
+      "pos": "Nomen"
+    },
+    "городок": {
+      "lemma": "городок",
+      "meaning": "Städtchen",
+      "pos": "Nomen"
+    },
+    "готовился": {
+      "lemma": "готовиться",
+      "meaning": "bereitete sich vor",
+      "pos": "Verb"
+    },
+    "готовы": {
+      "lemma": "готовый",
+      "meaning": "bereit",
+      "pos": "Adjektiv"
+    },
+    "григорию": {
+      "lemma": "Григорий",
+      "meaning": "Grigori, Wemfall",
+      "pos": "Name"
+    },
+    "гроб": {
+      "lemma": "гроб",
+      "meaning": "Sarg",
+      "pos": "Nomen"
+    },
+    "грязном": {
+      "lemma": "грязный",
+      "meaning": "schmutziger",
+      "pos": "Adjektiv"
+    },
+    "губернии": {
+      "lemma": "губерния",
+      "meaning": "Gouvernement",
+      "pos": "Nomen"
+    },
+    "губернской": {
+      "lemma": "губернский",
+      "meaning": "Gouvernements-",
+      "pos": "Adjektiv"
+    },
+    "давностью": {
+      "lemma": "давность",
+      "meaning": "Länge der Zeit",
+      "pos": "Nomen"
+    },
+    "даже": {
+      "lemma": "даже",
+      "meaning": "sogar",
+      "pos": "Partikel"
+    },
+    "дала": {
+      "lemma": "дать",
+      "meaning": "gab",
+      "pos": "Verb"
+    },
+    "дворян": {
+      "lemma": "дворянин",
+      "meaning": "Adligen",
+      "pos": "Nomen"
+    },
+    "двух": {
+      "lemma": "два",
+      "meaning": "zwei",
+      "pos": "Zahlwort"
+    },
+    "дела": {
+      "lemma": "дело",
+      "meaning": "Angelegenheiten",
+      "pos": "Nomen"
+    },
+    "делам": {
+      "lemma": "дело",
+      "meaning": "Angelegenheiten",
+      "pos": "Nomen"
+    },
+    "делу": {
+      "lemma": "дело",
+      "meaning": "Sache / Geschäft",
+      "pos": "Nomen"
+    },
+    "денег": {
+      "lemma": "деньги",
+      "meaning": "Geldes",
+      "pos": "Nomen"
+    },
+    "деньгами": {
+      "lemma": "деньги",
+      "meaning": "in Geld",
+      "pos": "Nomen"
+    },
+    "деньги": {
+      "lemma": "деньги",
+      "meaning": "Geld",
+      "pos": "Nomen"
+    },
+    "детских": {
+      "lemma": "детский",
+      "meaning": "kindlichen",
+      "pos": "Adjektiv"
+    },
+    "для": {
+      "lemma": "для",
+      "meaning": "für",
+      "pos": "Präposition"
+    },
+    "дмитрием": {
+      "lemma": "Дмитрий",
+      "meaning": "Dmitri, Instrumental",
+      "pos": "Name"
+    },
+    "дмитрию": {
+      "lemma": "Дмитрий",
+      "meaning": "Dmitri, Wemfall",
+      "pos": "Name"
+    },
+    "дмитрия": {
+      "lemma": "Дмитрий",
+      "meaning": "Dmitri, Wesfall",
+      "pos": "Name"
+    },
+    "до": {
+      "lemma": "до",
+      "meaning": "bis",
+      "pos": "Präposition"
+    },
+    "довольно": {
+      "lemma": "довольно",
+      "meaning": "ziemlich / genug",
+      "pos": "Adverb"
+    },
+    "докучал": {
+      "lemma": "докучать",
+      "meaning": "belästigte",
+      "pos": "Verb"
+    },
+    "долгое": {
+      "lemma": "долгий",
+      "meaning": "lange",
+      "pos": "Adjektiv"
+    },
+    "должен": {
+      "lemma": "должен",
+      "meaning": "schuldig / muss",
+      "pos": "Adjektiv"
+    },
+    "дом": {
+      "lemma": "дом",
+      "meaning": "Haus",
+      "pos": "Nomen"
+    },
+    "доме": {
+      "lemma": "дом",
+      "meaning": "Haus, Ortsform",
+      "pos": "Nomen"
+    },
+    "допустил": {
+      "lemma": "допустить",
+      "meaning": "ließ zu",
+      "pos": "Verb"
+    },
+    "допустить": {
+      "lemma": "допустить",
+      "meaning": "zulassen",
+      "pos": "Verb"
+    },
+    "друг": {
+      "lemma": "друг",
+      "meaning": "einander, Teil von друг друга",
+      "pos": "Pronomen"
+    },
+    "друга": {
+      "lemma": "друг",
+      "meaning": "einander, Teil von друг друга",
+      "pos": "Pronomen"
+    },
+    "другой": {
+      "lemma": "другой",
+      "meaning": "anderen",
+      "pos": "Adjektiv"
+    },
+    "душу": {
+      "lemma": "душа",
+      "meaning": "Seele",
+      "pos": "Nomen"
+    },
+    "ему": {
+      "lemma": "он",
+      "meaning": "ihm",
+      "pos": "Pronomen"
+    },
+    "если": {
+      "lemma": "если",
+      "meaning": "wenn",
+      "pos": "Konjunktion"
+    },
+    "ефима": {
+      "lemma": "Ефим",
+      "meaning": "Jefim, Wesfall",
+      "pos": "Name"
+    },
+    "еще": {
+      "lemma": "еще",
+      "meaning": "noch",
+      "pos": "Adverb"
+    },
+    "жалобами": {
+      "lemma": "жалоба",
+      "meaning": "Klagen",
+      "pos": "Nomen"
+    },
+    "же": {
+      "lemma": "же",
+      "meaning": "doch / aber",
+      "pos": "Partikel"
+    },
+    "живет": {
+      "lemma": "жить",
+      "meaning": "lebt",
+      "pos": "Verb"
+    },
+    "жидком": {
+      "lemma": "жидок",
+      "meaning": "kleinem jüdischen Händler, abwertend in der Quelle",
+      "pos": "Nomen"
+    },
+    "жизнеописание": {
+      "lemma": "жизнеописание",
+      "meaning": "Lebensbeschreibung",
+      "pos": "Nomen"
+    },
+    "жизни": {
+      "lemma": "жизнь",
+      "meaning": "Lebens",
+      "pos": "Nomen"
+    },
+    "жизнь": {
+      "lemma": "жизнь",
+      "meaning": "Leben",
+      "pos": "Nomen"
+    },
+    "жил": {
+      "lemma": "жить",
+      "meaning": "lebte",
+      "pos": "Verb"
+    },
+    "за": {
+      "lemma": "за",
+      "meaning": "für / hinter",
+      "pos": "Präposition"
+    },
+    "забота": {
+      "lemma": "забота",
+      "meaning": "Sorge",
+      "pos": "Nomen"
+    },
+    "завернула": {
+      "lemma": "завернуть",
+      "meaning": "wickelte",
+      "pos": "Verb"
+    },
+    "завещании": {
+      "lemma": "завещание",
+      "meaning": "Testament",
+      "pos": "Nomen"
+    },
+    "заехал": {
+      "lemma": "заехать",
+      "meaning": "kam / fuhr hin",
+      "pos": "Verb"
+    },
+    "заметив": {
+      "lemma": "заметить",
+      "meaning": "als sie bemerkte",
+      "pos": "Verb"
+    },
+    "запамятовал": {
+      "lemma": "запамятовать",
+      "meaning": "vergaß",
+      "pos": "Verb"
+    },
+    "засыпали": {
+      "lemma": "засыпать",
+      "meaning": "zuschütteten",
+      "pos": "Verb"
+    },
+    "затвориться": {
+      "lemma": "затвориться",
+      "meaning": "sich einschließen",
+      "pos": "Verb"
+    },
+    "затем": {
+      "lemma": "затем",
+      "meaning": "dann",
+      "pos": "Adverb"
+    },
+    "затеявшим": {
+      "lemma": "затеять",
+      "meaning": "der angezettelt hatte",
+      "pos": "Partizip"
+    },
+    "здоровьем": {
+      "lemma": "здоровье",
+      "meaning": "Gesundheit",
+      "pos": "Nomen"
+    },
+    "знатного": {
+      "lemma": "знатный",
+      "meaning": "vornehmen",
+      "pos": "Adjektiv"
+    },
+    "зол": {
+      "lemma": "злой",
+      "meaning": "böse",
+      "pos": "Adjektiv"
+    },
+    "ивановны": {
+      "lemma": "Ивановна",
+      "meaning": "Iwanowna, Wesfall",
+      "pos": "Name"
+    },
+    "ивану": {
+      "lemma": "Иван",
+      "meaning": "Iwan, Wemfall",
+      "pos": "Name"
+    },
+    "из": {
+      "lemma": "из",
+      "meaning": "aus",
+      "pos": "Präposition"
+    },
+    "изливаясь": {
+      "lemma": "изливаться",
+      "meaning": "sich ergießend",
+      "pos": "Verb"
+    },
+    "изумлению": {
+      "lemma": "изумление",
+      "meaning": "Erstaunen",
+      "pos": "Nomen"
+    },
+    "или": {
+      "lemma": "или",
+      "meaning": "oder",
+      "pos": "Konjunktion"
+    },
+    "имевшая": {
+      "lemma": "иметь",
+      "meaning": "die hatte",
+      "pos": "Partizip"
+    },
+    "имеет": {
+      "lemma": "иметь",
+      "meaning": "hat",
+      "pos": "Verb"
+    },
+    "имел": {
+      "lemma": "иметь",
+      "meaning": "hatte",
+      "pos": "Verb"
+    },
+    "имущества": {
+      "lemma": "имущество",
+      "meaning": "Vermögens",
+      "pos": "Nomen"
+    },
+    "иногда": {
+      "lemma": "иногда",
+      "meaning": "manchmal",
+      "pos": "Adverb"
+    },
+    "иск": {
+      "lemma": "иск",
+      "meaning": "Klage",
+      "pos": "Nomen"
+    },
+    "истрачены": {
+      "lemma": "истратить",
+      "meaning": "ausgegeben",
+      "pos": "Partizip"
+    },
+    "к": {
+      "lemma": "к",
+      "meaning": "zu",
+      "pos": "Präposition"
+    },
+    "кавказе": {
+      "lemma": "Кавказ",
+      "meaning": "Kaukasus",
+      "pos": "Name"
+    },
+    "каждому": {
+      "lemma": "каждый",
+      "meaning": "jedem",
+      "pos": "Pronomen"
+    },
+    "казалось": {
+      "lemma": "казаться",
+      "meaning": "schien",
+      "pos": "Verb"
+    },
+    "как": {
+      "lemma": "как",
+      "meaning": "wie / als",
+      "pos": "Konjunktion"
+    },
+    "каким": {
+      "lemma": "какой",
+      "meaning": "welchem / was für einem",
+      "pos": "Pronomen"
+    },
+    "карету": {
+      "lemma": "карета",
+      "meaning": "Kutsche",
+      "pos": "Nomen"
+    },
+    "касавшемуся": {
+      "lemma": "касаться",
+      "meaning": "der betraf",
+      "pos": "Partizip"
+    },
+    "квартиру": {
+      "lemma": "квартира",
+      "meaning": "Wohnung",
+      "pos": "Nomen"
+    },
+    "кликуши": {
+      "lemma": "кликуша",
+      "meaning": "Besessene / Schreierin, Spottname in der Quelle",
+      "pos": "Nomen"
+    },
+    "когда": {
+      "lemma": "когда",
+      "meaning": "als / wenn",
+      "pos": "Konjunktion"
+    },
+    "компании": {
+      "lemma": "компания",
+      "meaning": "Gesellschaft",
+      "pos": "Nomen"
+    },
+    "кому": {
+      "lemma": "кто",
+      "meaning": "wem",
+      "pos": "Pronomen"
+    },
+    "конечно": {
+      "lemma": "конечно",
+      "meaning": "natürlich",
+      "pos": "Adverb"
+    },
+    "конце": {
+      "lemma": "конец",
+      "meaning": "Ende",
+      "pos": "Nomen"
+    },
+    "концов": {
+      "lemma": "конец",
+      "meaning": "Enden, in в конце концов: schließlich",
+      "pos": "Nomen"
+    },
+    "кончил": {
+      "lemma": "кончить",
+      "meaning": "beendete",
+      "pos": "Verb"
+    },
+    "кончине": {
+      "lemma": "кончина",
+      "meaning": "Tod / Ende",
+      "pos": "Nomen"
+    },
+    "кончины": {
+      "lemma": "кончина",
+      "meaning": "Todes",
+      "pos": "Nomen"
+    },
+    "которого": {
+      "lemma": "который",
+      "meaning": "dessen / den",
+      "pos": "Pronomen"
+    },
+    "которой": {
+      "lemma": "который",
+      "meaning": "deren / der",
+      "pos": "Pronomen"
+    },
+    "которую": {
+      "lemma": "который",
+      "meaning": "die / welche",
+      "pos": "Pronomen"
+    },
+    "которые": {
+      "lemma": "который",
+      "meaning": "welche",
+      "pos": "Pronomen"
+    },
+    "который": {
+      "lemma": "который",
+      "meaning": "der / welcher",
+      "pos": "Pronomen"
+    },
+    "которым": {
+      "lemma": "который",
+      "meaning": "welchem",
+      "pos": "Pronomen"
+    },
+    "крайней": {
+      "lemma": "крайний",
+      "meaning": "äußersten, in по крайней мере: wenigstens",
+      "pos": "Adjektiv"
+    },
+    "краснощекий": {
+      "lemma": "краснощекий",
+      "meaning": "rotwangig",
+      "pos": "Adjektiv"
+    },
+    "лично": {
+      "lemma": "лично",
+      "meaning": "persönlich",
+      "pos": "Adverb"
+    },
+    "лучше": {
+      "lemma": "лучше",
+      "meaning": "besser",
+      "pos": "Adverb"
+    },
+    "маленький": {
+      "lemma": "маленький",
+      "meaning": "kleiner",
+      "pos": "Adjektiv"
+    },
+    "малыми": {
+      "lemma": "малый",
+      "meaning": "kleinen",
+      "pos": "Adjektiv"
+    },
+    "малюткам": {
+      "lemma": "малютка",
+      "meaning": "Kleinen / Kleinkindern",
+      "pos": "Nomen"
+    },
+    "матери": {
+      "lemma": "мать",
+      "meaning": "Mutter, Wesfall",
+      "pos": "Nomen"
+    },
+    "между": {
+      "lemma": "между",
+      "meaning": "zwischen",
+      "pos": "Präposition"
+    },
+    "мелкоподрядному": {
+      "lemma": "мелкоподрядный",
+      "meaning": "kleinen Liefer-",
+      "pos": "Adjektiv"
+    },
+    "менее": {
+      "lemma": "менее",
+      "meaning": "weniger, in тем не менее: dennoch",
+      "pos": "Adverb"
+    },
+    "мере": {
+      "lemma": "мера",
+      "meaning": "Maß, in по крайней мере: wenigstens",
+      "pos": "Nomen"
+    },
+    "месте": {
+      "lemma": "место",
+      "meaning": "Stelle",
+      "pos": "Nomen"
+    },
+    "месяц": {
+      "lemma": "месяц",
+      "meaning": "Monat",
+      "pos": "Nomen"
+    },
+    "месяца": {
+      "lemma": "месяц",
+      "meaning": "Monate",
+      "pos": "Nomen"
+    },
+    "мигом": {
+      "lemma": "мигом",
+      "meaning": "im Nu",
+      "pos": "Adverb"
+    },
+    "мистик": {
+      "lemma": "мистик",
+      "meaning": "Mystiker",
+      "pos": "Nomen"
+    },
+    "миусова": {
+      "lemma": "Миусов",
+      "meaning": "Miussow, Wesfall",
+      "pos": "Name"
+    },
+    "миусовых": {
+      "lemma": "Миусов",
+      "meaning": "der Miussows",
+      "pos": "Name"
+    },
+    "много": {
+      "lemma": "много",
+      "meaning": "viel",
+      "pos": "Adverb"
+    },
+    "мог": {
+      "lemma": "мочь",
+      "meaning": "konnte",
+      "pos": "Verb"
+    },
+    "могиле": {
+      "lemma": "могила",
+      "meaning": "Grab, Ortsform",
+      "pos": "Nomen"
+    },
+    "могилы": {
+      "lemma": "могила",
+      "meaning": "Grabes",
+      "pos": "Nomen"
+    },
+    "моего": {
+      "lemma": "мой",
+      "meaning": "meines",
+      "pos": "Pronomen"
+    },
+    "моему": {
+      "lemma": "мой",
+      "meaning": "meinem, in по-моему: meiner Meinung nach",
+      "pos": "Pronomen"
+    },
+    "может": {
+      "lemma": "мочь",
+      "meaning": "kann",
+      "pos": "Verb"
+    },
+    "можно": {
+      "lemma": "можно",
+      "meaning": "man kann",
+      "pos": "Adverb"
+    },
+    "молоденькую": {
+      "lemma": "молоденький",
+      "meaning": "sehr junge",
+      "pos": "Adjektiv"
+    },
+    "молодой": {
+      "lemma": "молодой",
+      "meaning": "junger",
+      "pos": "Adjektiv"
+    },
+    "молчаливо": {
+      "lemma": "молчаливо",
+      "meaning": "schweigend",
+      "pos": "Adverb"
+    },
+    "момент": {
+      "lemma": "момент",
+      "meaning": "Augenblick",
+      "pos": "Nomen"
+    },
+    "монах": {
+      "lemma": "монах",
+      "meaning": "Mönch",
+      "pos": "Nomen"
+    },
+    "монахи": {
+      "lemma": "монах",
+      "meaning": "Mönche",
+      "pos": "Nomen"
+    },
+    "москвы": {
+      "lemma": "Москва",
+      "meaning": "Moskau",
+      "pos": "Name"
+    },
+    "на": {
+      "lemma": "на",
+      "meaning": "auf / an",
+      "pos": "Präposition"
+    },
+    "надо": {
+      "lemma": "надо",
+      "meaning": "man muss",
+      "pos": "Adverb"
+    },
+    "назад": {
+      "lemma": "назад",
+      "meaning": "zurück / vor",
+      "pos": "Adverb"
+    },
+    "наконец": {
+      "lemma": "наконец",
+      "meaning": "endlich",
+      "pos": "Adverb"
+    },
+    "например": {
+      "lemma": "например",
+      "meaning": "zum Beispiel",
+      "pos": "Adverb"
+    },
+    "напротив": {
+      "lemma": "напротив",
+      "meaning": "im Gegenteil",
+      "pos": "Adverb"
+    },
+    "нас": {
+      "lemma": "мы",
+      "meaning": "uns",
+      "pos": "Pronomen"
+    },
+    "насмешек": {
+      "lemma": "насмешка",
+      "meaning": "Spöttereien",
+      "pos": "Nomen"
+    },
+    "нахожусь": {
+      "lemma": "находиться",
+      "meaning": "ich befinde mich",
+      "pos": "Verb"
+    },
+    "начал": {
+      "lemma": "начать",
+      "meaning": "begann",
+      "pos": "Verb"
+    },
+    "начиная": {
+      "lemma": "начинать",
+      "meaning": "beginnend",
+      "pos": "Verb"
+    },
+    "наш": {
+      "lemma": "наш",
+      "meaning": "unser",
+      "pos": "Pronomen"
+    },
+    "нашем": {
+      "lemma": "наш",
+      "meaning": "unserem",
+      "pos": "Pronomen"
+    },
+    "недомолвок": {
+      "lemma": "недомолвка",
+      "meaning": "Andeutungen / Verschweigen",
+      "pos": "Nomen"
+    },
+    "недоумении": {
+      "lemma": "недоумение",
+      "meaning": "Ratlosigkeit",
+      "pos": "Nomen"
+    },
+    "некому": {
+      "lemma": "некого",
+      "meaning": "niemand",
+      "pos": "Pronomen"
+    },
+    "некотором": {
+      "lemma": "некоторый",
+      "meaning": "gewisser",
+      "pos": "Pronomen"
+    },
+    "некоторые": {
+      "lemma": "некоторый",
+      "meaning": "einige",
+      "pos": "Pronomen"
+    },
+    "нем": {
+      "lemma": "он",
+      "meaning": "ihm",
+      "pos": "Pronomen"
+    },
+    "непременно": {
+      "lemma": "непременно",
+      "meaning": "unbedingt",
+      "pos": "Adverb"
+    },
+    "несправедливостью": {
+      "lemma": "несправедливость",
+      "meaning": "Ungerechtigkeit",
+      "pos": "Nomen"
+    },
+    "нестройного": {
+      "lemma": "нестройный",
+      "meaning": "ungeordneten",
+      "pos": "Adjektiv"
+    },
+    "ни": {
+      "lemma": "ни",
+      "meaning": "auch nicht / auch immer",
+      "pos": "Partikel"
+    },
+    "никогда": {
+      "lemma": "никогда",
+      "meaning": "niemals",
+      "pos": "Adverb"
+    },
+    "ним": {
+      "lemma": "он",
+      "meaning": "ihm",
+      "pos": "Pronomen"
+    },
+    "них": {
+      "lemma": "они",
+      "meaning": "ihnen / ihnen",
+      "pos": "Pronomen"
+    },
+    "нищеты": {
+      "lemma": "нищета",
+      "meaning": "Armut",
+      "pos": "Nomen"
+    },
+    "но": {
+      "lemma": "но",
+      "meaning": "aber",
+      "pos": "Konjunktion"
+    },
+    "норовил": {
+      "lemma": "норовить",
+      "meaning": "trachtete",
+      "pos": "Verb"
+    },
+    "о": {
+      "lemma": "о",
+      "meaning": "über / von",
+      "pos": "Präposition"
+    },
+    "оба": {
+      "lemma": "оба",
+      "meaning": "beide",
+      "pos": "Zahlwort"
+    },
+    "обедать": {
+      "lemma": "обедать",
+      "meaning": "zu Mittag essen",
+      "pos": "Verb"
+    },
+    "обер": {
+      "lemma": "обер-офицер",
+      "meaning": "Ober-, Teil von обер-офицером",
+      "pos": "Nomen"
+    },
+    "одни": {
+      "lemma": "один",
+      "meaning": "nur / allein",
+      "pos": "Zahlwort"
+    },
+    "обнаружилось": {
+      "lemma": "обнаружиться",
+      "meaning": "es stellte sich heraus",
+      "pos": "Verb"
+    },
+    "обоим": {
+      "lemma": "оба",
+      "meaning": "beiden",
+      "pos": "Zahlwort"
+    },
+    "обратил": {
+      "lemma": "обратить",
+      "meaning": "verwandelte",
+      "pos": "Verb"
+    },
+    "обретения": {
+      "lemma": "обретение",
+      "meaning": "Auffindung",
+      "pos": "Nomen"
+    },
+    "обрюзг": {
+      "lemma": "обрюзгнуть",
+      "meaning": "wurde aufgedunsen",
+      "pos": "Verb"
+    },
+    "обучение": {
+      "lemma": "обучение",
+      "meaning": "Ausbildung",
+      "pos": "Nomen"
+    },
+    "объявил": {
+      "lemma": "объявить",
+      "meaning": "erklärte",
+      "pos": "Verb"
+    },
+    "объявила": {
+      "lemma": "объявить",
+      "meaning": "erklärte",
+      "pos": "Verb"
+    },
+    "объявляю": {
+      "lemma": "объявлять",
+      "meaning": "ich erkläre",
+      "pos": "Verb"
+    },
+    "объяснилось": {
+      "lemma": "объясниться",
+      "meaning": "es klärte sich",
+      "pos": "Verb"
+    },
+    "однако": {
+      "lemma": "однако",
+      "meaning": "jedoch",
+      "pos": "Konjunktion"
+    },
+    "одним": {
+      "lemma": "один",
+      "meaning": "einem",
+      "pos": "Zahlwort"
+    },
+    "одному": {
+      "lemma": "один",
+      "meaning": "einem",
+      "pos": "Zahlwort"
+    },
+    "оскорблений": {
+      "lemma": "оскорбление",
+      "meaning": "Beleidigungen",
+      "pos": "Nomen"
+    },
+    "особенно": {
+      "lemma": "особенно",
+      "meaning": "besonders",
+      "pos": "Adverb"
+    },
+    "особу": {
+      "lemma": "особа",
+      "meaning": "Person",
+      "pos": "Nomen"
+    },
+    "оставив": {
+      "lemma": "оставить",
+      "meaning": "zurücklassend",
+      "pos": "Verb"
+    },
+    "от": {
+      "lemma": "от",
+      "meaning": "von",
+      "pos": "Präposition"
+    },
+    "отделываться": {
+      "lemma": "отделываться",
+      "meaning": "sich abfinden / abspeisen",
+      "pos": "Verb"
+    },
+    "отказывал": {
+      "lemma": "отказывать",
+      "meaning": "verweigerte",
+      "pos": "Verb"
+    },
+    "отроду": {
+      "lemma": "отроду",
+      "meaning": "zeitlebens / von Geburt",
+      "pos": "Adverb"
+    },
+    "отца": {
+      "lemma": "отец",
+      "meaning": "Vaters",
+      "pos": "Nomen"
+    },
+    "отцом": {
+      "lemma": "отец",
+      "meaning": "Vater, Instrumental",
+      "pos": "Nomen"
+    },
+    "отцу": {
+      "lemma": "отец",
+      "meaning": "Vater, Wemfall",
+      "pos": "Nomen"
+    },
+    "отчасти": {
+      "lemma": "отчасти",
+      "meaning": "teilweise",
+      "pos": "Adverb"
+    },
+    "офицером": {
+      "lemma": "офицер",
+      "meaning": "Offizier",
+      "pos": "Nomen"
+    },
+    "очень": {
+      "lemma": "очень",
+      "meaning": "sehr",
+      "pos": "Adverb"
+    },
+    "очутившись": {
+      "lemma": "очутиться",
+      "meaning": "als er sich wiederfand",
+      "pos": "Verb"
+    },
+    "павловичем": {
+      "lemma": "Павлович",
+      "meaning": "Pawlowitsch, Instrumental",
+      "pos": "Name"
+    },
+    "павловичу": {
+      "lemma": "Павлович",
+      "meaning": "Pawlowitsch, Wemfall",
+      "pos": "Name"
+    },
+    "первая": {
+      "lemma": "первый",
+      "meaning": "erste",
+      "pos": "Zahlwort"
+    },
+    "первого": {
+      "lemma": "первый",
+      "meaning": "ersten",
+      "pos": "Zahlwort"
+    },
+    "перебрал": {
+      "lemma": "перебрать",
+      "meaning": "nahm zu viel",
+      "pos": "Verb"
+    },
+    "переменить": {
+      "lemma": "переменить",
+      "meaning": "wechseln",
+      "pos": "Verb"
+    },
+    "переписку": {
+      "lemma": "переписка",
+      "meaning": "Briefwechsel",
+      "pos": "Nomen"
+    },
+    "петрович": {
+      "lemma": "Петрович",
+      "meaning": "Petrowitsch, Vatersname",
+      "pos": "Name"
+    },
+    "петровича": {
+      "lemma": "Петрович",
+      "meaning": "Petrowitsch, Wesfall",
+      "pos": "Name"
+    },
+    "плед": {
+      "lemma": "плед",
+      "meaning": "Plaid / Decke",
+      "pos": "Nomen"
+    },
+    "по": {
+      "lemma": "по",
+      "meaning": "nach / durch / je",
+      "pos": "Präposition"
+    },
+    "повторяю": {
+      "lemma": "повторять",
+      "meaning": "ich wiederhole",
+      "pos": "Verb"
+    },
+    "погибавшим": {
+      "lemma": "погибать",
+      "meaning": "zugrunde gehenden",
+      "pos": "Partizip"
+    },
+    "подачками": {
+      "lemma": "подачка",
+      "meaning": "Almosen / Zuwendungen",
+      "pos": "Nomen"
+    },
+    "подачки": {
+      "lemma": "подачка",
+      "meaning": "Gabe / Almosen",
+      "pos": "Nomen"
+    },
+    "подросток": {
+      "lemma": "подросток",
+      "meaning": "Jugendlicher",
+      "pos": "Nomen"
+    },
+    "пожелал": {
+      "lemma": "пожелать",
+      "meaning": "wünschte",
+      "pos": "Verb"
+    },
+    "позаботься": {
+      "lemma": "позаботиться",
+      "meaning": "hätte sich gekümmert",
+      "pos": "Verb"
+    },
+    "пока": {
+      "lemma": "пока",
+      "meaning": "während / solange",
+      "pos": "Konjunktion"
+    },
+    "покончить": {
+      "lemma": "покончить",
+      "meaning": "abschließen",
+      "pos": "Verb"
+    },
+    "поленова": {
+      "lemma": "Поленов",
+      "meaning": "Polenow, Wesfall",
+      "pos": "Name"
+    },
+    "полчаса": {
+      "lemma": "полчаса",
+      "meaning": "halbe Stunde",
+      "pos": "Nomen"
+    },
+    "полюбил": {
+      "lemma": "полюбить",
+      "meaning": "gewann lieb",
+      "pos": "Verb"
+    },
+    "помещиков": {
+      "lemma": "помещик",
+      "meaning": "Gutsbesitzer, Mehrzahl",
+      "pos": "Nomen"
+    },
+    "посадила": {
+      "lemma": "посадить",
+      "meaning": "setzte",
+      "pos": "Verb"
+    },
+    "после": {
+      "lemma": "после",
+      "meaning": "nach",
+      "pos": "Präposition"
+    },
+    "поступить": {
+      "lemma": "поступить",
+      "meaning": "eintreten",
+      "pos": "Verb"
+    },
+    "потеряв": {
+      "lemma": "потерять",
+      "meaning": "nachdem er verloren hatte",
+      "pos": "Verb"
+    },
+    "потому": {
+      "lemma": "потому",
+      "meaning": "deshalb",
+      "pos": "Adverb"
+    },
+    "похоронил": {
+      "lemma": "похоронить",
+      "meaning": "begrub",
+      "pos": "Verb"
+    },
+    "почти": {
+      "lemma": "почти",
+      "meaning": "fast",
+      "pos": "Adverb"
+    },
+    "пощечину": {
+      "lemma": "пощечина",
+      "meaning": "Ohrfeige",
+      "pos": "Nomen"
+    },
+    "появился": {
+      "lemma": "появиться",
+      "meaning": "erschien",
+      "pos": "Verb"
+    },
+    "права": {
+      "lemma": "право",
+      "meaning": "Rechts",
+      "pos": "Nomen"
+    },
+    "правда": {
+      "lemma": "правда",
+      "meaning": "wahr / Wahrheit",
+      "pos": "Nomen"
+    },
+    "представить": {
+      "lemma": "представить",
+      "meaning": "sich vorstellen",
+      "pos": "Verb"
+    },
+    "представлялось": {
+      "lemma": "представляться",
+      "meaning": "erschien",
+      "pos": "Verb"
+    },
+    "прежде": {
+      "lemma": "прежде",
+      "meaning": "zuerst / früher",
+      "pos": "Adverb"
+    },
+    "прибавлю": {
+      "lemma": "прибавить",
+      "meaning": "ich füge hinzu",
+      "pos": "Verb"
+    },
+    "привязал": {
+      "lemma": "привязать",
+      "meaning": "band / gewann",
+      "pos": "Verb"
+    },
+    "приглядываясь": {
+      "lemma": "приглядываться",
+      "meaning": "den Vater ansehend",
+      "pos": "Verb"
+    },
+    "приезд": {
+      "lemma": "приезд",
+      "meaning": "Ankunft",
+      "pos": "Nomen"
+    },
+    "приезда": {
+      "lemma": "приезд",
+      "meaning": "Ankunft, Wesfall",
+      "pos": "Nomen"
+    },
+    "приезжал": {
+      "lemma": "приезжать",
+      "meaning": "kam an",
+      "pos": "Verb"
+    },
+    "приживальщики": {
+      "lemma": "приживальщик",
+      "meaning": "Schmarotzer / Kostgänger",
+      "pos": "Nomen"
+    },
+    "приключившейся": {
+      "lemma": "приключиться",
+      "meaning": "die sich ereignet hatte",
+      "pos": "Partizip"
+    },
+    "примирителя": {
+      "lemma": "примиритель",
+      "meaning": "Versöhners",
+      "pos": "Nomen"
+    },
+    "принял": {
+      "lemma": "принять",
+      "meaning": "nahm",
+      "pos": "Verb"
+    },
+    "припоминаемого": {
+      "lemma": "припоминать",
+      "meaning": "dessen man sich erinnert",
+      "pos": "Partizip"
+    },
+    "пробыл": {
+      "lemma": "пробыть",
+      "meaning": "blieb",
+      "pos": "Verb"
+    },
+    "пробыла": {
+      "lemma": "пробыть",
+      "meaning": "blieb",
+      "pos": "Verb"
+    },
+    "проживал": {
+      "lemma": "проживать",
+      "meaning": "lebte / wohnte",
+      "pos": "Verb"
+    },
+    "происходил": {
+      "lemma": "происходить",
+      "meaning": "stammte",
+      "pos": "Verb"
+    },
+    "промолвил": {
+      "lemma": "промолвить",
+      "meaning": "sagte",
+      "pos": "Verb"
+    },
+    "проч": {
+      "lemma": "прочее",
+      "meaning": "und so weiter",
+      "pos": "Nomen"
+    },
+    "прямо": {
+      "lemma": "прямо",
+      "meaning": "direkt",
+      "pos": "Adverb"
+    },
+    "пусть": {
+      "lemma": "пусть",
+      "meaning": "soll / möge",
+      "pos": "Partikel"
+    },
+    "пышущий": {
+      "lemma": "пыхать",
+      "meaning": "strotzend",
+      "pos": "Partizip"
+    },
+    "раз": {
+      "lemma": "раз",
+      "meaning": "Mal",
+      "pos": "Nomen"
+    },
+    "развратный": {
+      "lemma": "развратный",
+      "meaning": "lasterhaften",
+      "pos": "Adjektiv"
+    },
+    "разыскивает": {
+      "lemma": "разыскивать",
+      "meaning": "sucht",
+      "pos": "Verb"
+    },
+    "ранней": {
+      "lemma": "ранний",
+      "meaning": "frühen",
+      "pos": "Adjektiv"
+    },
+    "раскошеливается": {
+      "lemma": "раскошеливаться",
+      "meaning": "greift in die Tasche",
+      "pos": "Verb"
+    },
+    "расхныкался": {
+      "lemma": "расхныкаться",
+      "meaning": "fing an zu wimmern",
+      "pos": "Verb"
+    },
+    "ребенке": {
+      "lemma": "ребенок",
+      "meaning": "Kind",
+      "pos": "Nomen"
+    },
+    "решительно": {
+      "lemma": "решительно",
+      "meaning": "geradezu",
+      "pos": "Adverb"
+    },
+    "ровно": {
+      "lemma": "ровно",
+      "meaning": "genau",
+      "pos": "Adverb"
+    },
+    "рода": {
+      "lemma": "род",
+      "meaning": "Geschlechts",
+      "pos": "Nomen"
+    },
+    "родителем": {
+      "lemma": "родитель",
+      "meaning": "Vater / Erzeuger",
+      "pos": "Nomen"
+    },
+    "рос": {
+      "lemma": "расти",
+      "meaning": "wuchs auf",
+      "pos": "Verb"
+    },
+    "рубашонку": {
+      "lemma": "рубашонка",
+      "meaning": "Hemdchen",
+      "pos": "Nomen"
+    },
+    "руках": {
+      "lemma": "рука",
+      "meaning": "Händen",
+      "pos": "Nomen"
+    },
+    "с": {
+      "lemma": "с",
+      "meaning": "mit / von",
+      "pos": "Präposition"
+    },
+    "сам": {
+      "lemma": "сам",
+      "meaning": "selbst",
+      "pos": "Pronomen"
+    },
+    "самая": {
+      "lemma": "самый",
+      "meaning": "die wichtigste / selbst",
+      "pos": "Pronomen"
+    },
+    "самое": {
+      "lemma": "самый",
+      "meaning": "dasselbe",
+      "pos": "Pronomen"
+    },
+    "самой": {
+      "lemma": "самый",
+      "meaning": "derselben / eigenen",
+      "pos": "Pronomen"
+    },
+    "самому": {
+      "lemma": "сам",
+      "meaning": "selbst, Wemfall",
+      "pos": "Pronomen"
+    },
+    "самый": {
+      "lemma": "самый",
+      "meaning": "selbst / der ...ste",
+      "pos": "Pronomen"
+    },
+    "самых": {
+      "lemma": "самый",
+      "meaning": "frühesten / selbst",
+      "pos": "Pronomen"
+    },
+    "сбежала": {
+      "lemma": "сбежать",
+      "meaning": "lief davon",
+      "pos": "Verb"
+    },
+    "светлым": {
+      "lemma": "светлый",
+      "meaning": "hellem",
+      "pos": "Adjektiv"
+    },
+    "свидание": {
+      "lemma": "свидание",
+      "meaning": "Zusammenkunft",
+      "pos": "Nomen"
+    },
+    "свидании": {
+      "lemma": "свидание",
+      "meaning": "Zusammenkunft, Ortsform",
+      "pos": "Nomen"
+    },
+    "своего": {
+      "lemma": "свой",
+      "meaning": "seines",
+      "pos": "Pronomen"
+    },
+    "своей": {
+      "lemma": "свой",
+      "meaning": "seiner",
+      "pos": "Pronomen"
+    },
+    "своем": {
+      "lemma": "свой",
+      "meaning": "seinem",
+      "pos": "Pronomen"
+    },
+    "своим": {
+      "lemma": "свой",
+      "meaning": "seinem",
+      "pos": "Pronomen"
+    },
+    "своими": {
+      "lemma": "свой",
+      "meaning": "seinen",
+      "pos": "Pronomen"
+    },
+    "свой": {
+      "lemma": "свой",
+      "meaning": "sein",
+      "pos": "Pronomen"
+    },
+    "свою": {
+      "lemma": "свой",
+      "meaning": "seine",
+      "pos": "Pronomen"
+    },
+    "свысока": {
+      "lemma": "свысока",
+      "meaning": "von oben herab",
+      "pos": "Adverb"
+    },
+    "сделала": {
+      "lemma": "сделать",
+      "meaning": "tat",
+      "pos": "Verb"
+    },
+    "сделкам": {
+      "lemma": "сделка",
+      "meaning": "Geschäften",
+      "pos": "Nomen"
+    },
+    "себе": {
+      "lemma": "себя",
+      "meaning": "sich",
+      "pos": "Pronomen"
+    },
+    "семейка": {
+      "lemma": "семейка",
+      "meaning": "Familie, verkleinernd",
+      "pos": "Nomen"
+    },
+    "семейная": {
+      "lemma": "семейный",
+      "meaning": "Familien-",
+      "pos": "Adjektiv"
+    },
+    "семейства": {
+      "lemma": "семейство",
+      "meaning": "Familie",
+      "pos": "Nomen"
+    },
+    "семействе": {
+      "lemma": "семейство",
+      "meaning": "Familie, Ortsform",
+      "pos": "Nomen"
+    },
+    "семинаристом": {
+      "lemma": "семинарист",
+      "meaning": "Seminaristen",
+      "pos": "Nomen"
+    },
+    "сентиментален": {
+      "lemma": "сентиментальный",
+      "meaning": "sentimental",
+      "pos": "Adjektiv"
+    },
+    "серьезно": {
+      "lemma": "серьезно",
+      "meaning": "ernst",
+      "pos": "Adverb"
+    },
+    "сиротах": {
+      "lemma": "сирота",
+      "meaning": "Waisen",
+      "pos": "Nomen"
+    },
+    "сказать": {
+      "lemma": "сказать",
+      "meaning": "sagen",
+      "pos": "Verb"
+    },
+    "скоро": {
+      "lemma": "скоро",
+      "meaning": "bald",
+      "pos": "Adverb"
+    },
+    "славу": {
+      "lemma": "слава",
+      "meaning": "Ruhm",
+      "pos": "Nomen"
+    },
+    "слезами": {
+      "lemma": "слеза",
+      "meaning": "Tränen",
+      "pos": "Nomen"
+    },
+    "слишком": {
+      "lemma": "слишком",
+      "meaning": "zu / allzu",
+      "pos": "Adverb"
+    },
+    "служил": {
+      "lemma": "служить",
+      "meaning": "diente",
+      "pos": "Verb"
+    },
+    "случаю": {
+      "lemma": "случай",
+      "meaning": "Fall / Anlass",
+      "pos": "Nomen"
+    },
+    "случаях": {
+      "lemma": "случай",
+      "meaning": "Fällen",
+      "pos": "Nomen"
+    },
+    "случилось": {
+      "lemma": "случиться",
+      "meaning": "geschah",
+      "pos": "Verb"
+    },
+    "смерти": {
+      "lemma": "смерть",
+      "meaning": "Tod",
+      "pos": "Nomen"
+    },
+    "со": {
+      "lemma": "с",
+      "meaning": "mit",
+      "pos": "Präposition"
+    },
+    "совершеннолетия": {
+      "lemma": "совершеннолетие",
+      "meaning": "Volljährigkeit",
+      "pos": "Nomen"
+    },
+    "совсем": {
+      "lemma": "совсем",
+      "meaning": "ganz",
+      "pos": "Adverb"
+    },
+    "сообщу": {
+      "lemma": "сообщить",
+      "meaning": "ich werde berichten",
+      "pos": "Verb"
+    },
+    "состоялось": {
+      "lemma": "состояться",
+      "meaning": "fand statt",
+      "pos": "Verb"
+    },
+    "сосчитать": {
+      "lemma": "сосчитать",
+      "meaning": "zählen",
+      "pos": "Verb"
+    },
+    "сошлась": {
+      "lemma": "сойтись",
+      "meaning": "kam zusammen",
+      "pos": "Verb"
+    },
+    "списавшись": {
+      "lemma": "списаться",
+      "meaning": "nachdem er geschrieben hatte",
+      "pos": "Verb"
+    },
+    "спустя": {
+      "lemma": "спустя",
+      "meaning": "später",
+      "pos": "Präposition"
+    },
+    "ссору": {
+      "lemma": "ссора",
+      "meaning": "Streit",
+      "pos": "Nomen"
+    },
+    "ста": {
+      "lemma": "сто",
+      "meaning": "hundert",
+      "pos": "Zahlwort"
+    },
+    "старце": {
+      "lemma": "старец",
+      "meaning": "Starez, Ortsform",
+      "pos": "Nomen"
+    },
+    "старшего": {
+      "lemma": "старший",
+      "meaning": "älteren",
+      "pos": "Adjektiv"
+    },
+    "старшему": {
+      "lemma": "старший",
+      "meaning": "ältesten",
+      "pos": "Adjektiv"
+    },
+    "старшим": {
+      "lemma": "старший",
+      "meaning": "älteren",
+      "pos": "Adjektiv"
+    },
+    "статный": {
+      "lemma": "статный",
+      "meaning": "stattlich",
+      "pos": "Adjektiv"
+    },
+    "стоимость": {
+      "lemma": "стоимость",
+      "meaning": "Wert",
+      "pos": "Nomen"
+    },
+    "столам": {
+      "lemma": "стол",
+      "meaning": "Tischen",
+      "pos": "Nomen"
+    },
+    "считали": {
+      "lemma": "считать",
+      "meaning": "hielten",
+      "pos": "Verb"
+    },
+    "так": {
+      "lemma": "так",
+      "meaning": "so",
+      "pos": "Adverb"
+    },
+    "таким": {
+      "lemma": "такой",
+      "meaning": "solchen",
+      "pos": "Pronomen"
+    },
+    "такого": {
+      "lemma": "такой",
+      "meaning": "solchen",
+      "pos": "Pronomen"
+    },
+    "такой": {
+      "lemma": "такой",
+      "meaning": "solcher",
+      "pos": "Pronomen"
+    },
+    "тем": {
+      "lemma": "тот",
+      "meaning": "dem / desto",
+      "pos": "Pronomen"
+    },
+    "тени": {
+      "lemma": "тень",
+      "meaning": "Schatten",
+      "pos": "Nomen"
+    },
+    "темной": {
+      "lemma": "темный",
+      "meaning": "dunklen",
+      "pos": "Adjektiv"
+    },
+    "теперь": {
+      "lemma": "теперь",
+      "meaning": "jetzt",
+      "pos": "Adverb"
+    },
+    "терпение": {
+      "lemma": "терпение",
+      "meaning": "Geduld",
+      "pos": "Nomen"
+    },
+    "тихо": {
+      "lemma": "тихо",
+      "meaning": "leise",
+      "pos": "Adverb"
+    },
+    "то": {
+      "lemma": "то",
+      "meaning": "das / so",
+      "pos": "Pronomen"
+    },
+    "тогда": {
+      "lemma": "тогда",
+      "meaning": "damals",
+      "pos": "Adverb"
+    },
+    "того": {
+      "lemma": "тот",
+      "meaning": "dessen / da",
+      "pos": "Pronomen"
+    },
+    "только": {
+      "lemma": "только",
+      "meaning": "nur",
+      "pos": "Partikel"
+    },
+    "том": {
+      "lemma": "тот",
+      "meaning": "dem",
+      "pos": "Pronomen"
+    },
+    "тонких": {
+      "lemma": "тонкий",
+      "meaning": "feinen",
+      "pos": "Adjektiv"
+    },
+    "тот": {
+      "lemma": "тот",
+      "meaning": "jener",
+      "pos": "Pronomen"
+    },
+    "тотчас": {
+      "lemma": "тотчас",
+      "meaning": "sofort",
+      "pos": "Adverb"
+    },
+    "трагической": {
+      "lemma": "трагический",
+      "meaning": "tragischen",
+      "pos": "Adjektiv"
+    },
+    "требовать": {
+      "lemma": "требовать",
+      "meaning": "fordern",
+      "pos": "Verb"
+    },
+    "трепетал": {
+      "lemma": "трепетать",
+      "meaning": "zitterte",
+      "pos": "Verb"
+    },
+    "тринадцать": {
+      "lemma": "тринадцать",
+      "meaning": "dreizehn",
+      "pos": "Zahlwort"
+    },
+    "трудно": {
+      "lemma": "трудно",
+      "meaning": "schwer",
+      "pos": "Adverb"
+    },
+    "туп": {
+      "lemma": "тупой",
+      "meaning": "stumpf / beschränkt",
+      "pos": "Adjektiv"
+    },
+    "тянул": {
+      "lemma": "тянуть",
+      "meaning": "zögerte / zog hin",
+      "pos": "Verb"
+    },
+    "увезла": {
+      "lemma": "увезти",
+      "meaning": "brachte weg",
+      "pos": "Verb"
+    },
+    "увидал": {
+      "lemma": "увидать",
+      "meaning": "sah",
+      "pos": "Verb"
+    },
+    "увидали": {
+      "lemma": "увидать",
+      "meaning": "sahen",
+      "pos": "Verb"
+    },
+    "увозит": {
+      "lemma": "увозить",
+      "meaning": "nimmt mit / fährt weg",
+      "pos": "Verb"
+    },
+    "угадав": {
+      "lemma": "угадать",
+      "meaning": "nachdem er erraten hatte",
+      "pos": "Verb"
+    },
+    "угодно": {
+      "lemma": "угодно",
+      "meaning": "beliebt / recht",
+      "pos": "Adverb"
+    },
+    "удивившись": {
+      "lemma": "удивиться",
+      "meaning": "verwundert",
+      "pos": "Verb"
+    },
+    "уж": {
+      "lemma": "уж",
+      "meaning": "schon / doch",
+      "pos": "Partikel"
+    },
+    "уже": {
+      "lemma": "уже",
+      "meaning": "schon",
+      "pos": "Adverb"
+    },
+    "уживаются": {
+      "lemma": "уживаться",
+      "meaning": "kommen miteinander aus",
+      "pos": "Verb"
+    },
+    "узнав": {
+      "lemma": "узнать",
+      "meaning": "als er erfahren hatte",
+      "pos": "Verb"
+    },
+    "узнал": {
+      "lemma": "узнать",
+      "meaning": "erfuhr / erkannte",
+      "pos": "Verb"
+    },
+    "указал": {
+      "lemma": "указать",
+      "meaning": "zeigte",
+      "pos": "Verb"
+    },
+    "указать": {
+      "lemma": "указать",
+      "meaning": "zeigen",
+      "pos": "Verb"
+    },
+    "умер": {
+      "lemma": "умереть",
+      "meaning": "starb",
+      "pos": "Verb"
+    },
+    "умерла": {
+      "lemma": "умереть",
+      "meaning": "starb",
+      "pos": "Verb"
+    },
+    "участие": {
+      "lemma": "участие",
+      "meaning": "Anteilnahme",
+      "pos": "Nomen"
+    },
+    "ученого": {
+      "lemma": "ученый",
+      "meaning": "gelehrten",
+      "pos": "Adjektiv"
+    },
+    "учителем": {
+      "lemma": "учитель",
+      "meaning": "Lehrer",
+      "pos": "Nomen"
+    },
+    "фанатик": {
+      "lemma": "фанатик",
+      "meaning": "Fanatiker",
+      "pos": "Nomen"
+    },
+    "федоровичем": {
+      "lemma": "Федорович",
+      "meaning": "Fjodorowitsch, Instrumental",
+      "pos": "Name"
+    },
+    "федором": {
+      "lemma": "Федор",
+      "meaning": "Fjodor, Instrumental",
+      "pos": "Name"
+    },
+    "федору": {
+      "lemma": "Федор",
+      "meaning": "Fjodor, Wemfall",
+      "pos": "Name"
+    },
+    "формальный": {
+      "lemma": "формальный",
+      "meaning": "förmlichen",
+      "pos": "Adjektiv"
+    },
+    "характерная": {
+      "lemma": "характерный",
+      "meaning": "charakteristische",
+      "pos": "Adjektiv"
+    },
+    "хватило": {
+      "lemma": "хватить",
+      "meaning": "reichte",
+      "pos": "Verb"
+    },
+    "хоронили": {
+      "lemma": "хоронить",
+      "meaning": "begruben",
+      "pos": "Verb"
+    },
+    "хотя": {
+      "lemma": "хотя",
+      "meaning": "obwohl",
+      "pos": "Konjunktion"
+    },
+    "хочет": {
+      "lemma": "хотеть",
+      "meaning": "will",
+      "pos": "Verb"
+    },
+    "человек": {
+      "lemma": "человек",
+      "meaning": "Mensch",
+      "pos": "Nomen"
+    },
+    "чем": {
+      "lemma": "что",
+      "meaning": "was / als",
+      "pos": "Pronomen"
+    },
+    "черта": {
+      "lemma": "черта",
+      "meaning": "Zug / Eigenschaft",
+      "pos": "Nomen"
+    },
+    "честный": {
+      "lemma": "честный",
+      "meaning": "ehrlicher",
+      "pos": "Adjektiv"
+    },
+    "четыре": {
+      "lemma": "четыре",
+      "meaning": "vier",
+      "pos": "Zahlwort"
+    },
+    "чистыми": {
+      "lemma": "чистый",
+      "meaning": "baren / reinen",
+      "pos": "Adjektiv"
+    },
+    "членов": {
+      "lemma": "член",
+      "meaning": "Mitglieder",
+      "pos": "Nomen"
+    },
+    "члены": {
+      "lemma": "член",
+      "meaning": "Mitglieder",
+      "pos": "Nomen"
+    },
+    "чрезвычайное": {
+      "lemma": "чрезвычайный",
+      "meaning": "außerordentlichen",
+      "pos": "Adjektiv"
+    },
+    "что": {
+      "lemma": "что",
+      "meaning": "dass / was",
+      "pos": "Konjunktion"
+    },
+    "чтобы": {
+      "lemma": "чтобы",
+      "meaning": "damit / dass",
+      "pos": "Konjunktion"
+    },
+    "чувствительностях": {
+      "lemma": "чувствительность",
+      "meaning": "Rührseligkeiten",
+      "pos": "Nomen"
+    },
+    "чужим": {
+      "lemma": "чужой",
+      "meaning": "fremden",
+      "pos": "Adjektiv"
+    },
+    "чьи": {
+      "lemma": "чей",
+      "meaning": "wessen",
+      "pos": "Pronomen"
+    },
+    "шел": {
+      "lemma": "идти",
+      "meaning": "ging / lief",
+      "pos": "Verb"
+    },
+    "эксплуатировать": {
+      "lemma": "эксплуатировать",
+      "meaning": "ausnutzen",
+      "pos": "Verb"
+    },
+    "эта": {
+      "lemma": "этот",
+      "meaning": "diese",
+      "pos": "Pronomen"
+    },
+    "этаких": {
+      "lemma": "этакий",
+      "meaning": "solcher",
+      "pos": "Pronomen"
+    },
+    "эти": {
+      "lemma": "этот",
+      "meaning": "diese",
+      "pos": "Pronomen"
+    },
+    "этого": {
+      "lemma": "этот",
+      "meaning": "dieses",
+      "pos": "Pronomen"
+    },
+    "этом": {
+      "lemma": "этот",
+      "meaning": "diesem",
+      "pos": "Pronomen"
+    },
+    "этот": {
+      "lemma": "этот",
+      "meaning": "dieser",
+      "pos": "Pronomen"
+    },
+    "эту": {
+      "lemma": "этот",
+      "meaning": "diese",
+      "pos": "Pronomen"
+    },
+    "юности": {
+      "lemma": "юность",
+      "meaning": "Jugend",
+      "pos": "Nomen"
+    },
+    "юноша": {
+      "lemma": "юноша",
+      "meaning": "Jüngling",
+      "pos": "Nomen"
+    },
+    "юношу": {
+      "lemma": "юноша",
+      "meaning": "Jüngling, Wenfall",
+      "pos": "Nomen"
+    },
+    "явилась": {
+      "lemma": "явиться",
+      "meaning": "erschien",
+      "pos": "Verb"
+    },
+    "явился": {
+      "lemma": "явиться",
+      "meaning": "erschien",
+      "pos": "Verb"
+    },
     "у": {
       "lemma": "у",
       "meaning": "bei; у него было: er hatte",
@@ -1341,6 +3751,14 @@
             "Stunde"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 27
+        }
       ]
     },
     {
@@ -1771,6 +4189,20 @@
             "Bruder",
             "Stunde"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 27
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 111,
+          "end": 125
         }
       ]
     },
@@ -2216,6 +4648,20 @@
             "Stunde"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:title",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
+        }
       ]
     },
     {
@@ -2541,6 +4987,14 @@
             "Onkel"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
+        }
       ]
     },
     {
@@ -2864,6 +5318,20 @@
             "Stunde",
             "Papa"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
         }
       ]
     },
@@ -3249,6 +5717,20 @@
             "Nase"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        }
       ]
     },
     {
@@ -3532,6 +6014,20 @@
             "ja"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 138,
+          "end": 257
+        }
       ]
     },
     {
@@ -3755,6 +6251,20 @@
         {
           "prompt": "Карамазов",
           "answer": "Familienname"
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:4",
+          "start": 0,
+          "end": 98
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:22",
+          "start": 136,
+          "end": 256
         }
       ]
     },
@@ -4030,6 +6540,20 @@
             "Dorf",
             "Stunde"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
         }
       ]
     },
@@ -4346,6 +6870,14 @@
             "Dorf",
             "Stunde"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
         }
       ]
     },
@@ -4675,6 +7207,20 @@
             "Sohn"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        }
       ]
     },
     {
@@ -4930,6 +7476,20 @@
             "Satzanfang über den dritten Sohn"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        }
       ]
     },
     {
@@ -5006,6 +7566,14 @@
             "etwa hunderttausend Rubel"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        }
       ]
     },
     {
@@ -5072,6 +7640,14 @@
             "Grigori holt die Kinder"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:12",
+          "start": 1406,
+          "end": 1563
+        }
       ]
     },
     {
@@ -5130,6 +7706,20 @@
             "Starez im Kloster",
             "Wohltäter der Kinder"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:13",
+          "start": 0,
+          "end": 83
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:13",
+          "start": 355,
+          "end": 621
         }
       ]
     },
@@ -5224,6 +7814,20 @@
             "beide Kinder werden mitgenommen"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:15",
+          "start": 140,
+          "end": 317
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:15",
+          "start": 3065,
+          "end": 3190
+        }
       ]
     },
     {
@@ -5284,6 +7888,20 @@
             "zum ersten Mal zusammen",
             "etwa hunderttausend Rubel"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:22",
+          "start": 0,
+          "end": 135
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:22",
+          "start": 136,
+          "end": 256
         }
       ]
     },
@@ -5373,6 +7991,20 @@
             "Mitja bleibt beim Vater zurück",
             "blieb zwei Jahre am Gymnasium"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 683,
+          "end": 910
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:14",
+          "start": 1450,
+          "end": 2092
         }
       ]
     },
@@ -5484,6 +8116,26 @@
             "Gutsbesitzer des Kreises"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 0,
+          "end": 137
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:15",
+          "start": 3065,
+          "end": 3190
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:13",
+          "start": 355,
+          "end": 621
+        }
       ]
     },
     {
@@ -5572,6 +8224,20 @@
             "wie ein eigenes Kind"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:16",
+          "start": 0,
+          "end": 179
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:16",
+          "start": 517,
+          "end": 762
+        }
       ]
     },
     {
@@ -5646,6 +8312,20 @@
         {
           "prompt": "Алексея",
           "answer": "Vorname"
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:17",
+          "start": 0,
+          "end": 376
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:17",
+          "start": 638,
+          "end": 996
         }
       ]
     },
@@ -5733,6 +8413,20 @@
             "Sorge um den Starez",
             "im Kloster"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:18",
+          "start": 669,
+          "end": 784
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:19",
+          "start": 0,
+          "end": 373
         }
       ]
     },
@@ -5849,6 +8543,26 @@
             "das Grab der Mutter"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:20",
+          "start": 0,
+          "end": 190
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:21",
+          "start": 0,
+          "end": 131
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:21",
+          "start": 633,
+          "end": 741
+        }
       ]
     },
     {
@@ -5936,6 +8650,20 @@
             "Aljoscha wurde bestürzt"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:23",
+          "start": 0,
+          "end": 87
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:23",
+          "start": 88,
+          "end": 269
+        }
       ]
     },
     {
@@ -6022,6 +8750,20 @@
             "hat den Kurs nicht beendet",
             "Sorge um den Starez"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:24",
+          "start": 0,
+          "end": 74
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:24",
+          "start": 409,
+          "end": 514
         }
       ]
     },
@@ -6131,6 +8873,26 @@
             "alle liebten den Jüngling"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:25",
+          "start": 679,
+          "end": 739
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:25",
+          "start": 1069,
+          "end": 1274
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:26",
+          "start": 1904,
+          "end": 1958
+        }
       ]
     },
     {
@@ -6217,6 +8979,20 @@
             "das Grab der Mutter",
             "hat den Kurs nicht beendet"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:27",
+          "start": 0,
+          "end": 35
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:28",
+          "start": 0,
+          "end": 154
         }
       ]
     },
@@ -6349,6 +9125,26 @@
             "neunzehnjährig"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:29",
+          "start": 0,
+          "end": 152
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:30",
+          "start": 0,
+          "end": 80
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:31",
+          "start": 0,
+          "end": 37
+        }
       ]
     },
     {
@@ -6435,6 +9231,20 @@
             "wohnt im Haus des Vaters",
             "Sorge um den Starez"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:33",
+          "start": 161,
+          "end": 280
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:34",
+          "start": 73,
+          "end": 185
         }
       ]
     },
@@ -6551,6 +9361,26 @@
             "das Grab der Mutter"
           ]
         }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:35",
+          "start": 2009,
+          "end": 2077
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:36",
+          "start": 0,
+          "end": 142
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:36",
+          "start": 219,
+          "end": 295
+        }
       ]
     },
     {
@@ -6666,6 +9496,26 @@
             "ins Kloster eintreten",
             "wie ein eigenes Kind"
           ]
+        }
+      ],
+      "openingSpans": [
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:38",
+          "start": 0,
+          "end": 173
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:39",
+          "start": 0,
+          "end": 39
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:39",
+          "start": 737,
+          "end": 959
         }
       ]
     }

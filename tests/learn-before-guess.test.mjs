@@ -21,6 +21,7 @@ test("Tage 1 bis 12 zeigen die Wörter, bevor sie geraten werden", () => {
   for (const session of course.sessions.filter((item) => item.day <= 12)) {
     const steps = introLessonSteps(session);
     const kinds = steps.map((step) => step.kind);
+    assert.equal(kinds[0], "opening", `Tag ${session.day}: Lektion beginnt nicht mit dem Text`);
     const learnAt = kinds.indexOf("forms");
     const guessAt = kinds.indexOf("practice");
     const letterGuessAt = kinds.indexOf("letters-practice");
@@ -55,6 +56,7 @@ test("Tage 13 bis 31 zeigen Formen oder Lerntexte vor dem Abschluss", () => {
   for (const session of course.sessions.filter((item) => item.day > 12)) {
     const steps = laterLessonSteps(session);
     const kinds = steps.map((step) => step.kind);
+    assert.equal(kinds[0], "opening", `Tag ${session.day}: Lektion beginnt nicht mit dem Text`);
     const closeAt = kinds.indexOf("close");
     const sourceAt = kinds.indexOf("source");
     assert.ok(sourceAt >= 0 && sourceAt < closeAt, `Tag ${session.day}: Original fehlt vor dem Abschluss`);

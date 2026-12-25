@@ -95,6 +95,7 @@ export type SessionDef = {
   introduce: string[];
   forms?: string[];
   formNotes?: Record<string, string>;
+  openingSpans?: Span[];
   sourceSpans: Span[];
   practice?: PracticeItem[];
   audio?: string[];
