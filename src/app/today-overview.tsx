@@ -43,7 +43,9 @@ export function TodayOverview({
         {course.sessions.map((session) => {
           const standing = dayStanding(session.day, progress.day, progress.completedDays);
           const done = progress.completedDays.includes(session.day) || session.day < progress.day;
-          const label = `Tag ${session.day} · ${session.title}`;
+          const label = session.chapter
+            ? `Tag ${session.day} · Kapitel ${session.chapter} · ${session.title}`
+            : `Tag ${session.day} · ${session.title}`;
           if (standing === "later") {
             return (
               <li key={session.day}>

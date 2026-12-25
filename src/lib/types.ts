@@ -86,6 +86,7 @@ export type PracticeItem = {
 
 export type SessionDef = {
   day: number;
+  chapter?: number;
   module?: string;
   title: string;
   letters: string[];
@@ -93,6 +94,8 @@ export type SessionDef = {
   introduce: string[];
   forms?: string[];
   formNotes?: Record<string, string>;
+  verbs?: string[];
+  verbNotes?: Record<string, string>;
   openingSpans?: Span[];
   sourceSpans: Span[];
   practice?: PracticeItem[];

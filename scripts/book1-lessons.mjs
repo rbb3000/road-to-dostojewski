@@ -1,0 +1,56 @@
+/**
+ * Book I lesson plan. Each lesson opens on complete Russian sentences.
+ * Sentence indexes follow the source paragraph, never rewritten.
+ */
+export const book1Lessons = [
+  { chapter: 1, paragraph: 10, opening: [0], more: [1], title: "Dritter Sohn", close: "wessen Sohn Alexej ist", answer: "der dritte Sohn Fjodors", wrong: ["der erste Sohn Fjodors", "der Diener des Hauses", "der Starez im Kloster"] },
+  { chapter: 1, paragraph: 10, opening: [2], more: [3], title: "Fjodor beginnt klein", close: "wie Fjodor laut dieser Stelle anfing", answer: "fast ohne etwas", wrong: ["als reicher Erbe", "als Mönch", "als General"] },
+  { chapter: 1, paragraph: 11, opening: [0], more: [1], title: "Zwei Ehen, drei Söhne", close: "von welcher Frau Dmitri stammt", answer: "von der ersten Frau", wrong: ["von der zweiten Frau", "von der Generalin", "von Grigori"] },
+  { chapter: 1, paragraph: 11, opening: [7], more: [9], title: "Die Entführung", close: "was Adelaida besonders reizte", answer: "die Entführung", wrong: ["eine Klosterregel", "ein Erbstreit", "eine Gerichtsrede"] },
+  { chapter: 1, paragraph: 12, opening: [0], more: [1], title: "Adelaida verachtet ihn", close: "was Adelaida nach der Entführung für ihren Mann empfand", answer: "nur Verachtung", wrong: ["tiefe Liebe", "Angst vor dem Kloster", "Dankbarkeit"] },
+  { chapter: 1, paragraph: 12, opening: [7], more: [13], title: "Mitja bleibt zurück", close: "wen sie bei Fjodor zurücklässt", answer: "den dreijährigen Mitja", wrong: ["Iwan und Alexej", "den Starez", "die Generalin"] },
+  { chapter: 1, paragraph: 12, opening: [18, 19], more: [21], title: "Tod in Petersburg", close: "wo die Nachricht vom Tod der Frau eintrifft", answer: "bei der Familie der Frau", wrong: ["im Kloster", "bei Mitja in der Schule", "beim Starez"] },
+
+  { chapter: 2, paragraph: 13, opening: [0, 1], more: [], title: "Der Vater vergisst das Kind", close: "was Fjodor mit dem Kind tat", answer: "er vergaß es ganz", wrong: ["er brachte es ins Kloster", "er schickte es zu Iwan", "er machte es zum Erben"] },
+  { chapter: 2, paragraph: 13, opening: [2], more: [3], title: "Grigori nimmt Mitja auf", close: "wer den dreijährigen Mitja aufnahm", answer: "der Diener Grigori", wrong: ["Fjodor selbst", "Iwan", "der Starez"] },
+  { chapter: 2, paragraph: 13, opening: [13], more: [12], title: "Miusow will das Kind", close: "was Miusow Fjodor erklärte", answer: "er wollte die Erziehung übernehmen", wrong: ["er wollte Mönch werden", "er wollte das Haus kaufen", "er wollte Mitja vergessen"] },
+  { chapter: 2, paragraph: 14, opening: [0], more: [2], title: "Dmitri und sein Vermögen", close: "woran Dmitri als einziger Sohn glaubte", answer: "dass er ein Vermögen habe", wrong: ["dass er Starez werde", "dass er keine Brüder habe", "dass Grigori sein Vater sei"] },
+  { chapter: 2, paragraph: 14, opening: [3], more: [5], title: "Dmitri sieht den Vater", close: "wann Dmitri den Vater zum ersten Mal sah", answer: "nach der Volljährigkeit", wrong: ["als Dreijähriger", "im Kloster als Kind", "nie"] },
+  { chapter: 2, paragraph: 14, opening: [12], more: [10], title: "Die anderen Söhne", close: "wovon der Erzähler als Nächstes erzählen will", answer: "von den beiden anderen Söhnen", wrong: ["vom Prozess", "vom Epilog", "von einem späteren Buch"] },
+
+  { chapter: 3, paragraph: 15, opening: [0, 1], more: [2], title: "Zweite Ehe", close: "wie lange die zweite Ehe dauerte", answer: "etwa acht Jahre", wrong: ["drei Monate", "zwanzig Jahre", "einen Monat"] },
+  { chapter: 3, paragraph: 15, opening: [18], more: [19], title: "Iwan und Alexej", close: "wen Sofja Fjodor gebar", answer: "Iwan und Alexej", wrong: ["nur Dmitri", "nur Grigori", "die Generalin"] },
+  { chapter: 3, paragraph: 15, opening: [20, 21], more: [], title: "Die Kinder werden vergessen", close: "wer die beiden Knaben in der Hütte fand", answer: "die Generalin", wrong: ["Fjodor", "Dmitri", "der Starez"] },
+  { chapter: 3, paragraph: 16, opening: [0], more: [4], title: "Die Generalin kommt", close: "wohin die Generalin die Kinder bringt", answer: "zu sich", wrong: ["ins Haus Fjodors", "zu Dmitri", "in die Schule Iwans"] },
+  { chapter: 3, paragraph: 17, opening: [3], more: [7], title: "Jefim Petrowitsch", close: "wer Haupterbe der Alten wurde", answer: "Jefim Petrowitsch", wrong: ["Fjodor", "Grigori", "Dmitri"] },
+  { chapter: 3, paragraph: 17, opening: [30, 31], more: [], title: "Der Autor kommt", close: "wer zu dieser Zeit selbst ankam", answer: "der Autor des Artikels", wrong: ["die Generalin", "Adelaida", "Sofja"] },
+  { chapter: 3, paragraph: 18, opening: [3], more: [8], title: "Iwan beim Vater", close: "wo Iwan sich niederlässt", answer: "im Haus des Vaters", wrong: ["im Kloster", "bei Dmitri", "bei der Generalin"] },
+  { chapter: 3, paragraph: 19, opening: [0], more: [1], title: "Iwans Anlass", close: "auf wessen Bitte Iwan kam", answer: "auf Bitte Dmitris", wrong: ["auf Bitte der Generalin", "auf Bitte Sofjas", "auf Bitte des Starez"] },
+  { chapter: 3, paragraph: 20, opening: [0], more: [], title: "Vermittler", close: "welche Rolle Iwan damals hatte", answer: "Vermittler zwischen Vater und Dmitri", wrong: ["Richter im Kloster", "Diener Grigoris", "Lehrer Mitjas"] },
+  { chapter: 3, paragraph: 21, opening: [0], more: [4], title: "Die Familie beisammen", close: "wo Alexej schon seit etwa einem Jahr lebte", answer: "im Kloster", wrong: ["bei Dmitri", "in Petersburg", "bei der Generalin"] },
+
+  { chapter: 4, paragraph: 22, opening: [0, 1], more: [], title: "Alter der Brüder", close: "wie alt Alexej damals war", answer: "zwanzig", wrong: ["neunzehn", "achtundzwanzig", "vierundzwanzig"] },
+  { chapter: 4, paragraph: 22, opening: [10, 11], more: [], title: "Das Gesicht der Mutter", close: "was Alexej vom Gesicht der Mutter behielt", answer: "es war verzückt, aber schön", wrong: ["es war das Gesicht Fjodors", "er hatte es ganz vergessen", "es war das Gesicht des Starez"] },
+  { chapter: 4, paragraph: 23, opening: [0, 1], more: [], title: "Alle liebten ihn", close: "wie Aljoscha im Haus des Wohltäters galt", answer: "wie ein eigenes Kind", wrong: ["wie ein Diener", "wie ein Fremder", "wie ein Richter"] },
+  { chapter: 4, paragraph: 24, opening: [0, 2], more: [], title: "Nach Jefims Tod", close: "worum sich Aljoscha nie kümmerte", answer: "auf wessen Kosten er lebte", wrong: ["ob Iwan studierte", "wo Mitja wohnte", "wer Starez war"] },
+  { chapter: 4, paragraph: 25, opening: [0], more: [6], title: "Aljoscha sucht das Grab", close: "was sich bald zeigte", answer: "er suchte das Grab der Mutter", wrong: ["er wollte heiraten", "er suchte Dmitri", "er floh nach Italien"] },
+  { chapter: 4, paragraph: 25, opening: [10], more: [], title: "Der Vater weiß das Grab nicht", close: "warum Fjodor das Grab nicht zeigen konnte", answer: "er war nie wieder dort", wrong: ["er war damals verreist", "Grigori hatte es verboten", "das Grab lag in Odessa"] },
+  { chapter: 4, paragraph: 26, opening: [5], more: [1], title: "Fjodor kehrt zurück", close: "wann Fjodor endgültig zurückkam", answer: "etwa drei Jahre vor Aljoschas Ankunft", wrong: ["am Tag von Sofjas Tod", "nach dem Prozess", "nie"] },
+  { chapter: 4, paragraph: 26, opening: [16, 18], more: [], title: "Grigori zeigt das Grab", close: "wer Aljoscha das Grab zeigte", answer: "Grigori", wrong: ["Fjodor", "Iwan", "der Starez"] },
+  { chapter: 4, paragraph: 27, opening: [0, 4], more: [], title: "Das Gesicht des Vaters", close: "was der Erzähler über Fjodor schon gesagt hatte", answer: "dass er aufgedunsen war", wrong: ["dass er Mönch war", "dass er jung aussah", "dass er stumm war"] },
+  { chapter: 4, paragraph: 28, opening: [0, 1], more: [2], title: "Wunsch ins Kloster", close: "was Aljoscha dem Vater erklärte", answer: "er will ins Kloster eintreten", wrong: ["er will nach Italien", "er will das Gymnasium beenden", "er will heiraten"] },
+  { chapter: 4, paragraph: 29, opening: [0], more: [], title: "Der ehrliche Mönch", close: "wen Fjodor den ehrlichsten Mönch nennt", answer: "diesen Starez", wrong: ["Grigori", "Iwan", "Miusow"] },
+  { chapter: 4, paragraph: 30, opening: [0], more: [], title: "Keine Haken", close: "was Aljoscha über die Haken sagt", answer: "dort gibt es keine", wrong: ["dort gibt es welche", "er weiß es nicht", "der Vater soll sie holen"] },
+  { chapter: 4, paragraph: 31, opening: [0, 3], more: [5], title: "Schatten der Haken", close: "wovon der Vater danach spricht", answer: "von Schatten der Haken", wrong: ["vom Grab der Mutter", "von Iwans Artikel", "von Dmitris Erbschaft"] },
+  { chapter: 4, paragraph: 32, opening: [0, 1, 2], more: [], title: "Böse und sentimental", close: "wie der Vater in dieser Stelle ist", answer: "böse und sentimental", wrong: ["ruhig und streng", "jung und reich", "stumm und kalt"] },
+
+  { chapter: 5, paragraph: 33, opening: [1], more: [0], title: "Aljoscha ist gesund", close: "wie alt Aljoscha in dieser Stelle ist", answer: "neunzehn", wrong: ["zwanzig", "achtundzwanzig", "fünfundsechzig"] },
+  { chapter: 5, paragraph: 34, opening: [0, 1], more: [], title: "Nicht dumm", close: "was der Erzähler für ungerecht hält", answer: "ihn dumm zu nennen", wrong: ["dass er den Kurs nicht beendete", "dass er ins Kloster ging", "dass er rotwangig war"] },
+  { chapter: 5, paragraph: 35, opening: [9, 10], more: [11], title: "Was ein Starez ist", close: "was ein Starez laut dieser Stelle nimmt", answer: "Seele und Willen", wrong: ["nur Geld", "nur das Haus", "nur den Namen"] },
+  { chapter: 5, paragraph: 35, opening: [26], more: [29], title: "Starzen im Volk", close: "wen das Volk sogleich hoch achtete", answer: "die Starzen", wrong: ["Fjodor", "die Generalin", "Miusow"] },
+  { chapter: 5, paragraph: 36, opening: [0, 2], more: [], title: "Starez Sosima", close: "wie alt Sosima ungefähr war", answer: "fünfundsechzig", wrong: ["neunzehn", "zwanzig", "achtundzwanzig"] },
+  { chapter: 5, paragraph: 37, opening: [0, 1], more: [], title: "Die Brüder kommen", close: "wem Aljoscha rascher näherkam", answer: "Dmitri", wrong: ["Iwan", "Fjodor", "Miusow"] },
+  { chapter: 5, paragraph: 37, opening: [8, 7], more: [3], title: "Iwan ist Atheist", close: "was Aljoscha über den Bruder genau wusste", answer: "dass er Atheist ist", wrong: ["dass er Mönch ist", "dass er Starez ist", "dass er Diener ist"] },
+  { chapter: 5, paragraph: 38, opening: [0], more: [14], title: "Familienzusammenkunft", close: "wo die Familie zusammenkommen sollte", answer: "in der Zelle des Starez", wrong: ["im Haus Dmitris", "auf dem Friedhof", "bei der Generalin"] },
+  { chapter: 5, paragraph: 39, opening: [0, 7], more: [5], title: "Aljoscha ist bestürzt", close: "worauf Aljoschas größte Sorge ging", answer: "auf den Starez", wrong: ["auf Dmitris Geld", "auf Iwans Artikel", "auf Fjodors Haus"] },
+];

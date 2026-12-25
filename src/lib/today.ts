@@ -30,7 +30,7 @@ export function lessonBookNote(input: {
   const courseChapter = furthestChapter(input.sessions, input.paragraphChapter, lastDay) ?? 1;
   const reachedDay = Math.max(input.currentDay, 0, ...input.completedDays);
   const reachedChapter = furthestChapter(input.sessions, input.paragraphChapter, reachedDay) ?? 1;
-  return `Die Lektionen reichen in Buch I bis Kapitel ${courseChapter}. Du stehst in Kapitel ${reachedChapter}.`;
+  return `Die Lektionen gehen Kapitel für Kapitel durch Buch I bis Kapitel ${courseChapter}. Du stehst in Kapitel ${reachedChapter}.`;
 }
 
 function furthestChapter(

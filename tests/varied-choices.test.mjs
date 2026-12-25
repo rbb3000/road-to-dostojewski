@@ -41,35 +41,14 @@ test("Bedeutungswiederholung nutzt keine Füllwahlen wie Zahl oder Ort", () => {
   }
 });
 
-test("Wortübungen der Tage 1 bis 12 mischen Lektionswörter", () => {
-  for (const session of course.sessions.filter((item) => item.day <= 12)) {
+test("Wortübungen mischen Bedeutungen und bleiben verschieden", () => {
+  const seen = new Set();
+  for (const session of course.sessions) {
     for (const item of session.practice ?? []) {
-      if (item.choices.every((choice) => choice.length <= 2)) continue;
-      if (/Zeichen|Silbe|Vorname|Vatersname|Familienname|Schreibweise|Rolle|Kurzform|Vollform|Anrede/.test(item.promptDe)) continue;
-      uniqueChoices(item.choices, item.answer, `Tag ${session.day} Übung ${item.promptDe}`);
-      assert.ok(item.choices.length >= 8, `Tag ${session.day} Übung zu kurz: ${item.promptDe}`);
-    }
-    for (const check of session.closing.checks ?? []) {
-      if (check.kind !== "select") continue;
-      if (!/bedeutet/.test(check.promptDe)) continue;
-      if (/Vorname|Vatersname|Familienname|Schreibweise|Namenszeile/.test(check.promptDe)) continue;
-      uniqueChoices(check.choices, check.answer, `Tag ${session.day} Abschluss ${check.promptDe}`);
-      assert.ok(check.choices.length >= 8, `Tag ${session.day} Abschluss zu kurz: ${check.promptDe}`);
+      uniqueChoices(item.choices, item.answer, `Tag ${session.day} Übung ${item.speak}`);
+      assert.ok(item.choices.length >= 8, `Tag ${session.day} Übung zu kurz: ${item.speak}`);
+      seen.add(item.choices.join("|"));
     }
   }
-});
-
-test("Lektionsbedeutungen kehren in den Antwortwahlen wieder", () => {
-  const day1 = resolvedReviewItems(course.sessions[0], course).filter((item) => item.answer !== "Familienname");
-  const day1Meanings = ["Mutter", "Rahmen", "Krebs", "Ruf"];
-  for (const item of day1) {
-    const hits = day1Meanings.filter((meaning) => item.choices.includes(meaning));
-    assert.ok(hits.length >= 3, `Tag 1 ${item.prompt}: Lektionsbedeutungen fehlen`);
-  }
-  const day2 = resolvedReviewItems(course.sessions[1], course).filter((item) => !ROLE_ANSWERS.has(item.answer));
-  for (const item of day2) {
-    assert.equal(item.choices.includes("Kraft") || item.answer === "Kraft", true);
-    assert.equal(item.choices.includes("Dorf") || item.answer === "Dorf", true);
-    assert.equal(item.choices.includes("Nase") || item.answer === "Nase", true);
-  }
+  assert.ok(seen.size > 10, "die falschen Antworten wiederholen sich zu oft");
 });

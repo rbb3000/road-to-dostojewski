@@ -18,7 +18,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      setProgressState(loadProgress());
+      const loaded = loadProgress();
+      setProgressState(loaded.day < 1 ? { ...loaded, day: 1, step: 0 } : loaded);
     } catch {
       setProgressState(emptyProgress());
     }

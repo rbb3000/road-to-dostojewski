@@ -1,14 +1,15 @@
 # Buch I: Zuordnung und Lektionen
 
 Russische Absätze sind maßgeblich. Deutsche Stellen sind nur Kontext.
+Die Lektionen gehen Kapitel für Kapitel durch Buch I. Buch II ist nicht begonnen.
 
-| Kapitel | Russische Absätze | Offene Zuordnung | Fehlend | Ungeprüfte Aufgaben | Nicht in Lektionen |
-|---|---:|---:|---:|---:|---:|
-| 1 | 3 | 3 | 0 | 0 | 0 |
-| 2 | 2 | 2 | 0 | 0 | 0 |
-| 3 | 7 | 7 | 0 | 0 | 0 |
-| 4 | 11 | 11 | 0 | 0 | 0 |
-| 5 | 7 | 7 | 0 | 0 | 0 |
+| Kapitel | Russische Absätze | Lektionen | Offene Zuordnung | Fehlend | Ungeprüfte Aufgaben | Nicht in Lektionen |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 3 | 7 | 3 | 0 | 0 | 0 |
+| 2 | 2 | 6 | 2 | 0 | 0 | 0 |
+| 3 | 7 | 10 | 7 | 0 | 0 | 0 |
+| 4 | 11 | 14 | 11 | 0 | 0 | 0 |
+| 5 | 7 | 9 | 7 | 0 | 0 | 0 |
 
 ## Offene Zuordnungen
 

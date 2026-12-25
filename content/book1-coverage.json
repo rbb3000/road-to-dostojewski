@@ -1,6 +1,6 @@
 {
   "scope": "book-1",
-  "note": "Offen heißt: deutsche Zuordnung nur als Kontext, nicht wortgenau geprüft. Ungeprüft heißt: Aufgabe noch nicht gegen den Text abgenommen. Nicht erfasst heißt: russischer Absatz in keiner Lektion als Quelle.",
+  "note": "Offen heißt: deutsche Zuordnung nur als Kontext, nicht wortgenau geprüft. Die Lektionen folgen Buch I Kapitel für Kapitel.",
   "book2Started": false,
   "chapters": [
     {
@@ -30,7 +30,8 @@
       ],
       "uncheckedExercises": [],
       "uncoveredParagraphs": [],
-      "readableInRoman": true
+      "readableInRoman": true,
+      "lessons": 7
     },
     {
       "chapter": 2,
@@ -53,7 +54,8 @@
       ],
       "uncheckedExercises": [],
       "uncoveredParagraphs": [],
-      "readableInRoman": true
+      "readableInRoman": true,
+      "lessons": 6
     },
     {
       "chapter": 3,
@@ -106,7 +108,8 @@
       ],
       "uncheckedExercises": [],
       "uncoveredParagraphs": [],
-      "readableInRoman": true
+      "readableInRoman": true,
+      "lessons": 10
     },
     {
       "chapter": 4,
@@ -183,7 +186,8 @@
       ],
       "uncheckedExercises": [],
       "uncoveredParagraphs": [],
-      "readableInRoman": true
+      "readableInRoman": true,
+      "lessons": 14
     },
     {
       "chapter": 5,
@@ -236,7 +240,8 @@
       ],
       "uncheckedExercises": [],
       "uncoveredParagraphs": [],
-      "readableInRoman": true
+      "readableInRoman": true,
+      "lessons": 9
     }
   ],
   "totals": {
@@ -244,6 +249,7 @@
     "openAlignments": 30,
     "missingAlignments": 0,
     "uncheckedExercises": 0,
-    "uncoveredParagraphs": 0
+    "uncoveredParagraphs": 0,
+    "lessons": 46
   }
 }

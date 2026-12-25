@@ -57,106 +57,42 @@ test("jeder russische Absatz von Buch I ist als Kontext zugeordnet oder fehlend"
 test("jede Kursmarkierung lässt sich aus der Quelle rekonstruieren", () => {
   const byId = Object.fromEntries(ru.paragraphs.map((p) => [p.id, p.text]));
   for (const session of course.sessions) {
-    for (const span of [...session.sourceSpans, ...session.closing.evidence]) {
+    for (const span of [...session.sourceSpans, ...session.closing.evidence, ...(session.openingSpans ?? [])]) {
       const text = byId[span.paragraphId];
       assert.ok(text, span.paragraphId);
       assert.equal(text.slice(span.start, span.end).length, span.end - span.start);
       assert.ok(text.slice(span.start, span.end).length > 0);
       const paragraph = ru.paragraphs.find((p) => p.id === span.paragraphId);
-      if (session.day > 12) assert.equal(paragraph.book, 1);
+      assert.equal(paragraph.book, 1);
     }
-    if (session.day > 12) {
-      assert.ok(session.closing.answer);
-      assert.ok(session.closing.explanationDe);
-      assert.ok(session.closing.evidence.length > 0);
-      const shown = session.sourceSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
-      for (const target of session.closing.targets ?? []) {
-        assert.ok(shown.includes(target), `${session.day} ${target}`);
-      }
-    }
+    assert.ok(session.closing.answer);
+    assert.ok(session.closing.explanationDe);
+    assert.ok(session.closing.evidence.length > 0);
+    assert.equal(session.letters.length, 0);
+    assert.equal(session.introduce.length, 0);
+    assert.ok(session.verbs?.length, `Verb fehlt: Tag ${session.day}`);
+    assert.ok(session.practice?.length >= 3, `Wiederholung fehlt: Tag ${session.day}`);
   }
-  assert.equal(course.sessions.filter((session) => session.day <= 12).length, 12);
-  for (const day of [13, 14, 15, 16, 17, 18, 19]) {
-    assert.ok(course.sessions.some((session) => session.day === day && session.module === "A"));
-  }
+  assert.equal(course.sessions[0].chapter, 1);
+  assert.equal(course.sessions.at(-1).chapter, 5);
   assert.ok(course.learningTexts.every((item) => item.kind === "lerntext"));
-  const day16 = course.sessions.find((session) => session.day === 16);
-  const day16Text = day16.sourceSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
-  assert.ok(day16Text.includes("Софью"));
-  const day18 = course.sessions.find((session) => session.day === 18);
-  const day18Text = day18.sourceSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
-  assert.ok(day18Text.includes("Митя"));
-  assert.ok(day18Text.includes("нет ничего"));
 });
 
-test("Tage 1 bis 12 folgen dem Lektionsablauf", () => {
-  const intro = course.sessions.filter((session) => session.day <= 12);
-  assert.equal(intro.length, 12);
-  for (const session of intro) {
-    for (const letter of session.letters) {
-      assert.ok(session.letterNotes?.[letter], `Laut fehlt: Tag ${session.day} ${letter}`);
-    }
-    for (const form of session.forms ?? []) {
-      if (session.day === 8) continue;
-      assert.ok(session.formNotes?.[form], `Bedeutung fehlt: Tag ${session.day} ${form}`);
-    }
-    assert.equal(session.closing.kind, "checks");
-    assert.ok(session.closing.checks?.length);
-    for (const check of session.closing.checks) {
-      assert.equal(check.promptDe.includes(check.answer), false, `Antwort in der Frage: Tag ${session.day}`);
-      if (check.kind === "select") assert.ok(check.choices?.includes(check.answer));
-    }
+test("die Lektionen folgen Buch I Kapitel für Kapitel ohne Zeichendrill", () => {
+  const chapters = course.sessions.map((session) => session.chapter);
+  assert.deepEqual([...new Set(chapters)], [1, 2, 3, 4, 5]);
+  for (let i = 1; i < chapters.length; i++) {
+    assert.ok(chapters[i] >= chapters[i - 1], `Kapitelreihenfolge Tag ${i + 1}`);
   }
-  const day1 = intro[0].closing.checks[0];
-  assert.equal(day1.promptDe.includes("Карамазов"), false);
-  assert.deepEqual(day1.choices, ["Карамазов", "Камаразов", "Карамавоз"]);
-  for (const day of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) {
-    const session = intro[day - 1];
-    assert.ok(session.practice?.length, `Übung fehlt: Tag ${day}`);
-    assert.ok(session.practice.length >= (day <= 3 ? 12 : 5), `Übung zu kurz: Tag ${day}`);
-    for (const item of session.practice) {
-      assert.equal(item.choices.includes(item.answer), true);
-      assert.equal(new Set(item.choices).size, item.choices.length);
-      assert.equal(item.speak, item.answer);
-      if (item.text) assert.equal(item.promptDe.includes(item.answer) && item.text === item.answer, false);
-    }
-  }
-  const paragraphText = Object.fromEntries(ru.paragraphs.map((paragraph) => [paragraph.id, paragraph.text]));
-  assert.ok(intro[0].forms.includes("мама"));
-  assert.ok(intro[0].sourceSpans.some((span) => paragraphText[span.paragraphId].slice(span.start, span.end).includes("Карамазов")));
-  assert.ok(intro[0].closing.checks.length >= 4);
-  assert.ok(intro[9].closing.checks.length >= 6);
-  assert.ok(intro[9].sourceSpans.some((span) => paragraphText[span.paragraphId].slice(span.start, span.end).includes("известного")));
-  const day2 = intro[1].closing.checks;
-  assert.deepEqual(day2[0].choices, ["Алексей", "Алексеи", "Алексйе", "Иван"]);
-  assert.deepEqual(day2[1].choices, ["Иван", "Инан", "Ивав", "Алексей"]);
-  const day3 = intro[2].closing.checks;
-  assert.equal(day3[0].choices.includes("братья"), true);
-  assert.equal(day3[0].choices.includes("брат"), true);
-  assert.ok(day3[0].choices.length >= 8);
-  assert.equal(day3[1].choices.includes("сын"), true);
-  assert.ok(day3[1].choices.length >= 8);
-  assert.equal(day3[2].text, "Братья Карамазовы");
-  const day5 = intro[4].closing.checks[0];
-  assert.equal(day5.promptDe.includes("был"), false);
-  assert.equal(day5.promptDe.includes("сыном"), false);
-  const day7 = intro[6].closing.checks[0];
-  assert.equal(day7.promptDe.includes("брат"), false);
-  assert.equal(day7.show, "lerntext");
-  const day12 = intro[11];
-  assert.ok(day12.closing.checks.length >= 6);
-  assert.equal(day12.closing.checks.filter((check) => check.show === "lerntext").length, 5);
-  const mini = course.learningTexts.filter((item) => item.id.startsWith("lt-mini-")).map((item) => item.text).join(" ");
-  assert.equal(mini.includes("Иван"), false);
-  assert.equal(mini.includes("Дмитрий"), false);
-  assert.ok(course.glossary.дома);
-  assert.ok(course.glossary.вторым);
-  assert.ok(course.glossary.первый);
-});
-
-test("alle 33 Buchstaben kommen in den Einführungen vor", () => {
-  const letters = course.sessions.flatMap((session) => session.letters);
-  assert.equal(new Set(letters).size, 33);
+  const blob = JSON.stringify(course.sessions);
+  assert.equal(/Tippe das Zeichen|Tippe die Silbe|Alle Zeichen/.test(blob), false);
+  assert.equal(course.sessions.some((session) => (session.practice ?? []).some((item) => /Zeichen|Silbe/.test(item.promptDe))), false);
+  const day1 = course.sessions[0];
+  const byId = Object.fromEntries(ru.paragraphs.map((p) => [p.id, p.text]));
+  const opening = day1.openingSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
+  assert.match(opening, /Алексей Федорович Карамазов был третьим сыном/);
+  assert.ok(day1.forms.includes("сыном"));
+  assert.ok(day1.verbs.includes("был"));
 });
 
 test("jeder russische Absatz von Buch I steht in einer Lektion", () => {
@@ -183,6 +119,6 @@ test("der Bericht nennt offene Zuordnung, ungeprüfte Aufgaben und ungelesene Le
       ids.filter((id) => !covered.has(id)),
     );
   }
-  const reviewDays = course.sessions.filter((session) => session.day > 12 && session.closing.status === "review");
+  const reviewDays = course.sessions.filter((session) => session.closing.status === "review");
   assert.equal(coverage.totals.uncheckedExercises, reviewDays.length);
 });

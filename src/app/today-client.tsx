@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { ReplayProgressProvider, useProgress } from "@/components/ProgressProvider";
 import type { Course } from "@/lib/types";
 import { IntroLesson } from "./intro-lesson";
-import { LaterLesson } from "./later-lesson";
 import { TodayOverview } from "./today-overview";
 
 export function TodayClient({
@@ -16,14 +15,27 @@ export function TodayClient({
   texts: Record<string, string>;
   paragraphChapter: Record<string, number | null>;
 }) {
-  const { ready } = useProgress();
+  const { progress, setProgress, ready } = useProgress();
   const [mode, setMode] = useState<"overview" | "current" | number>("overview");
+  const lastDay = course.sessions[course.sessions.length - 1]?.day ?? 1;
 
   useEffect(() => {
     const showOverview = () => setMode("overview");
     window.addEventListener("today-overview", showOverview);
     return () => window.removeEventListener("today-overview", showOverview);
   }, []);
+
+  useEffect(() => {
+    if (!ready) return;
+    if (progress.day >= 1 && progress.day <= lastDay) return;
+    setProgress((prev) => ({
+      ...prev,
+      day: Math.min(Math.max(prev.day, 1), lastDay),
+      step: 0,
+      closeIndex: 0,
+      practiceIndex: 0,
+    }));
+  }, [ready, progress.day, lastDay, setProgress]);
 
   if (!ready) return <p className="muted">Laden …</p>;
 
@@ -66,7 +78,5 @@ function Lesson({
   texts: Record<string, string>;
   replay: boolean;
 }) {
-  const { progress } = useProgress();
-  if (progress.day <= 12) return <IntroLesson course={course} texts={texts} replay={replay} />;
-  return <LaterLesson course={course} texts={texts} replay={replay} />;
+  return <IntroLesson course={course} texts={texts} replay={replay} />;
 }

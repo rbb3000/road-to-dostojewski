@@ -37,6 +37,20 @@ test("ein gespeicherter Stand behält den Lerntag", () => {
   assert.deepEqual(loaded.cards, []);
 });
 
+test("ein alter Stand mit späterem Tag bleibt lesbar", () => {
+  const loaded = normalizeProgress({
+    day: 31,
+    step: 4,
+    completedDays: [1, 2, 3],
+    introduced: ["А а", "Карамазов"],
+    cards: [{ id: "letter:А а", prompt: "А а", answer: "a", due: "2026-12-25", intervalIndex: 0, errorStreak: 0 }],
+  });
+  assert.equal(loaded.day, 31);
+  assert.equal(loaded.step, 4);
+  assert.deepEqual(loaded.completedDays, [1, 2, 3]);
+  assert.equal(loaded.cards[0].id, "letter:А а");
+});
+
 test("alte Hinweisfelder verhindern das Laden nicht", () => {
   const loaded = normalizeProgress({
     day: 3,

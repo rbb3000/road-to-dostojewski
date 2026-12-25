@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "import": "node scripts/import-books.mjs && node scripts/align-book1.mjs && node scripts/build-course.mjs && node scripts/build-book1.mjs",
+    "import": "node scripts/import-books.mjs && node scripts/align-book1.mjs && node scripts/build-sentence-course.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

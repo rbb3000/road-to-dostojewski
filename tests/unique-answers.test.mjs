@@ -28,28 +28,9 @@ test("jede Abschlusswahl hat genau eine richtige Antwort", () => {
     for (const [index, check] of checks.entries()) {
       const label = `Tag ${session.day} Abschluss ${index}`;
       if (check.kind === "select") uniqueChoices(check.choices, check.answer, label);
-      if (check.kind === "mark") {
-        const targets = check.targets ?? session.closing.targets ?? [];
-        assert.ok(targets.length >= 1, `${label}: Markierung ohne Ziel`);
-        assert.equal(check.answer, targets.join("|"));
-      }
+      assert.equal(check.promptDe.includes(check.answer), false, `${label}: Antwort in der Frage`);
     }
   }
-});
-
-test("Namensfragen nennen Vorname, Vatersname oder Familienname", () => {
-  const day4 = course.sessions.find((session) => session.day === 4);
-  assert.deepEqual(
-    day4.closing.checks.slice(0, 3).map((check) => check.promptDe),
-    ["Welches Wort ist der Vorname?", "Welches Wort ist der Vatersname?", "Welche Schreibweise steht in der Quelle?"],
-  );
-  assert.ok(day4.closing.checks[0].choices.length >= 3);
-  const day8 = course.sessions.find((session) => session.day === 8);
-  assert.equal(day8.closing.checks.some((check) => check.promptDe === "Welches Wort ist der Vatersname?"), true);
-  assert.equal(day8.closing.checks.some((check) => check.promptDe === "Welches Wort ist der Familienname?"), true);
-  const day10 = course.sessions.find((session) => session.day === 10);
-  assert.match(day10.closing.checks[0].promptDe, /Vornamen des Sohnes/);
-  assert.match(day10.closing.checks[0].promptDe, /Vornamen des Vaters/);
 });
 
 test("Wiederholung zeigt keinen mehrteiligen Namen mit mehreren passenden Namensteilen", () => {
@@ -66,6 +47,11 @@ test("Wiederholung zeigt keinen mehrteiligen Namen mit mehreren passenden Namens
         assert.equal(item.question, "Welcher Namensteil ist diese Form?");
         assert.deepEqual(item.choices, ["Vorname", "Vatersname", "Familienname"]);
       }
+      if (item.answer === "Kurzform") {
+        assert.equal(words.length, 1, `${label}: Kurzform braucht eine einzelne Form`);
+        assert.equal(item.question, "Welche Rolle hat diese Form?");
+        assert.deepEqual(item.choices, ["Vollform", "Kurzform", "Anrede mit Vatersname"]);
+      }
       if (item.answer === "Vorname und Vatersname") {
         assert.fail(`${label}: unklare Sammelbedeutung`);
       }
@@ -73,10 +59,10 @@ test("Wiederholung zeigt keinen mehrteiligen Namen mit mehreren passenden Namens
   }
 });
 
-test("eine alte Namenskarte wird auf einen eindeutigen Namensteil gestellt", () => {
+test("eine alte Namenskarte öffnet die aktuelle Namensfrage des Tages", () => {
   const prepared = preparedReview(
     {
-      id: "span:4:0",
+      id: "span:1:0",
       prompt: "Федора Павловича Карамазова",
       answer: "Vorname und Vatersname",
       due: "2026-12-24",
@@ -85,7 +71,7 @@ test("eine alte Namenskarte wird auf einen eindeutigen Namensteil gestellt", () 
     },
     course,
   );
-  assert.equal(prepared.prompt, "Федора");
+  assert.equal(prepared.prompt, "Алексей");
   assert.equal(prepared.answer, "Vorname");
   assert.equal(prepared.question, "Welcher Namensteil ist diese Form?");
   assert.deepEqual([...prepared.choices].sort(), ["Familienname", "Vatersname", "Vorname"]);

@@ -24,13 +24,13 @@ test("die Lektionsnotiz nennt Buch I und das erreichte Kapitel", () => {
     currentDay: 1,
     completedDays: [],
   });
-  assert.match(start, /Buch I bis Kapitel 5/);
+  assert.match(start, /Kapitel für Kapitel durch Buch I bis Kapitel 5/);
   assert.match(start, /Kapitel 1/);
   const later = lessonBookNote({
     sessions: course.sessions,
     paragraphChapter,
-    currentDay: 19,
-    completedDays: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    currentDay: course.sessions.at(-1).day,
+    completedDays: course.sessions.slice(0, -1).map((session) => session.day),
   });
   assert.match(later, /Kapitel 5/);
   assert.equal(course.sessions.every((session) => session.sourceSpans.every((span) => {

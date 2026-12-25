@@ -37,7 +37,7 @@ export function RomanReader({
   return (
     <div className="stack">
       <h1>{heading}</h1>
-      <p className="muted">Original. Unbekannte Zeichen bleiben blass.</p>
+      <p className="muted">Original. Tippe ein Wort zum Hören und zur Bedeutung.</p>
       {paragraphs.map((paragraph) => {
         const help = german.find((g) => g.ruId === paragraph.id);
         return (
@@ -47,6 +47,7 @@ export function RomanReader({
               introduced={progress.introduced}
               glossary={glossary}
               showTranslit={progress.showTranslit}
+              fadeUnknown={false}
             />
             {bookOne ? (
               <button type="button" className="quiet" onClick={() => setHelpFor(helpFor === paragraph.id ? null : paragraph.id)}>

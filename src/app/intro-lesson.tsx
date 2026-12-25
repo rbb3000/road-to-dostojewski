@@ -3,14 +3,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
-import { isIsolatedLetter } from "@/lib/russian";
 import { useProgress } from "@/components/ProgressProvider";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
 import {
-  introLessonSteps,
   learnForms,
   learnNote,
-  letterPracticeItems,
+  lessonSteps,
   sessionLearningTextIds,
   wordPracticeItems,
 } from "@/lib/lesson-steps";
@@ -41,14 +39,9 @@ export function IntroLesson({
   const { progress, setProgress, ready } = useProgress();
   const session = course.sessions.find((item) => item.day === progress.day) ?? course.sessions[0];
   const lastDay = course.sessions[course.sessions.length - 1]?.day ?? 12;
-  const steps = useMemo(() => introLessonSteps(session), [session]);
+  const steps = useMemo(() => lessonSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
-  const practiceItems =
-    step.kind === "letters-practice"
-      ? letterPracticeItems(session)
-      : step.kind === "practice"
-        ? wordPracticeItems(session)
-        : [];
+  const practiceItems = step.kind === "practice" ? wordPracticeItems(session) : [];
   const checks = session.closing.checks ?? [];
   const check = checks[Math.min(progress.closeIndex, Math.max(checks.length - 1, 0))];
   const [choice, setChoice] = useState<string | null>(null);
@@ -230,7 +223,7 @@ export function IntroLesson({
   if (solved) {
     return (
       <div className="stack">
-        <p className="muted">Tag {session.day} · {session.title}</p>
+        <p className="muted">Tag {session.day}{session.chapter ? ` · Kapitel ${session.chapter}` : ""} · {session.title}</p>
         <h1>Original</h1>
         {session.sourceSpans.map((span, index) => (
           <RussianText
@@ -239,6 +232,7 @@ export function IntroLesson({
             introduced={introduced}
             glossary={course.glossary}
             showTranslit={false}
+            fadeUnknown={false}
           />
         ))}
         <p>{session.closing.explanationDe}</p>
@@ -251,27 +245,11 @@ export function IntroLesson({
 
   return (
     <div className="stack">
-      <p className="muted">Tag {session.day} · {session.title}</p>
+      <p className="muted">Tag {session.day}{session.chapter ? ` · Kapitel ${session.chapter}` : ""} · {session.title}</p>
       <h1>{step.title}</h1>
 
       {step.kind === "opening" ? (
         <OpeningPassage session={session} texts={texts} course={course} introduced={introduced} />
-      ) : null}
-
-      {step.kind === "letters" ? (
-        <div className="stack">
-          {session.introduce.map((pair) => {
-            const letter = pair.split(" ")[0];
-            return (
-              <div key={pair} className="letter-row">
-                <div>
-                  <p className="letter-pair" lang="ru">{pair}</p>
-                  <p className="note">{session.letterNotes?.[letter] ?? `${letter} klingt wie ${LETTER_SOUNDS[letter]}.`}</p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
       ) : null}
 
       {step.kind === "forms" ? (
@@ -282,7 +260,11 @@ export function IntroLesson({
         />
       ) : null}
 
-      {step.kind === "letters-practice" || step.kind === "practice" ? (
+      {step.kind === "verbs" ? (
+        <LearnVerbs session={session} course={course} />
+      ) : null}
+
+      {step.kind === "practice" ? (
         <PracticeView
           item={practiceItems[Math.min(progress.practiceIndex, Math.max(practiceItems.length - 1, 0))]}
           total={practiceItems.length}
@@ -337,19 +319,11 @@ export function IntroLesson({
         {progress.step > 0 ? (
           <button type="button" onClick={() => go(progress.step - 1)}>Zurück</button>
         ) : null}
-        {step.kind !== "close" && step.kind !== "practice" && step.kind !== "letters-practice" ? (
+        {step.kind !== "close" && step.kind !== "practice" ? (
           <button
             type="button"
             className="primary"
-            onClick={() => {
-              if (step.kind === "letters") {
-                setProgress((prev) => ({
-                  ...prev,
-                  introduced: unique([...prev.introduced, ...session.introduce]),
-                }));
-              }
-              go(progress.step + 1);
-            }}
+            onClick={() => go(progress.step + 1)}
           >
             Weiter
           </button>
@@ -396,6 +370,7 @@ function CloseView({
           glossary={course.glossary}
           showTranslit={false}
           gloss={false}
+          fadeUnknown={false}
           markTargets={check.kind === "mark" ? check.targets : undefined}
           selectedMarks={marks}
           onToggleMark={onToggleMark}
@@ -410,6 +385,7 @@ function CloseView({
             glossary={course.glossary}
             showTranslit={false}
             gloss={false}
+            fadeUnknown={false}
           />
           <p className="muted">{learning.note}</p>
         </div>
@@ -473,8 +449,34 @@ function LearnForms({
               introduced={introduced}
               glossary={course.glossary}
               showTranslit={false}
+              fadeUnknown={false}
             />
             <p className="muted">{item.note}</p>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function LearnVerbs({
+  session,
+  course,
+}: {
+  session: SessionDef;
+  course: Course;
+}) {
+  return (
+    <div className="stack">
+      {(session.verbs ?? []).map((verb) => {
+        const note = session.verbNotes?.[verb] ?? learnNote(session, verb, course);
+        return (
+          <div key={verb} className="form-row">
+            <div className="form-hear">
+              <RussianHear text={verb} />
+              <button type="button" className="quiet" onClick={() => speak(verb)}>Hören</button>
+            </div>
+            {note ? <p className="note">{note}</p> : null}
           </div>
         );
       })}
@@ -501,13 +503,7 @@ function PracticeView({
   return (
     <div className="stack">
       <p className="note">{index + 1} von {total}</p>
-      {item.text ? (
-        isIsolatedLetter(item.text) ? (
-          <p className="practice-text" lang="ru">{item.text}</p>
-        ) : (
-          <RussianHear text={item.text} className="practice-text" />
-        )
-      ) : null}
+      {item.text ? <RussianHear text={item.text} className="practice-text" /> : null}
       <p>{item.promptDe}</p>
       {compact ? (
         <div className="letter-choices">
@@ -578,12 +574,13 @@ function SourceView({
             introduced={introduced}
             glossary={course.glossary}
             showTranslit={showTranslit}
+            fadeUnknown={false}
           />
         </div>
       ) : null}
       {otherSpans.length ? (
         <div className="stack">
-          {titleSpan ? <p className="note">Stelle aus Kapitel 1</p> : null}
+          {titleSpan ? <p className="note">Stelle aus Kapitel {session.chapter ?? 1}</p> : null}
           {otherSpans.map((span, index) => (
             <RussianText
               key={`${span.paragraphId}-${index}`}
@@ -591,6 +588,7 @@ function SourceView({
               introduced={introduced}
               glossary={course.glossary}
               showTranslit={showTranslit}
+              fadeUnknown={false}
             />
           ))}
         </div>
