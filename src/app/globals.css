@@ -90,6 +90,20 @@ button.quiet { background: transparent; }
 }
 .letter-pair { font-size: 1.45rem; letter-spacing: 0.12em; }
 .form-row { display: flex; flex-direction: column; gap: 2px; }
+.word-table { width: 100%; border-collapse: collapse; }
+.word-table td {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: baseline;
+  color: var(--ink);
+}
+.word-table td:first-child { width: 46%; padding-right: 10px; }
+.word-table .ru-line { font-size: 1.2rem; margin: 0; }
+.word-table td.gloss {
+  width: auto;
+  padding-top: 0;
+  border-top: 0;
+}
 .form-hear { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .figure-forms { display: flex; flex-direction: column; gap: 4px; }
 .figure-forms .ru-line, .form-hear .ru-line { font-size: 1.2rem; }

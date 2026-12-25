@@ -5000,6 +5000,38 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "es stellte sich heraus / es fanden sich",
+            "Ehefrau",
+            "Sache / Angelegenheit",
+            "Vorname",
+            "Gutsbesitzer",
+            "Sohn",
+            "war",
+            "Familienname"
+          ],
+          "answer": "Vorname",
+          "speak": "Алексей",
+          "text": "Алексей"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "war",
+            "ging vonstatten",
+            "Entführung",
+            "Familienname",
+            "Vorname",
+            "Gutsbesitzer",
+            "Sohn",
+            "Vorname in der Zugehörigkeitsform"
+          ],
+          "answer": "Familienname",
+          "speak": "Карамазов",
+          "text": "Карамазов"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
             "Gutsbesitzer",
             "Familienname",
             "Vorname",
@@ -5044,6 +5076,22 @@
           "answer": "Vorname in der Zugehörigkeitsform",
           "speak": "Федора",
           "text": "Федора"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Rubel",
+            "war",
+            "Sohn",
+            "Vorname",
+            "Vorname in der Zugehörigkeitsform",
+            "Gutsbesitzer",
+            "Familienname",
+            "begann"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
         }
       ],
       "reviewItems": [
@@ -5080,6 +5128,46 @@
             "Gutsbesitzer",
             "Vorname",
             "Ehefrau"
+          ]
+        },
+        {
+          "prompt": "помещика",
+          "answer": "Gutsbesitzer",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "es stellte sich heraus / es fanden sich",
+            "Gutsbesitzer",
+            "war",
+            "Vorname",
+            "Vorname in der Zugehörigkeitsform",
+            "Familienname",
+            "Sohn",
+            "Sohnes / Sohn"
+          ]
+        },
+        {
+          "prompt": "Федора",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Familienname",
+            "Vorname in der Zugehörigkeitsform",
+            "Gutsbesitzer",
+            "kleiner",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "war",
+            "Vorname",
+            "Sohn"
           ]
         }
       ],
@@ -5242,6 +5330,70 @@
           "answer": "Rubel",
           "speak": "рублей",
           "text": "рублей"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Rubel",
+            "kleiner",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "es stellte sich heraus / es fanden sich",
+            "in Geld",
+            "Gutsbesitzer",
+            "begann",
+            "war"
+          ],
+          "answer": "in Geld",
+          "speak": "деньгами",
+          "text": "деньгами"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Gutsbesitzer",
+            "in Geld",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "war",
+            "begann",
+            "es stellte sich heraus / es fanden sich",
+            "kleiner",
+            "Rubel"
+          ],
+          "answer": "begann",
+          "speak": "начал",
+          "text": "начал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Rubel",
+            "begann",
+            "es stellte sich heraus / es fanden sich",
+            "in Geld",
+            "Gutsbesitzer",
+            "kleiner",
+            "war",
+            "Vorname. Schreibvariante zu Фёдор."
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Rubel",
+            "war",
+            "in Geld",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "es stellte sich heraus / es fanden sich",
+            "begann",
+            "Gutsbesitzer",
+            "kleiner"
+          ],
+          "answer": "es stellte sich heraus / es fanden sich",
+          "speak": "оказалось",
+          "text": "оказалось"
         }
       ],
       "reviewItems": [
@@ -5283,6 +5435,81 @@
             "war",
             "Vorname. Schreibvariante zu Фёдор.",
             "Rubel"
+          ]
+        },
+        {
+          "prompt": "рублей",
+          "answer": "Rubel",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "in Geld",
+            "Gutsbesitzer",
+            "war",
+            "es stellte sich heraus / es fanden sich",
+            "kleiner",
+            "begann",
+            "Rubel",
+            "Vorname. Schreibvariante zu Фёдор."
+          ]
+        },
+        {
+          "prompt": "деньгами",
+          "answer": "in Geld",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "in Geld",
+            "war",
+            "es stellte sich heraus / es fanden sich",
+            "begann",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "kleiner",
+            "Gutsbesitzer",
+            "Rubel"
+          ]
+        },
+        {
+          "prompt": "начал",
+          "answer": "begann",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "begann",
+            "es stellte sich heraus / es fanden sich",
+            "kleiner",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "war",
+            "Gutsbesitzer",
+            "in Geld",
+            "Rubel"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "in Geld",
+            "kleiner",
+            "war",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "Rubel",
+            "begann",
+            "Gutsbesitzer",
+            "es stellte sich heraus / es fanden sich"
+          ]
+        },
+        {
+          "prompt": "оказалось",
+          "answer": "es stellte sich heraus / es fanden sich",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "es stellte sich heraus / es fanden sich",
+            "Rubel",
+            "begann",
+            "Gutsbesitzer",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "in Geld",
+            "kleiner",
+            "war"
           ]
         }
       ],
@@ -5433,6 +5660,22 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Ehefrau",
+            "verheiratet",
+            "in Geld",
+            "Vorname",
+            "ältester",
+            "Sohnes / Sohn",
+            "war / es gab",
+            "war"
+          ],
+          "answer": "Vorname",
+          "speak": "Дмитрий",
+          "text": "Дмитрий"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
             "kleiner",
             "Ehefrau",
             "ältester",
@@ -5445,6 +5688,70 @@
           "answer": "Ehefrau",
           "speak": "супруги",
           "text": "супруги"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "ältester",
+            "war / es gab",
+            "Adelaida",
+            "Vorname",
+            "Ehefrau",
+            "war",
+            "Sohnes / Sohn",
+            "verheiratet"
+          ],
+          "answer": "Vorname",
+          "speak": "Иван",
+          "text": "Иван"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mannes / Ehemanns",
+            "Vorname",
+            "Sohnes / Sohn",
+            "war",
+            "ältester",
+            "Ehefrau",
+            "verheiratet",
+            "war / es gab"
+          ],
+          "answer": "Vorname",
+          "speak": "Алексей",
+          "text": "Алексей"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "ältester",
+            "verheiratet",
+            "Vorname",
+            "Sohnes / Sohn",
+            "Ehefrau",
+            "Haus",
+            "erkannte",
+            "war"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "ältester",
+            "Kurzform von Дмитрий",
+            "Sache / Angelegenheit",
+            "war / es gab",
+            "Vorname",
+            "Sohnes / Sohn",
+            "Ehefrau",
+            "verheiratet"
+          ],
+          "answer": "war / es gab",
+          "speak": "было",
+          "text": "было"
         }
       ],
       "reviewItems": [
@@ -5491,6 +5798,81 @@
             "es stellte sich heraus / es fanden sich",
             "ältester",
             "Vorname"
+          ]
+        },
+        {
+          "prompt": "Дмитрий",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "супруги",
+          "answer": "Ehefrau",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vorname",
+            "ältester",
+            "Sohnes / Sohn",
+            "verheiratet",
+            "lief davon",
+            "Ehefrau",
+            "war",
+            "war / es gab"
+          ]
+        },
+        {
+          "prompt": "Иван",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "Алексей",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "verheiratet",
+            "Vorname. Schreibvariante zu Фёдор.",
+            "kleiner",
+            "war",
+            "Ehefrau",
+            "ältester",
+            "Sohnes / Sohn",
+            "Vorname"
+          ]
+        },
+        {
+          "prompt": "было",
+          "answer": "war / es gab",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vorname",
+            "verheiratet",
+            "Sohnes / Sohn",
+            "ältester",
+            "Ehefrau",
+            "Adelaida",
+            "es stellte sich heraus / es fanden sich",
+            "war / es gab"
           ]
         }
       ],
@@ -5649,6 +6031,38 @@
           "answer": "bestand",
           "speak": "состояло",
           "text": "состояло"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "bestand",
+            "reizte",
+            "lief davon",
+            "war / es gab",
+            "ging vonstatten",
+            "Entführung",
+            "Adelaida",
+            "Sache / Angelegenheit"
+          ],
+          "answer": "ging vonstatten",
+          "speak": "обошлось",
+          "text": "обошлось"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Entführung",
+            "Adelaida",
+            "ergab sich",
+            "war / es gab",
+            "reizte",
+            "bestand",
+            "Sache / Angelegenheit",
+            "ging vonstatten"
+          ],
+          "answer": "reizte",
+          "speak": "прельстило",
+          "text": "прельстило"
         }
       ],
       "reviewItems": [
@@ -5690,6 +6104,51 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "состояло",
+          "answer": "bestand",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "ging vonstatten",
+            "Adelaida",
+            "Entführung",
+            "Sache / Angelegenheit",
+            "reizte",
+            "kleiner",
+            "Sohnes / Sohn",
+            "bestand"
+          ]
+        },
+        {
+          "prompt": "обошлось",
+          "answer": "ging vonstatten",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "ging vonstatten",
+            "Sache / Angelegenheit",
+            "Adelaida",
+            "Entführung",
+            "bestand",
+            "reizte",
+            "in Geld",
+            "Vorname. Schreibvariante zu Фёдор."
+          ]
+        },
+        {
+          "prompt": "прельстило",
+          "answer": "reizte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "reizte",
+            "ging vonstatten",
+            "Sache / Angelegenheit",
+            "bestand",
+            "Entführung",
+            "Adelaida",
+            "kleiner",
+            "verheiratet"
           ]
         }
       ],
@@ -5844,6 +6303,22 @@
           "answer": "erkannte",
           "speak": "разглядела",
           "text": "разглядела"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "verachtet",
+            "Mannes / Ehemanns",
+            "erkannte",
+            "Entführung",
+            "erste Frau von Fjodor",
+            "geschah",
+            "reizte",
+            "Typhus"
+          ],
+          "answer": "verachtet",
+          "speak": "презирает",
+          "text": "презирает"
         }
       ],
       "reviewItems": [
@@ -5884,6 +6359,36 @@
             "verachtet",
             "Entführung",
             "erste Frau von Fjodor",
+            "erkannte"
+          ]
+        },
+        {
+          "prompt": "разглядела",
+          "answer": "erkannte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Mannes / Ehemanns",
+            "erste Frau von Fjodor",
+            "Entführung",
+            "verheiratet",
+            "es stellte sich heraus / es fanden sich",
+            "Ehefrau",
+            "erkannte",
+            "verachtet"
+          ]
+        },
+        {
+          "prompt": "презирает",
+          "answer": "verachtet",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Entführung",
+            "bestand",
+            "Ehefrau",
+            "Haus",
+            "verachtet",
+            "erste Frau von Fjodor",
+            "Mannes / Ehemanns",
             "erkannte"
           ]
         }
@@ -6041,6 +6546,38 @@
           "answer": "Vorname in der Zugehörigkeitsform",
           "speak": "Федора",
           "text": "Федора"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "verließ",
+            "Haus",
+            "dreijährigen",
+            "Vorname in der Zugehörigkeitsform",
+            "lief davon",
+            "Kurzform von Дмитрий",
+            "Diener",
+            "Adelaida"
+          ],
+          "answer": "verließ",
+          "speak": "бросила",
+          "text": "бросила"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "nahm",
+            "lief davon",
+            "Kurzform von Дмитрий",
+            "Vorname in der Zugehörigkeitsform",
+            "Haus",
+            "dreijährigen",
+            "verließ",
+            "Ehefrau"
+          ],
+          "answer": "lief davon",
+          "speak": "сбежала",
+          "text": "сбежала"
         }
       ],
       "reviewItems": [
@@ -6082,6 +6619,46 @@
             "erste Frau von Fjodor",
             "dreijährigen",
             "verließ"
+          ]
+        },
+        {
+          "prompt": "Федора",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "бросила",
+          "answer": "verließ",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Kurzform von Дмитрий",
+            "Haus",
+            "Kindes",
+            "Dachboden",
+            "verließ",
+            "dreijährigen",
+            "lief davon",
+            "Vorname in der Zugehörigkeitsform"
+          ]
+        },
+        {
+          "prompt": "сбежала",
+          "answer": "lief davon",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vorname in der Zugehörigkeitsform",
+            "Kurzform von Дмитрий",
+            "dreijährigen",
+            "erste Frau von Fjodor",
+            "Ehefrau",
+            "lief davon",
+            "verließ",
+            "Haus"
           ]
         }
       ],
@@ -6208,6 +6785,22 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "starb",
+            "Obhut",
+            "Tod",
+            "Typhus",
+            "Petersburg",
+            "ergab sich",
+            "Nachricht",
+            "Dachboden"
+          ],
+          "answer": "Tod",
+          "speak": "смерти",
+          "text": "смерти"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
             "Dachboden",
             "Nachricht",
             "Tod",
@@ -6252,6 +6845,38 @@
           "answer": "Typhus",
           "speak": "тифа",
           "text": "тифа"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "starb",
+            "Petersburg",
+            "Tod",
+            "Jungen",
+            "ergab sich",
+            "Nachricht",
+            "Dachboden",
+            "Typhus"
+          ],
+          "answer": "ergab sich",
+          "speak": "получилось",
+          "text": "получилось"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Petersburg",
+            "Nachricht",
+            "reizte",
+            "starb",
+            "Typhus",
+            "Dachboden",
+            "ergab sich",
+            "Tod"
+          ],
+          "answer": "starb",
+          "speak": "умерла",
+          "text": "умерла"
         }
       ],
       "reviewItems": [
@@ -6293,6 +6918,66 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "чердаке",
+          "answer": "Dachboden",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Nachricht",
+            "starb",
+            "Vorname in der Zugehörigkeitsform",
+            "Dachboden",
+            "ergab sich",
+            "Petersburg",
+            "Tod",
+            "Typhus"
+          ]
+        },
+        {
+          "prompt": "тифа",
+          "answer": "Typhus",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "starb",
+            "Jungen",
+            "Typhus",
+            "ergab sich",
+            "Dachboden",
+            "Petersburg",
+            "Nachricht",
+            "Tod"
+          ]
+        },
+        {
+          "prompt": "получилось",
+          "answer": "ergab sich",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "ergab sich",
+            "Dachboden",
+            "Typhus",
+            "Petersburg",
+            "Nachricht",
+            "Tod",
+            "starb",
+            "dreijährigen"
+          ]
+        },
+        {
+          "prompt": "умерла",
+          "answer": "starb",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "ergab sich",
+            "Petersburg",
+            "Typhus",
+            "Tod",
+            "Dachboden",
+            "Nachricht",
+            "Obhut",
+            "starb"
           ]
         }
       ],
@@ -6457,6 +7142,38 @@
           "answer": "ließ / warf",
           "speak": "бросил",
           "text": "бросил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Erzieher",
+            "Kindes",
+            "Vater",
+            "ließ / warf",
+            "geschah",
+            "nahm",
+            "starb",
+            "vergaß"
+          ],
+          "answer": "vergaß",
+          "speak": "забыл",
+          "text": "забыл"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Erzieher",
+            "vergaß",
+            "ließ / warf",
+            "wünschte",
+            "Erziehung",
+            "geschah",
+            "Vater",
+            "Kindes"
+          ],
+          "answer": "geschah",
+          "speak": "случилось",
+          "text": "случилось"
         }
       ],
       "reviewItems": [
@@ -6503,6 +7220,51 @@
             "vergaß",
             "Vater",
             "ließ / warf"
+          ]
+        },
+        {
+          "prompt": "бросил",
+          "answer": "ließ / warf",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vater",
+            "Kindes",
+            "geschah",
+            "vergaß",
+            "Tod",
+            "lief davon",
+            "ließ / warf",
+            "Erzieher"
+          ]
+        },
+        {
+          "prompt": "забыл",
+          "answer": "vergaß",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vater",
+            "Typhus",
+            "wuchs auf",
+            "vergaß",
+            "ließ / warf",
+            "Erzieher",
+            "geschah",
+            "Kindes"
+          ]
+        },
+        {
+          "prompt": "случилось",
+          "answer": "geschah",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "starb",
+            "geschah",
+            "Erzieher",
+            "ließ / warf",
+            "Kindes",
+            "Vater",
+            "vergaß",
+            "nehmen"
           ]
         }
       ],
@@ -6661,6 +7423,54 @@
           "answer": "Obhut",
           "speak": "попечение",
           "text": "попечение"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Kurzform von Дмитрий",
+            "verwandelte",
+            "nahm",
+            "starb",
+            "Jungen",
+            "Diener im Haus",
+            "Obhut",
+            "Diener"
+          ],
+          "answer": "Jungen",
+          "speak": "мальчика",
+          "text": "мальчика"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Nachricht",
+            "nahm",
+            "Obhut",
+            "Jungen",
+            "Kurzform von Дмитрий",
+            "Diener im Haus",
+            "Diener",
+            "verwandelte"
+          ],
+          "answer": "nahm",
+          "speak": "взял",
+          "text": "взял"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Jungen",
+            "Diener",
+            "Kurzform von Дмитрий",
+            "nahm",
+            "Diener im Haus",
+            "Kindes",
+            "verwandelte",
+            "Obhut"
+          ],
+          "answer": "verwandelte",
+          "speak": "обратил",
+          "text": "обратил"
         }
       ],
       "reviewItems": [
@@ -6697,6 +7507,66 @@
             "Jungen",
             "dreijährigen",
             "sah"
+          ]
+        },
+        {
+          "prompt": "попечение",
+          "answer": "Obhut",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Jungen",
+            "nahm",
+            "Nachricht",
+            "Obhut",
+            "Diener",
+            "verwandelte",
+            "Diener im Haus",
+            "Kurzform von Дмитрий"
+          ]
+        },
+        {
+          "prompt": "мальчика",
+          "answer": "Jungen",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Jungen",
+            "Diener im Haus",
+            "Obhut",
+            "Diener",
+            "nahm",
+            "Kurzform von Дмитрий",
+            "verwandelte",
+            "Erziehung"
+          ]
+        },
+        {
+          "prompt": "взял",
+          "answer": "nahm",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Diener im Haus",
+            "Kurzform von Дмитрий",
+            "Obhut",
+            "verwandelte",
+            "kam an",
+            "nahm",
+            "Diener",
+            "Jungen"
+          ]
+        },
+        {
+          "prompt": "обратил",
+          "answer": "verwandelte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Obhut",
+            "Vorname in der Zugehörigkeitsform",
+            "verwandelte",
+            "nahm",
+            "Diener im Haus",
+            "Kurzform von Дмитрий",
+            "Diener",
+            "Jungen"
           ]
         }
       ],
@@ -6853,6 +7723,22 @@
           "answer": "wünschte",
           "speak": "желал",
           "text": "желал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "nehmen",
+            "Erziehung",
+            "erklärte",
+            "wünschte",
+            "Kindes",
+            "Vermögen",
+            "kam an",
+            "erfuhr / erkannte"
+          ],
+          "answer": "nehmen",
+          "speak": "взять",
+          "text": "взять"
         }
       ],
       "reviewItems": [
@@ -6899,6 +7785,36 @@
             "Kindes",
             "nahm",
             "erzählen"
+          ]
+        },
+        {
+          "prompt": "желал",
+          "answer": "wünschte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "unabhängig",
+            "Petersburg",
+            "erfuhr / erkannte",
+            "wünschte",
+            "erklärte",
+            "Erziehung",
+            "Kindes",
+            "nehmen"
+          ]
+        },
+        {
+          "prompt": "взять",
+          "answer": "nehmen",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "wünschte",
+            "Vermögen",
+            "Tod",
+            "Nachricht",
+            "nehmen",
+            "Kindes",
+            "erklärte",
+            "Erziehung"
           ]
         }
       ],
@@ -7001,6 +7917,22 @@
           "choices": [
             "hat",
             "war",
+            "Vermögen",
+            "Söhnen",
+            "Vorname",
+            "Söhne",
+            "wuchs auf",
+            "unabhängig"
+          ],
+          "answer": "Vorname",
+          "speak": "Дмитрий",
+          "text": "Дмитрий"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "hat",
+            "war",
             "Vorname",
             "sah",
             "Söhne",
@@ -7047,6 +7979,22 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "war",
+            "Söhne",
+            "Vermögen",
+            "hat",
+            "unabhängig",
+            "wuchs auf",
+            "Vorname",
+            "sah"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
             "wuchs auf",
             "hat",
             "Söhne",
@@ -7059,6 +8007,22 @@
           "answer": "wuchs auf",
           "speak": "рос",
           "text": "рос"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "unabhängig",
+            "Vermögen",
+            "Diener",
+            "hat",
+            "wuchs auf",
+            "Vorname",
+            "war",
+            "Söhne"
+          ],
+          "answer": "hat",
+          "speak": "имеет",
+          "text": "имеет"
         }
       ],
       "reviewItems": [
@@ -7100,6 +8064,66 @@
             "Söhne",
             "unabhängig",
             "Roman"
+          ]
+        },
+        {
+          "prompt": "независим",
+          "answer": "unabhängig",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "sah",
+            "unabhängig",
+            "Vermögen",
+            "Söhne",
+            "hat",
+            "wuchs auf",
+            "war",
+            "Vorname"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vermögen",
+            "unabhängig",
+            "Söhne",
+            "nehmen",
+            "war",
+            "hat",
+            "Vorname",
+            "wuchs auf"
+          ]
+        },
+        {
+          "prompt": "рос",
+          "answer": "wuchs auf",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vorname",
+            "war",
+            "hat",
+            "nahm",
+            "wuchs auf",
+            "unabhängig",
+            "Söhne",
+            "Vermögen"
+          ]
+        },
+        {
+          "prompt": "имеет",
+          "answer": "hat",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Söhne",
+            "war",
+            "Vorname",
+            "unabhängig",
+            "wuchs auf",
+            "Vermögen",
+            "Roman",
+            "hat"
           ]
         }
       ],
@@ -7258,6 +8282,38 @@
           "answer": "erfuhr / erkannte",
           "speak": "узнал",
           "text": "узнал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Vaters",
+            "Volljährigkeit",
+            "gebar",
+            "heiratete",
+            "sah",
+            "erfuhr / erkannte",
+            "Vermögens",
+            "kam an"
+          ],
+          "answer": "sah",
+          "speak": "увидал",
+          "text": "увидал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Volljährigkeit",
+            "Vaters",
+            "Vermögens",
+            "sah",
+            "erklären",
+            "der Ehe",
+            "kam an",
+            "erfuhr / erkannte"
+          ],
+          "answer": "kam an",
+          "speak": "прибыл",
+          "text": "прибыл"
         }
       ],
       "reviewItems": [
@@ -7304,6 +8360,51 @@
             "Söhne",
             "Vermögens",
             "erfuhr / erkannte"
+          ]
+        },
+        {
+          "prompt": "узнал",
+          "answer": "erfuhr / erkannte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "erfuhr / erkannte",
+            "Vermögens",
+            "sah",
+            "Vaters",
+            "kam an",
+            "Volljährigkeit",
+            "unabhängig",
+            "der Ehe"
+          ]
+        },
+        {
+          "prompt": "увидал",
+          "answer": "sah",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "sah",
+            "kam an",
+            "Vaters",
+            "Vermögens",
+            "erfuhr / erkannte",
+            "Volljährigkeit",
+            "nehmen",
+            "Mitjas"
+          ]
+        },
+        {
+          "prompt": "прибыл",
+          "answer": "kam an",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "wuchs auf",
+            "Söhne",
+            "kam an",
+            "erfuhr / erkannte",
+            "Vaters",
+            "sah",
+            "Volljährigkeit",
+            "Vermögens"
           ]
         }
       ],
@@ -7464,6 +8565,54 @@
           "answer": "Roman",
           "speak": "роману",
           "text": "роману"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mitjas",
+            "Roman",
+            "erklären",
+            "erklärte",
+            "ich gehe über",
+            "Söhnen",
+            "erzählen",
+            "Brüdern"
+          ],
+          "answer": "ich gehe über",
+          "speak": "перейду",
+          "text": "перейду"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mitjas",
+            "erklären",
+            "Brüdern",
+            "Grigori",
+            "erzählen",
+            "Roman",
+            "ich gehe über",
+            "Söhnen"
+          ],
+          "answer": "erzählen",
+          "speak": "рассказать",
+          "text": "рассказать"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Roman",
+            "ich gehe über",
+            "der Ehe",
+            "erklären",
+            "Söhnen",
+            "Brüdern",
+            "erzählen",
+            "Mitjas"
+          ],
+          "answer": "erklären",
+          "speak": "объяснить",
+          "text": "объяснить"
         }
       ],
       "reviewItems": [
@@ -7505,6 +8654,66 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "роману",
+          "answer": "Roman",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "erzählen",
+            "ich gehe über",
+            "Mitjas",
+            "Brüdern",
+            "Hütte",
+            "Roman",
+            "erklären",
+            "Söhnen"
+          ]
+        },
+        {
+          "prompt": "перейду",
+          "answer": "ich gehe über",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "ich gehe über",
+            "Söhnen",
+            "Brüdern",
+            "erzählen",
+            "erklären",
+            "Mitjas",
+            "Roman",
+            "Mitja"
+          ]
+        },
+        {
+          "prompt": "рассказать",
+          "answer": "erzählen",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "erzählen",
+            "erklären",
+            "ich gehe über",
+            "Mitjas",
+            "Söhnen",
+            "Roman",
+            "Brüdern",
+            "acht"
+          ]
+        },
+        {
+          "prompt": "объяснить",
+          "answer": "erklären",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Mitjas",
+            "Roman",
+            "Söhnen",
+            "erzählen",
+            "Brüdern",
+            "ich gehe über",
+            "Vorname",
+            "erklären"
           ]
         }
       ],
@@ -7630,6 +8839,22 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "acht",
+            "Grigori",
+            "Hütte",
+            "Ehe",
+            "heiratete",
+            "dauerte",
+            "zweiten",
+            "Kurzform von Дмитрий"
+          ],
+          "answer": "Ehe",
+          "speak": "брак",
+          "text": "брак"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "acht",
             "dauerte",
             "heiratete",
             "Ehe",
@@ -7673,6 +8898,22 @@
           "answer": "heiratete",
           "speak": "женился",
           "text": "женился"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "heiratete",
+            "Kurzform von Дмитрий",
+            "zweiten",
+            "Vaters",
+            "blieb",
+            "dauerte",
+            "Ehe",
+            "acht"
+          ],
+          "answer": "dauerte",
+          "speak": "продолжался",
+          "text": "продолжался"
         }
       ],
       "reviewItems": [
@@ -7714,6 +8955,51 @@
             "dauerte",
             "heiratete",
             "zweiten"
+          ]
+        },
+        {
+          "prompt": "второй",
+          "answer": "zweiten",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "acht",
+            "Ehe",
+            "dauerte",
+            "Kurzform von Дмитрий",
+            "heiratete",
+            "fand",
+            "gebar",
+            "zweiten"
+          ]
+        },
+        {
+          "prompt": "женился",
+          "answer": "heiratete",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Sofja",
+            "heiratete",
+            "Ehe",
+            "Kurzform von Дмитрий",
+            "dauerte",
+            "acht",
+            "zweiten",
+            "Alexej"
+          ]
+        },
+        {
+          "prompt": "продолжался",
+          "answer": "dauerte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Sofja",
+            "dauerte",
+            "heiratete",
+            "acht",
+            "zweiten",
+            "Kurzform von Дмитрий",
+            "Ehe",
+            "Söhne"
           ]
         }
       ],
@@ -7866,6 +9152,22 @@
           "answer": "der Ehe",
           "speak": "брака",
           "text": "брака"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Söhne",
+            "Iwan",
+            "Alexej",
+            "Vorname des Wohltäters",
+            "kam an",
+            "stellte sich heraus",
+            "gebar",
+            "der Ehe"
+          ],
+          "answer": "gebar",
+          "speak": "Родила",
+          "text": "Родила"
         }
       ],
       "reviewItems": [
@@ -7902,6 +9204,36 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "брака",
+          "answer": "der Ehe",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "der Ehe",
+            "Alexej",
+            "Söhne",
+            "gebar",
+            "Iwan",
+            "Mitjas",
+            "der Alten",
+            "erklären"
+          ]
+        },
+        {
+          "prompt": "Родила",
+          "answer": "gebar",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vorname des Wohltäters",
+            "Mitjas",
+            "gebar",
+            "Alexej",
+            "Söhne",
+            "Iwan",
+            "der Ehe",
+            "erklären"
           ]
         }
       ],
@@ -8066,6 +9398,54 @@
           "answer": "Hütte",
           "speak": "избу",
           "text": "избу"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "fand",
+            "Mitja",
+            "Hütte",
+            "geschah",
+            "Grigori",
+            "Knaben",
+            "Brüdern",
+            "Generalin"
+          ],
+          "answer": "Generalin",
+          "speak": "генеральша",
+          "text": "генеральша"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Hütte",
+            "Generalin",
+            "Knaben",
+            "fand",
+            "Grigori",
+            "tat",
+            "geschah",
+            "Mitja"
+          ],
+          "answer": "geschah",
+          "speak": "случилось",
+          "text": "случилось"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "fand",
+            "Knaben",
+            "Mitja",
+            "Grigori",
+            "geschah",
+            "Hütte",
+            "Generalin",
+            "erklären"
+          ],
+          "answer": "fand",
+          "speak": "нашла",
+          "text": "нашла"
         }
       ],
       "reviewItems": [
@@ -8102,6 +9482,66 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "избу",
+          "answer": "Hütte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Knaben",
+            "Grigori",
+            "Erben",
+            "Hütte",
+            "fand",
+            "Mitja",
+            "geschah",
+            "Generalin"
+          ]
+        },
+        {
+          "prompt": "генеральша",
+          "answer": "Generalin",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Hütte",
+            "Knaben",
+            "erklären",
+            "Generalin",
+            "Mitja",
+            "Grigori",
+            "fand",
+            "geschah"
+          ]
+        },
+        {
+          "prompt": "случилось",
+          "answer": "geschah",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Generalin",
+            "Söhne",
+            "geschah",
+            "Grigori",
+            "Mitja",
+            "Knaben",
+            "fand",
+            "Hütte"
+          ]
+        },
+        {
+          "prompt": "нашла",
+          "answer": "fand",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Mitja",
+            "Grigori",
+            "Hütte",
+            "zweiten",
+            "fand",
+            "Generalin",
+            "Knaben",
+            "geschah"
           ]
         }
       ],
@@ -8262,6 +9702,54 @@
           "answer": "halbe Stunde",
           "speak": "полчаса",
           "text": "полчаса"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Stadt",
+            "acht",
+            "erschien",
+            "Sofja",
+            "halbe Stunde",
+            "blieb",
+            "Generalin",
+            "tat"
+          ],
+          "answer": "erschien",
+          "speak": "явилась",
+          "text": "явилась"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "erschien",
+            "halbe Stunde",
+            "Generalin",
+            "Stadt",
+            "zweiten",
+            "blieb",
+            "tat",
+            "Sofja"
+          ],
+          "answer": "blieb",
+          "speak": "пробыла",
+          "text": "пробыла"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "blieb",
+            "erschien",
+            "halbe Stunde",
+            "Sofja",
+            "zweiten",
+            "tat",
+            "Stadt",
+            "Generalin"
+          ],
+          "answer": "tat",
+          "speak": "сделала",
+          "text": "сделала"
         }
       ],
       "reviewItems": [
@@ -8303,6 +9791,66 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "полчаса",
+          "answer": "halbe Stunde",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Gebürtiger",
+            "halbe Stunde",
+            "Generalin",
+            "tat",
+            "Sofja",
+            "blieb",
+            "Stadt",
+            "erschien"
+          ]
+        },
+        {
+          "prompt": "явилась",
+          "answer": "erschien",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "halbe Stunde",
+            "tat",
+            "Stadt",
+            "blieb",
+            "Generalin",
+            "Hütte",
+            "erschien",
+            "Sofja"
+          ]
+        },
+        {
+          "prompt": "пробыла",
+          "answer": "blieb",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vaters",
+            "blieb",
+            "Sofja",
+            "erschien",
+            "tat",
+            "halbe Stunde",
+            "Stadt",
+            "Generalin"
+          ]
+        },
+        {
+          "prompt": "сделала",
+          "answer": "tat",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "heiratete",
+            "tat",
+            "Sofja",
+            "Stadt",
+            "Generalin",
+            "halbe Stunde",
+            "erschien",
+            "blieb"
           ]
         }
       ],
@@ -8445,6 +9993,22 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "geschah",
+            "Sohn",
+            "Familienname",
+            "stellte sich heraus",
+            "Erben",
+            "der Alten",
+            "Vorname des Wohltäters",
+            "ehrlicher"
+          ],
+          "answer": "Familienname",
+          "speak": "Поленов",
+          "text": "Поленов"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
             "ehrlicher",
             "Erben",
             "stellte sich heraus",
@@ -8457,6 +10021,22 @@
           "answer": "ehrlicher",
           "speak": "честный",
           "text": "честный"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "gebar",
+            "lässt sich nieder / wohnt",
+            "stellte sich heraus",
+            "Vorname des Wohltäters",
+            "Familienname",
+            "der Alten",
+            "Erben",
+            "ehrlicher"
+          ],
+          "answer": "stellte sich heraus",
+          "speak": "оказался",
+          "text": "оказался"
         }
       ],
       "reviewItems": [
@@ -8498,6 +10078,46 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "Поленов",
+          "answer": "Familienname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "честный",
+          "answer": "ehrlicher",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Erben",
+            "Familienname",
+            "Sofja",
+            "Vorname",
+            "ehrlicher",
+            "der Alten",
+            "stellte sich heraus",
+            "Vorname des Wohltäters"
+          ]
+        },
+        {
+          "prompt": "оказался",
+          "answer": "stellte sich heraus",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "der Alten",
+            "Familienname",
+            "Erben",
+            "Vorname des Wohltäters",
+            "Grigori",
+            "der Ehe",
+            "stellte sich heraus",
+            "ehrlicher"
           ]
         }
       ],
@@ -8660,6 +10280,38 @@
           "answer": "Sohn",
           "speak": "сын",
           "text": "сын"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Sohn",
+            "Stadt",
+            "Autors",
+            "Gebürtiger",
+            "hatte",
+            "Grigori",
+            "interessierten sich",
+            "erschien"
+          ],
+          "answer": "interessierten sich",
+          "speak": "заинтересовались",
+          "text": "заинтересовались"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Gebürtiger",
+            "Stadt",
+            "Autors",
+            "Bruder",
+            "geschah",
+            "erschien",
+            "interessierten sich",
+            "Sohn"
+          ],
+          "answer": "erschien",
+          "speak": "явился",
+          "text": "явился"
         }
       ],
       "reviewItems": [
@@ -8706,6 +10358,51 @@
             "Autors",
             "Sohn",
             "Gebürtiger"
+          ]
+        },
+        {
+          "prompt": "сын",
+          "answer": "Sohn",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "geschah",
+            "der angezettelt hatte",
+            "Sohn",
+            "interessierten sich",
+            "Stadt",
+            "Autors",
+            "Gebürtiger",
+            "erschien"
+          ]
+        },
+        {
+          "prompt": "заинтересовались",
+          "answer": "interessierten sich",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Grigori",
+            "Vaters",
+            "interessierten sich",
+            "erschien",
+            "Autors",
+            "Gebürtiger",
+            "Stadt",
+            "Sohn"
+          ]
+        },
+        {
+          "prompt": "явился",
+          "answer": "erschien",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Haus",
+            "erschien",
+            "interessierten sich",
+            "Stadt",
+            "Autors",
+            "Sohn",
+            "Gebürtiger",
+            "halbe Stunde"
           ]
         }
       ],
@@ -8864,6 +10561,38 @@
           "answer": "lässt sich nieder / wohnt",
           "speak": "поселяется",
           "text": "поселяется"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Vaters",
+            "Monat",
+            "lässt sich nieder / wohnt",
+            "Haus",
+            "Gebürtiger",
+            "der angezettelt hatte",
+            "lebt",
+            "kommen miteinander aus"
+          ],
+          "answer": "lebt",
+          "speak": "живет",
+          "text": "живет"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "lebt",
+            "Monat",
+            "Familienname",
+            "es klärte sich",
+            "kommen miteinander aus",
+            "lässt sich nieder / wohnt",
+            "Haus",
+            "Vaters"
+          ],
+          "answer": "kommen miteinander aus",
+          "speak": "уживаются",
+          "text": "уживаются"
         }
       ],
       "reviewItems": [
@@ -8910,6 +10639,51 @@
             "kommen miteinander aus",
             "lebt",
             "Vaters"
+          ]
+        },
+        {
+          "prompt": "поселяется",
+          "answer": "lässt sich nieder / wohnt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "lebt",
+            "kommen miteinander aus",
+            "Monat",
+            "Haus",
+            "Vaters",
+            "Gebürtiger",
+            "Familie",
+            "lässt sich nieder / wohnt"
+          ]
+        },
+        {
+          "prompt": "живет",
+          "answer": "lebt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Lebens",
+            "Erben",
+            "lebt",
+            "Haus",
+            "Monat",
+            "kommen miteinander aus",
+            "Vaters",
+            "lässt sich nieder / wohnt"
+          ]
+        },
+        {
+          "prompt": "уживаются",
+          "answer": "kommen miteinander aus",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "kommen miteinander aus",
+            "Haus",
+            "Vaters",
+            "Monat",
+            "lässt sich nieder / wohnt",
+            "lebt",
+            "Vater",
+            "erfuhr / erkannte"
           ]
         }
       ],
@@ -9013,6 +10787,22 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Bruders",
+            "Dmitri",
+            "kam an",
+            "es klärte sich",
+            "Bitte",
+            "Vorname",
+            "erfuhr / erkannte",
+            "Moskau"
+          ],
+          "answer": "Vorname",
+          "speak": "Иван",
+          "text": "Иван"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Bruders",
             "Vorname",
             "Bitte",
             "es klärte sich",
@@ -9072,6 +10862,54 @@
           "answer": "Moskau",
           "speak": "Москвы",
           "text": "Москвы"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "kam an",
+            "Moskau",
+            "es klärte sich",
+            "Vorname",
+            "Bitte",
+            "Bruders",
+            "erfuhr / erkannte",
+            "Dmitri"
+          ],
+          "answer": "es klärte sich",
+          "speak": "объяснилось",
+          "text": "объяснилось"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Moskau",
+            "erfuhr / erkannte",
+            "es klärte sich",
+            "Vorname",
+            "Dmitri",
+            "Bitte",
+            "kam an",
+            "Bruders"
+          ],
+          "answer": "kam an",
+          "speak": "приезжал",
+          "text": "приезжал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Moskau",
+            "Bitte",
+            "erfuhr / erkannte",
+            "es klärte sich",
+            "kam an",
+            "Bruders",
+            "Dmitri",
+            "Vorname"
+          ],
+          "answer": "erfuhr / erkannte",
+          "speak": "узнал",
+          "text": "узнал"
         }
       ],
       "reviewItems": [
@@ -9112,6 +10950,71 @@
             "erfuhr / erkannte",
             "Moskau",
             "Vorname",
+            "kam an"
+          ]
+        },
+        {
+          "prompt": "Дмитрия",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "Москвы",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "объяснилось",
+          "answer": "es klärte sich",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Bitte",
+            "erfuhr / erkannte",
+            "Bruders",
+            "Dmitri",
+            "Moskau",
+            "Vorname",
+            "es klärte sich",
+            "kam an"
+          ]
+        },
+        {
+          "prompt": "приезжал",
+          "answer": "kam an",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Dmitri",
+            "Bruders",
+            "kam an",
+            "Vorname",
+            "Moskau",
+            "Bitte",
+            "es klärte sich",
+            "erfuhr / erkannte"
+          ]
+        },
+        {
+          "prompt": "узнал",
+          "answer": "erfuhr / erkannte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Moskau",
+            "Bruders",
+            "Dmitri",
+            "es klärte sich",
+            "Vorname",
+            "Bitte",
+            "erfuhr / erkannte",
             "kam an"
           ]
         }
@@ -9265,6 +11168,54 @@
           "answer": "Bruder",
           "speak": "братом",
           "text": "братом"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "hatte",
+            "Moskau",
+            "Streit",
+            "Vermittler",
+            "Vater",
+            "Versöhners",
+            "Bruder",
+            "der angezettelt hatte"
+          ],
+          "answer": "Streit",
+          "speak": "ссору",
+          "text": "ссору"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Bruder",
+            "Familie",
+            "lebt",
+            "hatte",
+            "Vater",
+            "Versöhners",
+            "Vermittler",
+            "Streit"
+          ],
+          "answer": "hatte",
+          "speak": "имел",
+          "text": "имел"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mitglieder",
+            "Familie",
+            "der angezettelt hatte",
+            "Bruder",
+            "Vermittler",
+            "Versöhners",
+            "Vater",
+            "Streit"
+          ],
+          "answer": "der angezettelt hatte",
+          "speak": "затеявшим",
+          "text": "затеявшим"
         }
       ],
       "reviewItems": [
@@ -9311,6 +11262,66 @@
             "Vater",
             "Bruder",
             "der angezettelt hatte"
+          ]
+        },
+        {
+          "prompt": "братом",
+          "answer": "Bruder",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vater",
+            "der angezettelt hatte",
+            "hatte",
+            "kam zusammen",
+            "Bruder",
+            "Streit",
+            "Vermittler",
+            "Versöhners"
+          ]
+        },
+        {
+          "prompt": "ссору",
+          "answer": "Streit",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vater",
+            "hatte",
+            "Versöhners",
+            "Bruder",
+            "der angezettelt hatte",
+            "lebt",
+            "Streit",
+            "Vermittler"
+          ]
+        },
+        {
+          "prompt": "имел",
+          "answer": "hatte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vermittler",
+            "Vater",
+            "Bruder",
+            "Streit",
+            "Versöhners",
+            "Monat",
+            "kam zusammen",
+            "hatte"
+          ]
+        },
+        {
+          "prompt": "затеявшим",
+          "answer": "der angezettelt hatte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Vermittler",
+            "Versöhners",
+            "Streit",
+            "Bruder",
+            "kommen miteinander aus",
+            "erschien",
+            "der angezettelt hatte",
+            "Vater"
           ]
         }
       ],
@@ -9467,6 +11478,38 @@
           "answer": "Mitglieder",
           "speak": "члены",
           "text": "члены"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mitglieder",
+            "Familie",
+            "Vater",
+            "zwanzig",
+            "hielten",
+            "kam zusammen",
+            "Lebens",
+            "sahen"
+          ],
+          "answer": "kam zusammen",
+          "speak": "сошлась",
+          "text": "сошлась"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Lebens",
+            "Familie",
+            "Iwan",
+            "sagte",
+            "sahen",
+            "kam zusammen",
+            "Mitglieder",
+            "zusammen"
+          ],
+          "answer": "sahen",
+          "speak": "увидали",
+          "text": "увидали"
         }
       ],
       "reviewItems": [
@@ -9513,6 +11556,51 @@
             "zwanzig",
             "Lebens",
             "Mitglieder"
+          ]
+        },
+        {
+          "prompt": "члены",
+          "answer": "Mitglieder",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "kam zusammen",
+            "hatte",
+            "sagte",
+            "Mitglieder",
+            "Lebens",
+            "sahen",
+            "Familie",
+            "zusammen"
+          ]
+        },
+        {
+          "prompt": "сошлась",
+          "answer": "kam zusammen",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "kam an",
+            "kam zusammen",
+            "Familie",
+            "sahen",
+            "Lebens",
+            "Mitglieder",
+            "Vorname",
+            "Monat"
+          ]
+        },
+        {
+          "prompt": "увидали",
+          "answer": "sahen",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "sahen",
+            "kam zusammen",
+            "Mitglieder",
+            "Lebens",
+            "Familie",
+            "zusammen",
+            "Gesicht",
+            "der angezettelt hatte"
           ]
         }
       ],
@@ -9683,6 +11771,86 @@
           "answer": "Dmitri",
           "speak": "Дмитрию",
           "text": "Дмитрию"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "war / es gab",
+            "Iwan",
+            "war",
+            "ging / lief",
+            "zwanzig",
+            "Jahre",
+            "Fanatiker",
+            "Kurzform von Алексей in dieser Ausgabe"
+          ],
+          "answer": "Kurzform von Алексей in dieser Ausgabe",
+          "speak": "Алеша",
+          "text": "Алеша"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Dmitri",
+            "ging / lief",
+            "Fanatiker",
+            "zwanzig",
+            "Jahre",
+            "Iwan",
+            "war / es gab",
+            "war"
+          ],
+          "answer": "Fanatiker",
+          "speak": "фанатик",
+          "text": "фанатик"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Iwan",
+            "zwanzig",
+            "war / es gab",
+            "Dmitri",
+            "Jahre",
+            "ging / lief",
+            "Fanatiker",
+            "Kurzform von Алексей in dieser Ausgabe"
+          ],
+          "answer": "war / es gab",
+          "speak": "Было",
+          "text": "Было"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Jahre",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "war / es gab",
+            "ging / lief",
+            "war",
+            "zwanzig",
+            "Fanatiker",
+            "Iwan"
+          ],
+          "answer": "ging / lief",
+          "speak": "шел",
+          "text": "шел"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Dmitri",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "zwanzig",
+            "Fanatiker",
+            "war",
+            "Iwan",
+            "Jahre",
+            "ging / lief"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
         }
       ],
       "reviewItems": [
@@ -9724,6 +11892,86 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "Дмитрию",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "Алеша",
+          "answer": "Kurzform",
+          "question": "Welche Rolle hat diese Form?",
+          "choices": [
+            "Vollform",
+            "Kurzform",
+            "Anrede mit Vatersname"
+          ]
+        },
+        {
+          "prompt": "фанатик",
+          "answer": "Fanatiker",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Iwan",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "zwanzig",
+            "war",
+            "Dmitri",
+            "war / es gab",
+            "Fanatiker",
+            "ging / lief"
+          ]
+        },
+        {
+          "prompt": "Было",
+          "answer": "war / es gab",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Jahre",
+            "Iwan",
+            "Dmitri",
+            "Fanatiker",
+            "ging / lief",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "war / es gab",
+            "zwanzig"
+          ]
+        },
+        {
+          "prompt": "шел",
+          "answer": "ging / lief",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Iwan",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "zwanzig",
+            "Jahre",
+            "war",
+            "war / es gab",
+            "Fanatiker",
+            "ging / lief"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "war",
+            "Fanatiker",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Jahre",
+            "Dmitri",
+            "zwanzig",
+            "ging / lief",
+            "Iwan"
           ]
         }
       ],
@@ -9890,6 +12138,54 @@
           "answer": "schönes",
           "speak": "прекрасное",
           "text": "прекрасное"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Erinnerung",
+            "sagte",
+            "Mutter",
+            "schönes",
+            "liebte",
+            "Dmitri",
+            "behielt im Gedächtnis",
+            "Gesicht"
+          ],
+          "answer": "behielt im Gedächtnis",
+          "speak": "запомнил",
+          "text": "запомнил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "liebte",
+            "Mutter",
+            "behielt im Gedächtnis",
+            "der angezettelt hatte",
+            "sagte",
+            "schönes",
+            "Gesicht",
+            "Erinnerung"
+          ],
+          "answer": "sagte",
+          "speak": "говорил",
+          "text": "говорил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Erinnerung",
+            "behielt im Gedächtnis",
+            "schönes",
+            "sagte",
+            "Fanatiker",
+            "liebte",
+            "Gesicht",
+            "Mutter"
+          ],
+          "answer": "liebte",
+          "speak": "любил",
+          "text": "любил"
         }
       ],
       "reviewItems": [
@@ -9935,6 +12231,66 @@
             "Mutter",
             "sagte",
             "behielt im Gedächtnis",
+            "Gesicht"
+          ]
+        },
+        {
+          "prompt": "прекрасное",
+          "answer": "schönes",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Mutter",
+            "Gesicht",
+            "der angezettelt hatte",
+            "schönes",
+            "Erinnerung",
+            "sagte",
+            "behielt im Gedächtnis",
+            "liebte"
+          ]
+        },
+        {
+          "prompt": "запомнил",
+          "answer": "behielt im Gedächtnis",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "schönes",
+            "liebten",
+            "behielt im Gedächtnis",
+            "liebte",
+            "Erinnerung",
+            "Gesicht",
+            "Mutter",
+            "sagte"
+          ]
+        },
+        {
+          "prompt": "говорил",
+          "answer": "sagte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "sagte",
+            "Mutter",
+            "Gesicht",
+            "behielt im Gedächtnis",
+            "liebte",
+            "schönes",
+            "Erinnerung",
+            "band / gewann"
+          ]
+        },
+        {
+          "prompt": "любил",
+          "answer": "liebte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Familie",
+            "liebte",
+            "sagte",
+            "Erinnerung",
+            "behielt im Gedächtnis",
+            "Mutter",
+            "schönes",
             "Gesicht"
           ]
         }
@@ -10102,6 +12458,54 @@
           "answer": "Kind",
           "speak": "дитя",
           "text": "дитя"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Familie",
+            "hielten",
+            "Jüngling",
+            "band / gewann",
+            "Kind",
+            "Gesicht",
+            "liebten",
+            "Wohltäters"
+          ],
+          "answer": "liebten",
+          "speak": "любили",
+          "text": "любили"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Jüngling",
+            "behielt im Gedächtnis",
+            "hielten",
+            "liebten",
+            "Kind",
+            "Familie",
+            "band / gewann",
+            "Wohltäters"
+          ],
+          "answer": "hielten",
+          "speak": "считали",
+          "text": "считали"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Jüngling",
+            "Kind",
+            "Wohltäters",
+            "hielten",
+            "Sache / Geschäft",
+            "band / gewann",
+            "liebten",
+            "Familie"
+          ],
+          "answer": "band / gewann",
+          "speak": "привязал",
+          "text": "привязал"
         }
       ],
       "reviewItems": [
@@ -10148,6 +12552,66 @@
             "liebten",
             "Kind",
             "Wohltäters"
+          ]
+        },
+        {
+          "prompt": "дитя",
+          "answer": "Kind",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "hielten",
+            "liebten",
+            "Wohltäters",
+            "band / gewann",
+            "Jüngling",
+            "war / pflegte zu sein",
+            "Kind",
+            "Familie"
+          ]
+        },
+        {
+          "prompt": "любили",
+          "answer": "liebten",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "band / gewann",
+            "zwanzig",
+            "liebten",
+            "Wohltäters",
+            "Jüngling",
+            "Familie",
+            "Kind",
+            "hielten"
+          ]
+        },
+        {
+          "prompt": "считали",
+          "answer": "hielten",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Wohltäters",
+            "Familie",
+            "Kind",
+            "liebten",
+            "Jüngling",
+            "Mutter",
+            "hielten",
+            "band / gewann"
+          ]
+        },
+        {
+          "prompt": "привязал",
+          "answer": "band / gewann",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "kümmerte sich",
+            "band / gewann",
+            "Wohltäters",
+            "liebten",
+            "Jüngling",
+            "Familie",
+            "Kind",
+            "hielten"
           ]
         }
       ],
@@ -10318,6 +12782,70 @@
           "answer": "Jahre",
           "speak": "года",
           "text": "года"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "kümmerte sich",
+            "Jahre",
+            "starb",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "lebt",
+            "Gymnasium",
+            "Mittel; на чьи средства",
+            "blieb"
+          ],
+          "answer": "starb",
+          "speak": "умер",
+          "text": "умер"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "blieb",
+            "lebt",
+            "Gymnasium",
+            "Jahre",
+            "Mittel; на чьи средства",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "starb",
+            "kümmerte sich"
+          ],
+          "answer": "blieb",
+          "speak": "пробыл",
+          "text": "пробыл"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Gymnasium",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Mittel; на чьи средства",
+            "lebt",
+            "blieb",
+            "kümmerte sich",
+            "starb",
+            "Jahre"
+          ],
+          "answer": "kümmerte sich",
+          "speak": "заботился",
+          "text": "заботился"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mittel; на чьи средства",
+            "lebt",
+            "Jahre",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "starb",
+            "kümmerte sich",
+            "blieb",
+            "Gymnasium"
+          ],
+          "answer": "lebt",
+          "speak": "живет",
+          "text": "живет"
         }
       ],
       "reviewItems": [
@@ -10358,6 +12886,81 @@
             "starb",
             "Jahre",
             "blieb",
+            "Mittel; на чьи средства"
+          ]
+        },
+        {
+          "prompt": "года",
+          "answer": "Jahre",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "starb",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "blieb",
+            "lebt",
+            "Gymnasium",
+            "kümmerte sich",
+            "Mittel; на чьи средства",
+            "Jahre"
+          ]
+        },
+        {
+          "prompt": "умер",
+          "answer": "starb",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "blieb",
+            "lebt",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Gymnasium",
+            "kümmerte sich",
+            "Mittel; на чьи средства",
+            "starb",
+            "Jahre"
+          ]
+        },
+        {
+          "prompt": "пробыл",
+          "answer": "blieb",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Gymnasium",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Mittel; на чьи средства",
+            "lebt",
+            "blieb",
+            "starb",
+            "kümmerte sich",
+            "Jahre"
+          ]
+        },
+        {
+          "prompt": "заботился",
+          "answer": "kümmerte sich",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "starb",
+            "kümmerte sich",
+            "Gymnasium",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "blieb",
+            "lebt",
+            "Jahre",
+            "Mittel; на чьи средства"
+          ]
+        },
+        {
+          "prompt": "живет",
+          "answer": "lebt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "blieb",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Jahre",
+            "kümmerte sich",
+            "starb",
+            "lebt",
+            "Gymnasium",
             "Mittel; на чьи средства"
           ]
         }
@@ -10519,6 +13122,54 @@
           "answer": "Sache / Geschäft",
           "speak": "делу",
           "text": "делу"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Kurs / Lehrgang",
+            "Sache / Geschäft",
+            "erklärte",
+            "fährt",
+            "Vater",
+            "kleines Grab",
+            "beendete",
+            "Gymnasium"
+          ],
+          "answer": "beendete",
+          "speak": "кончил",
+          "text": "кончил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "erklärte",
+            "Sache / Geschäft",
+            "Gymnasium",
+            "Vater",
+            "fährt",
+            "beendete",
+            "Kurs / Lehrgang",
+            "Mittel; на чьи средства"
+          ],
+          "answer": "erklärte",
+          "speak": "объявил",
+          "text": "объявил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Kurs / Lehrgang",
+            "Gymnasium",
+            "Vater",
+            "Sache / Geschäft",
+            "beendete",
+            "erklärte",
+            "Diener im Haus",
+            "fährt"
+          ],
+          "answer": "fährt",
+          "speak": "едет",
+          "text": "едет"
         }
       ],
       "reviewItems": [
@@ -10565,6 +13216,66 @@
             "Sache / Geschäft",
             "beendete",
             "Mittel; на чьи средства"
+          ]
+        },
+        {
+          "prompt": "делу",
+          "answer": "Sache / Geschäft",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "fährt",
+            "Gesicht",
+            "Sache / Geschäft",
+            "Kurs / Lehrgang",
+            "Gymnasium",
+            "Vater",
+            "beendete",
+            "erklärte"
+          ]
+        },
+        {
+          "prompt": "кончил",
+          "answer": "beendete",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "fährt",
+            "zeigte",
+            "beendete",
+            "Kurs / Lehrgang",
+            "Gymnasium",
+            "Vater",
+            "erklärte",
+            "Sache / Geschäft"
+          ]
+        },
+        {
+          "prompt": "объявил",
+          "answer": "erklärte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "beendete",
+            "Gymnasium",
+            "fährt",
+            "liebten",
+            "erklärte",
+            "Vater",
+            "Kurs / Lehrgang",
+            "Sache / Geschäft"
+          ]
+        },
+        {
+          "prompt": "едет",
+          "answer": "fährt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "beendete",
+            "Gymnasium",
+            "kehrte zurück",
+            "fährt",
+            "Vater",
+            "erklärte",
+            "Kurs / Lehrgang",
+            "Sache / Geschäft"
           ]
         }
       ],
@@ -10721,6 +13432,54 @@
           "answer": "konnte",
           "speak": "мог",
           "text": "мог"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "zeigen",
+            "Sarg",
+            "konnte",
+            "begrub",
+            "war / pflegte zu sein",
+            "Grab",
+            "Ehefrau",
+            "Wohltäters"
+          ],
+          "answer": "zeigen",
+          "speak": "указать",
+          "text": "указать"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "begrub",
+            "zeigen",
+            "Sarg",
+            "konnte",
+            "Ehefrau",
+            "Grab",
+            "war / pflegte zu sein",
+            "Jahre"
+          ],
+          "answer": "begrub",
+          "speak": "похоронил",
+          "text": "похоронил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Sarg",
+            "Ehefrau",
+            "zeigte",
+            "war / pflegte zu sein",
+            "zeigen",
+            "Grab",
+            "konnte",
+            "begrub"
+          ],
+          "answer": "war / pflegte zu sein",
+          "speak": "бывал",
+          "text": "бывал"
         }
       ],
       "reviewItems": [
@@ -10767,6 +13526,66 @@
             "war / pflegte zu sein",
             "konnte",
             "erklärte"
+          ]
+        },
+        {
+          "prompt": "мог",
+          "answer": "konnte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "begrub",
+            "Sarg",
+            "war / pflegte zu sein",
+            "zeigen",
+            "Grab",
+            "Ehefrau",
+            "Familie",
+            "konnte"
+          ]
+        },
+        {
+          "prompt": "указать",
+          "answer": "zeigen",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Grab",
+            "begrub",
+            "Sarg",
+            "Mittel; на чьи средства",
+            "zeigen",
+            "konnte",
+            "war / pflegte zu sein",
+            "Ehefrau"
+          ]
+        },
+        {
+          "prompt": "похоронил",
+          "answer": "begrub",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Grab",
+            "konnte",
+            "Sarg",
+            "Wohltäters",
+            "begrub",
+            "Ehefrau",
+            "war / pflegte zu sein",
+            "zeigen"
+          ]
+        },
+        {
+          "prompt": "бывал",
+          "answer": "war / pflegte zu sein",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "zeigen",
+            "Ehefrau",
+            "Sarg",
+            "konnte",
+            "begrub",
+            "Grab",
+            "beendete",
+            "war / pflegte zu sein"
           ]
         }
       ],
@@ -10959,6 +13778,21 @@
             "Vatersname",
             "Familienname"
           ]
+        },
+        {
+          "prompt": "Воротился",
+          "answer": "kehrte zurück",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Aljoscha",
+            "Jahre",
+            "Grab",
+            "kehrte zurück",
+            "Städtchen",
+            "Ankunft",
+            "Aljoschas",
+            "Kloster"
+          ]
         }
       ],
       "reviewMeaningDe": "Städtchen",
@@ -11120,6 +13954,38 @@
           "answer": "Steinplatte",
           "speak": "плита",
           "text": "плита"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "zeigte",
+            "Steinplatte",
+            "Diener im Haus",
+            "stellte sich heraus",
+            "Aljoscha",
+            "kleines Grab",
+            "Vater",
+            "will"
+          ],
+          "answer": "zeigte",
+          "speak": "указал",
+          "text": "указал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Grab",
+            "Speichel",
+            "stellte sich heraus",
+            "Steinplatte",
+            "zeigte",
+            "Diener im Haus",
+            "kleines Grab",
+            "Aljoscha"
+          ],
+          "answer": "stellte sich heraus",
+          "speak": "оказалась",
+          "text": "оказалась"
         }
       ],
       "reviewItems": [
@@ -11156,6 +14022,51 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "плита",
+          "answer": "Steinplatte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "spritzte",
+            "Steinplatte",
+            "stellte sich heraus",
+            "zeigte",
+            "Diener im Haus",
+            "kleines Grab",
+            "Aljoscha",
+            "Sache / Geschäft"
+          ]
+        },
+        {
+          "prompt": "указал",
+          "answer": "zeigte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Diener im Haus",
+            "kleines Grab",
+            "Mutter",
+            "Mönch",
+            "zeigte",
+            "Steinplatte",
+            "Aljoscha",
+            "stellte sich heraus"
+          ]
+        },
+        {
+          "prompt": "оказалась",
+          "answer": "stellte sich heraus",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Diener im Haus",
+            "Steinplatte",
+            "Aljoscha",
+            "kleines Grab",
+            "erbittet",
+            "Vaters",
+            "stellte sich heraus",
+            "zeigte"
           ]
         }
       ],
@@ -11320,6 +14231,22 @@
           "answer": "spritzte",
           "speak": "брызгался",
           "text": "брызгался"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mutter",
+            "kleines Grab",
+            "begann",
+            "Speichel",
+            "spritzte",
+            "sagte",
+            "wurde aufgedunsen",
+            "Ankunft"
+          ],
+          "answer": "begann",
+          "speak": "начинал",
+          "text": "начинал"
         }
       ],
       "reviewItems": [
@@ -11366,6 +14293,36 @@
             "wurde aufgedunsen",
             "sagte",
             "begann"
+          ]
+        },
+        {
+          "prompt": "брызгался",
+          "answer": "spritzte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Städtchen",
+            "spritzte",
+            "begann",
+            "wurde aufgedunsen",
+            "sagte",
+            "Speichel",
+            "Ehefrau",
+            "Mutter"
+          ]
+        },
+        {
+          "prompt": "начинал",
+          "answer": "begann",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "wurde aufgedunsen",
+            "Speichel",
+            "sagte",
+            "will",
+            "konnte",
+            "eintreten",
+            "begann",
+            "spritzte"
           ]
         }
       ],
@@ -11544,6 +14501,86 @@
           "answer": "Novize",
           "speak": "послушником",
           "text": "послушником"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "erklärte",
+            "Mutter",
+            "will",
+            "erbittet",
+            "Novize",
+            "Grabes",
+            "eintreten",
+            "Vaters"
+          ],
+          "answer": "Vaters",
+          "speak": "отца",
+          "text": "отца"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Mutter",
+            "Vaters",
+            "erbittet",
+            "Novize",
+            "erklärte",
+            "will",
+            "Kloster",
+            "eintreten"
+          ],
+          "answer": "erklärte",
+          "speak": "объявил",
+          "text": "объявил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Grabes",
+            "erklärte",
+            "Novize",
+            "erbittet",
+            "Mutter",
+            "Kloster",
+            "will",
+            "Vaters"
+          ],
+          "answer": "will",
+          "speak": "хочет",
+          "text": "хочет"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Grabes",
+            "erklärte",
+            "erbittet",
+            "Mutter",
+            "will",
+            "eintreten",
+            "Novize",
+            "Kloster"
+          ],
+          "answer": "eintreten",
+          "speak": "поступить",
+          "text": "поступить"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Kloster",
+            "Novize",
+            "Grabes",
+            "Vaters",
+            "erbittet",
+            "will",
+            "eintreten",
+            "erklärte"
+          ],
+          "answer": "erbittet",
+          "speak": "испрашивает",
+          "text": "испрашивает"
         }
       ],
       "reviewItems": [
@@ -11590,6 +14627,96 @@
             "Vaters",
             "Grabes",
             "will"
+          ]
+        },
+        {
+          "prompt": "послушником",
+          "answer": "Novize",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Grabes",
+            "eintreten",
+            "will",
+            "Mutter",
+            "Novize",
+            "erklärte",
+            "erbittet",
+            "Kloster"
+          ]
+        },
+        {
+          "prompt": "отца",
+          "answer": "Vaters",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "will",
+            "Novize",
+            "eintreten",
+            "Vaters",
+            "erbittet",
+            "erklärte",
+            "Grabes",
+            "Kloster"
+          ]
+        },
+        {
+          "prompt": "объявил",
+          "answer": "erklärte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "erklärte",
+            "eintreten",
+            "Kloster",
+            "Grabes",
+            "Vaters",
+            "will",
+            "erbittet",
+            "Novize"
+          ]
+        },
+        {
+          "prompt": "хочет",
+          "answer": "will",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Grabes",
+            "Vaters",
+            "will",
+            "Kloster",
+            "erklärte",
+            "Novize",
+            "eintreten",
+            "Mutter"
+          ]
+        },
+        {
+          "prompt": "поступить",
+          "answer": "eintreten",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Novize",
+            "eintreten",
+            "erbittet",
+            "Grabes",
+            "Vaters",
+            "erklärte",
+            "will",
+            "Mutter"
+          ]
+        },
+        {
+          "prompt": "испрашивает",
+          "answer": "erbittet",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "erbittet",
+            "will",
+            "Kloster",
+            "Mutter",
+            "eintreten",
+            "Grabes",
+            "Vaters",
+            "erklärte"
           ]
         }
       ],
@@ -11736,6 +14863,22 @@
           "answer": "Bitte",
           "speak": "просьбе",
           "text": "просьбе"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "weißt",
+            "Vaters",
+            "fing an zu wimmern",
+            "sagte",
+            "Aljoscha",
+            "Bitte",
+            "Mönch",
+            "Starez"
+          ],
+          "answer": "sagte",
+          "speak": "промолвил",
+          "text": "промолвил"
         }
       ],
       "reviewItems": [
@@ -11777,6 +14920,36 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "просьбе",
+          "answer": "Bitte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "sagte",
+            "will",
+            "sentimental",
+            "zeigte",
+            "Bitte",
+            "Starez",
+            "Aljoscha",
+            "Mönch"
+          ]
+        },
+        {
+          "prompt": "промолвил",
+          "answer": "sagte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Mönch",
+            "Aljoscha",
+            "Starez",
+            "Bitte",
+            "eintreten",
+            "erbittet",
+            "Kloster",
+            "sagte"
           ]
         }
       ],
@@ -11962,6 +15135,21 @@
             "Haken",
             "erbittet",
             "Aljoscha"
+          ]
+        },
+        {
+          "prompt": "выговорил",
+          "answer": "sprach aus",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "begann",
+            "wurde aufgedunsen",
+            "Bitte",
+            "Kloster",
+            "sprach aus",
+            "Haken",
+            "Vater",
+            "Kurzform von Алексей in dieser Ausgabe"
           ]
         }
       ],
@@ -12171,6 +15359,21 @@
             "Jugendlicher",
             "eintreten"
           ]
+        },
+        {
+          "prompt": "знаешь",
+          "answer": "weißt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "erklärte",
+            "Jugendlicher",
+            "dumm",
+            "weißt",
+            "Lieber / Täubchen",
+            "Haken",
+            "Schatten",
+            "sentimental"
+          ]
         }
       ],
       "reviewMeaningDe": "Schatten",
@@ -12324,6 +15527,22 @@
           "answer": "fing an zu wimmern",
           "speak": "расхныкался",
           "text": "расхныкался"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "war",
+            "fing an zu wimmern",
+            "sentimental",
+            "böse",
+            "Seele",
+            "weißt",
+            "sprach aus",
+            "sagen"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
         }
       ],
       "reviewItems": [
@@ -12370,6 +15589,21 @@
             "Bitte",
             "dumm",
             "Kurs / Lehrgang"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "dumm",
+            "Lieber / Täubchen",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "stattlich",
+            "war",
+            "böse",
+            "fing an zu wimmern",
+            "sentimental"
           ]
         }
       ],
@@ -12524,6 +15758,38 @@
           "answer": "Gesundheit",
           "speak": "здоровьем",
           "text": "здоровьем"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "rotwangig",
+            "war",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Gesundheit",
+            "weißt",
+            "beendete",
+            "Jugendlicher",
+            "stattlich"
+          ],
+          "answer": "Jugendlicher",
+          "speak": "подросток",
+          "text": "подросток"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Gesundheit",
+            "Ungerechtigkeit",
+            "beendete",
+            "war",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Jugendlicher",
+            "stattlich",
+            "rotwangig"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
         }
       ],
       "reviewItems": [
@@ -12565,6 +15831,51 @@
             "Gesundheit",
             "Kurzform von Алексей in dieser Ausgabe",
             "stattlich"
+          ]
+        },
+        {
+          "prompt": "здоровьем",
+          "answer": "Gesundheit",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Starzen",
+            "Haken",
+            "Gesundheit",
+            "rotwangig",
+            "war",
+            "Jugendlicher",
+            "stattlich",
+            "Kurzform von Алексей in dieser Ausgabe"
+          ]
+        },
+        {
+          "prompt": "подросток",
+          "answer": "Jugendlicher",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Ungerechtigkeit",
+            "wahr / Wahrheit",
+            "Jugendlicher",
+            "war",
+            "Gesundheit",
+            "stattlich",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "rotwangig"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "rotwangig",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Jugendlicher",
+            "stattlich",
+            "Gesundheit",
+            "Lieber / Täubchen",
+            "Seele",
+            "war"
           ]
         }
       ],
@@ -12733,6 +16044,70 @@
           "answer": "Ungerechtigkeit",
           "speak": "несправедливостью",
           "text": "несправедливостью"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "beendete",
+            "wahr / Wahrheit",
+            "sagen",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Ungerechtigkeit",
+            "war",
+            "Kurs / Lehrgang",
+            "dumm"
+          ],
+          "answer": "dumm",
+          "speak": "глуп",
+          "text": "глуп"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "sagen",
+            "dumm",
+            "war",
+            "Ungerechtigkeit",
+            "Kurs / Lehrgang",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "beendete",
+            "wahr / Wahrheit"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "dumm",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Ungerechtigkeit",
+            "war",
+            "beendete",
+            "Kurs / Lehrgang",
+            "sagen",
+            "wahr / Wahrheit"
+          ],
+          "answer": "beendete",
+          "speak": "кончил",
+          "text": "кончил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "dumm",
+            "wahr / Wahrheit",
+            "Ungerechtigkeit",
+            "war",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "sagen",
+            "beendete",
+            "Kurs / Lehrgang"
+          ],
+          "answer": "sagen",
+          "speak": "сказать",
+          "text": "сказать"
         }
       ],
       "reviewItems": [
@@ -12774,6 +16149,81 @@
             "war",
             "dumm",
             "Ungerechtigkeit"
+          ]
+        },
+        {
+          "prompt": "несправедливостью",
+          "answer": "Ungerechtigkeit",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Ungerechtigkeit",
+            "dumm",
+            "war",
+            "beendete",
+            "sagen",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Kurs / Lehrgang",
+            "wahr / Wahrheit"
+          ]
+        },
+        {
+          "prompt": "глуп",
+          "answer": "dumm",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Ungerechtigkeit",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "war",
+            "dumm",
+            "sagen",
+            "wahr / Wahrheit",
+            "Kurs / Lehrgang",
+            "beendete"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "beendete",
+            "sagen",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "wahr / Wahrheit",
+            "Kurs / Lehrgang",
+            "dumm",
+            "war",
+            "Ungerechtigkeit"
+          ]
+        },
+        {
+          "prompt": "кончил",
+          "answer": "beendete",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "beendete",
+            "war",
+            "dumm",
+            "Kurs / Lehrgang",
+            "Ungerechtigkeit",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "sagen",
+            "wahr / Wahrheit"
+          ]
+        },
+        {
+          "prompt": "сказать",
+          "answer": "sagen",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "dumm",
+            "sagen",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "wahr / Wahrheit",
+            "war",
+            "Kurs / Lehrgang",
+            "Ungerechtigkeit",
+            "beendete"
           ]
         }
       ],
@@ -12983,6 +16433,21 @@
             "achten",
             "Gesundheit"
           ]
+        },
+        {
+          "prompt": "берущий",
+          "answer": "der nimmt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Starez",
+            "Willen",
+            "machte / erzeugte",
+            "sagen",
+            "achten",
+            "Volk",
+            "der nimmt",
+            "Seele"
+          ]
         }
       ],
       "reviewMeaningDe": "Starez, geistlicher Vater im Kloster",
@@ -13181,6 +16646,21 @@
             "wurden / begannen",
             "achten"
           ]
+        },
+        {
+          "prompt": "уважать",
+          "answer": "achten",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Volk",
+            "Zelle",
+            "Bruder",
+            "war",
+            "Dmitri",
+            "achten",
+            "Starzen",
+            "wurden / begannen"
+          ]
         }
       ],
       "reviewMeaningDe": "Starzen",
@@ -13352,6 +16832,86 @@
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
           "text": "Алеша"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "war",
+            "lebte",
+            "Gutsbesitzer",
+            "Zelle",
+            "stammte",
+            "Starez",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Starez im Kloster"
+          ],
+          "answer": "Gutsbesitzer",
+          "speak": "помещиков",
+          "text": "помещиков"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "stammte",
+            "lebte",
+            "Starez",
+            "diente",
+            "war",
+            "Gutsbesitzer",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Zelle"
+          ],
+          "answer": "war",
+          "speak": "был",
+          "text": "был"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Starez im Kloster",
+            "Gutsbesitzer",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Starez",
+            "lebte",
+            "stammte",
+            "Zelle",
+            "diente"
+          ],
+          "answer": "stammte",
+          "speak": "происходил",
+          "text": "происходил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "lebte",
+            "Zelle",
+            "Starez",
+            "stammte",
+            "Gutsbesitzer",
+            "diente",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "war"
+          ],
+          "answer": "diente",
+          "speak": "служил",
+          "text": "служил"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "stammte",
+            "Gutsbesitzer",
+            "Zelle",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Starez",
+            "war",
+            "lebte",
+            "diente"
+          ],
+          "answer": "lebte",
+          "speak": "жил",
+          "text": "жил"
         }
       ],
       "reviewItems": [
@@ -13393,6 +16953,91 @@
             "lebte",
             "Kurzform von Алексей in dieser Ausgabe",
             "Zelle"
+          ]
+        },
+        {
+          "prompt": "Алеша",
+          "answer": "Kurzform",
+          "question": "Welche Rolle hat diese Form?",
+          "choices": [
+            "Vollform",
+            "Kurzform",
+            "Anrede mit Vatersname"
+          ]
+        },
+        {
+          "prompt": "помещиков",
+          "answer": "Gutsbesitzer",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Starez",
+            "Zelle",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "war",
+            "lebte",
+            "Starez im Kloster",
+            "Gutsbesitzer",
+            "stammte"
+          ]
+        },
+        {
+          "prompt": "был",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "war",
+            "lebte",
+            "Starez im Kloster",
+            "Starez",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "stammte",
+            "diente",
+            "Gutsbesitzer"
+          ]
+        },
+        {
+          "prompt": "происходил",
+          "answer": "stammte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "war",
+            "stammte",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Gutsbesitzer",
+            "Starez im Kloster",
+            "Starez",
+            "lebte",
+            "Zelle"
+          ]
+        },
+        {
+          "prompt": "служил",
+          "answer": "diente",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Kurzform von Алексей in dieser Ausgabe",
+            "diente",
+            "war",
+            "stammte",
+            "Gutsbesitzer",
+            "lebte",
+            "Starez im Kloster",
+            "Starez"
+          ]
+        },
+        {
+          "prompt": "жил",
+          "answer": "lebte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Zelle",
+            "lebte",
+            "Starez im Kloster",
+            "stammte",
+            "Gutsbesitzer",
+            "war",
+            "diente"
           ]
         }
       ],
@@ -13563,6 +17208,70 @@
           "answer": "Ankunft",
           "speak": "приезд",
           "text": "приезд"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "wusste",
+            "kam an",
+            "machte / erzeugte",
+            "Ankunft",
+            "kam näher / fand Anschluss",
+            "Brüder",
+            "Dmitri",
+            "Iwan"
+          ],
+          "answer": "machte / erzeugte",
+          "speak": "произвел",
+          "text": "произвел"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "kam an",
+            "wusste",
+            "Iwan",
+            "Ankunft",
+            "Dmitri",
+            "kam näher / fand Anschluss",
+            "machte / erzeugte",
+            "Brüder"
+          ],
+          "answer": "wusste",
+          "speak": "знал",
+          "text": "знал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "machte / erzeugte",
+            "Brüder",
+            "Ankunft",
+            "wusste",
+            "kam an",
+            "kam näher / fand Anschluss",
+            "Dmitri",
+            "Iwan"
+          ],
+          "answer": "kam näher / fand Anschluss",
+          "speak": "сошелся",
+          "text": "сошелся"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "wusste",
+            "Iwan",
+            "machte / erzeugte",
+            "Brüder",
+            "kam an",
+            "Ankunft",
+            "kam näher / fand Anschluss",
+            "Dmitri"
+          ],
+          "answer": "kam an",
+          "speak": "приехал",
+          "text": "приехал"
         }
       ],
       "reviewItems": [
@@ -13599,6 +17308,81 @@
             "Vorname",
             "Vatersname",
             "Familienname"
+          ]
+        },
+        {
+          "prompt": "приезд",
+          "answer": "Ankunft",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Brüder",
+            "wusste",
+            "Iwan",
+            "Ankunft",
+            "kam an",
+            "machte / erzeugte",
+            "kam näher / fand Anschluss",
+            "Dmitri"
+          ]
+        },
+        {
+          "prompt": "произвел",
+          "answer": "machte / erzeugte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Dmitri",
+            "kam näher / fand Anschluss",
+            "Ankunft",
+            "Brüder",
+            "Iwan",
+            "kam an",
+            "machte / erzeugte",
+            "wusste"
+          ]
+        },
+        {
+          "prompt": "знал",
+          "answer": "wusste",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Iwan",
+            "kam näher / fand Anschluss",
+            "machte / erzeugte",
+            "Ankunft",
+            "Dmitri",
+            "wusste",
+            "kam an",
+            "Brüder"
+          ]
+        },
+        {
+          "prompt": "сошелся",
+          "answer": "kam näher / fand Anschluss",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Ankunft",
+            "kam näher / fand Anschluss",
+            "wusste",
+            "Brüder",
+            "Dmitri",
+            "Iwan",
+            "kam an",
+            "machte / erzeugte"
+          ]
+        },
+        {
+          "prompt": "приехал",
+          "answer": "kam an",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "kam an",
+            "Brüder",
+            "Ankunft",
+            "kam näher / fand Anschluss",
+            "wusste",
+            "Iwan",
+            "machte / erzeugte",
+            "Dmitri"
           ]
         }
       ],
@@ -13771,6 +17555,54 @@
           "answer": "Verachtung",
           "speak": "презрения",
           "text": "презрения"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "wusste",
+            "Verachtung",
+            "wurde nachdenklich",
+            "Novizen",
+            "war / es gab",
+            "Atheist",
+            "Bruder",
+            "machte / erzeugte"
+          ],
+          "answer": "wusste",
+          "speak": "знал",
+          "text": "знал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "wusste",
+            "Novizen",
+            "Zelle",
+            "wurde nachdenklich",
+            "Bruder",
+            "war / es gab",
+            "Atheist",
+            "Verachtung"
+          ],
+          "answer": "wurde nachdenklich",
+          "speak": "Задумывался",
+          "text": "Задумывался"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Atheist",
+            "Verachtung",
+            "Novizen",
+            "fand statt",
+            "war / es gab",
+            "wurde nachdenklich",
+            "wusste",
+            "Bruder"
+          ],
+          "answer": "war / es gab",
+          "speak": "было",
+          "text": "было"
         }
       ],
       "reviewItems": [
@@ -13817,6 +17649,66 @@
             "wusste",
             "Volk",
             "Novizen"
+          ]
+        },
+        {
+          "prompt": "презрения",
+          "answer": "Verachtung",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Novizen",
+            "Atheist",
+            "wusste",
+            "Bruder",
+            "war / es gab",
+            "wurde nachdenklich",
+            "fand statt",
+            "Verachtung"
+          ]
+        },
+        {
+          "prompt": "знал",
+          "answer": "wusste",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Atheist",
+            "war / es gab",
+            "wurde nachdenklich",
+            "wurde bestürzt",
+            "wusste",
+            "Bruder",
+            "Novizen",
+            "Verachtung"
+          ]
+        },
+        {
+          "prompt": "Задумывался",
+          "answer": "wurde nachdenklich",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Novizen",
+            "Atheist",
+            "war / es gab",
+            "wusste",
+            "Bruder",
+            "Verachtung",
+            "lebte",
+            "wurde nachdenklich"
+          ]
+        },
+        {
+          "prompt": "было",
+          "answer": "war / es gab",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "war / es gab",
+            "Atheist",
+            "Bruder",
+            "wurde nachdenklich",
+            "Verachtung",
+            "wusste",
+            "Novizen",
+            "wurde bestürzt"
           ]
         }
       ],
@@ -13971,6 +17863,38 @@
           "answer": "Zelle",
           "speak": "келье",
           "text": "келье"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "fürchtete",
+            "zitterte",
+            "Gutsbesitzer",
+            "Starez",
+            "Zusammenkunft",
+            "fand statt",
+            "Familie",
+            "Zelle"
+          ],
+          "answer": "Starez",
+          "speak": "старца",
+          "text": "старца"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Zelle",
+            "Familie",
+            "Sorge",
+            "Starez im Kloster",
+            "Atheist",
+            "fand statt",
+            "Starez",
+            "Zusammenkunft"
+          ],
+          "answer": "fand statt",
+          "speak": "состоялось",
+          "text": "состоялось"
         }
       ],
       "reviewItems": [
@@ -14017,6 +17941,51 @@
             "machte / erzeugte",
             "Gutsbesitzer",
             "Familie"
+          ]
+        },
+        {
+          "prompt": "келье",
+          "answer": "Zelle",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "wusste",
+            "wurde nachdenklich",
+            "Gutsbesitzer",
+            "Zelle",
+            "Starez",
+            "Zusammenkunft",
+            "fand statt",
+            "Familie"
+          ]
+        },
+        {
+          "prompt": "старца",
+          "answer": "Starez",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Zusammenkunft",
+            "Familie",
+            "Zelle",
+            "fand statt",
+            "kam an",
+            "war",
+            "Dmitri",
+            "Starez"
+          ]
+        },
+        {
+          "prompt": "состоялось",
+          "answer": "fand statt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "kam an",
+            "fand statt",
+            "Zusammenkunft",
+            "Familie",
+            "Starez",
+            "Zelle",
+            "Bruder",
+            "Kurzform von Алексей in dieser Ausgabe"
           ]
         }
       ],
@@ -14195,6 +18164,86 @@
           "answer": "Starez",
           "speak": "старце",
           "text": "старце"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Sorge",
+            "fürchtete",
+            "wurde bestürzt",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Zusammenkunft",
+            "Starez",
+            "Iwan",
+            "war"
+          ],
+          "answer": "Iwan",
+          "speak": "Ивана",
+          "text": "Ивана"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Sorge",
+            "wurde bestürzt",
+            "Starez",
+            "zitterte",
+            "Zusammenkunft",
+            "war",
+            "fürchtete"
+          ],
+          "answer": "wurde bestürzt",
+          "speak": "смутился",
+          "text": "смутился"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "war",
+            "Sorge",
+            "zitterte",
+            "wurde bestürzt",
+            "fürchtete",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Starez",
+            "Zusammenkunft"
+          ],
+          "answer": "war",
+          "speak": "была",
+          "text": "была"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Zusammenkunft",
+            "wurde bestürzt",
+            "Starez",
+            "Iwan",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "zitterte",
+            "war",
+            "fürchtete"
+          ],
+          "answer": "zitterte",
+          "speak": "трепетал",
+          "text": "трепетал"
+        },
+        {
+          "promptDe": "Was bedeutet dieses Wort?",
+          "choices": [
+            "Sorge",
+            "war",
+            "fürchtete",
+            "Starez",
+            "zitterte",
+            "wurde bestürzt",
+            "Iwan",
+            "Zusammenkunft"
+          ],
+          "answer": "fürchtete",
+          "speak": "боялся",
+          "text": "боялся"
         }
       ],
       "reviewItems": [
@@ -14236,6 +18285,91 @@
             "fürchtete",
             "zitterte",
             "Sorge"
+          ]
+        },
+        {
+          "prompt": "старце",
+          "answer": "Starez",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Kurzform von Алексей in dieser Ausgabe",
+            "fürchtete",
+            "Sorge",
+            "Iwan",
+            "wurde bestürzt",
+            "war",
+            "Zusammenkunft",
+            "Starez"
+          ]
+        },
+        {
+          "prompt": "Ивана",
+          "answer": "Vorname",
+          "question": "Welcher Namensteil ist diese Form?",
+          "choices": [
+            "Vorname",
+            "Vatersname",
+            "Familienname"
+          ]
+        },
+        {
+          "prompt": "смутился",
+          "answer": "wurde bestürzt",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "war",
+            "Zusammenkunft",
+            "zitterte",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Starez",
+            "Iwan",
+            "wurde bestürzt",
+            "fürchtete"
+          ]
+        },
+        {
+          "prompt": "была",
+          "answer": "war",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Sorge",
+            "fürchtete",
+            "Zusammenkunft",
+            "zitterte",
+            "war",
+            "wurde bestürzt",
+            "Kurzform von Алексей in dieser Ausgabe",
+            "Iwan"
+          ]
+        },
+        {
+          "prompt": "трепетал",
+          "answer": "zitterte",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Kurzform von Алексей in dieser Ausgabe",
+            "zitterte",
+            "Iwan",
+            "wurde bestürzt",
+            "fürchtete",
+            "Zusammenkunft",
+            "Sorge",
+            "war"
+          ]
+        },
+        {
+          "prompt": "боялся",
+          "answer": "fürchtete",
+          "question": "Was bedeutet diese Form?",
+          "choices": [
+            "Kurzform von Алексей in dieser Ausgabe",
+            "wurde bestürzt",
+            "Iwan",
+            "Sorge",
+            "Zusammenkunft",
+            "Starez",
+            "fürchtete",
+            "zitterte"
           ]
         }
       ],

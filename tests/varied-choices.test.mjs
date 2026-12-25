@@ -107,8 +107,8 @@ test("Wortübungen nehmen zuerst die Wörter derselben Lektion", () => {
     }
   }
   assert.ok(seen.size > 10, "die falschen Antworten wiederholen sich zu oft");
-  const day1 = course.sessions[0].practice[0];
-  assert.equal(day1.speak, "сыном");
+  const day1 = course.sessions[0].practice.find((item) => item.speak === "сыном");
+  assert.ok(day1, "Tag 1 prüft сыном nicht");
   for (const meaning of ["Gutsbesitzer", "Vorname", "Familienname", "war"]) {
     assert.ok(day1.choices.includes(meaning), `Tag 1 wiederholt ${meaning} nicht`);
   }

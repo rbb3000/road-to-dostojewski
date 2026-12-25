@@ -71,7 +71,17 @@ test("jede Kursmarkierung lässt sich aus der Quelle rekonstruieren", () => {
     assert.equal(session.letters.length, 0);
     assert.equal(session.introduce.length, 0);
     assert.ok(session.verbs?.length, `Verb fehlt: Tag ${session.day}`);
-    assert.ok(session.practice?.length >= 3, `Wiederholung fehlt: Tag ${session.day}`);
+    assert.ok(session.practice?.length >= 4, `Fragen fehlen: Tag ${session.day}`);
+    assert.deepEqual(
+      (session.practice ?? []).map((item) => item.speak),
+      session.forms,
+      `Tag ${session.day}: Fragen prüfen nicht alle Tageswörter`,
+    );
+    assert.deepEqual(
+      (session.reviewItems ?? []).map((item) => item.prompt),
+      session.forms,
+      `Tag ${session.day}: Wiederholung nimmt nicht alle Tageswörter`,
+    );
   }
   assert.equal(course.sessions[0].chapter, 1);
   assert.equal(course.sessions.at(-1).chapter, 5);

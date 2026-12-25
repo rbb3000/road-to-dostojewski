@@ -38,18 +38,41 @@ export function sessionLearningTextIds(session: SessionDef): string[] {
   return [...new Set(ids)];
 }
 
-export function learnForms(session: SessionDef): string[] {
+export function dailyWords(session: SessionDef): string[] {
   const items: string[] = [];
   const seen = new Set<string>();
-  const add = (value: string) => {
-    const key = value.trim();
-    if (!key || seen.has(key)) return;
+  for (const form of session.forms ?? []) {
+    const key = form.trim();
+    if (!key || seen.has(key)) continue;
     seen.add(key);
     items.push(key);
-  };
-  for (const form of session.forms ?? []) add(form);
-  for (const item of wordPracticeItems(session)) add(item.speak || item.answer);
+  }
   return items;
+}
+
+export function learnForms(session: SessionDef): string[] {
+  const items = dailyWords(session);
+  const seen = new Set(items);
+  for (const item of wordPracticeItems(session)) {
+    const key = (item.speak || item.answer).trim();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    items.push(key);
+  }
+  return items;
+}
+
+export function learnedWordRows(session: SessionDef, course: Course): { word: string; meaning: string }[] {
+  return dailyWords(session).map((word) => ({
+    word,
+    meaning: learnNote(session, word, course) ?? "",
+  }));
+}
+
+export function practiceRounds(session: SessionDef): PracticeItem[] {
+  const items = wordPracticeItems(session);
+  if (!items.length) return [];
+  return [...items, ...[...items].reverse()];
 }
 
 export function learnNote(session: SessionDef, form: string, course: Course): string | undefined {
@@ -67,7 +90,7 @@ export function lessonSteps(session: SessionDef): LessonStep[] {
   if (learnForms(session).length || sessionLearningTextIds(session).length) {
     steps.push({ kind: "forms", title: "Wörter" });
   }
-  if (wordPracticeItems(session).length) steps.push({ kind: "practice", title: "Wiederholen" });
+  if (wordPracticeItems(session).length) steps.push({ kind: "practice", title: "Fragen" });
   if (session.verbs?.length) steps.push({ kind: "verbs", title: "Verben" });
   steps.push({ kind: "source", title: "Weiterlesen" });
   steps.push({ kind: "close", title: "Abschluss" });

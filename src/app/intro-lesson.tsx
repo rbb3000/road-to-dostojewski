@@ -1,14 +1,17 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
+import { normalizeKey } from "@/lib/cyrillic";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
 import {
-  learnForms,
+  dailyWords,
+  learnedWordRows,
   learnNote,
   lessonSteps,
+  practiceRounds,
   sessionLearningTextIds,
   wordPracticeItems,
 } from "@/lib/lesson-steps";
@@ -41,7 +44,10 @@ export function IntroLesson({
   const lastDay = course.sessions[course.sessions.length - 1]?.day ?? 12;
   const steps = useMemo(() => lessonSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
-  const practiceItems = step.kind === "practice" ? wordPracticeItems(session) : [];
+  const dailyPractice = wordPracticeItems(session);
+  const practiceItems = step.kind === "practice" ? practiceRounds(session) : [];
+  const practiceRoundSize = dailyPractice.length;
+  const repeatingWords = step.kind === "practice" && progress.practiceIndex >= practiceRoundSize;
   const checks = session.closing.checks ?? [];
   const check = checks[Math.min(progress.closeIndex, Math.max(checks.length - 1, 0))];
   const [choice, setChoice] = useState<string | null>(null);
@@ -224,18 +230,9 @@ export function IntroLesson({
     return (
       <div className="stack">
         <p className="muted">Tag {session.day}{session.chapter ? ` · Kapitel ${session.chapter}` : ""} · {session.title}</p>
-        <h1>Original</h1>
-        {session.sourceSpans.map((span, index) => (
-          <RussianText
-            key={`${span.paragraphId}-${index}`}
-            text={sliceSpan(texts, span)}
-            introduced={introduced}
-            glossary={course.glossary}
-            showTranslit={false}
-            fadeUnknown={false}
-          />
-        ))}
+        <h1>Wörter</h1>
         <p>{session.closing.explanationDe}</p>
+        <WordTable session={session} course={course} />
         {!replay && progress.day < lastDay ? (
           <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
         ) : null}
@@ -246,7 +243,7 @@ export function IntroLesson({
   return (
     <div className="stack">
       <p className="muted">Tag {session.day}{session.chapter ? ` · Kapitel ${session.chapter}` : ""} · {session.title}</p>
-      <h1>{step.title}</h1>
+      <h1>{repeatingWords ? "Wiederholen" : step.title}</h1>
 
       {step.kind === "opening" ? (
         <OpeningPassage session={session} texts={texts} course={course} introduced={introduced} />
@@ -269,8 +266,8 @@ export function IntroLesson({
           item={practiceItems[Math.min(progress.practiceIndex, Math.max(practiceItems.length - 1, 0))]}
           course={course}
           introduced={introduced}
-          total={practiceItems.length}
-          index={progress.practiceIndex}
+          total={practiceRoundSize}
+          index={practiceRoundSize ? progress.practiceIndex % practiceRoundSize : 0}
           feedback={feedback}
           onPick={(value) => {
             const item = practiceItems[progress.practiceIndex];
@@ -413,6 +410,55 @@ function CloseView({
   );
 }
 
+function WordTable({
+  session,
+  course,
+}: {
+  session: SessionDef;
+  course: Course;
+}) {
+  const rows = learnedWordRows(session, course);
+  const [open, setOpen] = useState<string | null>(null);
+  return (
+    <table className="word-table">
+      <tbody>
+        {rows.map((row) => (
+          <Fragment key={row.word}>
+            <tr>
+              <td>
+                <button
+                  type="button"
+                  className="word ru-line"
+                  lang="ru"
+                  onClick={() => {
+                    speak(row.word);
+                    setOpen(row.word);
+                  }}
+                >
+                  {row.word}
+                </button>
+              </td>
+              <td className="note">{row.meaning}</td>
+            </tr>
+            {open === row.word ? (
+              <tr>
+                <td className="gloss" colSpan={2}>{tableGloss(row.word, course.glossary)}</td>
+              </tr>
+            ) : null}
+          </Fragment>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+function tableGloss(word: string, glossary: Course["glossary"]) {
+  const key = normalizeKey(word);
+  const hit = glossary[key] || glossary[key.replace(/е/g, "ё")];
+  if (!hit) return `${word}: noch keine Wortangabe.`;
+  return `${word}: ${hit.meaning}. Grundform ${hit.lemma}.`;
+}
+
 function LearnForms({
   session,
   course,
@@ -422,7 +468,7 @@ function LearnForms({
   course: Course;
   introduced: string[];
 }) {
-  const forms = learnForms(session);
+  const forms = dailyWords(session);
   const learningIds = sessionLearningTextIds(session);
   return (
     <div className="stack">

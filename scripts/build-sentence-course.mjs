@@ -74,11 +74,6 @@ function cleanMeaning(meaning) {
   return meaning.replace(/,.*$/, "").replace(/:.*$/, "").trim();
 }
 
-function usefulMeaning(meaning) {
-  const clean = cleanMeaning(meaning);
-  return clean.length >= 4 && !/^(Vorname|Vatersname|Familienname|Kurzform|und|oder|aber|nicht|auch|nur|wie|wer|was|ein|eine)$/i.test(clean);
-}
-
 function unique(items) {
   return [...new Set(items)];
 }
@@ -200,11 +195,9 @@ for (const [index, lesson] of book1Lessons.entries()) {
 
   const lessonPool = labelsFromForms(forms, glossary);
   const nearbyPool = nearbyLabels(index, glossary).filter((label) => !lessonPool.includes(label));
-  const practiceWords = forms.filter((word) => {
-    const meaning = meaningOf(glossary, word);
-    return meaning && usefulMeaning(meaning);
-  }).slice(0, 4);
-  if (practiceWords.length < 3) throw new Error(`Zu wenige Übungswörter: Tag ${day}`);
+  const practiceWords = forms.filter((word) => meaningOf(glossary, word));
+  if (practiceWords.length !== forms.length) throw new Error(`Übungswort ohne Bedeutung: Tag ${day}`);
+  if (practiceWords.length < 4) throw new Error(`Zu wenige Übungswörter: Tag ${day}`);
   const practice = practiceWords.map((word) => {
     const meaning = cleanMeaning(meaningOf(glossary, word));
     return {
@@ -216,7 +209,7 @@ for (const [index, lesson] of book1Lessons.entries()) {
     };
   });
 
-  const reviewItems = forms.slice(0, 3).map((word) => {
+  const reviewItems = forms.map((word) => {
     const hit = glossaryHit(glossary, word);
     const role = nameRole(hit);
     if (role && !word.includes(" ")) {

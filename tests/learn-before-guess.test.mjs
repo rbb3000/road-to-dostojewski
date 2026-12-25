@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { learnForms, lessonSteps, wordPracticeItems } from "../src/lib/lesson-steps.ts";
+import { dailyWords, learnedWordRows, learnForms, lessonSteps, practiceRounds, wordPracticeItems } from "../src/lib/lesson-steps.ts";
 import { STORAGE_KEY } from "../src/lib/progress.ts";
 
 const course = JSON.parse(readFileSync(new URL("../content/course.json", import.meta.url)));
@@ -26,9 +26,33 @@ test("jede Lektion zeigt die Wörter, bevor sie wiederholt werden", () => {
     assert.ok(verbsAt > guessAt, `Tag ${session.day}: Verbformen fehlen`);
     assert.ok(learnAt < closeAt, `Tag ${session.day}: Abschluss vor dem Lernen`);
     const learned = new Set(learnForms(session));
+    const words = dailyWords(session);
+    assert.deepEqual(words, session.forms, `Tag ${session.day}: Tageswörter weichen von der Wortliste ab`);
+    assert.deepEqual(
+      wordPracticeItems(session).map((item) => item.speak),
+      words,
+      `Tag ${session.day}: Fragen prüfen nicht alle Tageswörter`,
+    );
+    const rounds = practiceRounds(session);
+    assert.equal(rounds.length, words.length * 2, `Tag ${session.day}: Wiederholung fehlt`);
+    assert.deepEqual(
+      rounds.slice(0, words.length).map((item) => item.speak),
+      words,
+      `Tag ${session.day}: erste Fragerunde`,
+    );
+    assert.deepEqual(
+      rounds.slice(words.length).map((item) => item.speak),
+      [...words].reverse(),
+      `Tag ${session.day}: zweite Fragerunde`,
+    );
     for (const item of wordPracticeItems(session)) {
       assert.ok(learned.has(item.speak), `Tag ${session.day}: ${item.speak} fehlt im Lernschritt`);
       assert.ok(item.choices.length >= 8, `Tag ${session.day}: zu wenige Wahlen bei ${item.promptDe}`);
+    }
+    const rows = learnedWordRows(session, course);
+    assert.equal(rows.length, words.length, `Tag ${session.day}: Worttafel unvollständig`);
+    for (const row of rows) {
+      assert.ok(row.meaning, `Tag ${session.day}: Bedeutung fehlt für ${row.word}`);
     }
     for (const verb of session.verbs ?? []) {
       assert.ok(session.verbNotes?.[verb], `Tag ${session.day}: Verbnote fehlt für ${verb}`);
