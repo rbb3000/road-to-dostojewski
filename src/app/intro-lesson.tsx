@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { RussianText, speak } from "@/components/RussianText";
+import { RussianHear, RussianText, speak } from "@/components/RussianText";
+import { isIsolatedLetter } from "@/lib/russian";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
@@ -286,10 +287,10 @@ export function IntroLesson({
         <div className="stack">
           {(session.forms ?? []).map((form) => (
             <div key={form} className="form-row">
-              <p lang="ru">
-                {form}{" "}
+              <div className="form-hear">
+                <RussianHear text={form} />
                 <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
-              </p>
+              </div>
               {session.formNotes?.[form] ? <p className="note">{session.formNotes[form]}</p> : null}
             </div>
           ))}
@@ -458,7 +459,7 @@ function CloseView({
             onPick={onChoice}
           />
         )
-        : <p className="note">Tippe die Wörter an.</p>}
+        : <p className="note">Tippe ein Wort zum Hören. Tippe dasselbe Wort noch einmal zum Markieren.</p>}
     </div>
   );
 }
@@ -535,7 +536,13 @@ function PracticeView({
   return (
     <div className="stack">
       <p className="note">{index + 1} von {total}</p>
-      {item.text ? <p className="practice-text" lang="ru">{item.text}</p> : null}
+      {item.text ? (
+        isIsolatedLetter(item.text) ? (
+          <p className="practice-text" lang="ru">{item.text}</p>
+        ) : (
+          <RussianHear text={item.text} className="practice-text" />
+        )
+      ) : null}
       <p>{item.promptDe}</p>
       {compact ? (
         <div className="letter-choices">
@@ -625,7 +632,7 @@ function SourceView({
       ) : null}
       {session.audio?.length ? (
         <div className="stack">
-          {spokenWords.length ? <p lang="ru" className="spoken-words">{spokenWords.join(" · ")}</p> : null}
+          {spokenWords.length ? <RussianHear text={spokenWords.join(" · ")} className="spoken-words" /> : null}
           {session.audio.map((item, index) => (
             <button key={item} type="button" className="quiet" onClick={() => speak(item)}>
               {index + 1} hören
@@ -807,18 +814,24 @@ export function ReviewPrompt({
                 onToggleMark={onToggleMark}
               />
             ) : (
-              <p lang="ru" className="letters">{prepared.prompt}</p>
+              <RussianHear text={prepared.prompt} className="letters" />
             )
           ) : null}
           {showRussian ? (
             <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
           ) : null}
           <p>{prepared.question ?? prepared.prompt}</p>
-          {prepared.kind === "mark" ? <p className="note">Tippe die Wörter an.</p> : null}
+          {prepared.kind === "mark" ? (
+            <p className="note">Tippe ein Wort zum Hören. Tippe dasselbe Wort noch einmal zum Markieren.</p>
+          ) : null}
         </>
       ) : (
         <>
-          <p lang="ru" className="letters">{prepared.prompt}</p>
+          {prepared.ask === "sound" ? (
+            <p lang="ru" className="letters">{prepared.prompt}</p>
+          ) : (
+            <RussianHear text={prepared.prompt} className="letters" />
+          )}
           {prepared.ask === "sound" ? null : (
             <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
           )}

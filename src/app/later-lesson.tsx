@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { RussianText, speak } from "@/components/RussianText";
+import { RussianHear, RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { addDays, checkCardId, missedCheckCard, recoverCheckCard, todayIso, upsertMissedCheck } from "@/lib/progress";
@@ -178,13 +178,15 @@ export function LaterLesson({
       {step.kind === "forms" ? (
         <div className="stack">
           {(session.forms ?? session.nameForms?.map((n) => n.form) ?? []).map((form) => (
-            <p key={form} lang="ru">
-              {form}{" "}
+            <div key={form} className="form-hear">
+              <RussianHear text={form} />
               <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
-            </p>
+            </div>
           ))}
           {session.nameForms?.map((item) => (
-            <p key={item.form}>{item.form}: {item.role}</p>
+            <p key={item.form}>
+              <RussianHear text={item.form} /> {item.role}
+            </p>
           ))}
         </div>
       ) : null}
@@ -208,11 +210,14 @@ export function LaterLesson({
           <p>{session.closing.promptDe}</p>
           {session.closing.extraPromptDe ? <p className="muted">{session.closing.extraPromptDe}</p> : null}
           {session.closing.syllables ? (
-            <p lang="ru">Silben: {session.closing.syllables.join(" · ")}</p>
+            <div>
+              <p className="note">Silben</p>
+              <RussianHear text={session.closing.syllables.join(" · ")} />
+            </div>
           ) : null}
           {session.closing.kind !== "mark"
             ? <ChoiceButtons choices={session.closing.choices ?? []} selected={choice} onPick={setChoice} />
-            : <p>Tippe die Wörter im Satz an.</p>}
+            : <p className="note">Tippe ein Wort zum Hören. Tippe dasselbe Wort noch einmal zum Markieren.</p>}
           {session.closing.audioChoices ? (
             <div className="row">
               {session.closing.audioChoices.map((item, index) => (

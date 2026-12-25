@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type MouseEvent } from "react";
 import { introducedSet, isCyrillicLetter, normalizeKey, transliterate } from "@/lib/cyrillic";
+import { hasCyrillic, speakableWord, splitRussianSentences } from "@/lib/russian";
 import {
   listenUtterance,
   liveRussianVoice,
@@ -25,6 +26,7 @@ export function RussianText({
   selectedMarks,
   onToggleMark,
   gloss = true,
+  fadeUnknown = true,
 }: {
   text: string;
   introduced: string[];
@@ -34,47 +36,95 @@ export function RussianText({
   selectedMarks?: string[];
   onToggleMark?: (word: string) => void;
   gloss?: boolean;
+  fadeUnknown?: boolean;
 }) {
   const known = useMemo(() => introducedSet(introduced), [introduced]);
-  const [open, setOpen] = useState<{ index: number; word: string } | null>(null);
-  const tokens = useMemo(() => text.split(/(\s+)/), [text]);
+  const [open, setOpen] = useState<{ key: string; word: string } | null>(null);
+  const [heardMark, setHeardMark] = useState<string | null>(null);
+  const sentences = useMemo(() => splitRussianSentences(text), [text]);
+  const markable = Boolean(markTargets && onToggleMark);
 
   return (
     <div className="ru-block">
-      <p className="ru-line" lang="ru">
-        {tokens.map((token, index) => {
-          if (/^\s+$/.test(token)) return <span key={index}>{token}</span>;
-          const bare = token.replace(/^[^А-Яа-яЁё]+|[^А-Яа-яЁё]+$/g, "");
-          const marked = selectedMarks?.includes(bare);
-          const markable = Boolean(markTargets && bare);
-          return (
-            <button
-              key={index}
-              type="button"
-              className={`word${marked ? " marked" : ""}`}
-              onClick={() => {
-                if (markable && onToggleMark && bare) onToggleMark(bare);
-                if (gloss) setOpen({ index, word: bare || token });
-              }}
-            >
-              {[...token].map((ch, charIndex) => (
-                <span
-                  key={charIndex}
-                  className={isCyrillicLetter(ch) && !known.has(ch) ? "pale" : undefined}
+      {sentences.map((sentence, sentenceIndex) => {
+        const tokens = sentence.split(/(\s+)/);
+        return (
+          <p
+            key={`${sentenceIndex}-${sentence}`}
+            className="ru-line ru-sentence"
+            lang="ru"
+            data-hear="sentence"
+            onClick={() => {
+              if (hasCyrillic(sentence)) speak(sentence);
+            }}
+          >
+            {tokens.map((token, tokenIndex) => {
+              if (/^\s+$/.test(token)) return <span key={tokenIndex}>{token}</span>;
+              const spoken = speakableWord(token);
+              const wordKey = `${sentenceIndex}:${tokenIndex}`;
+              const marked = Boolean(spoken && selectedMarks?.includes(spoken));
+              return (
+                <button
+                  key={tokenIndex}
+                  type="button"
+                  className={`word${marked ? " marked" : ""}`}
+                  data-hear="word"
+                  onClick={(event: MouseEvent<HTMLButtonElement>) => {
+                    event.stopPropagation();
+                    if (spoken) speak(spoken);
+                    if (markable && spoken && onToggleMark) {
+                      if (heardMark === wordKey) {
+                        onToggleMark(spoken);
+                        setHeardMark(null);
+                      } else {
+                        setHeardMark(wordKey);
+                      }
+                    }
+                    if (gloss) setOpen({ key: wordKey, word: spoken || token });
+                  }}
                 >
-                  {ch}
-                </span>
-              ))}
-            </button>
-          );
-        })}
-      </p>
+                  {[...token].map((ch, charIndex) => (
+                    <span
+                      key={charIndex}
+                      className={fadeUnknown && isCyrillicLetter(ch) && !known.has(ch) ? "pale" : undefined}
+                    >
+                      {ch}
+                    </span>
+                  ))}
+                </button>
+              );
+            })}
+          </p>
+        );
+      })}
       {gloss && open ? (
         <p className="gloss">
           {explain(open.word, glossary)}
           {showTranslit ? ` · Umschrift: ${transliterate(open.word)}` : ""}
         </p>
       ) : null}
+    </div>
+  );
+}
+
+export function RussianHear({
+  text,
+  className,
+}: {
+  text: string;
+  className?: string;
+}) {
+  if (!hasCyrillic(text)) return <span className={className}>{text}</span>;
+  return (
+    <div className={className ? `ru-hear ${className}` : "ru-hear"}>
+      <RussianText
+        text={text}
+        introduced={[]}
+        glossary={{}}
+        showTranslit={false}
+        gloss={false}
+        fadeUnknown={false}
+      />
     </div>
   );
 }

@@ -44,7 +44,11 @@ button, .choice {
 button.primary { background: var(--ink); color: #fffdf8; border-color: var(--ink); }
 button.quiet { background: transparent; }
 
-.ru-line { font-size: 1.35rem; line-height: 1.7; margin: 0; }
+.ru-line { font-size: 1.35rem; line-height: 1.7; margin: 0; color: var(--ink); }
+.ru-sentence { cursor: pointer; padding: 2px 0; }
+.ru-block .ru-sentence + .ru-sentence { margin-top: 0.2em; }
+.ru-hear { display: block; }
+.ru-hear .ru-line { font-size: inherit; }
 .word {
   display: inline;
   border: 0;
@@ -86,6 +90,9 @@ button.quiet { background: transparent; }
 }
 .letter-pair { font-size: 1.45rem; letter-spacing: 0.12em; }
 .form-row { display: flex; flex-direction: column; gap: 2px; }
+.form-hear { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.figure-forms { display: flex; flex-direction: column; gap: 4px; }
+.figure-forms .ru-line, .form-hear .ru-line { font-size: 1.2rem; }
 .spoken-words { font-size: 1.35rem; line-height: 1.5; margin: 0; color: var(--ink); }
 .letter-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .letter-choice { font-size: 1.6rem; min-height: 3.2rem; }
