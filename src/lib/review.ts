@@ -48,65 +48,60 @@ function overlaps(left: string, right: string): boolean {
   return a === b || a.includes(b) || b.includes(a);
 }
 
-const FALLBACK_MEANINGS = [
-  "Mutter",
-  "Rahmen",
-  "Krebs",
-  "Ruf",
-  "Kraft",
-  "Dorf",
-  "Nase",
-  "Bruder",
-  "Brüder",
-  "Sohn",
-  "dort",
-  "Stunde",
-  "Papa",
-  "Ehefrau",
-  "gut",
-  "Süden",
-  "Kohlsuppe",
-  "Vater",
-  "sie",
-  "er",
-  "war",
-  "zu Hause",
-  "Fenster",
-  "Haus",
-  "Stadt",
-  "Wald",
-  "Licht",
-  "Brot",
-  "Tee",
-];
+function sessionForPrompt(prompt: string, course: Course): SessionDef | undefined {
+  return (
+    course.sessions.find((item) => item.reviewItems?.some((entry) => entry.prompt === prompt)) ??
+    course.sessions.find((item) => (item.forms ?? []).some((form) => prompt.includes(form)))
+  );
+}
 
 function storedMeaningChoices(answer: string, prompt: string, course: Course): string[] | undefined {
-  for (const session of course.sessions) {
-    const item = session.reviewItems?.find((entry) => entry.prompt === prompt && entry.answer === answer);
-    if (item?.choices?.length) return item.choices;
-  }
+  const session = sessionForPrompt(prompt, course);
+  const item = session?.reviewItems?.find((entry) => entry.prompt === prompt && entry.answer === answer);
+  if (item?.choices?.length && item.choices.length <= 4) return item.choices;
   return undefined;
 }
 
+function cleanChoice(meaning: string): string {
+  return meaning.replace(/,.*$/, "").replace(/:.*$/, "").trim();
+}
+
 function lessonMeanings(prompt: string, course: Course): string[] {
-  const session =
-    course.sessions.find((item) => item.reviewItems?.some((entry) => entry.prompt === prompt)) ??
-    course.sessions.find((item) => (item.forms ?? []).some((form) => prompt.includes(form)));
-  const day = session?.day ?? course.sessions[course.sessions.length - 1]?.day ?? 1;
+  const session = sessionForPrompt(prompt, course) ?? course.sessions[0];
   const meanings: string[] = [];
-  for (const item of course.sessions) {
-    if (item.day > day) continue;
-    for (const note of Object.values(item.formNotes ?? {})) {
-      if (/^Silbe |^Vorname|^Vatersname|^Familienname|^Vollform|^Kurzform|^Anrede/.test(note)) continue;
-      meanings.push(note.replace(/, Form nach был$/, "").replace(/;.*$/, "").replace(/:.*$/, "").trim());
-    }
-    for (const review of item.reviewItems ?? []) {
-      if ((NAME_ROLES as readonly string[]).includes(review.answer)) continue;
-      if ((FORM_ROLES as readonly string[]).includes(review.answer)) continue;
-      meanings.push(review.answer);
-    }
+  for (const word of session?.forms ?? []) {
+    const note = session?.formNotes?.[word] ?? glossaryMeaning(course, word);
+    if (!note) continue;
+    const label = cleanChoice(note);
+    if (label && !meanings.includes(label)) meanings.push(label);
+  }
+  for (const review of session?.reviewItems ?? []) {
+    if ((NAME_ROLES as readonly string[]).includes(review.answer)) continue;
+    if ((FORM_ROLES as readonly string[]).includes(review.answer)) continue;
+    if (review.answer && !meanings.includes(review.answer)) meanings.push(review.answer);
   }
   return meanings;
+}
+
+function fourFromDay(answer: string, prompt: string, course: Course): string[] {
+  const blocked = new Set<string>([answer]);
+  for (const token of tokens(prompt)) {
+    const meaning = glossaryMeaning(course, token);
+    if (!meaning) continue;
+    blocked.add(meaning);
+    blocked.add(cleanChoice(meaning));
+    const tokenRole = nameRoleFromMeaning(meaning);
+    if (tokenRole) blocked.add(tokenRole);
+  }
+  const distractors: string[] = [];
+  for (const item of lessonMeanings(prompt, course)) {
+    if (distractors.length >= 3) break;
+    if (!item || item === answer) continue;
+    if ([...blocked].some((block) => overlaps(item, block))) continue;
+    if (distractors.some((seen) => overlaps(item, seen))) continue;
+    distractors.push(item);
+  }
+  return [answer, ...distractors];
 }
 
 export function meaningChoices(answer: string, prompt: string, course: Course): string[] {
@@ -118,32 +113,7 @@ export function meaningChoices(answer: string, prompt: string, course: Course): 
 
   const stored = storedMeaningChoices(answer, prompt, course);
   if (stored) return stored;
-
-  const blocked = new Set<string>([answer]);
-  for (const token of tokens(prompt)) {
-    const meaning = glossaryMeaning(course, token);
-    if (!meaning) continue;
-    blocked.add(meaning);
-    const tokenRole = nameRoleFromMeaning(meaning);
-    if (tokenRole) blocked.add(tokenRole);
-  }
-  const pool = [...lessonMeanings(prompt, course), ...FALLBACK_MEANINGS];
-  const distractors: string[] = [];
-  for (const item of pool) {
-    if (distractors.length >= 11) break;
-    if (!item || item === "eine Zahl" || item === "ein Ort") continue;
-    if ([...blocked].some((block) => overlaps(item, block))) continue;
-    if (distractors.some((seen) => overlaps(item, seen))) continue;
-    distractors.push(item);
-  }
-  if (distractors.length < 7) {
-    for (const item of FALLBACK_MEANINGS) {
-      if (distractors.length >= 7) break;
-      if (item === answer || distractors.includes(item)) continue;
-      distractors.push(item);
-    }
-  }
-  return [answer, ...distractors];
+  return fourFromDay(answer, prompt, course);
 }
 
 export function resolvedReviewItems(session: SessionDef, course: Course): ReviewItem[] {
@@ -158,7 +128,10 @@ export function resolvedReviewItems(session: SessionDef, course: Course): Review
       prompt: item.prompt,
       answer,
       question: reviewQuestion(answer, item.question),
-      choices: item.choices?.length ? item.choices : meaningChoices(answer, item.prompt, course),
+      choices:
+        item.choices?.length && item.choices.length <= 4
+          ? item.choices
+          : meaningChoices(answer, item.prompt, course),
     };
   });
 }

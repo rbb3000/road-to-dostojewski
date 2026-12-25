@@ -10,6 +10,7 @@ const learningText = course.learningTexts.map((item) => item.text).join("\n");
 
 function uniqueChoices(choices, answer, label) {
   assert.ok(choices?.length >= 2, `${label}: zu wenige Wahlen`);
+  assert.ok(choices.length <= 4, `${label}: mehr als vier Wahlen`);
   assert.equal(new Set(choices).size, choices.length, `${label}: doppelte Wahl`);
   assert.equal(choices.filter((item) => item === answer).length, 1, `${label}: Antwort nicht genau einmal`);
   assert.equal(choices.includes("Nachname"), false, `${label}: Nachname neben Familienname`);
@@ -78,12 +79,15 @@ test("eine alte Namenskarte öffnet die aktuelle Namensfrage des Tages", () => {
 });
 
 test("Bedeutungswahlen wiederholen keine zweite passende Angabe", () => {
-  const choices = meaningChoices("war der dritte Sohn", "Алексей Федорович Карамазов был третьим сыном", course);
-  uniqueChoices(choices, "war der dritte Sohn", "Satzbedeutung");
-  assert.equal(choices.includes("Vorname"), false);
-  assert.equal(choices.includes("Familienname"), false);
+  const choices = meaningChoices("Sohn", "сыном", course);
+  uniqueChoices(choices, "Sohn", "Tageswort");
   assert.equal(choices.includes("eine Zahl"), false);
   assert.equal(choices.includes("ein Ort"), false);
-  assert.ok(choices.length >= 8);
+  assert.ok(choices.length <= 4);
+  assert.equal(choices.length, 4);
+  const day1 = new Set(["Vorname", "Familienname", "Sohn", "Gutsbesitzer", "Vorname in der Zugehörigkeitsform", "war"]);
+  for (const choice of choices) {
+    assert.ok(day1.has(choice), `fremde Wahl ${choice}`);
+  }
   assert.equal(reviewQuestion("Familienname"), "Welcher Namensteil ist diese Form?");
 });

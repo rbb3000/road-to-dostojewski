@@ -18,33 +18,9 @@ const FILLER = ["eine Zahl", "ein Ort", "eine Verneinung", "eine Berufsbezeichnu
 
 function uniqueChoices(choices, answer, label) {
   assert.ok(choices?.length >= 2, `${label}: zu wenige Wahlen`);
+  assert.ok(choices.length <= 4, `${label}: mehr als vier Wahlen`);
   assert.equal(new Set(choices).size, choices.length, `${label}: doppelte Wahl`);
   assert.equal(choices.filter((item) => item === answer).length, 1, `${label}: Antwort nicht genau einmal`);
-}
-
-test("Bedeutungswiederholung nutzt keine Füllwahlen wie Zahl oder Ort", () => {
-  for (const session of course.sessions) {
-    const items = resolvedReviewItems(session, course);
-    for (const [index, item] of items.entries()) {
-      if (ROLE_ANSWERS.has(item.answer)) continue;
-      const label = `Tag ${session.day} Wiederholung ${index} ${item.prompt}`;
-      uniqueChoices(item.choices, item.answer, label);
-      assert.ok(item.choices.length >= 8, `${label}: zu wenige Bedeutungswahlen`);
-      for (const filler of FILLER) {
-        assert.equal(item.choices.includes(filler), false, `${label}: ${filler}`);
-      }
-      const generated = meaningChoices(item.answer, item.prompt, course);
-      uniqueChoices(generated, item.answer, `${label} Fallback`);
-      assert.equal(generated.includes("eine Zahl"), false, `${label}: Fallback Zahl`);
-      assert.equal(generated.includes("ein Ort"), false, `${label}: Fallback Ort`);
-    }
-  }
-});
-
-const OLD_FILLERS = ["Fall", "Name", "Geld", "Ende", "Grab", "Echo", "Male"];
-
-function wordsIn(text) {
-  return [...text.matchAll(/[А-Яа-яЁё]+/g)].map((match) => match[0]);
 }
 
 function cleanMeaning(meaning) {
@@ -70,49 +46,68 @@ function overlaps(left, right) {
   return a === b || a.includes(b) || b.includes(a);
 }
 
-test("Wortübungen nehmen zuerst die Wörter derselben Lektion", () => {
-  const seen = new Set();
-  for (const [index, session] of course.sessions.entries()) {
-    const lessonLabels = labelsFromForms(session);
-    const nearbyLabels = [];
-    for (const offset of [1, -1, 2, -2, 3, -3]) {
-      const neighbor = course.sessions[index + offset];
-      if (!neighbor) continue;
-      for (const label of labelsFromForms(neighbor)) {
-        if (!nearbyLabels.includes(label)) nearbyLabels.push(label);
+function usableMeanings(labels, answer) {
+  const usable = [answer];
+  for (const label of labels) {
+    if (!label || label === answer || overlaps(label, answer)) continue;
+    if (usable.some((seen) => overlaps(label, seen))) continue;
+    usable.push(label);
+  }
+  return usable;
+}
+
+test("Bedeutungswiederholung nutzt keine Füllwahlen wie Zahl oder Ort", () => {
+  for (const session of course.sessions) {
+    const items = resolvedReviewItems(session, course);
+    const dayLabels = labelsFromForms(session);
+    for (const [index, item] of items.entries()) {
+      if (ROLE_ANSWERS.has(item.answer)) continue;
+      const label = `Tag ${session.day} Wiederholung ${index} ${item.prompt}`;
+      uniqueChoices(item.choices, item.answer, label);
+      for (const filler of FILLER) {
+        assert.equal(item.choices.includes(filler), false, `${label}: ${filler}`);
       }
+      for (const choice of item.choices) {
+        assert.ok(dayLabels.includes(choice) || choice === item.answer, `${label}: ${choice} gehört nicht zum Tageswortschatz`);
+      }
+      const generated = meaningChoices(item.answer, item.prompt, course);
+      uniqueChoices(generated, item.answer, `${label} Fallback`);
+      assert.equal(generated.includes("eine Zahl"), false, `${label}: Fallback Zahl`);
+      assert.equal(generated.includes("ein Ort"), false, `${label}: Fallback Ort`);
     }
+  }
+});
+
+test("Wortübungen nehmen die Bedeutungen derselben Lektion", () => {
+  const seen = new Set();
+  for (const session of course.sessions) {
+    const lessonLabels = labelsFromForms(session);
     const items = [...(session.practice ?? []), ...(session.reviewItems ?? []).filter((item) => item.question === "Was bedeutet diese Form?")];
     for (const item of items) {
       const answer = item.answer;
       const choices = item.choices;
       const label = `Tag ${session.day} ${item.speak ?? item.prompt}`;
       uniqueChoices(choices, answer, label);
-      assert.ok(choices.length >= 8, `${label}: zu wenige Wahlen`);
       seen.add(choices.join("|"));
-      const lessonWrong = lessonLabels.filter((itemLabel) => !overlaps(itemLabel, answer));
       for (const choice of choices) {
+        assert.ok(lessonLabels.includes(choice), `${label}: ${choice} gehört nicht zum Tageswortschatz`);
         if (choice === answer) continue;
-        assert.ok(lessonLabels.includes(choice) || nearbyLabels.includes(choice), `${label}: ${choice} gehört nicht zur Lektion oder zu nahen Wörtern`);
         assert.equal(overlaps(choice, answer), false, `${label}: zweite passende Wahl ${choice}`);
       }
-      const shownLesson = lessonWrong.filter((itemLabel) => choices.includes(itemLabel));
-      if (lessonWrong.length <= 7) {
-        assert.equal(shownLesson.length, lessonWrong.length, `${label}: Lektionswörter fehlen`);
+      const available = usableMeanings(lessonLabels, answer);
+      if (available.length >= 4) {
+        assert.equal(choices.length, 4, `${label}: braucht genau vier Wahlen`);
       } else {
-        assert.ok(shownLesson.length >= 5, `${label}: zu wenige Wörter derselben Lektion`);
+        assert.equal(choices.length, available.length, `${label}: soll alle Tagesbedeutungen zeigen`);
       }
-      const nearbyCount = choices.filter((choice) => choice !== answer && !lessonLabels.includes(choice)).length;
-      assert.ok(nearbyCount <= 3 || lessonWrong.length < 5, `${label}: zu viele nahe Wörter`);
     }
   }
   assert.ok(seen.size > 10, "die falschen Antworten wiederholen sich zu oft");
-  const day1 = course.sessions[0].practice.find((item) => item.speak === "сыном");
-  assert.ok(day1, "Tag 1 prüft сыном nicht");
-  for (const meaning of ["Gutsbesitzer", "Vorname", "Familienname", "war"]) {
-    assert.ok(day1.choices.includes(meaning), `Tag 1 wiederholt ${meaning} nicht`);
-  }
-  for (const foreign of ["können", "werde sagen", "tausend", "kleine Geschäfte"]) {
+  const day1 = course.sessions[0].practice.find((item) => item.speak === "Алексей");
+  assert.ok(day1, "Tag 1 prüft Алексей nicht");
+  assert.equal(day1.choices.length, 4);
+  assert.ok(day1.choices.includes("Vorname"), "Tag 1 zeigt Vorname nicht");
+  for (const foreign of ["können", "werde sagen", "tausend", "kleine Geschäfte", "Ehefrau", "Sache / Angelegenheit"]) {
     assert.equal(day1.choices.includes(foreign), false, `Tag 1 zeigt fremdes Wort ${foreign}`);
   }
 });

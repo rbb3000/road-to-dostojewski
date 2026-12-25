@@ -105,38 +105,27 @@ function labelsFromForms(forms, glossary) {
   return labels;
 }
 
-function formsOf(lesson) {
-  const picked = book1LessonWords[lesson.title];
-  if (!picked) throw new Error(`Wortliste fehlt: ${lesson.title}`);
-  return unique([...(picked.words ?? []), ...unique(picked.verbs ?? []).slice(0, 4)]);
-}
-
-function nearbyLabels(index, glossary) {
-  const labels = [];
-  for (const offset of [1, -1, 2, -2, 3, -3]) {
-    const lesson = book1Lessons[index + offset];
-    if (!lesson) continue;
-    for (const label of labelsFromForms(formsOf(lesson), glossary)) {
-      if (!labels.includes(label)) labels.push(label);
-    }
-  }
-  return labels;
-}
-
-function pickChoices(answer, lessonPool, nearbyPool, seed, blockedExtra = [], count = 8) {
+function pickChoices(answer, lessonPool, seed, blockedExtra = []) {
   const blocked = [answer, ...blockedExtra];
-  const choices = [answer];
-  const take = (pool) => {
-    const ordered = [...pool].sort((a, b) => hash(a + seed) - hash(b + seed));
-    for (const item of ordered) {
-      if (choices.length >= count) break;
-      if (!item || choices.includes(item) || blocked.some((block) => overlaps(item, block))) continue;
-      choices.push(item);
-    }
-  };
-  take(lessonPool);
-  take(nearbyPool);
-  if (choices.length < count) throw new Error(`Zu wenige Wahlen für ${answer}`);
+  const distractors = [];
+  const ordered = [...lessonPool].sort((a, b) => hash(a + seed) - hash(b + seed));
+  for (const item of ordered) {
+    if (distractors.length >= 3) break;
+    if (!item || item === answer || distractors.includes(item)) continue;
+    if (blocked.some((block) => overlaps(item, block))) continue;
+    if (distractors.some((seen) => overlaps(item, seen))) continue;
+    distractors.push(item);
+  }
+  const choices = [answer, ...distractors];
+  if (choices.length < 2) throw new Error(`Zu wenige Wahlen für ${answer}`);
+  const usable = lessonPool.filter((item) => item && (item === answer || !blocked.some((block) => overlaps(item, block))));
+  const uniqueUsable = [];
+  for (const item of usable) {
+    if (!uniqueUsable.some((seen) => overlaps(item, seen))) uniqueUsable.push(item);
+  }
+  if (uniqueUsable.length >= 4 && choices.length !== 4) {
+    throw new Error(`Wortfrage braucht vier Wahlen: ${answer} (${choices.length})`);
+  }
   const shift = hash(seed) % choices.length;
   return [...choices.slice(shift), ...choices.slice(0, shift)];
 }
@@ -194,7 +183,6 @@ for (const [index, lesson] of book1Lessons.entries()) {
   }
 
   const lessonPool = labelsFromForms(forms, glossary);
-  const nearbyPool = nearbyLabels(index, glossary).filter((label) => !lessonPool.includes(label));
   const practiceWords = forms.filter((word) => meaningOf(glossary, word));
   if (practiceWords.length !== forms.length) throw new Error(`Übungswort ohne Bedeutung: Tag ${day}`);
   if (practiceWords.length < 4) throw new Error(`Zu wenige Übungswörter: Tag ${day}`);
@@ -202,7 +190,7 @@ for (const [index, lesson] of book1Lessons.entries()) {
     const meaning = cleanMeaning(meaningOf(glossary, word));
     return {
       promptDe: "Was bedeutet dieses Wort?",
-      choices: pickChoices(meaning, lessonPool, nearbyPool, `${day}:${word}`, blockedMeanings(glossary, word, meaning)),
+      choices: pickChoices(meaning, lessonPool, `${day}:${word}`, blockedMeanings(glossary, word, meaning)),
       answer: meaning,
       speak: word,
       text: word,
@@ -226,7 +214,7 @@ for (const [index, lesson] of book1Lessons.entries()) {
       prompt: word,
       answer: meaning,
       question: "Was bedeutet diese Form?",
-      choices: pickChoices(meaning, lessonPool, nearbyPool, `review:${day}:${word}`, blockedMeanings(glossary, word, meaning)),
+      choices: pickChoices(meaning, lessonPool, `review:${day}:${word}`, blockedMeanings(glossary, word, meaning)),
     };
   });
 

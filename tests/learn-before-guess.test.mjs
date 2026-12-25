@@ -47,7 +47,7 @@ test("jede Lektion zeigt die Wörter, bevor sie wiederholt werden", () => {
     );
     for (const item of wordPracticeItems(session)) {
       assert.ok(learned.has(item.speak), `Tag ${session.day}: ${item.speak} fehlt im Lernschritt`);
-      assert.ok(item.choices.length >= 8, `Tag ${session.day}: zu wenige Wahlen bei ${item.promptDe}`);
+      assert.ok(item.choices.length >= 2 && item.choices.length <= 4, `Tag ${session.day}: Wahlen nicht auf vier begrenzt bei ${item.promptDe}`);
     }
     const rows = learnedWordRows(session, course);
     assert.equal(rows.length, words.length, `Tag ${session.day}: Worttafel unvollständig`);
