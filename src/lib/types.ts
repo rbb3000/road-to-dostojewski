@@ -56,9 +56,7 @@ export type Closing = {
   answer: string;
   evidence: Span[];
   explanationDe: string;
-  hintDe?: string;
   status?: "draft" | "ready" | "review";
-  hintLevel?: string;
   learningTextId?: string;
   extraPromptDe?: string;
   audioChoices?: string[];
@@ -112,7 +110,6 @@ export type Course = {
   courseVersion: number;
   sourceEditionId: string;
   helpEditionId: string;
-  aidOrder: string[];
   learningTexts: LearningText[];
   glossary: Record<string, { lemma: string; meaning: string; pos: string }>;
   sessions: SessionDef[];
@@ -140,8 +137,6 @@ export type ProgressState = {
   introduced: string[];
   translitOn: boolean;
   showTranslit: boolean;
-  hintLevel: number;
-  hintLog: { day: number; step: number; hint: string; at: string }[];
   cards: Card[];
   confusions: string[];
   romanUnit: string;
@@ -153,7 +148,6 @@ export type ProgressState = {
     day: number;
     at: string;
     result: "correct" | "wrong";
-    hints: string[];
     firstExposure: boolean;
   }[];
   lastAidReset: boolean;

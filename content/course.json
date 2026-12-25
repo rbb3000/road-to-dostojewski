@@ -2,15 +2,6 @@
   "courseVersion": 5,
   "sourceEditionId": "ru-ca608a634523f1e2",
   "helpEditionId": "de-c5dff8beca6f4c91",
-  "aidOrder": [
-    "audio",
-    "meaning",
-    "lemma",
-    "syntax",
-    "lerntext",
-    "erklaerung",
-    "deutsch"
-  ],
   "learningTexts": [
     {
       "id": "lt-d1-words",
@@ -3669,7 +3660,6 @@
             "end": 27
           }
         ],
-        "hintDe": "Lies die drei Schreibweisen Zeichen für Zeichen.",
         "explanationDe": "Im ersten Absatz von Buch I, Kapitel 1 steht Карамазов. Die Silben ка, ра, ма und зов bauen diesen Namen.",
         "checks": [
           {
@@ -4093,7 +4083,6 @@
             "end": 115
           }
         ],
-        "hintDe": "Höre beide Namen und vergleiche sie mit den Schreibweisen.",
         "explanationDe": "Алексей steht am Satzanfang. Иван steht im zweiten Absatz. сила, село und нос sind neue kurze Wörter mit den heutigen Zeichen.",
         "checks": [
           {
@@ -4537,7 +4526,6 @@
             "end": 6
           }
         ],
-        "hintDe": "Vergleiche die ähnlichen Wortformen. Der Buchtitel steht getrennt von der Stelle über den Sohn.",
         "explanationDe": "брат heißt Bruder, братья heißt Brüder, сын heißt Sohn. Im Titel steht Братья. сыном steht im ersten Satz.",
         "checks": [
           {
@@ -4933,7 +4921,6 @@
             "end": 95
           }
         ],
-        "hintDe": "Lies beide Namensteile und vergleiche е und ё.",
         "explanationDe": "Федор ist der Vorname, Павлович der Vatersname. Die Quelle schreibt Федор ohne ё. Фёдор ist dieselbe Person.",
         "checks": [
           {
@@ -5277,7 +5264,6 @@
             "end": 45
           }
         ],
-        "hintDe": "Suche das Wort für die Zeitform und die Form danach.",
         "explanationDe": "был zeigt die Vergangenheit. сын steht hier als сыном. был третьим сыном ist die Einheit.",
         "checks": [
           {
@@ -5619,7 +5605,6 @@
             "end": 115
           }
         ],
-        "hintDe": "Lies jedes Zeichen und setze die Silbe zusammen.",
         "explanationDe": "Алексей liest sich Aleksej, Иван liest sich Iwan. ма, зо und ты lesen sich ma, so, ty. юг, эхо und щи üben die letzten Zeichen.",
         "checks": [
           {
@@ -5943,7 +5928,6 @@
           }
         ],
         "learningTextId": "lt-ivan-brother",
-        "hintDe": "Achte darauf, auf wen sich das Pronomen bezieht.",
         "explanationDe": "Он bezieht sich auf Иван. Im Russischen fehlt hier das deutsche „ist“.",
         "checks": [
           {
@@ -6215,7 +6199,6 @@
             "end": 27
           }
         ],
-        "hintDe": "Vergleiche die Länge der Formen und die beiden hinteren Namensteile.",
         "explanationDe": "Алексей ist die Vollform, Алеша die Kurzform, Алексей Федорович die Anrede. Федорович ist der Vatersname, Карамазов der Familienname.",
         "checks": [
           {
@@ -6471,7 +6454,6 @@
             "end": 45
           }
         ],
-        "hintDe": "Suche die Ordnungszahl und das Wort für Sohn.",
         "explanationDe": "третьим сыном belegt „dritter Sohn“. был zeigt die Vergangenheit. Im Prüfsatz ist Антон der zweite Sohn, nicht der dritte.",
         "checks": [
           {
@@ -6782,7 +6764,6 @@
             "end": 95
           }
         ],
-        "hintDe": "Lies den Satzanfang von vorn und dann die Angabe nach помещика.",
         "explanationDe": "Федора ist die Zugehörigkeitsform zu Федор. помещика ist die Form von помещик. Карамазов und Карамазова sind derselbe Familienname mit verschiedener Endung. уезда nennt den Kreis.",
         "checks": [
           {
@@ -7123,7 +7104,6 @@
           }
         ],
         "learningTextId": "lt-was-not",
-        "hintDe": "Lies, wer war, und wo die Verneinung steht.",
         "explanationDe": "Иван war zu Hause, die Mutter war dort, der Vater war ausdrücklich nicht dort. не был heißt: war nicht.",
         "checks": [
           {
@@ -7438,7 +7418,6 @@
             "end": 126
           }
         ],
-        "hintDe": "Lies jeden Lerntext für sich. Die Romanhandlung beantwortet diese Sätze nicht.",
         "explanationDe": "Der Satzanfang nennt den dritten Sohn. Die fünf Lerntexte gelten anderen Personen.",
         "checks": [
           {
@@ -7598,7 +7577,6 @@
       "learningTextId": "lt-a-three-sons",
       "sceneId": "b1c1-sons",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "mark",
         "status": "ready",
         "promptDe": "Markiere den ältesten Sohn und das Wort für die Ehefrau in «от первой супруги».",
@@ -7679,7 +7657,6 @@
       "learningTextId": "lt-a-mother",
       "sceneId": "b1c1-adelaida",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wen lässt sie bei Федор Павлович zurück?",
@@ -7752,7 +7729,6 @@
       ],
       "sceneId": "b1c2-grigori",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "mark",
         "status": "ready",
         "promptDe": "Markiere, wer den dreijährigen Mitja in seine Obhut nahm.",
@@ -7833,7 +7809,6 @@
       "learningTextId": "lt-a-mother",
       "sceneId": "b1c3-sofya",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wessen Söhne sind Иван und Алексей laut dieser Stelle?",
@@ -7934,7 +7909,6 @@
       "learningTextId": "lt-a-ages",
       "sceneId": "b1c4-ages",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "In welchem Lebensjahr steht Дмитрий laut dieser Stelle?",
@@ -8015,7 +7989,6 @@
       "learningTextId": "lt-a-money",
       "sceneId": "b1c2-property",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Was sagt die zweite Stelle über Mitjas Vermögen?",
@@ -8131,7 +8104,6 @@
       ],
       "sceneId": "b1-family-check",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Lies die fünf Lerntexte. Welcher widerspricht den Familienverhältnissen im Roman?",
@@ -8247,7 +8219,6 @@
       "learningTextId": "lt-b1-general",
       "sceneId": "b1c3-general",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wen nimmt die Generalin laut der zweiten Stelle mit?",
@@ -8348,7 +8319,6 @@
       ],
       "sceneId": "b1c3-efim",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wen liebte Ефим Петрович besonders?",
@@ -8437,7 +8407,6 @@
       ],
       "sceneId": "b1c3-ivan",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Weshalb kam Иван laut der zweiten Stelle?",
@@ -8544,7 +8513,6 @@
       ],
       "sceneId": "b1c3-family",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wo lebte Алексей laut der letzten Stelle schon seit etwa einem Jahr?",
@@ -8673,7 +8641,6 @@
       ],
       "sceneId": "b1c4-loved",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wie galt Алеша im Haus des Wohltäters?",
@@ -8774,7 +8741,6 @@
       ],
       "sceneId": "b1c4-after-efim",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Worüber kümmerte sich Алеша laut der zweiten Stelle nie?",
@@ -8882,7 +8848,6 @@
       "learningTextId": "lt-b1-grave",
       "sceneId": "b1c4-grave",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wer zeigte Алеша das Grab der Mutter?",
@@ -9003,7 +8968,6 @@
       ],
       "sceneId": "b1c4-ask",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Was will Алеша laut der zweiten Stelle?",
@@ -9116,7 +9080,6 @@
       ],
       "sceneId": "b1c4-hooks",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Was sagt Алеша über die крючья?",
@@ -9255,7 +9218,6 @@
       ],
       "sceneId": "b1c5-alesha",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wie alt ist Алеша laut der ersten Stelle?",
@@ -9362,7 +9324,6 @@
       ],
       "sceneId": "b1c5-zosima",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wie alt war Зосима laut der zweiten Stelle ungefähr?",
@@ -9498,7 +9459,6 @@
       "learningTextId": "lt-b1-cell",
       "sceneId": "b1c5-meeting",
       "closing": {
-        "hintLevel": "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.",
         "kind": "select",
         "status": "ready",
         "promptDe": "Wo sollte die Familie laut der ersten Stelle zusammenkommen?",

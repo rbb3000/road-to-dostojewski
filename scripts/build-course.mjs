@@ -263,7 +263,6 @@ const sessions = [
       promptDe: "Welche Schreibweise ist der Familienname aus dem gelesenen Wort?",
       answer: "Карамазов",
       evidence: [spans.surname],
-      hintDe: "Lies die drei Schreibweisen Zeichen für Zeichen.",
       explanationDe: "Im ersten Absatz von Buch I, Kapitel 1 steht Карамазов. Die Silben ка, ра, ма und зов bauen diesen Namen.",
       checks: [
         {
@@ -350,7 +349,6 @@ const sessions = [
       promptDe: "Welche Schreibweise war zuerst zu hören?",
       answer: "Алексей",
       evidence: [spans.alexey, spans.ivan],
-      hintDe: "Höre beide Namen und vergleiche sie mit den Schreibweisen.",
       explanationDe: "Алексей steht am Satzanfang. Иван steht im zweiten Absatz. сила, село und нос sind neue kurze Wörter mit den heutigen Zeichen.",
       checks: [
         {
@@ -444,7 +442,6 @@ const sessions = [
       promptDe: "Welches Wort bedeutet Brüder? Tippe danach im Titel das Wort an, das die Brüder nennt.",
       answer: "братья",
       evidence: [spans.brothersWord],
-      hintDe: "Vergleiche die ähnlichen Wortformen. Der Buchtitel steht getrennt von der Stelle über den Sohn.",
       explanationDe: "брат heißt Bruder, братья heißt Brüder, сын heißt Sohn. Im Titel steht Братья. сыном steht im ersten Satz.",
       checks: [
         {
@@ -532,7 +529,6 @@ const sessions = [
       promptDe: "Zerlege den Namen und erkenne die Schreibweise der Quelle.",
       answer: "Федор",
       evidence: [spans.fedorPavlovich],
-      hintDe: "Lies beide Namensteile und vergleiche е und ё.",
       explanationDe: "Федор ist der Vorname, Павлович der Vatersname. Die Quelle schreibt Федор ohne ё. Фёдор ist dieselbe Person.",
       checks: [
         {
@@ -612,7 +608,6 @@ const sessions = [
       promptDe: "Markiere im Satzanfang das Wort für die Vergangenheit und die Form von Sohn.",
       answer: "был|сыном",
       evidence: [spans.byl, spans.synom],
-      hintDe: "Suche das Wort für die Zeitform und die Form danach.",
       explanationDe: "был zeigt die Vergangenheit. сын steht hier als сыном. был третьим сыном ist die Einheit.",
       checks: [
         {
@@ -684,7 +679,6 @@ const sessions = [
       promptDe: "Lies ohne Umschrift zwei Namen und drei Silben.",
       answer: "Iwan",
       evidence: [spans.alexeyFull, spans.ivan],
-      hintDe: "Lies jedes Zeichen und setze die Silbe zusammen.",
       explanationDe: "Алексей liest sich Aleksej, Иван liest sich Iwan. ма, зо und ты lesen sich ma, so, ty. юг, эхо und щи üben die letzten Zeichen.",
       checks: [
         {
@@ -793,7 +787,6 @@ const sessions = [
       answer: "Иван ist der Bruder von Алексей",
       evidence: [spans.ivanAlexey],
       learningTextId: "lt-ivan-brother",
-      hintDe: "Achte darauf, auf wen sich das Pronomen bezieht.",
       explanationDe: "Он bezieht sich auf Иван. Im Russischen fehlt hier das deutsche „ist“.",
       checks: [
         {
@@ -870,7 +863,6 @@ const sessions = [
       promptDe: "Weise die drei Formen zu und unterscheide Vatersname und Familienname.",
       answer: "Алеша",
       evidence: [spans.alexey, spans.alesha, spans.alexeyFull],
-      hintDe: "Vergleiche die Länge der Formen und die beiden hinteren Namensteile.",
       explanationDe: "Алексей ist die Vollform, Алеша die Kurzform, Алексей Федорович die Anrede. Федорович ist der Vatersname, Карамазов der Familienname.",
       checks: [
         {
@@ -953,7 +945,6 @@ const sessions = [
       promptDe: "Markiere die zwei Wörter, die belegen, der wievielte Sohn er war.",
       answer: "третьим|сыном",
       evidence: [spans.tretimSynom],
-      hintDe: "Suche die Ordnungszahl und das Wort für Sohn.",
       explanationDe: "третьим сыном belegt „dritter Sohn“. был zeigt die Vergangenheit. Im Prüfsatz ist Антон der zweite Sohn, nicht der dritte.",
       checks: [
         {
@@ -1029,7 +1020,6 @@ const sessions = [
       promptDe: "Markiere den Vornamen des Sohnes und den Vornamen des Vaters. Vergleiche danach die beiden Familiennamen.",
       answer: "Алексей|Федора",
       evidence: [spans.alexey, spans.fedora, spans.surname, spans.familyEnding],
-      hintDe: "Lies den Satzanfang von vorn und dann die Angabe nach помещика.",
       explanationDe: "Федора ist die Zugehörigkeitsform zu Федор. помещика ist die Form von помещик. Карамазов und Карамазова sind derselbe Familienname mit verschiedener Endung. уезда nennt den Kreis.",
       checks: [
         {
@@ -1132,7 +1122,6 @@ const sessions = [
       answer: "Отец",
       evidence: [spans.byl],
       learningTextId: "lt-was-not",
-      hintDe: "Lies, wer war, und wo die Verneinung steht.",
       explanationDe: "Иван war zu Hause, die Mutter war dort, der Vater war ausdrücklich nicht dort. не был heißt: war nicht.",
       checks: [
         {
@@ -1221,7 +1210,6 @@ const sessions = [
       promptDe: "Lies den Satzanfang erneut. Löse danach die fünf Lerntexte.",
       answer: "zweiter Sohn",
       evidence: [openingLong],
-      hintDe: "Lies jeden Lerntext für sich. Die Romanhandlung beantwortet diese Sätze nicht.",
       explanationDe: "Der Satzanfang nennt den dritten Sohn. Die fünf Lerntexte gelten anderen Personen.",
       checks: [
         {
@@ -1480,15 +1468,6 @@ const course = {
   courseVersion: 5,
   sourceEditionId: manifest.sourceOfTruth,
   helpEditionId: manifest.helpEdition,
-  aidOrder: [
-    "audio",
-    "meaning",
-    "lemma",
-    "syntax",
-    "lerntext",
-    "erklaerung",
-    "deutsch",
-  ],
   learningTexts,
   glossary: mergeOpeningGlossary(glossary),
   sessions,

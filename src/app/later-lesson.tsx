@@ -13,35 +13,18 @@ import type { Card, Course, SessionDef, Span } from "@/lib/types";
 
 const WRONG_FEEDBACK = "Falsch.";
 
-const AID_LABELS: Record<string, string> = {
-  audio: "Audio und Betonung",
-  meaning: "Wortbedeutung",
-  lemma: "Grundform und Endung",
-  syntax: "Satzglieder",
-  lerntext: "Lerntext",
-  erklaerung: "Deutsche Erklärung",
-  deutsch: "Deutsche Buchstelle",
-};
-
 export function LaterLesson({
   course,
   texts,
-  germanByParagraph,
   replay = false,
 }: {
   course: Course;
   texts: Record<string, string>;
-  germanByParagraph: Record<string, string>;
   replay?: boolean;
 }) {
   const { progress, setProgress, ready } = useProgress();
   const session = course.sessions.find((s) => s.day === progress.day) ?? course.sessions[0];
   const lastDay = course.sessions[course.sessions.length - 1]?.day ?? 12;
-  const germanHelp =
-    [...new Set(session.sourceSpans.map((span) => span.paragraphId))]
-      .map((id) => germanByParagraph[id])
-      .filter(Boolean)
-      .join("\n\n") || null;
   const steps = useMemo(() => laterLessonSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
   const [choice, setChoice] = useState<string | null>(null);
@@ -59,17 +42,7 @@ export function LaterLesson({
     setChoice(null);
     setMarks([]);
     setFeedback(null);
-    setProgress((prev) => ({ ...prev, step: nextStep, hintLevel: 0, showTranslit: false }));
-  }
-
-  function revealAid() {
-    const next = Math.min(progress.hintLevel + 1, course.aidOrder.length);
-    const hint = course.aidOrder[next - 1];
-    setProgress((prev) => ({
-      ...prev,
-      hintLevel: next,
-      hintLog: [...prev.hintLog, { day: prev.day, step: prev.step, hint, at: new Date().toISOString() }],
-    }));
+    setProgress((prev) => ({ ...prev, step: nextStep, showTranslit: false }));
   }
 
   function finishSession(correct: boolean) {
@@ -81,7 +54,6 @@ export function LaterLesson({
           day: session.day,
           at: new Date().toISOString(),
           result: correct ? ("correct" as const) : ("wrong" as const),
-          hints: prev.hintLog.filter((h) => h.day === session.day).map((h) => h.hint),
           firstExposure: !prev.attempts.some((a) => a.day === session.day),
         },
       ];
@@ -103,7 +75,7 @@ export function LaterLesson({
         completedDays: completed,
         introduced: unique([...prev.introduced, ...session.introduce, ...(session.forms ?? [])]),
         cards: upsertCards(
-          recoverCheckCard(prev.cards, checkCardId(session.day, 0), prev.hintLevel > 0, today),
+          recoverCheckCard(prev.cards, checkCardId(session.day, 0), false, today),
           session,
           texts,
           course,
@@ -131,7 +103,6 @@ export function LaterLesson({
       ...prev,
       day: Math.min(lastDay, prev.day + 1),
       step: 0,
-      hintLevel: 0,
       showTranslit: false,
       solvedDay: null,
       closeIndex: 0,
@@ -264,18 +235,6 @@ export function LaterLesson({
         </div>
       ) : null}
 
-      {progress.hintLevel > 0 ? (
-        <AidPanel
-          level={progress.hintLevel}
-          order={course.aidOrder}
-          session={session}
-          course={course}
-          texts={texts}
-          germanHelp={germanHelp}
-          introduced={introduced}
-        />
-      ) : null}
-
       <div className="row">
         {progress.step > 0 ? (
           <button type="button" onClick={() => go(progress.step - 1)}>Zurück</button>
@@ -297,7 +256,6 @@ export function LaterLesson({
             Weiter
           </button>
         ) : null}
-        <button type="button" onClick={revealAid}>Hilfe</button>
         <button
           type="button"
           className="quiet"
@@ -308,11 +266,6 @@ export function LaterLesson({
       </div>
       {showTranslit && step.kind === "letters" ? (
         <p className="muted">Umschrift: {session.introduce.map((pair) => transliterate(pair)).join(" · ")}</p>
-      ) : null}
-      {progress.hintLevel >= course.aidOrder.length ? (
-        <button type="button" className="quiet" onClick={() => setProgress((prev) => ({ ...prev, hintLevel: 0 }))}>
-          Wieder nur Original
-        </button>
       ) : null}
     </div>
   );
@@ -378,56 +331,6 @@ function Lerntext({
       <p className="muted">Lerntext</p>
       <RussianText text={item.text} introduced={introduced} glossary={course.glossary} showTranslit={showTranslit} />
       <p className="muted">{item.note}</p>
-    </div>
-  );
-}
-
-function AidPanel({
-  level,
-  order,
-  session,
-  course,
-  texts,
-  germanHelp,
-  introduced,
-}: {
-  level: number;
-  order: string[];
-  session: SessionDef;
-  course: Course;
-  texts: Record<string, string>;
-  germanHelp: string | null;
-  introduced: string[];
-}) {
-  const shown = order.slice(0, level);
-  return (
-    <div className="help stack">
-      {shown.map((aid) => (
-        <div key={aid}>
-          <p className="muted">{AID_LABELS[aid]}</p>
-          {aid === "audio" ? (
-            <button type="button" onClick={() => speak(sliceSpan(texts, session.sourceSpans[0]))}>Anfang hören</button>
-          ) : null}
-          {aid === "meaning" ? <p>Tippe ein Wort an. Die Erklärung steht unter der Zeile.</p> : null}
-          {aid === "lemma" ? <p>Achte auf die Endung. Die Grundform erscheint beim Antippen.</p> : null}
-          {aid === "syntax" ? <p>Suche zuerst, wer handelt, dann die Ergänzung.</p> : null}
-          {aid === "lerntext" && session.learningTextId ? (
-            <Lerntext course={course} id={session.learningTextId} introduced={introduced} showTranslit={false} />
-          ) : null}
-          {aid === "lerntext" && !session.learningTextId ? <p className="muted">Für diese Stelle gibt es noch keinen Lerntext.</p> : null}
-          {aid === "erklaerung" ? <p>{session.closing.explanationDe}</p> : null}
-          {aid === "deutsch" ? (
-            germanHelp ? (
-              <div>
-                <p className="muted">Deutsche Hilfe, nicht der Originaltext.</p>
-                <p>{germanHelp}</p>
-              </div>
-            ) : (
-              <p className="muted">Keine deutsche Stelle zugeordnet.</p>
-            )
-          ) : null}
-        </div>
-      ))}
     </div>
   );
 }

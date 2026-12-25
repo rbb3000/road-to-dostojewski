@@ -10,12 +10,10 @@ import { TodayOverview } from "./today-overview";
 export function TodayClient({
   course,
   texts,
-  germanByParagraph,
   paragraphChapter,
 }: {
   course: Course;
   texts: Record<string, string>;
-  germanByParagraph: Record<string, string>;
   paragraphChapter: Record<string, number | null>;
 }) {
   const { ready } = useProgress();
@@ -45,7 +43,6 @@ export function TodayClient({
     <Lesson
       course={course}
       texts={texts}
-      germanByParagraph={germanByParagraph}
       replay={replay}
     />
   );
@@ -63,15 +60,13 @@ export function TodayClient({
 function Lesson({
   course,
   texts,
-  germanByParagraph,
   replay,
 }: {
   course: Course;
   texts: Record<string, string>;
-  germanByParagraph: Record<string, string>;
   replay: boolean;
 }) {
   const { progress } = useProgress();
   if (progress.day <= 12) return <IntroLesson course={course} texts={texts} replay={replay} />;
-  return <LaterLesson course={course} texts={texts} germanByParagraph={germanByParagraph} replay={replay} />;
+  return <LaterLesson course={course} texts={texts} replay={replay} />;
 }

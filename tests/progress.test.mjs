@@ -37,6 +37,23 @@ test("ein gespeicherter Stand behält den Lerntag", () => {
   assert.deepEqual(loaded.cards, []);
 });
 
+test("alte Hinweisfelder verhindern das Laden nicht", () => {
+  const loaded = normalizeProgress({
+    day: 3,
+    step: 1,
+    hintLevel: 2,
+    hintLog: [{ day: 3, step: 1, hint: "audio", at: "2026-12-24T10:00:00.000Z" }],
+    attempts: [{ day: 2, at: "2026-12-23T10:00:00.000Z", result: "correct", hints: ["audio"], firstExposure: true }],
+    introduced: ["А а"],
+    cards: [],
+  });
+  assert.equal(loaded.day, 3);
+  assert.equal(loaded.step, 1);
+  assert.deepEqual(loaded.introduced, ["А а"]);
+  assert.equal(loaded.attempts[0].day, 2);
+  assert.equal(loaded.attempts[0].result, "correct");
+});
+
 test("eine falsche Karte ist früher fällig und bleibt schwerer als eine richtige", () => {
   const today = "2026-12-24";
   const fresh = {

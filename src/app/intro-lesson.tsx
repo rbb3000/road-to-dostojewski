@@ -5,7 +5,6 @@ import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
 import { isIsolatedLetter } from "@/lib/russian";
 import { useProgress } from "@/components/ProgressProvider";
-import { transliterate } from "@/lib/cyrillic";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
 import {
   introLessonSteps,
@@ -29,18 +28,6 @@ import {
 import type { Card, CloseCheck, Course, PracticeItem, SessionDef, Span } from "@/lib/types";
 
 const WRONG_FEEDBACK = "Falsch.";
-
-const AID_LABELS: Record<string, string> = {
-  audio: "Audio und Betonung",
-  umschrift: "Umschrift",
-  meaning: "Wortbedeutung",
-  lemma: "Grundform und Endung",
-  syntax: "Satzglieder",
-  lerntext: "Lerntext",
-  erklaerung: "Hinweis",
-};
-
-const INTRO_AIDS = ["audio", "umschrift", "meaning", "lemma", "syntax", "lerntext", "erklaerung"];
 
 export function IntroLesson({
   course,
@@ -92,23 +79,12 @@ export function IntroLesson({
   if (!ready) return <p className="muted">Laden …</p>;
 
   const introduced = [...progress.introduced, ...session.introduce, ...(session.forms ?? [])];
-  const sourceText = session.sourceSpans.map((span) => sliceSpan(texts, span)).join(" ");
 
   function go(nextStep: number) {
     setChoice(null);
     setMarks([]);
     setFeedback(null);
-    setProgress((prev) => ({ ...prev, step: nextStep, hintLevel: 0, showTranslit: false, closeIndex: 0, practiceIndex: 0 }));
-  }
-
-  function revealAid() {
-    const next = Math.min(progress.hintLevel + 1, INTRO_AIDS.length);
-    const hint = INTRO_AIDS[next - 1];
-    setProgress((prev) => ({
-      ...prev,
-      hintLevel: next,
-      hintLog: [...prev.hintLog, { day: prev.day, step: prev.step, hint, at: new Date().toISOString() }],
-    }));
+    setProgress((prev) => ({ ...prev, step: nextStep, showTranslit: false, closeIndex: 0, practiceIndex: 0 }));
   }
 
   function gradeReview(card: Card, correct: boolean) {
@@ -132,7 +108,7 @@ export function IntroLesson({
       completedDays: prev.completedDays.includes(session.day) ? prev.completedDays : [...prev.completedDays, session.day],
       introduced: unique([...prev.introduced, ...session.introduce, ...(session.forms ?? [])]),
       cards: upsertCards(
-        recoverCheckCard(prev.cards, checkCardId(session.day, prev.closeIndex), prev.hintLevel > 0, stamp),
+        recoverCheckCard(prev.cards, checkCardId(session.day, prev.closeIndex), false, stamp),
         session,
         texts,
         course,
@@ -149,12 +125,10 @@ export function IntroLesson({
           day: session.day,
           at: new Date().toISOString(),
           result: "correct",
-          hints: prev.hintLog.filter((item) => item.day === session.day).map((item) => item.hint),
           firstExposure: !prev.attempts.some((item) => item.day === session.day),
         },
       ],
       solvedDay: session.day,
-      hintLevel: 0,
       showTranslit: false,
       practiceIndex: 0,
     }));
@@ -178,7 +152,6 @@ export function IntroLesson({
             day: session.day,
             at: new Date().toISOString(),
             result: "wrong",
-            hints: prev.hintLog.filter((item) => item.day === session.day).map((item) => item.hint),
             firstExposure: !prev.attempts.some((item) => item.day === session.day),
           },
         ],
@@ -188,16 +161,14 @@ export function IntroLesson({
       return;
     }
     const recoveredId = checkCardId(session.day, progress.closeIndex);
-    const usedHelp = progress.hintLevel > 0;
     if (progress.closeIndex + 1 < checks.length) {
       setChoice(null);
       setMarks([]);
       setFeedback(null);
       setProgress((prev) => ({
         ...prev,
-        cards: recoverCheckCard(prev.cards, recoveredId, usedHelp),
+        cards: recoverCheckCard(prev.cards, recoveredId, false),
         closeIndex: prev.closeIndex + 1,
-        hintLevel: 0,
         showTranslit: false,
         practiceIndex: 0,
       }));
@@ -214,7 +185,6 @@ export function IntroLesson({
       ...prev,
       day: Math.min(lastDay, prev.day + 1),
       step: 0,
-      hintLevel: 0,
       showTranslit: false,
       solvedDay: null,
       closeIndex: 0,
@@ -363,17 +333,6 @@ export function IntroLesson({
         </div>
       ) : null}
 
-      {progress.hintLevel > 0 && step.kind !== "letters" ? (
-        <AidPanel
-          level={progress.hintLevel}
-          session={session}
-          course={course}
-          sourceText={sourceText}
-          introduced={introduced}
-          onClose={step.kind === "close"}
-        />
-      ) : null}
-
       <div className="row">
         {progress.step > 0 ? (
           <button type="button" onClick={() => go(progress.step - 1)}>Zurück</button>
@@ -395,7 +354,6 @@ export function IntroLesson({
             Weiter
           </button>
         ) : null}
-        <button type="button" onClick={revealAid}>Hilfe</button>
       </div>
     </div>
   );
@@ -475,59 +433,6 @@ function CloseView({
           />
         )
         : <p className="note">Tippe ein Wort zum Hören. Tippe dasselbe Wort noch einmal zum Markieren.</p>}
-    </div>
-  );
-}
-
-function AidPanel({
-  level,
-  session,
-  course,
-  sourceText,
-  introduced,
-  onClose,
-}: {
-  level: number;
-  session: SessionDef;
-  course: Course;
-  sourceText: string;
-  introduced: string[];
-  onClose: boolean;
-}) {
-  const shown = INTRO_AIDS.slice(0, level);
-  const learningId = session.learningTextId;
-  const learning = learningId ? course.learningTexts.find((item) => item.id === learningId) : null;
-  return (
-    <div className="help stack">
-      {shown.map((aid) => (
-        <div key={aid}>
-          <p className="muted">{AID_LABELS[aid]}</p>
-          {aid === "audio" ? (
-            <button type="button" onClick={() => speak(sourceText)}>Anfang hören</button>
-          ) : null}
-          {aid === "umschrift" ? (
-            onClose ? (
-              <p className="muted">Umschrift kommt nach der Prüfung.</p>
-            ) : (
-              <p className="muted">Umschrift: {transliterateSafe(sourceText)}</p>
-            )
-          ) : null}
-          {aid === "meaning" ? <p className="muted">Die Bedeutung der neuen Wörter steht bei den Formen.</p> : null}
-          {aid === "lemma" ? <p className="muted">Achte auf die Endung der Form im Satz.</p> : null}
-          {aid === "syntax" ? <p className="muted">Suche zuerst, wer genannt ist.</p> : null}
-          {aid === "lerntext" && learning && !onClose ? (
-            <div className="lern">
-              <p className="muted">Lerntext</p>
-              <RussianText text={learning.text} introduced={introduced} glossary={course.glossary} showTranslit={false} gloss={false} />
-              <p className="muted">{learning.note}</p>
-            </div>
-          ) : null}
-          {aid === "lerntext" && (!learning || onClose) ? (
-            <p className="muted">{onClose ? "Der Lerntext bleibt, wenn die Aufgabe ihn braucht." : "Für diese Stelle gibt es noch keinen Lerntext."}</p>
-          ) : null}
-          {aid === "erklaerung" ? <p>{session.closing.hintDe ?? "Lies die russische Stelle noch einmal."}</p> : null}
-        </div>
-      ))}
     </div>
   );
 }
@@ -711,10 +616,6 @@ function sliceSpan(texts: Record<string, string>, span: Span) {
 
 function unique(items: string[]) {
   return [...new Set(items)];
-}
-
-function transliterateSafe(text: string) {
-  return transliterate(text);
 }
 
 function upsertCards(cards: Card[], session: SessionDef, texts: Record<string, string>, course: Course, today: string) {

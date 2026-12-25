@@ -33,8 +33,6 @@ function span(paragraph, needle) {
   };
 }
 
-const HINT = "Zuerst ohne Hilfe. Danach Hilfe in der Planreihenfolge.";
-
 const pMoney = para(1, 0);
 const pSons = para(1, 1);
 const pAdelaida = para(1, 2);
@@ -208,7 +206,7 @@ const learningTexts = [
 ];
 
 function closing(fields) {
-  return { hintLevel: HINT, ...fields };
+  return fields;
 }
 
 const sessions = [

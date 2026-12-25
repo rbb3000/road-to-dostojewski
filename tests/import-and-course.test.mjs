@@ -68,7 +68,6 @@ test("jede Kursmarkierung lässt sich aus der Quelle rekonstruieren", () => {
     if (session.day > 12) {
       assert.ok(session.closing.answer);
       assert.ok(session.closing.explanationDe);
-      assert.ok(session.closing.hintLevel);
       assert.ok(session.closing.evidence.length > 0);
       const shown = session.sourceSpans.map((span) => byId[span.paragraphId].slice(span.start, span.end)).join(" ");
       for (const target of session.closing.targets ?? []) {
@@ -103,11 +102,8 @@ test("Tage 1 bis 12 folgen dem Lektionsablauf", () => {
     }
     assert.equal(session.closing.kind, "checks");
     assert.ok(session.closing.checks?.length);
-    assert.ok(session.closing.hintDe);
-    assert.equal(session.closing.explanationDe.includes(session.closing.hintDe), false);
     for (const check of session.closing.checks) {
       assert.equal(check.promptDe.includes(check.answer), false, `Antwort in der Frage: Tag ${session.day}`);
-      assert.equal(session.closing.hintDe.includes(check.answer), false, `Antwort im Hinweis: Tag ${session.day}`);
       if (check.kind === "select") assert.ok(check.choices?.includes(check.answer));
     }
   }
