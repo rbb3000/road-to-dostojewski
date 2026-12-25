@@ -101,3 +101,17 @@ button.quiet { background: transparent; }
 .practice-text { font-size: 1.7rem; line-height: 1.4; margin: 0; color: var(--ink); }
 .list { padding-left: 1.1rem; }
 .list a { color: inherit; }
+.day-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.day-row {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  text-align: left;
+  min-height: 2.8rem;
+  color: var(--ink);
+}
+p.day-row { margin: 0; padding: 10px 12px; }
+.day-row.later { color: var(--muted); border-color: transparent; background: transparent; }
+.day-row.current { border-color: var(--ink); font-weight: 650; }
+.day-mark { width: 1.1rem; flex: none; }

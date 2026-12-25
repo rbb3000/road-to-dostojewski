@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
-import { emptyProgress, loadProgress, saveProgress } from "@/lib/progress";
+import { emptyProgress, loadProgress, replayProgress, saveProgress } from "@/lib/progress";
 import type { ProgressState } from "@/lib/types";
 
 type Ctx = {
@@ -42,6 +42,27 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     [progress, ready, setProgress],
   );
 
+  return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
+}
+
+export function ReplayProgressProvider({ day, children }: { day: number; children: React.ReactNode }) {
+  const saved = useProgress();
+  const [progress, setProgressState] = useState<ProgressState>(() => replayProgress(saved.progress, day));
+
+  const setProgress = useCallback((update: (prev: ProgressState) => ProgressState) => {
+    setProgressState((prev) => update(prev));
+  }, []);
+
+  const value = useMemo<Ctx>(
+    () => ({
+      progress,
+      ready: saved.ready,
+      setProgress,
+    }),
+    [progress, saved.ready, setProgress],
+  );
+
+  if (!saved.ready) return <p className="muted">Laden …</p>;
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }
 

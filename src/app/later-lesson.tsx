@@ -27,10 +27,12 @@ export function LaterLesson({
   course,
   texts,
   germanByParagraph,
+  replay = false,
 }: {
   course: Course;
   texts: Record<string, string>;
   germanByParagraph: Record<string, string>;
+  replay?: boolean;
 }) {
   const { progress, setProgress, ready } = useProgress();
   const session = course.sessions.find((s) => s.day === progress.day) ?? course.sessions[0];
@@ -256,7 +258,7 @@ export function LaterLesson({
           )}
           {shownFeedback ? <p>{shownFeedback}</p> : null}
           {shownFeedback === "Richtig." ? <p className="muted">{session.closing.explanationDe}</p> : null}
-          {shownFeedback === "Richtig." && progress.day < lastDay ? (
+          {shownFeedback === "Richtig." && !replay && progress.day < lastDay ? (
             <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
           ) : null}
         </div>

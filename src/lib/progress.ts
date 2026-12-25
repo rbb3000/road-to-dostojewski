@@ -85,6 +85,28 @@ export function loadProgress(): ProgressState {
   }
 }
 
+export function replayProgress(progress: ProgressState, day: number, today = todayIso()): ProgressState {
+  return {
+    ...progress,
+    day,
+    step: 0,
+    hintLevel: 0,
+    showTranslit: false,
+    solvedDay: null,
+    closeIndex: 0,
+    practiceIndex: 0,
+    reviewClearedOn: today,
+    completedDays: [...progress.completedDays],
+    introduced: [...progress.introduced],
+    hintLog: [...progress.hintLog],
+    cards: progress.cards.map((card) => ({ ...card })),
+    confusions: [...progress.confusions],
+    originalConfirmed: [...progress.originalConfirmed],
+    scenesNoted: [...progress.scenesNoted],
+    attempts: [...progress.attempts],
+  };
+}
+
 export function saveProgress(state: ProgressState) {
   if (typeof window === "undefined") return;
   try {

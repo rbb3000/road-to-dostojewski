@@ -45,9 +45,11 @@ const INTRO_AIDS = ["audio", "umschrift", "meaning", "lemma", "syntax", "lerntex
 export function IntroLesson({
   course,
   texts,
+  replay = false,
 }: {
   course: Course;
   texts: Record<string, string>;
+  replay?: boolean;
 }) {
   const { progress, setProgress, ready } = useProgress();
   const session = course.sessions.find((item) => item.day === progress.day) ?? course.sessions[0];
@@ -270,7 +272,7 @@ export function IntroLesson({
           />
         ))}
         <p>{session.closing.explanationDe}</p>
-        {progress.day < lastDay ? (
+        {!replay && progress.day < lastDay ? (
           <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
         ) : null}
       </div>

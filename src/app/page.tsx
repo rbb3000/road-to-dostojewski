@@ -25,5 +25,13 @@ export default function HeutePage() {
       .join("\n\n");
     if (text) germanByParagraph[ruId] = text;
   }
-  return <TodayClient course={course} texts={texts} germanByParagraph={germanByParagraph} />;
+  const paragraphChapter = Object.fromEntries(ru.paragraphs.map((paragraph) => [paragraph.id, paragraph.chapter]));
+  return (
+    <TodayClient
+      course={course}
+      texts={texts}
+      germanByParagraph={germanByParagraph}
+      paragraphChapter={paragraphChapter}
+    />
+  );
 }

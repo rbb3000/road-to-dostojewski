@@ -20,7 +20,14 @@ export function Shell({ children }: { children: React.ReactNode }) {
         {LINKS.map((link) => {
           const active = link.href === "/" ? path === "/" : path.startsWith(link.href);
           return (
-            <Link key={link.href} href={link.href} className={active ? "nav-link active" : "nav-link"}>
+            <Link
+              key={link.href}
+              href={link.href}
+              className={active ? "nav-link active" : "nav-link"}
+              onClick={() => {
+                if (link.href === "/") window.dispatchEvent(new Event("today-overview"));
+              }}
+            >
               {link.label}
             </Link>
           );
