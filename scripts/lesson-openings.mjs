@@ -58,11 +58,6 @@ function whole(paragraph) {
   return spanSlice(paragraph, 0, paragraph.text.length);
 }
 
-function taughtPassage(session) {
-  if (!session?.sourceSpans?.length) throw new Error(`Quelle fehlt: Tag ${session?.day}`);
-  return session.sourceSpans;
-}
-
 function openingFor(session, ru) {
   const author = paraById(ru, "ru-ca608a634523f1e2:p:4");
   const p = (n) => paraById(ru, `ru-ca608a634523f1e2:p:${n}`);
@@ -72,20 +67,25 @@ function openingFor(session, ru) {
     case 2:
       return pickSentences(p(11), [0]);
     case 3:
+      return [...pickSentences(p(10), [0]), ...pickSentences(p(14), [12])];
     case 4:
+      return pickSentences(p(10), [0, 2]);
     case 5:
+      return pickSentences(p(10), [0]);
     case 6:
-    case 9:
-    case 10:
-    case 18:
-      return taughtPassage(session);
+      return [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0])];
     case 7:
       return pickSentences(p(11), [0, 1]);
     case 8:
       return [...pickSentences(author, [0]), ...pickSentences(p(22), [1])];
+    case 9:
+      return [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0]), ...pickSentences(p(15), [18])];
+    case 10:
+      return [...pickSentences(p(10), [0]), ...pickSentences(p(11), [1])];
     case 11:
+      return [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0, 1])];
     case 12:
-      return [...taughtPassage(session), ...pickSentences(p(11), [1])];
+      return [...pickSentences(p(10), [0]), ...pickSentences(p(15), [2])];
     case 13:
       return pickSentences(p(11), [0]);
     case 14:
@@ -96,6 +96,8 @@ function openingFor(session, ru) {
       return pickSentences(p(15), [2, 18]);
     case 17:
       return pickSentences(p(22), [0, 1]);
+    case 18:
+      return [...pickSentences(p(10), [2]), ...pickSentences(p(14), [8])];
     case 19:
       return [...pickSentences(p(11), [0]), ...pickSentences(p(15), [18]), ...pickSentences(p(13), [2])];
     case 20:
