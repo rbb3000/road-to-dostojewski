@@ -267,6 +267,8 @@ export function IntroLesson({
       {step.kind === "practice" ? (
         <PracticeView
           item={practiceItems[Math.min(progress.practiceIndex, Math.max(practiceItems.length - 1, 0))]}
+          course={course}
+          introduced={introduced}
           total={practiceItems.length}
           index={progress.practiceIndex}
           feedback={feedback}
@@ -369,7 +371,6 @@ function CloseView({
           introduced={introduced}
           glossary={course.glossary}
           showTranslit={false}
-          gloss={false}
           fadeUnknown={false}
           markTargets={check.kind === "mark" ? check.targets : undefined}
           selectedMarks={marks}
@@ -384,7 +385,6 @@ function CloseView({
             introduced={introduced}
             glossary={course.glossary}
             showTranslit={false}
-            gloss={false}
             fadeUnknown={false}
           />
           <p className="muted">{learning.note}</p>
@@ -494,12 +494,16 @@ function LearnVerbs({
 
 function PracticeView({
   item,
+  course,
+  introduced,
   total,
   index,
   feedback,
   onPick,
 }: {
   item?: PracticeItem;
+  course: Course;
+  introduced: string[];
   total: number;
   index: number;
   feedback: string | null;
@@ -511,7 +515,15 @@ function PracticeView({
   return (
     <div className="stack">
       <p className="note">{index + 1} von {total}</p>
-      {item.text ? <RussianHear text={item.text} className="practice-text" /> : null}
+      {item.text ? (
+        <RussianText
+          text={item.text}
+          introduced={introduced}
+          glossary={course.glossary}
+          showTranslit={false}
+          fadeUnknown={false}
+        />
+      ) : null}
       <p>{item.promptDe}</p>
       {compact ? (
         <div className="letter-choices">
@@ -759,23 +771,16 @@ export function ReviewPrompt({
       {prepared.ask === "check" ? (
         <>
           {showRussian ? (
-            prepared.kind === "mark" ? (
-              <RussianText
-                text={prepared.prompt}
-                introduced={introduced}
-                glossary={course.glossary}
-                showTranslit={false}
-                gloss={false}
-                markTargets={prepared.targets}
-                selectedMarks={marks}
-                onToggleMark={onToggleMark}
-              />
-            ) : (
-              <RussianHear text={prepared.prompt} className="letters" />
-            )
-          ) : null}
-          {showRussian ? (
-            <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
+            <RussianText
+              text={prepared.prompt}
+              introduced={introduced}
+              glossary={course.glossary}
+              showTranslit={false}
+              fadeUnknown={false}
+              markTargets={prepared.kind === "mark" ? prepared.targets : undefined}
+              selectedMarks={marks}
+              onToggleMark={prepared.kind === "mark" ? onToggleMark : undefined}
+            />
           ) : null}
           <p>{prepared.question ?? prepared.prompt}</p>
           {prepared.kind === "mark" ? (
@@ -787,10 +792,13 @@ export function ReviewPrompt({
           {prepared.ask === "sound" ? (
             <p lang="ru" className="letters">{prepared.prompt}</p>
           ) : (
-            <RussianHear text={prepared.prompt} className="letters" />
-          )}
-          {prepared.ask === "sound" ? null : (
-            <button type="button" className="quiet" onClick={() => speak(prepared.prompt)}>Hören</button>
+            <RussianText
+              text={prepared.prompt}
+              introduced={introduced}
+              glossary={course.glossary}
+              showTranslit={false}
+              fadeUnknown={false}
+            />
           )}
           <p>{prepared.question ?? (prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?")}</p>
         </>

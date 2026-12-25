@@ -10,7 +10,7 @@ import { book1Lessons } from "./book1-lessons.mjs";
 import { book1LessonWords } from "./book1-lesson-words.mjs";
 import { mergeBook1Glossary } from "./book1-word-notes.mjs";
 import { mergeOpeningGlossary } from "./opening-glossary.mjs";
-import { normalizeKey, pickSentences, sentenceSpans, sliceSpan, wordsIn } from "./sentence-spans.mjs";
+import { normalizeKey, pickSentences, sliceSpan, wordsIn } from "./sentence-spans.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ru = JSON.parse(readFileSync(join(root, "content/ru.json"), "utf8"));
@@ -92,80 +92,55 @@ function hash(text) {
   return value >>> 0;
 }
 
-const CONTENT_POS = new Set(["Nomen", "Verb", "Adjektiv", "Partizip", "Zahlwort"]);
-const WEAK_LABELS = new Set(["sein", "kann", "einem", "einen", "eine", "weiß", "wird", "bin", "ist", "sind"]);
-
 function overlaps(left, right) {
   const a = left.toLowerCase();
   const b = right.toLowerCase();
   return a === b || a.includes(b) || b.includes(a);
 }
 
-function contentLabel(meaning) {
-  const label = cleanMeaning(meaning);
-  return usefulMeaning(label) ? label : null;
-}
-
-function labelsFromText(text, glossary) {
+function labelsFromForms(forms, glossary) {
   const labels = [];
-  for (const word of wordsIn(text)) {
+  for (const word of forms) {
     const hit = glossaryHit(glossary, word);
-    if (!hit || !CONTENT_POS.has(hit.pos)) continue;
-    const label = contentLabel(hit.meaning);
-    if (!label || WEAK_LABELS.has(label) || labels.includes(label)) continue;
+    if (!hit) continue;
+    const label = cleanMeaning(hit.meaning);
+    if (!label || labels.includes(label)) continue;
     labels.push(label);
   }
   return labels;
 }
 
-function lessonTexts(lesson) {
-  const paragraph = paraByNumber(lesson.paragraph);
-  const opening = pickSentences(paragraph, lesson.opening);
-  const more = lesson.more?.length ? pickSentences(paragraph, lesson.more) : [];
-  return {
-    paragraph,
-    source: [...opening, ...more].map((span) => sliceSpan(paragraph, span)).join(" "),
-  };
+function formsOf(lesson) {
+  const picked = book1LessonWords[lesson.title];
+  if (!picked) throw new Error(`Wortliste fehlt: ${lesson.title}`);
+  return unique([...(picked.words ?? []), ...unique(picked.verbs ?? []).slice(0, 4)]);
 }
 
-function nearbyTexts(index) {
-  const lesson = book1Lessons[index];
-  const paragraph = paraByNumber(lesson.paragraph);
-  const used = new Set([...(lesson.opening ?? []), ...(lesson.more ?? [])]);
-  const texts = sentenceSpans(paragraph)
-    .filter((_, sentenceIndex) => !used.has(sentenceIndex))
-    .map((span) => sliceSpan(paragraph, span));
-  for (const neighbor of [book1Lessons[index - 1], book1Lessons[index + 1]]) {
-    if (neighbor) texts.push(lessonTexts(neighbor).source);
+function nearbyLabels(index, glossary) {
+  const labels = [];
+  for (const offset of [1, -1, 2, -2, 3, -3]) {
+    const lesson = book1Lessons[index + offset];
+    if (!lesson) continue;
+    for (const label of labelsFromForms(formsOf(lesson), glossary)) {
+      if (!labels.includes(label)) labels.push(label);
+    }
   }
-  const paragraphs = ru.paragraphs.filter((item) => item.book === 1);
-  const at = paragraphs.findIndex((item) => item.id === paragraph.id);
-  for (const neighbor of [paragraphs[at - 1], paragraphs[at + 1]]) {
-    if (neighbor) texts.push(neighbor.text);
-  }
-  return texts;
+  return labels;
 }
 
 function pickChoices(answer, lessonPool, nearbyPool, seed, blockedExtra = [], count = 8) {
   const blocked = [answer, ...blockedExtra];
   const choices = [answer];
-  const take = (pool, limit) => {
+  const take = (pool) => {
     const ordered = [...pool].sort((a, b) => hash(a + seed) - hash(b + seed));
-    let added = 0;
     for (const item of ordered) {
-      if (choices.length >= count || added >= limit) break;
-      if (!item || blocked.some((block) => overlaps(item, block))) continue;
-      if (choices.some((seen) => overlaps(item, seen))) continue;
+      if (choices.length >= count) break;
+      if (!item || choices.includes(item) || blocked.some((block) => overlaps(item, block))) continue;
       choices.push(item);
-      blocked.push(item);
-      added += 1;
     }
   };
-  const nearbyWanted = nearbyPool.length ? 2 : 0;
-  take(lessonPool, Math.max(0, count - 1 - nearbyWanted));
-  take(nearbyPool, nearbyWanted);
-  take(lessonPool, count);
-  take(nearbyPool, count);
+  take(lessonPool);
+  take(nearbyPool);
   if (choices.length < count) throw new Error(`Zu wenige Wahlen für ${answer}`);
   const shift = hash(seed) % choices.length;
   return [...choices.slice(shift), ...choices.slice(0, shift)];
@@ -173,11 +148,9 @@ function pickChoices(answer, lessonPool, nearbyPool, seed, blockedExtra = [], co
 
 function blockedMeanings(glossary, word, answer) {
   const hit = glossaryHit(glossary, word);
-  const parts = (hit?.meaning ?? "")
-    .split(/[,/:;]/)
-    .map((part) => part.trim())
-    .filter(Boolean);
-  return [answer, hit?.meaning ?? "", ...parts].filter(Boolean);
+  const clean = cleanMeaning(hit?.meaning ?? "");
+  const parts = clean.split("/").map((part) => part.trim()).filter(Boolean);
+  return [answer, clean, ...parts].filter(Boolean);
 }
 
 const glossary = mergeBook1Glossary(mergeOpeningGlossary(previous.glossary ?? {}));
@@ -225,9 +198,8 @@ for (const [index, lesson] of book1Lessons.entries()) {
     verbNotes[verb] = `${hit.meaning}. Grundform ${hit.lemma}.`;
   }
 
-  const lessonPool = labelsFromText(sourceText, glossary);
-  const nearbyPool = unique(nearbyTexts(index).flatMap((text) => labelsFromText(text, glossary)))
-    .filter((label) => !lessonPool.includes(label));
+  const lessonPool = labelsFromForms(forms, glossary);
+  const nearbyPool = nearbyLabels(index, glossary).filter((label) => !lessonPool.includes(label));
   const practiceWords = forms.filter((word) => {
     const meaning = meaningOf(glossary, word);
     return meaning && usefulMeaning(meaning);
