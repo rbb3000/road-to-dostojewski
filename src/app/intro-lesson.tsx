@@ -220,16 +220,13 @@ export function IntroLesson({
         <ReviewPrompt prepared={prepared} course={course} introduced={introduced} marks={reviewMarks} onToggleMark={(word) =>
           setReviewMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
         } />
-        {prepared.kind === "mark" ? null : prepared.choices.map((item) => (
-          <button
-            key={item}
-            type="button"
-            className={reviewChoice === item ? "choice primary" : "choice"}
-            onClick={() => setReviewChoice(item)}
-          >
-            {item}
-          </button>
-        ))}
+        {prepared.kind === "mark" ? null : (
+          <ChoiceButtons
+            choices={prepared.choices}
+            selected={reviewChoice}
+            onPick={setReviewChoice}
+          />
+        )}
         <button
           type="button"
           className="primary"
@@ -454,16 +451,13 @@ function CloseView({
         </div>
       ) : null}
       {check.kind === "select"
-        ? rotate(check.choices ?? [], check.promptDe + (check.text ?? "")).map((item) => (
-            <button
-              key={item}
-              type="button"
-              className={choice === item ? "choice primary" : "choice"}
-              onClick={() => onChoice(item)}
-            >
-              {item}
-            </button>
-          ))
+        ? (
+          <ChoiceButtons
+            choices={rotate(check.choices ?? [], check.promptDe + (check.text ?? ""))}
+            selected={choice}
+            onPick={onChoice}
+          />
+        )
         : <p className="note">Tippe die Wörter an.</p>}
     </div>
   );
@@ -537,6 +531,7 @@ function PracticeView({
 }) {
   if (!item) return null;
   const compact = item.choices.every((choice) => choice.length <= 2);
+  const rotated = rotate(item.choices, item.promptDe + (item.text ?? ""));
   return (
     <div className="stack">
       <p className="note">{index + 1} von {total}</p>
@@ -544,22 +539,44 @@ function PracticeView({
       <p>{item.promptDe}</p>
       {compact ? (
         <div className="letter-choices">
-          {rotate(item.choices, item.promptDe + (item.text ?? "")).map((choice) => (
+          {rotated.map((choice) => (
             <button key={choice} type="button" className="letter-choice" lang="ru" onClick={() => onPick(choice)}>
               {choice}
             </button>
           ))}
         </div>
       ) : (
-        rotate(item.choices, item.promptDe + (item.text ?? "")).map((choice) => (
-          <button key={choice} type="button" className="choice" lang="ru" onClick={() => onPick(choice)}>
-            {choice}
-          </button>
-        ))
+        <ChoiceButtons choices={rotated} selected={null} onPick={onPick} lang="ru" />
       )}
       {feedback ? <p>{feedback}</p> : null}
     </div>
   );
+}
+
+export function ChoiceButtons({
+  choices,
+  selected,
+  onPick,
+  lang,
+}: {
+  choices: string[];
+  selected: string | null;
+  onPick: (value: string) => void;
+  lang?: string;
+}) {
+  const grid = choices.length > 4 && choices.every((choice) => choice.length <= 18);
+  const buttons = choices.map((choice) => (
+    <button
+      key={choice}
+      type="button"
+      className={selected === choice ? "choice primary" : "choice"}
+      lang={lang}
+      onClick={() => onPick(choice)}
+    >
+      {choice}
+    </button>
+  ));
+  return grid ? <div className="choice-grid">{buttons}</div> : <>{buttons}</>;
 }
 
 function SourceView({

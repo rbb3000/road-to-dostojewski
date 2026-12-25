@@ -89,6 +89,8 @@ button.quiet { background: transparent; }
 .spoken-words { font-size: 1.35rem; line-height: 1.5; margin: 0; color: var(--ink); }
 .letter-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .letter-choice { font-size: 1.6rem; min-height: 3.2rem; }
+.choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.choice-grid .choice { min-height: 2.8rem; }
 .practice-text { font-size: 1.7rem; line-height: 1.4; margin: 0; color: var(--ink); }
 .list { padding-left: 1.1rem; }
 .list a { color: inherit; }

@@ -135,8 +135,11 @@ test("Tage 1 bis 12 folgen dem Lektionsablauf", () => {
   assert.deepEqual(day2[0].choices, ["Алексей", "Алексеи", "Алексйе", "Иван"]);
   assert.deepEqual(day2[1].choices, ["Иван", "Инан", "Ивав", "Алексей"]);
   const day3 = intro[2].closing.checks;
-  assert.deepEqual(day3[0].choices, ["братья", "брать", "брат"]);
-  assert.deepEqual(day3[1].choices, ["сын", "сыны", "сыном"]);
+  assert.equal(day3[0].choices.includes("братья"), true);
+  assert.equal(day3[0].choices.includes("брат"), true);
+  assert.ok(day3[0].choices.length >= 8);
+  assert.equal(day3[1].choices.includes("сын"), true);
+  assert.ok(day3[1].choices.length >= 8);
   assert.equal(day3[2].text, "Братья Карамазовы");
   const day5 = intro[4].closing.checks[0];
   assert.equal(day5.promptDe.includes("был"), false);

@@ -96,5 +96,8 @@ test("Bedeutungswahlen wiederholen keine zweite passende Angabe", () => {
   uniqueChoices(choices, "war der dritte Sohn", "Satzbedeutung");
   assert.equal(choices.includes("Vorname"), false);
   assert.equal(choices.includes("Familienname"), false);
+  assert.equal(choices.includes("eine Zahl"), false);
+  assert.equal(choices.includes("ein Ort"), false);
+  assert.ok(choices.length >= 8);
   assert.equal(reviewQuestion("Familienname"), "Welcher Namensteil ist diese Form?");
 });

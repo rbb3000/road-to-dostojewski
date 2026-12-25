@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { speak } from "@/components/RussianText";
-import { prepareCard, ReviewPrompt } from "@/app/intro-lesson";
+import { ChoiceButtons, prepareCard, ReviewPrompt } from "@/app/intro-lesson";
 import { dueCards, scheduleCard, todayIso } from "@/lib/progress";
 import { syncReviewCards } from "@/lib/review";
 import type { Course } from "@/lib/types";
@@ -50,16 +50,7 @@ export function ReviewClient({ course }: { course: Course }) {
           />
           {prepared.kind === "mark"
             ? null
-            : prepared.choices.map((item) => (
-                <button
-                  key={item}
-                  type="button"
-                  className={choice === item ? "choice primary" : "choice"}
-                  onClick={() => setChoice(item)}
-                >
-                  {item}
-                </button>
-              ))}
+            : <ChoiceButtons choices={prepared.choices} selected={choice} onPick={setChoice} />}
           <button
             type="button"
             className="primary"

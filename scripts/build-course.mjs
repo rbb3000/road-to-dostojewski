@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { attachReviewChoices } from "./review-choices.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ru = JSON.parse(readFileSync(join(root, "content/ru.json"), "utf8"));
@@ -235,9 +236,9 @@ const sessions = [
       practice("Tippe die Silbe, die hier steht.", ["ра", "ма", "зо"], "ра", "ра"),
       practice("Tippe die Silbe, die hier steht.", ["ка", "ва", "ма"], "ка", "ка"),
       practice("Tippe die Silbe, die hier steht.", ["зо", "за", "во"], "зо", "зо"),
-      practice("Welches Wort setzt sich aus ма und ма zusammen?", ["мама", "рама", "кара"], "мама"),
-      practice("Welches Wort setzt sich aus ра und ма zusammen?", ["рама", "мама", "комар"], "рама"),
-      practice("Tippe das kurze Wort für Krebs.", ["рак", "мак", "вор"], "рак"),
+      practice("Welches Wort setzt sich aus ма und ма zusammen?", ["мама", "рама", "рак", "зов", "кара", "комар", "мак", "вор", "роза", "ваза"], "мама"),
+      practice("Welches Wort setzt sich aus ра und ма zusammen?", ["рама", "мама", "рак", "зов", "комар", "кара", "ваза", "роза", "мак", "вор"], "рама"),
+      practice("Tippe das kurze Wort für Krebs.", ["рак", "мама", "рама", "зов", "мак", "вор", "комар", "кара", "роза", "ваза"], "рак"),
     ],
     forms: ["ка", "ра", "ма", "зо", "ва", "мама", "рама", "рак", "Карамазов"],
     formNotes: {
@@ -281,7 +282,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches kurze Wort bedeutet Mutter?",
-          choices: ["мама", "рама", "рак"],
+          choices: ["мама", "рама", "рак", "зов", "кара", "комар", "мак", "вор", "роза", "ваза"],
           answer: "мама",
           show: "lerntext",
           learningTextId: "lt-d1-words",
@@ -289,7 +290,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches kurze Wort bedeutet Rahmen?",
-          choices: ["рама", "мама", "рак"],
+          choices: ["рама", "мама", "рак", "зов", "комар", "кара", "ваза", "роза", "мак", "вор"],
           answer: "рама",
           show: "none",
         },
@@ -320,9 +321,9 @@ const sessions = [
       practice("Tippe die Silbe, die hier steht.", ["ле", "се", "не"], "ле", "ле"),
       practice("Tippe die Silbe, die hier steht.", ["се", "ле", "си"], "се", "се"),
       practice("Tippe die Silbe, die hier steht.", ["ни", "ли", "си"], "ни", "ни"),
-      practice("Tippe das Wort für Kraft.", ["сила", "село", "соль"], "сила"),
-      practice("Tippe das Wort für Dorf.", ["село", "сила", "слон"], "село"),
-      practice("Tippe das Wort für Nase.", ["нос", "сон", "лес"], "нос"),
+      practice("Tippe das Wort für Kraft.", ["сила", "село", "нос", "он", "мама", "рама", "рак", "лес", "соль", "слон", "сон"], "сила"),
+      practice("Tippe das Wort für Dorf.", ["село", "сила", "нос", "он", "мама", "рама", "рак", "лес", "соль", "слон", "сон"], "село"),
+      practice("Tippe das Wort für Nase.", ["нос", "сила", "село", "он", "мама", "рама", "рак", "лес", "соль", "слон", "сон"], "нос"),
       practice("Welcher Vorname steht hier?", ["Иван", "Инан", "Ивав"], "Иван", "Иван"),
       practice("Welcher Vorname steht hier?", ["Алексей", "Алексеи", "Алексйе"], "Алексей", "Алексей"),
     ],
@@ -369,7 +370,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet Kraft?",
-          choices: ["сила", "село", "нос"],
+          choices: ["сила", "село", "нос", "он", "мама", "рама", "рак", "лес", "соль", "сон"],
           answer: "сила",
           show: "lerntext",
           learningTextId: "lt-d2-words",
@@ -377,14 +378,14 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet Dorf?",
-          choices: ["село", "сила", "лес"],
+          choices: ["село", "сила", "нос", "он", "мама", "рама", "рак", "лес", "соль", "слон"],
           answer: "село",
           show: "none",
         },
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet er?",
-          choices: ["он", "нос", "лес"],
+          choices: ["он", "нос", "сила", "село", "мама", "рама", "рак", "лес", "сон", "соль"],
           answer: "он",
           show: "none",
         },
@@ -415,11 +416,11 @@ const sessions = [
       practice("Tippe die Silbe, die hier steht.", ["бра", "тра", "дра"], "бра", "бра"),
       practice("Tippe die Silbe, die hier steht.", ["ты", "ти", "ть"], "ты", "ты"),
       practice("Tippe die Silbe, die hier steht.", ["дя", "да", "тя"], "дя", "дя"),
-      practice("Tippe das Wort für Bruder.", ["брат", "брать", "братья"], "брат"),
-      practice("Tippe das Wort für Brüder.", ["братья", "брать", "брат"], "братья"),
-      practice("Tippe das Wort für Sohn.", ["сын", "сыны", "сыном"], "сын"),
-      practice("Tippe das Wort für dort.", ["там", "дам", "нам"], "там"),
-      practice("Tippe das Wort für ja.", ["да", "дя", "та"], "да"),
+      practice("Tippe das Wort für Bruder.", ["брат", "братья", "сын", "там", "да", "ты", "я", "мама", "сила", "нос", "брать"], "брат"),
+      practice("Tippe das Wort für Brüder.", ["братья", "брат", "сын", "там", "да", "ты", "я", "мама", "сила", "нос", "брать"], "братья"),
+      practice("Tippe das Wort für Sohn.", ["сын", "брат", "братья", "там", "да", "ты", "я", "мама", "сила", "нос", "сыном"], "сын"),
+      practice("Tippe das Wort für dort.", ["там", "брат", "сын", "да", "ты", "я", "мама", "сила", "нос", "дам", "нам"], "там"),
+      practice("Tippe das Wort für ja.", ["да", "там", "брат", "сын", "ты", "я", "мама", "сила", "нос", "дя", "та"], "да"),
     ],
     forms: ["брат", "братья", "сын", "сыном", "там", "да", "ты", "я"],
     formNotes: {
@@ -447,14 +448,14 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet Brüder?",
-          choices: ["братья", "брать", "брат"],
+          choices: ["братья", "брат", "сын", "там", "да", "ты", "я", "мама", "сила", "нос"],
           answer: "братья",
           show: "none",
         },
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet Sohn?",
-          choices: ["сын", "сыны", "сыном"],
+          choices: ["сын", "брат", "братья", "там", "да", "ты", "я", "мама", "сила", "сыном"],
           answer: "сын",
           show: "none",
         },
@@ -469,7 +470,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet dort?",
-          choices: ["там", "да", "ты"],
+          choices: ["там", "да", "ты", "я", "брат", "сын", "братья", "мама", "сила", "нос"],
           answer: "там",
           show: "lerntext",
           learningTextId: "lt-d3-phrase",
@@ -477,7 +478,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welche kurze Wendung nennt Bruder und Sohn?",
-          choices: ["брат и сын", "братья и там", "да и ты"],
+          choices: ["брат и сын", "братья и там", "да и ты", "там сын", "да, ты и я", "брат и там", "сын и да", "ты и я", "братья и сын"],
           answer: "брат и сын",
           show: "lerntext",
           learningTextId: "lt-d3-phrase",
@@ -507,8 +508,8 @@ const sessions = [
       practice("Tippe das Zeichen für u.", ["У", "О", "Ю"], "У"),
       practice("Tippe die Silbe, die hier steht.", ["па", "фа", "ча"], "па", "па"),
       practice("Tippe die Silbe, die hier steht.", ["фу", "пу", "чу"], "фу", "фу"),
-      practice("Tippe das Wort für Papa.", ["папа", "мама", "рама"], "папа"),
-      practice("Tippe das Wort für Stunde.", ["час", "нас", "вас"], "час"),
+      practice("Tippe das Wort für Papa.", ["папа", "час", "мама", "рама", "рак", "сила", "село", "нос", "сын", "брат", "там"], "папа"),
+      practice("Tippe das Wort für Stunde.", ["час", "папа", "мама", "рама", "рак", "сила", "село", "нос", "сын", "брат", "там"], "час"),
       practice("Welcher Vorname steht hier?", ["Федор", "Фёдор", "Федот"], "Федор", "Федор"),
       practice("Welcher Vatersname steht hier?", ["Павлович", "Петрович", "Федорович"], "Павлович", "Павлович"),
     ],
@@ -558,7 +559,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet Stunde?",
-          choices: ["час", "папа", "сын"],
+          choices: ["час", "папа", "сын", "мама", "рама", "рак", "сила", "село", "нос", "брат", "там"],
           answer: "час",
           show: "none",
         },
@@ -586,10 +587,10 @@ const sessions = [
       practice("Tippe das Zeichen für z.", ["Ц", "С", "Ч"], "Ц"),
       practice("Tippe das Zeichen für ch.", ["Х", "К", "Г"], "Х"),
       practice("Tippe die Silbe, die hier steht.", ["ша", "жа", "ха"], "ша", "ша"),
-      practice("Tippe das Wort für gut.", ["хорошо", "плохо", "скоро"], "хорошо"),
-      practice("Tippe das Wort für Frau, Ehefrau.", ["жена", "мать", "дочь"], "жена"),
-      practice("Tippe das Wort für war.", ["был", "сын", "час"], "был"),
-      practice("Tippe die Form von Sohn nach был.", ["сыном", "сын", "сына"], "сыном"),
+      practice("Tippe das Wort für gut.", ["хорошо", "жена", "был", "сын", "папа", "час", "мама", "сила", "село", "плохо", "скоро"], "хорошо"),
+      practice("Tippe das Wort für Frau, Ehefrau.", ["жена", "хорошо", "был", "сын", "папа", "час", "мама", "мать", "дочь", "сила", "нос"], "жена"),
+      practice("Tippe das Wort für war.", ["был", "жена", "хорошо", "сын", "папа", "час", "мама", "сила", "село", "там", "нос"], "был"),
+      practice("Tippe die Form von Sohn nach был.", ["сыном", "сын", "жена", "хорошо", "был", "папа", "час", "брат", "там", "сына", "сыны"], "сыном"),
     ],
     forms: ["был", "сын", "сыном", "жена", "хорошо", "третьим"],
     formNotes: {
@@ -639,7 +640,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Welches Wort bedeutet Ehefrau?",
-          choices: ["жена", "мать", "час"],
+          choices: ["жена", "хорошо", "был", "сын", "папа", "час", "мама", "мать", "сила", "нос", "брат"],
           answer: "жена",
           show: "none",
         },
@@ -657,11 +658,11 @@ const sessions = [
       practice("Tippe das Zeichen für ju.", ["Ю", "У", "Я"], "Ю"),
       practice("Tippe das Zeichen für langes sch.", ["Щ", "Ш", "Ж"], "Щ"),
       practice("Tippe das Trennzeichen ohne eigenen Vokal.", ["Ъ", "Ь", "Ы"], "Ъ"),
-      practice("Tippe das Wort für Süden.", ["юг", "яд", "ель"], "юг"),
-      practice("Tippe das Wort für Echo.", ["эхо", "ухо", "это"], "эхо"),
-      practice("Tippe das Wort für Kohlsuppe.", ["щи", "суп", "чай"], "щи"),
+      practice("Tippe das Wort für Süden.", ["юг", "эхо", "щи", "это", "жена", "час", "папа", "сила", "яд", "ель", "хорошо"], "юг"),
+      practice("Tippe das Wort für Echo.", ["эхо", "юг", "щи", "это", "жена", "час", "папа", "ухо", "сила", "нос", "хорошо"], "эхо"),
+      practice("Tippe das Wort für Kohlsuppe.", ["щи", "юг", "эхо", "это", "жена", "час", "папа", "суп", "чай", "сила", "нос"], "щи"),
       practice("Tippe die Silbe, die hier steht.", ["ща", "ша", "ча"], "ща", "ща"),
-      practice("Tippe das kurze Wort, das hier steht.", ["это", "эхо", "еще"], "это", "это"),
+      practice("Tippe das kurze Wort, das hier steht.", ["это", "эхо", "юг", "щи", "жена", "час", "папа", "еще", "сила", "нос"], "это", "это"),
       practice("Welcher Vatersname steht hier?", ["Федорович", "Павлович", "Иванович"], "Федорович", "Федорович"),
     ],
     forms: ["юг", "эхо", "щи", "это", "Федорович", "съезд"],
@@ -765,11 +766,11 @@ const sessions = [
     letters: [],
     introduce: [],
     practice: [
-      practice("Welches Wort bedeutet das ist?", ["это", "эхо", "еще"], "это"),
-      practice("Welches Wort bedeutet sie?", ["она", "он", "они"], "она"),
-      practice("Welches Wort bedeutet Vater?", ["отец", "мать", "брат"], "отец"),
-      practice("Welches Wort bedeutet Mutter?", ["мать", "отец", "жена"], "мать"),
-      practice("Welche Wendung nennt den Bruder?", ["Он брат Алексея.", "Она мать Ивана.", "Это отец."], "Он брат Алексея."),
+      practice("Welches Wort bedeutet das ist?", ["это", "он", "она", "отец", "мать", "их", "эхо", "юг", "щи", "жена", "еще"], "это"),
+      practice("Welches Wort bedeutet sie?", ["она", "он", "это", "отец", "мать", "их", "они", "жена", "сын", "брат", "там"], "она"),
+      practice("Welches Wort bedeutet Vater?", ["отец", "мать", "она", "он", "это", "брат", "сын", "жена", "их", "папа", "там"], "отец"),
+      practice("Welches Wort bedeutet Mutter?", ["мать", "отец", "она", "он", "это", "жена", "брат", "сын", "их", "мама", "папа"], "мать"),
+      practice("Welche Wendung nennt den Bruder?", ["Он брат Алексея.", "Она мать Ивана.", "Это отец.", "Это Иван.", "Их отец — Федор.", "Мать Ивана дома.", "Иван и Алексей — братья.", "Отец не дома."], "Он брат Алексея."),
     ],
     forms: ["это", "он", "она", "отец", "мать", "их"],
     formNotes: {
@@ -927,11 +928,11 @@ const sessions = [
     letters: [],
     introduce: [],
     practice: [
-      practice("Welches Wort bedeutet erster?", ["первый", "второй", "третий"], "первый"),
-      practice("Welches Wort bedeutet zweiter?", ["второй", "первый", "третий"], "второй"),
-      practice("Welches Wort bedeutet dritter?", ["третий", "первый", "второй"], "третий"),
-      practice("Welche Form steht nach был im Satzanfang?", ["третьим", "третий", "третьего"], "третьим"),
-      practice("Welche Form von Sohn steht nach был?", ["сыном", "сын", "сына"], "сыном"),
+      practice("Welches Wort bedeutet erster?", ["первый", "второй", "третий", "сын", "брат", "отец", "мать", "жена", "был", "там", "хорошо"], "первый"),
+      practice("Welches Wort bedeutet zweiter?", ["второй", "первый", "третий", "сын", "брат", "отец", "мать", "жена", "был", "там", "хорошо"], "второй"),
+      practice("Welches Wort bedeutet dritter?", ["третий", "первый", "второй", "сын", "брат", "отец", "мать", "жена", "был", "там", "хорошо"], "третий"),
+      practice("Welche Form steht nach был im Satzanfang?", ["третьим", "третий", "первый", "второй", "сын", "сыном", "брат", "отец", "третьего", "жена"], "третьим"),
+      practice("Welche Form von Sohn steht nach был?", ["сыном", "сын", "первый", "второй", "третий", "третьим", "брат", "отец", "сына", "жена"], "сыном"),
     ],
     forms: ["первый", "второй", "третий", "третьим", "сын", "сыном"],
     formNotes: {
@@ -1002,11 +1003,11 @@ const sessions = [
     letters: [],
     introduce: [],
     practice: [
-      practice("Welches Wort ist die Zugehörigkeitsform des Vornamens?", ["Федора", "Федор", "Федорович"], "Федора"),
-      practice("Welches Wort bedeutet Gutsbesitzer?", ["помещика", "уезда", "сына"], "помещика"),
-      practice("Welches Wort bedeutet unseres?", ["нашего", "свое", "его"], "нашего"),
-      practice("Welches Wort bedeutet des Kreises?", ["уезда", "помещика", "сына"], "уезда"),
-      practice("Welche Form des Familiennamens steht beim Vater?", ["Карамазова", "Карамазов", "Карамазовы"], "Карамазова"),
+      practice("Welches Wort ist die Zugehörigkeitsform des Vornamens?", ["Федора", "Федор", "Федорович", "помещика", "уезда", "нашего", "Павловича", "Карамазова", "сына", "отца"], "Федора"),
+      practice("Welches Wort bedeutet Gutsbesitzer?", ["помещика", "уезда", "нашего", "Федора", "сына", "отца", "брата", "города", "дома", "Павловича"], "помещика"),
+      practice("Welches Wort bedeutet unseres?", ["нашего", "свое", "его", "ее", "их", "помещика", "уезда", "Федора", "сына", "там"], "нашего"),
+      practice("Welches Wort bedeutet des Kreises?", ["уезда", "помещика", "нашего", "Федора", "сына", "города", "дома", "брата", "отца", "Павловича"], "уезда"),
+      practice("Welche Form des Familiennamens steht beim Vater?", ["Карамазова", "Карамазов", "Карамазовы", "Федора", "Павловича", "помещика", "уезда", "нашего", "сына", "отца"], "Карамазова"),
     ],
     forms: ["помещик", "помещика", "Федора", "нашего", "уезда", "Павловича", "Карамазова"],
     formNotes: {
@@ -1052,7 +1053,7 @@ const sessions = [
         {
           kind: "select",
           promptDe: "Was bedeutet помещика in diesem Satz?",
-          choices: ["des Gutsbesitzers", "des Sohnes", "des Kreises"],
+          choices: ["des Gutsbesitzers", "des Sohnes", "des Kreises", "des Vaters", "des Bruders", "der Stadt", "des Hauses", "unseres", "der Mutter"],
           answer: "des Gutsbesitzers",
           show: "source",
         },
@@ -1102,12 +1103,12 @@ const sessions = [
     letters: [],
     introduce: [],
     practice: [
-      practice("Welche Form bedeutet war, männlich?", ["был", "была", "были"], "был"),
-      practice("Welche Form bedeutet war, weiblich?", ["была", "был", "были"], "была"),
-      practice("Welche Form bedeutet waren?", ["были", "был", "была"], "были"),
-      practice("Welches Wort bedeutet nicht?", ["не", "нет", "ни"], "не"),
-      practice("Welches Wort bedeutet zu Hause?", ["дома", "там", "тут"], "дома"),
-      practice("Welche Wendung verneint das Sein?", ["не был", "был дома", "были там"], "не был"),
+      practice("Welche Form bedeutet war, männlich?", ["был", "была", "были", "не", "дома", "там", "городе", "сын", "отец", "мать", "жена"], "был"),
+      practice("Welche Form bedeutet war, weiblich?", ["была", "был", "были", "не", "дома", "там", "городе", "сын", "отец", "мать", "жена"], "была"),
+      practice("Welche Form bedeutet waren?", ["были", "был", "была", "не", "дома", "там", "городе", "сын", "отец", "мать", "жена"], "были"),
+      practice("Welches Wort bedeutet nicht?", ["не", "был", "была", "были", "дома", "там", "городе", "нет", "ни", "да", "он"], "не"),
+      practice("Welches Wort bedeutet zu Hause?", ["дома", "там", "городе", "был", "была", "были", "не", "тут", "сын", "мать", "отец"], "дома"),
+      practice("Welche Wendung verneint das Sein?", ["не был", "был дома", "были там", "была дома", "не была", "не были", "был там", "дома", "не"], "не был"),
     ],
     forms: ["был", "была", "были", "не", "дома", "там", "городе"],
     formNotes: {
@@ -1197,11 +1198,11 @@ const sessions = [
     letters: [],
     introduce: [],
     practice: [
-      practice("Welche Form nennt den dritten Sohn im Satzanfang?", ["третьим сыном", "вторым сыном", "первым сыном"], "третьим сыном"),
-      practice("Welches Wort bedeutet Stadt, in der Form nach в?", ["городе", "дома", "там"], "городе"),
-      practice("Welche Wendung sagt, dass jemand nicht zu Hause war?", ["не был дома", "был дома", "были дома"], "не был дома"),
-      practice("Welches Wort bedeutet auch?", ["тоже", "там", "тут"], "тоже"),
-      practice("Welches Wort bedeutet sein?", ["его", "ее", "их"], "его"),
+      practice("Welche Form nennt den dritten Sohn im Satzanfang?", ["третьим сыном", "вторым сыном", "первым сыном", "был дома", "были в городе", "не был дома", "его сын", "ее мать", "тоже дома"], "третьим сыном"),
+      practice("Welches Wort bedeutet Stadt, in der Form nach в?", ["городе", "дома", "там", "тоже", "его", "ее", "их", "был", "были", "не", "тут"], "городе"),
+      practice("Welche Wendung sagt, dass jemand nicht zu Hause war?", ["не был дома", "был дома", "были дома", "была дома", "не была дома", "были в городе", "не был там", "тоже дома", "его сын"], "не был дома"),
+      practice("Welches Wort bedeutet auch?", ["тоже", "там", "дома", "городе", "его", "ее", "их", "не", "был", "тут", "да"], "тоже"),
+      practice("Welches Wort bedeutet sein?", ["его", "ее", "их", "тоже", "там", "дома", "городе", "он", "она", "это", "наш"], "его"),
     ],
     forms: ["городе", "тоже", "его", "ее"],
     formNotes: {
@@ -1384,7 +1385,7 @@ const reviewByDay = {
 };
 
 for (const session of sessions) {
-  session.reviewItems = reviewByDay[session.day];
+  session.reviewItems = attachReviewChoices(session.day, reviewByDay[session.day]);
   if (!session.reviewItems?.length) throw new Error(`Wiederholung fehlt: Tag ${session.day}`);
 }
 

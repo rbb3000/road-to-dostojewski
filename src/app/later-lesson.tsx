@@ -5,6 +5,7 @@ import { RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { addDays, checkCardId, missedCheckCard, recoverCheckCard, todayIso, upsertMissedCheck } from "@/lib/progress";
+import { ChoiceButtons } from "@/app/intro-lesson";
 import { makeReviewCard, resolvedReviewItems } from "@/lib/review";
 import type { Card, Course, SessionDef, Span } from "@/lib/types";
 
@@ -210,11 +211,7 @@ export function LaterLesson({
             <p lang="ru">Silben: {session.closing.syllables.join(" · ")}</p>
           ) : null}
           {session.closing.kind !== "mark"
-            ? session.closing.choices?.map((item) => (
-                <button key={item} type="button" className={choice === item ? "choice primary" : "choice"} onClick={() => setChoice(item)}>
-                  {item}
-                </button>
-              ))
+            ? <ChoiceButtons choices={session.closing.choices ?? []} selected={choice} onPick={setChoice} />
             : <p>Tippe die Wörter im Satz an.</p>}
           {session.closing.audioChoices ? (
             <div className="row">

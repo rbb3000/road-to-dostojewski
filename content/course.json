@@ -1091,7 +1091,14 @@
           "choices": [
             "мама",
             "рама",
-            "кара"
+            "рак",
+            "зов",
+            "кара",
+            "комар",
+            "мак",
+            "вор",
+            "роза",
+            "ваза"
           ],
           "answer": "мама",
           "speak": "мама"
@@ -1101,7 +1108,14 @@
           "choices": [
             "рама",
             "мама",
-            "комар"
+            "рак",
+            "зов",
+            "комар",
+            "кара",
+            "ваза",
+            "роза",
+            "мак",
+            "вор"
           ],
           "answer": "рама",
           "speak": "рама"
@@ -1110,8 +1124,15 @@
           "promptDe": "Tippe das kurze Wort für Krebs.",
           "choices": [
             "рак",
+            "мама",
+            "рама",
+            "зов",
             "мак",
-            "вор"
+            "вор",
+            "комар",
+            "кара",
+            "роза",
+            "ваза"
           ],
           "answer": "рак",
           "speak": "рак"
@@ -1200,7 +1221,14 @@
             "choices": [
               "мама",
               "рама",
-              "рак"
+              "рак",
+              "зов",
+              "кара",
+              "комар",
+              "мак",
+              "вор",
+              "роза",
+              "ваза"
             ],
             "answer": "мама",
             "show": "lerntext",
@@ -1212,7 +1240,14 @@
             "choices": [
               "рама",
               "мама",
-              "рак"
+              "рак",
+              "зов",
+              "комар",
+              "кара",
+              "ваза",
+              "роза",
+              "мак",
+              "вор"
             ],
             "answer": "рама",
             "show": "none"
@@ -1236,19 +1271,75 @@
         },
         {
           "prompt": "мама",
-          "answer": "Mutter"
+          "answer": "Mutter",
+          "choices": [
+            "Mutter",
+            "Rahmen",
+            "Krebs",
+            "Ruf",
+            "Vater",
+            "Bruder",
+            "Dorf",
+            "Kraft",
+            "Nase",
+            "Stunde",
+            "Papa",
+            "Sohn"
+          ]
         },
         {
           "prompt": "рама",
-          "answer": "Rahmen"
+          "answer": "Rahmen",
+          "choices": [
+            "Rahmen",
+            "Mutter",
+            "Krebs",
+            "Ruf",
+            "Fenster",
+            "Haus",
+            "Dorf",
+            "Kraft",
+            "Nase",
+            "Vater",
+            "Bruder",
+            "Stunde"
+          ]
         },
         {
           "prompt": "рак",
-          "answer": "Krebs"
+          "answer": "Krebs",
+          "choices": [
+            "Krebs",
+            "Mutter",
+            "Rahmen",
+            "Ruf",
+            "Fisch",
+            "Kraft",
+            "Dorf",
+            "Nase",
+            "Vater",
+            "Bruder",
+            "Sohn",
+            "Stunde"
+          ]
         },
         {
           "prompt": "зов",
-          "answer": "Ruf"
+          "answer": "Ruf",
+          "choices": [
+            "Ruf",
+            "Mutter",
+            "Rahmen",
+            "Krebs",
+            "Name",
+            "Wort",
+            "Kraft",
+            "Dorf",
+            "Nase",
+            "Bruder",
+            "Vater",
+            "Stunde"
+          ]
         }
       ]
     },
@@ -1378,7 +1469,15 @@
           "choices": [
             "сила",
             "село",
-            "соль"
+            "нос",
+            "он",
+            "мама",
+            "рама",
+            "рак",
+            "лес",
+            "соль",
+            "слон",
+            "сон"
           ],
           "answer": "сила",
           "speak": "сила"
@@ -1388,7 +1487,15 @@
           "choices": [
             "село",
             "сила",
-            "слон"
+            "нос",
+            "он",
+            "мама",
+            "рама",
+            "рак",
+            "лес",
+            "соль",
+            "слон",
+            "сон"
           ],
           "answer": "село",
           "speak": "село"
@@ -1397,8 +1504,16 @@
           "promptDe": "Tippe das Wort für Nase.",
           "choices": [
             "нос",
-            "сон",
-            "лес"
+            "сила",
+            "село",
+            "он",
+            "мама",
+            "рама",
+            "рак",
+            "лес",
+            "соль",
+            "слон",
+            "сон"
           ],
           "answer": "нос",
           "speak": "нос"
@@ -1531,7 +1646,14 @@
             "choices": [
               "сила",
               "село",
-              "нос"
+              "нос",
+              "он",
+              "мама",
+              "рама",
+              "рак",
+              "лес",
+              "соль",
+              "сон"
             ],
             "answer": "сила",
             "show": "lerntext",
@@ -1543,7 +1665,14 @@
             "choices": [
               "село",
               "сила",
-              "лес"
+              "нос",
+              "он",
+              "мама",
+              "рама",
+              "рак",
+              "лес",
+              "соль",
+              "слон"
             ],
             "answer": "село",
             "show": "none"
@@ -1554,7 +1683,14 @@
             "choices": [
               "он",
               "нос",
-              "лес"
+              "сила",
+              "село",
+              "мама",
+              "рама",
+              "рак",
+              "лес",
+              "сон",
+              "соль"
             ],
             "answer": "он",
             "show": "none"
@@ -1582,15 +1718,59 @@
         },
         {
           "prompt": "сила",
-          "answer": "Kraft"
+          "answer": "Kraft",
+          "choices": [
+            "Kraft",
+            "Dorf",
+            "Nase",
+            "Mutter",
+            "Rahmen",
+            "Krebs",
+            "Ruf",
+            "Stunde",
+            "Vater",
+            "Bruder",
+            "Sohn",
+            "Papa",
+            "Licht"
+          ]
         },
         {
           "prompt": "село",
-          "answer": "Dorf"
+          "answer": "Dorf",
+          "choices": [
+            "Dorf",
+            "Kraft",
+            "Nase",
+            "Mutter",
+            "Rahmen",
+            "Stadt",
+            "Haus",
+            "Wald",
+            "Krebs",
+            "Ruf",
+            "Vater",
+            "Bruder",
+            "Stunde"
+          ]
         },
         {
           "prompt": "нос",
-          "answer": "Nase"
+          "answer": "Nase",
+          "choices": [
+            "Nase",
+            "Kraft",
+            "Dorf",
+            "Mutter",
+            "Rahmen",
+            "Mund",
+            "Ohr",
+            "Krebs",
+            "Ruf",
+            "Vater",
+            "Bruder",
+            "Stunde"
+          ]
         }
       ]
     },
@@ -1719,8 +1899,16 @@
           "promptDe": "Tippe das Wort für Bruder.",
           "choices": [
             "брат",
-            "брать",
-            "братья"
+            "братья",
+            "сын",
+            "там",
+            "да",
+            "ты",
+            "я",
+            "мама",
+            "сила",
+            "нос",
+            "брать"
           ],
           "answer": "брат",
           "speak": "брат"
@@ -1729,8 +1917,16 @@
           "promptDe": "Tippe das Wort für Brüder.",
           "choices": [
             "братья",
-            "брать",
-            "брат"
+            "брат",
+            "сын",
+            "там",
+            "да",
+            "ты",
+            "я",
+            "мама",
+            "сила",
+            "нос",
+            "брать"
           ],
           "answer": "братья",
           "speak": "братья"
@@ -1739,7 +1935,15 @@
           "promptDe": "Tippe das Wort für Sohn.",
           "choices": [
             "сын",
-            "сыны",
+            "брат",
+            "братья",
+            "там",
+            "да",
+            "ты",
+            "я",
+            "мама",
+            "сила",
+            "нос",
             "сыном"
           ],
           "answer": "сын",
@@ -1749,6 +1953,14 @@
           "promptDe": "Tippe das Wort für dort.",
           "choices": [
             "там",
+            "брат",
+            "сын",
+            "да",
+            "ты",
+            "я",
+            "мама",
+            "сила",
+            "нос",
             "дам",
             "нам"
           ],
@@ -1759,6 +1971,14 @@
           "promptDe": "Tippe das Wort für ja.",
           "choices": [
             "да",
+            "там",
+            "брат",
+            "сын",
+            "ты",
+            "я",
+            "мама",
+            "сила",
+            "нос",
             "дя",
             "та"
           ],
@@ -1829,8 +2049,15 @@
             "promptDe": "Welches Wort bedeutet Brüder?",
             "choices": [
               "братья",
-              "брать",
-              "брат"
+              "брат",
+              "сын",
+              "там",
+              "да",
+              "ты",
+              "я",
+              "мама",
+              "сила",
+              "нос"
             ],
             "answer": "братья",
             "show": "none"
@@ -1840,7 +2067,14 @@
             "promptDe": "Welches Wort bedeutet Sohn?",
             "choices": [
               "сын",
-              "сыны",
+              "брат",
+              "братья",
+              "там",
+              "да",
+              "ты",
+              "я",
+              "мама",
+              "сила",
               "сыном"
             ],
             "answer": "сын",
@@ -1862,7 +2096,14 @@
             "choices": [
               "там",
               "да",
-              "ты"
+              "ты",
+              "я",
+              "брат",
+              "сын",
+              "братья",
+              "мама",
+              "сила",
+              "нос"
             ],
             "answer": "там",
             "show": "lerntext",
@@ -1874,7 +2115,13 @@
             "choices": [
               "брат и сын",
               "братья и там",
-              "да и ты"
+              "да и ты",
+              "там сын",
+              "да, ты и я",
+              "брат и там",
+              "сын и да",
+              "ты и я",
+              "братья и сын"
             ],
             "answer": "брат и сын",
             "show": "lerntext",
@@ -1895,7 +2142,21 @@
       "reviewItems": [
         {
           "prompt": "Братья",
-          "answer": "Brüder"
+          "answer": "Brüder",
+          "choices": [
+            "Brüder",
+            "Bruder",
+            "Sohn",
+            "dort",
+            "ja",
+            "du",
+            "ich",
+            "Vater",
+            "Mutter",
+            "Kraft",
+            "Dorf",
+            "Nase"
+          ]
         },
         {
           "prompt": "Карамазовы",
@@ -1903,15 +2164,57 @@
         },
         {
           "prompt": "сыном",
-          "answer": "Sohn, Form nach был"
+          "answer": "Sohn, Form nach был",
+          "choices": [
+            "Sohn, Form nach был",
+            "Bruder",
+            "Brüder",
+            "dort",
+            "ja",
+            "du",
+            "ich",
+            "Vater",
+            "Mutter",
+            "war",
+            "Stunde",
+            "Papa"
+          ]
         },
         {
           "prompt": "брат",
-          "answer": "Bruder"
+          "answer": "Bruder",
+          "choices": [
+            "Bruder",
+            "Brüder",
+            "Sohn",
+            "dort",
+            "ja",
+            "du",
+            "ich",
+            "Vater",
+            "Mutter",
+            "Kraft",
+            "Dorf",
+            "Nase"
+          ]
         },
         {
           "prompt": "там",
-          "answer": "dort"
+          "answer": "dort",
+          "choices": [
+            "dort",
+            "hier",
+            "zu Hause",
+            "ja",
+            "Bruder",
+            "Sohn",
+            "Mutter",
+            "Vater",
+            "Kraft",
+            "Dorf",
+            "Nase",
+            "Stunde"
+          ]
         }
       ]
     },
@@ -2016,8 +2319,16 @@
           "promptDe": "Tippe das Wort für Papa.",
           "choices": [
             "папа",
+            "час",
             "мама",
-            "рама"
+            "рама",
+            "рак",
+            "сила",
+            "село",
+            "нос",
+            "сын",
+            "брат",
+            "там"
           ],
           "answer": "папа",
           "speak": "папа"
@@ -2026,8 +2337,16 @@
           "promptDe": "Tippe das Wort für Stunde.",
           "choices": [
             "час",
-            "нас",
-            "вас"
+            "папа",
+            "мама",
+            "рама",
+            "рак",
+            "сила",
+            "село",
+            "нос",
+            "сын",
+            "брат",
+            "там"
           ],
           "answer": "час",
           "speak": "час"
@@ -2148,7 +2467,15 @@
             "choices": [
               "час",
               "папа",
-              "сын"
+              "сын",
+              "мама",
+              "рама",
+              "рак",
+              "сила",
+              "село",
+              "нос",
+              "брат",
+              "там"
             ],
             "answer": "час",
             "show": "none"
@@ -2180,11 +2507,39 @@
         },
         {
           "prompt": "час",
-          "answer": "Stunde"
+          "answer": "Stunde",
+          "choices": [
+            "Stunde",
+            "Papa",
+            "Mutter",
+            "Rahmen",
+            "Krebs",
+            "Kraft",
+            "Dorf",
+            "Nase",
+            "Bruder",
+            "Sohn",
+            "Tag",
+            "Minute"
+          ]
         },
         {
           "prompt": "папа",
-          "answer": "Papa"
+          "answer": "Papa",
+          "choices": [
+            "Papa",
+            "Stunde",
+            "Mutter",
+            "Vater",
+            "Bruder",
+            "Sohn",
+            "Rahmen",
+            "Krebs",
+            "Kraft",
+            "Dorf",
+            "Nase",
+            "Onkel"
+          ]
         }
       ]
     },
@@ -2278,6 +2633,14 @@
           "promptDe": "Tippe das Wort für gut.",
           "choices": [
             "хорошо",
+            "жена",
+            "был",
+            "сын",
+            "папа",
+            "час",
+            "мама",
+            "сила",
+            "село",
             "плохо",
             "скоро"
           ],
@@ -2288,8 +2651,16 @@
           "promptDe": "Tippe das Wort für Frau, Ehefrau.",
           "choices": [
             "жена",
+            "хорошо",
+            "был",
+            "сын",
+            "папа",
+            "час",
+            "мама",
             "мать",
-            "дочь"
+            "дочь",
+            "сила",
+            "нос"
           ],
           "answer": "жена",
           "speak": "жена"
@@ -2298,8 +2669,16 @@
           "promptDe": "Tippe das Wort für war.",
           "choices": [
             "был",
+            "жена",
+            "хорошо",
             "сын",
-            "час"
+            "папа",
+            "час",
+            "мама",
+            "сила",
+            "село",
+            "там",
+            "нос"
           ],
           "answer": "был",
           "speak": "был"
@@ -2309,7 +2688,15 @@
           "choices": [
             "сыном",
             "сын",
-            "сына"
+            "жена",
+            "хорошо",
+            "был",
+            "папа",
+            "час",
+            "брат",
+            "там",
+            "сына",
+            "сыны"
           ],
           "answer": "сыном",
           "speak": "сыном"
@@ -2409,8 +2796,16 @@
             "promptDe": "Welches Wort bedeutet Ehefrau?",
             "choices": [
               "жена",
+              "хорошо",
+              "был",
+              "сын",
+              "папа",
+              "час",
+              "мама",
               "мать",
-              "час"
+              "сила",
+              "нос",
+              "брат"
             ],
             "answer": "жена",
             "show": "none"
@@ -2420,15 +2815,55 @@
       "reviewItems": [
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном",
-          "answer": "war der dritte Sohn"
+          "answer": "war der dritte Sohn",
+          "choices": [
+            "war der dritte Sohn",
+            "war der erste Sohn",
+            "war der zweite Sohn",
+            "war der Vater",
+            "die Mutter war zu Hause",
+            "der Bruder war dort",
+            "die Ehefrau war gut",
+            "der Sohn war zu Hause",
+            "Iwan und Alexej",
+            "Sohn und Vater im Satzanfang"
+          ]
         },
         {
           "prompt": "жена",
-          "answer": "Ehefrau"
+          "answer": "Ehefrau",
+          "choices": [
+            "Ehefrau",
+            "gut",
+            "war",
+            "Sohn",
+            "Mutter",
+            "Vater",
+            "Bruder",
+            "Papa",
+            "Stunde",
+            "Kraft",
+            "Dorf",
+            "Tochter"
+          ]
         },
         {
           "prompt": "хорошо",
-          "answer": "gut"
+          "answer": "gut",
+          "choices": [
+            "gut",
+            "schlecht",
+            "schnell",
+            "Ehefrau",
+            "war",
+            "Sohn",
+            "Mutter",
+            "Vater",
+            "Kraft",
+            "Dorf",
+            "Stunde",
+            "Papa"
+          ]
         }
       ]
     },
@@ -2498,8 +2933,16 @@
           "promptDe": "Tippe das Wort für Süden.",
           "choices": [
             "юг",
+            "эхо",
+            "щи",
+            "это",
+            "жена",
+            "час",
+            "папа",
+            "сила",
             "яд",
-            "ель"
+            "ель",
+            "хорошо"
           ],
           "answer": "юг",
           "speak": "юг"
@@ -2508,8 +2951,16 @@
           "promptDe": "Tippe das Wort für Echo.",
           "choices": [
             "эхо",
+            "юг",
+            "щи",
+            "это",
+            "жена",
+            "час",
+            "папа",
             "ухо",
-            "это"
+            "сила",
+            "нос",
+            "хорошо"
           ],
           "answer": "эхо",
           "speak": "эхо"
@@ -2518,8 +2969,16 @@
           "promptDe": "Tippe das Wort für Kohlsuppe.",
           "choices": [
             "щи",
+            "юг",
+            "эхо",
+            "это",
+            "жена",
+            "час",
+            "папа",
             "суп",
-            "чай"
+            "чай",
+            "сила",
+            "нос"
           ],
           "answer": "щи",
           "speak": "щи"
@@ -2540,7 +2999,14 @@
           "choices": [
             "это",
             "эхо",
-            "еще"
+            "юг",
+            "щи",
+            "жена",
+            "час",
+            "папа",
+            "еще",
+            "сила",
+            "нос"
           ],
           "answer": "это",
           "speak": "это",
@@ -2749,11 +3215,39 @@
         },
         {
           "prompt": "юг",
-          "answer": "Süden"
+          "answer": "Süden",
+          "choices": [
+            "Süden",
+            "Kohlsuppe",
+            "Echo",
+            "Kongress",
+            "Norden",
+            "Osten",
+            "Westen",
+            "Kraft",
+            "Dorf",
+            "Stunde",
+            "Mutter",
+            "Papa"
+          ]
         },
         {
           "prompt": "щи",
-          "answer": "Kohlsuppe"
+          "answer": "Kohlsuppe",
+          "choices": [
+            "Kohlsuppe",
+            "Süden",
+            "Echo",
+            "Kongress",
+            "Brot",
+            "Tee",
+            "Kraft",
+            "Dorf",
+            "Stunde",
+            "Mutter",
+            "Papa",
+            "Nase"
+          ]
         }
       ]
     },
@@ -2767,7 +3261,15 @@
           "promptDe": "Welches Wort bedeutet das ist?",
           "choices": [
             "это",
+            "он",
+            "она",
+            "отец",
+            "мать",
+            "их",
             "эхо",
+            "юг",
+            "щи",
+            "жена",
             "еще"
           ],
           "answer": "это",
@@ -2778,7 +3280,15 @@
           "choices": [
             "она",
             "он",
-            "они"
+            "это",
+            "отец",
+            "мать",
+            "их",
+            "они",
+            "жена",
+            "сын",
+            "брат",
+            "там"
           ],
           "answer": "она",
           "speak": "она"
@@ -2788,7 +3298,15 @@
           "choices": [
             "отец",
             "мать",
-            "брат"
+            "она",
+            "он",
+            "это",
+            "брат",
+            "сын",
+            "жена",
+            "их",
+            "папа",
+            "там"
           ],
           "answer": "отец",
           "speak": "отец"
@@ -2798,7 +3316,15 @@
           "choices": [
             "мать",
             "отец",
-            "жена"
+            "она",
+            "он",
+            "это",
+            "жена",
+            "брат",
+            "сын",
+            "их",
+            "мама",
+            "папа"
           ],
           "answer": "мать",
           "speak": "мать"
@@ -2808,7 +3334,12 @@
           "choices": [
             "Он брат Алексея.",
             "Она мать Ивана.",
-            "Это отец."
+            "Это отец.",
+            "Это Иван.",
+            "Их отец — Федор.",
+            "Мать Ивана дома.",
+            "Иван и Алексей — братья.",
+            "Отец не дома."
           ],
           "answer": "Он брат Алексея.",
           "speak": "Он брат Алексея."
@@ -2933,19 +3464,73 @@
       "reviewItems": [
         {
           "prompt": "Иван и Алексей",
-          "answer": "Iwan und Alexej"
+          "answer": "Iwan und Alexej",
+          "choices": [
+            "Iwan und Alexej",
+            "Fjodor und Iwan",
+            "Alexej und Dmitri",
+            "Vater und Mutter",
+            "Bruder und Sohn",
+            "die Mutter",
+            "der Vater",
+            "die beiden Brüder",
+            "Iwan und Fjodor",
+            "Alexej und die Mutter"
+          ]
         },
         {
           "prompt": "отец",
-          "answer": "Vater"
+          "answer": "Vater",
+          "choices": [
+            "Vater",
+            "Mutter",
+            "sie",
+            "er",
+            "Bruder",
+            "Sohn",
+            "Ehefrau",
+            "Papa",
+            "dort",
+            "Kraft",
+            "Dorf",
+            "Stunde"
+          ]
         },
         {
           "prompt": "мать",
-          "answer": "Mutter"
+          "answer": "Mutter",
+          "choices": [
+            "Mutter",
+            "Vater",
+            "sie",
+            "er",
+            "Bruder",
+            "Sohn",
+            "Ehefrau",
+            "Papa",
+            "Rahmen",
+            "Kraft",
+            "Dorf",
+            "Nase"
+          ]
         },
         {
           "prompt": "она",
-          "answer": "sie"
+          "answer": "sie",
+          "choices": [
+            "sie",
+            "er",
+            "das ist",
+            "Vater",
+            "Mutter",
+            "Bruder",
+            "Sohn",
+            "du",
+            "ich",
+            "ihr",
+            "dort",
+            "ja"
+          ]
         }
       ]
     },
@@ -3184,7 +3769,15 @@
           "choices": [
             "первый",
             "второй",
-            "третий"
+            "третий",
+            "сын",
+            "брат",
+            "отец",
+            "мать",
+            "жена",
+            "был",
+            "там",
+            "хорошо"
           ],
           "answer": "первый",
           "speak": "первый"
@@ -3194,7 +3787,15 @@
           "choices": [
             "второй",
             "первый",
-            "третий"
+            "третий",
+            "сын",
+            "брат",
+            "отец",
+            "мать",
+            "жена",
+            "был",
+            "там",
+            "хорошо"
           ],
           "answer": "второй",
           "speak": "второй"
@@ -3204,7 +3805,15 @@
           "choices": [
             "третий",
             "первый",
-            "второй"
+            "второй",
+            "сын",
+            "брат",
+            "отец",
+            "мать",
+            "жена",
+            "был",
+            "там",
+            "хорошо"
           ],
           "answer": "третий",
           "speak": "третий"
@@ -3214,7 +3823,14 @@
           "choices": [
             "третьим",
             "третий",
-            "третьего"
+            "первый",
+            "второй",
+            "сын",
+            "сыном",
+            "брат",
+            "отец",
+            "третьего",
+            "жена"
           ],
           "answer": "третьим",
           "speak": "третьим"
@@ -3224,7 +3840,14 @@
           "choices": [
             "сыном",
             "сын",
-            "сына"
+            "первый",
+            "второй",
+            "третий",
+            "третьим",
+            "брат",
+            "отец",
+            "сына",
+            "жена"
           ],
           "answer": "сыном",
           "speak": "сыном"
@@ -3340,19 +3963,73 @@
       "reviewItems": [
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном",
-          "answer": "dritter Sohn"
+          "answer": "dritter Sohn",
+          "choices": [
+            "dritter Sohn",
+            "erster Sohn",
+            "zweiter Sohn",
+            "Vater",
+            "Mutter",
+            "Bruder",
+            "Sohn",
+            "Ehefrau",
+            "war der Vater",
+            "die Mutter war zu Hause"
+          ]
         },
         {
           "prompt": "первый",
-          "answer": "erster"
+          "answer": "erster",
+          "choices": [
+            "erster",
+            "zweiter",
+            "dritter",
+            "Sohn",
+            "Vater",
+            "Mutter",
+            "Bruder",
+            "war",
+            "dort",
+            "Kraft",
+            "Dorf",
+            "Stunde"
+          ]
         },
         {
           "prompt": "второй",
-          "answer": "zweiter"
+          "answer": "zweiter",
+          "choices": [
+            "zweiter",
+            "erster",
+            "dritter",
+            "Sohn",
+            "Vater",
+            "Mutter",
+            "Bruder",
+            "war",
+            "dort",
+            "Kraft",
+            "Dorf",
+            "Stunde"
+          ]
         },
         {
           "prompt": "третий",
-          "answer": "dritter"
+          "answer": "dritter",
+          "choices": [
+            "dritter",
+            "erster",
+            "zweiter",
+            "Sohn",
+            "Vater",
+            "Mutter",
+            "Bruder",
+            "war",
+            "dort",
+            "Kraft",
+            "Dorf",
+            "Stunde"
+          ]
         }
       ]
     },
@@ -3367,7 +4044,14 @@
           "choices": [
             "Федора",
             "Федор",
-            "Федорович"
+            "Федорович",
+            "помещика",
+            "уезда",
+            "нашего",
+            "Павловича",
+            "Карамазова",
+            "сына",
+            "отца"
           ],
           "answer": "Федора",
           "speak": "Федора"
@@ -3377,7 +4061,14 @@
           "choices": [
             "помещика",
             "уезда",
-            "сына"
+            "нашего",
+            "Федора",
+            "сына",
+            "отца",
+            "брата",
+            "города",
+            "дома",
+            "Павловича"
           ],
           "answer": "помещика",
           "speak": "помещика"
@@ -3387,7 +4078,14 @@
           "choices": [
             "нашего",
             "свое",
-            "его"
+            "его",
+            "ее",
+            "их",
+            "помещика",
+            "уезда",
+            "Федора",
+            "сына",
+            "там"
           ],
           "answer": "нашего",
           "speak": "нашего"
@@ -3397,7 +4095,14 @@
           "choices": [
             "уезда",
             "помещика",
-            "сына"
+            "нашего",
+            "Федора",
+            "сына",
+            "города",
+            "дома",
+            "брата",
+            "отца",
+            "Павловича"
           ],
           "answer": "уезда",
           "speak": "уезда"
@@ -3407,7 +4112,14 @@
           "choices": [
             "Карамазова",
             "Карамазов",
-            "Карамазовы"
+            "Карамазовы",
+            "Федора",
+            "Павловича",
+            "помещика",
+            "уезда",
+            "нашего",
+            "сына",
+            "отца"
           ],
           "answer": "Карамазова",
           "speak": "Карамазова"
@@ -3508,7 +4220,13 @@
             "choices": [
               "des Gutsbesitzers",
               "des Sohnes",
-              "des Kreises"
+              "des Kreises",
+              "des Vaters",
+              "des Bruders",
+              "der Stadt",
+              "des Hauses",
+              "unseres",
+              "der Mutter"
             ],
             "answer": "des Gutsbesitzers",
             "show": "source"
@@ -3561,19 +4279,73 @@
       "reviewItems": [
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова",
-          "answer": "Sohn und Vater im Satzanfang"
+          "answer": "Sohn und Vater im Satzanfang",
+          "choices": [
+            "Sohn und Vater im Satzanfang",
+            "dritter Sohn",
+            "war der dritte Sohn",
+            "Iwan und Alexej",
+            "die Mutter war zu Hause",
+            "Gutsbesitzer des Kreises",
+            "der Vater war bekannt",
+            "der Kreis und der Sohn",
+            "nur der Familienname",
+            "die Ehefrau des Vaters"
+          ]
         },
         {
           "prompt": "помещика",
-          "answer": "Gutsbesitzer, historisches Wort"
+          "answer": "Gutsbesitzer, historisches Wort",
+          "choices": [
+            "Gutsbesitzer, historisches Wort",
+            "des Kreises, Verwaltungsbezirk",
+            "unseres",
+            "Sohn",
+            "Vater",
+            "Dorf",
+            "Stadt",
+            "Stunde",
+            "Kraft",
+            "Bruder",
+            "Mutter",
+            "Papa"
+          ]
         },
         {
           "prompt": "уезда",
-          "answer": "des Kreises, Verwaltungsbezirk"
+          "answer": "des Kreises, Verwaltungsbezirk",
+          "choices": [
+            "des Kreises, Verwaltungsbezirk",
+            "Gutsbesitzer, historisches Wort",
+            "unseres",
+            "Stadt",
+            "Dorf",
+            "Sohn",
+            "Vater",
+            "Stunde",
+            "Kraft",
+            "Mutter",
+            "Bruder",
+            "Papa"
+          ]
         },
         {
           "prompt": "нашего",
-          "answer": "unseres"
+          "answer": "unseres",
+          "choices": [
+            "unseres",
+            "seines",
+            "ihres",
+            "Gutsbesitzer, historisches Wort",
+            "des Kreises, Verwaltungsbezirk",
+            "Sohn",
+            "Vater",
+            "dort",
+            "zu Hause",
+            "Kraft",
+            "Dorf",
+            "Stunde"
+          ]
         }
       ]
     },
@@ -3588,7 +4360,15 @@
           "choices": [
             "был",
             "была",
-            "были"
+            "были",
+            "не",
+            "дома",
+            "там",
+            "городе",
+            "сын",
+            "отец",
+            "мать",
+            "жена"
           ],
           "answer": "был",
           "speak": "был"
@@ -3598,7 +4378,15 @@
           "choices": [
             "была",
             "был",
-            "были"
+            "были",
+            "не",
+            "дома",
+            "там",
+            "городе",
+            "сын",
+            "отец",
+            "мать",
+            "жена"
           ],
           "answer": "была",
           "speak": "была"
@@ -3608,7 +4396,15 @@
           "choices": [
             "были",
             "был",
-            "была"
+            "была",
+            "не",
+            "дома",
+            "там",
+            "городе",
+            "сын",
+            "отец",
+            "мать",
+            "жена"
           ],
           "answer": "были",
           "speak": "были"
@@ -3617,8 +4413,16 @@
           "promptDe": "Welches Wort bedeutet nicht?",
           "choices": [
             "не",
+            "был",
+            "была",
+            "были",
+            "дома",
+            "там",
+            "городе",
             "нет",
-            "ни"
+            "ни",
+            "да",
+            "он"
           ],
           "answer": "не",
           "speak": "не"
@@ -3628,7 +4432,15 @@
           "choices": [
             "дома",
             "там",
-            "тут"
+            "городе",
+            "был",
+            "была",
+            "были",
+            "не",
+            "тут",
+            "сын",
+            "мать",
+            "отец"
           ],
           "answer": "дома",
           "speak": "дома"
@@ -3638,7 +4450,13 @@
           "choices": [
             "не был",
             "был дома",
-            "были там"
+            "были там",
+            "была дома",
+            "не была",
+            "не были",
+            "был там",
+            "дома",
+            "не"
           ],
           "answer": "не был",
           "speak": "не был"
@@ -3787,19 +4605,75 @@
       "reviewItems": [
         {
           "prompt": "был",
-          "answer": "war"
+          "answer": "war",
+          "choices": [
+            "war",
+            "war, weiblich",
+            "waren",
+            "zu Hause",
+            "dort",
+            "nicht",
+            "in der Stadt",
+            "Sohn",
+            "Vater",
+            "Mutter",
+            "auch",
+            "gut"
+          ]
         },
         {
           "prompt": "была",
-          "answer": "war, weiblich"
+          "answer": "war, weiblich",
+          "choices": [
+            "war, weiblich",
+            "war, männlich",
+            "waren",
+            "zu Hause",
+            "dort",
+            "nicht",
+            "Mutter",
+            "Ehefrau",
+            "Sohn",
+            "auch",
+            "gut",
+            "Stunde"
+          ]
         },
         {
           "prompt": "были",
-          "answer": "waren"
+          "answer": "waren",
+          "choices": [
+            "waren",
+            "war",
+            "war, weiblich",
+            "zu Hause",
+            "dort",
+            "nicht",
+            "Brüder",
+            "in der Stadt",
+            "auch",
+            "gut",
+            "Sohn",
+            "Vater"
+          ]
         },
         {
           "prompt": "дома",
-          "answer": "zu Hause"
+          "answer": "zu Hause",
+          "choices": [
+            "zu Hause",
+            "dort",
+            "in der Stadt",
+            "hier",
+            "war",
+            "waren",
+            "nicht",
+            "auch",
+            "Mutter",
+            "Vater",
+            "Bruder",
+            "Sohn"
+          ]
         }
       ]
     },
@@ -3814,7 +4688,13 @@
           "choices": [
             "третьим сыном",
             "вторым сыном",
-            "первым сыном"
+            "первым сыном",
+            "был дома",
+            "были в городе",
+            "не был дома",
+            "его сын",
+            "ее мать",
+            "тоже дома"
           ],
           "answer": "третьим сыном",
           "speak": "третьим сыном"
@@ -3824,7 +4704,15 @@
           "choices": [
             "городе",
             "дома",
-            "там"
+            "там",
+            "тоже",
+            "его",
+            "ее",
+            "их",
+            "был",
+            "были",
+            "не",
+            "тут"
           ],
           "answer": "городе",
           "speak": "городе"
@@ -3834,7 +4722,13 @@
           "choices": [
             "не был дома",
             "был дома",
-            "были дома"
+            "были дома",
+            "была дома",
+            "не была дома",
+            "были в городе",
+            "не был там",
+            "тоже дома",
+            "его сын"
           ],
           "answer": "не был дома",
           "speak": "не был дома"
@@ -3844,7 +4738,15 @@
           "choices": [
             "тоже",
             "там",
-            "тут"
+            "дома",
+            "городе",
+            "его",
+            "ее",
+            "их",
+            "не",
+            "был",
+            "тут",
+            "да"
           ],
           "answer": "тоже",
           "speak": "тоже"
@@ -3854,7 +4756,15 @@
           "choices": [
             "его",
             "ее",
-            "их"
+            "их",
+            "тоже",
+            "там",
+            "дома",
+            "городе",
+            "он",
+            "она",
+            "это",
+            "наш"
           ],
           "answer": "его",
           "speak": "его"
@@ -3990,11 +4900,35 @@
       "reviewItems": [
         {
           "prompt": "Алексей Федорович Карамазов был третьим сыном",
-          "answer": "Satzanfang über den dritten Sohn"
+          "answer": "Satzanfang über den dritten Sohn",
+          "choices": [
+            "Satzanfang über den dritten Sohn",
+            "war der dritte Sohn",
+            "dritter Sohn",
+            "Sohn und Vater im Satzanfang",
+            "die Mutter war zu Hause",
+            "der Vater war zu Hause",
+            "die Brüder waren in der Stadt",
+            "Iwan und Alexej",
+            "Gutsbesitzer des Kreises",
+            "der Vater war bekannt"
+          ]
         },
         {
           "prompt": "Анна была мать.",
-          "answer": "die Mutter war zu Hause"
+          "answer": "die Mutter war zu Hause",
+          "choices": [
+            "die Mutter war zu Hause",
+            "der Vater war zu Hause",
+            "die Brüder waren in der Stadt",
+            "die Mutter war dort",
+            "niemand war zu Hause",
+            "der Sohn war der dritte",
+            "Iwan und Alexej",
+            "der Vater war nicht zu Hause",
+            "die Mutter war in der Stadt",
+            "Satzanfang über den dritten Sohn"
+          ]
         }
       ]
     },
@@ -4058,7 +4992,19 @@
       "reviewItems": [
         {
           "prompt": "Он был женат два раза, и у него было три сына: старший, Дмитрий Федорович, от первой супруги, а остальные два, Иван и Алексей, от второй.",
-          "answer": "drei Söhne, Dmitri von der ersten Frau"
+          "answer": "drei Söhne, Dmitri von der ersten Frau",
+          "choices": [
+            "drei Söhne, Dmitri von der ersten Frau",
+            "zwei Söhne von der zweiten Frau",
+            "Mitja bleibt beim Vater zurück",
+            "Diener, der Mitja aufnahm",
+            "die beiden jüngeren Söhne",
+            "Iwan und Alexej",
+            "war der dritte Sohn",
+            "Sohn und Vater im Satzanfang",
+            "je tausend Rubel",
+            "etwa hunderttausend Rubel"
+          ]
         }
       ]
     },
@@ -4112,7 +5058,19 @@
       "reviewItems": [
         {
           "prompt": "оставив Федору Павловичу на руках трехлетнего Митю",
-          "answer": "Mitja bleibt beim Vater zurück"
+          "answer": "Mitja bleibt beim Vater zurück",
+          "choices": [
+            "Mitja bleibt beim Vater zurück",
+            "drei Söhne, Dmitri von der ersten Frau",
+            "Diener, der Mitja aufnahm",
+            "die beiden jüngeren Söhne",
+            "beide Kinder werden mitgenommen",
+            "die Generalin kam in die Stadt",
+            "Iwan und Alexej",
+            "der Vater war zu Hause",
+            "Alexej bleibt im Kloster",
+            "Grigori holt die Kinder"
+          ]
         }
       ]
     },
@@ -4159,7 +5117,19 @@
       "reviewItems": [
         {
           "prompt": "Григорий",
-          "answer": "Diener, der Mitja aufnahm"
+          "answer": "Diener, der Mitja aufnahm",
+          "choices": [
+            "Diener, der Mitja aufnahm",
+            "Vater der drei Söhne",
+            "Mutter der jüngeren Söhne",
+            "ältester Sohn",
+            "Gutsbesitzer des Kreises",
+            "Generalin, die die Kinder holte",
+            "Mitja bleibt beim Vater zurück",
+            "die beiden jüngeren Söhne",
+            "Starez im Kloster",
+            "Wohltäter der Kinder"
+          ]
         }
       ]
     },
@@ -4240,7 +5210,19 @@
         },
         {
           "prompt": "Ивана и Алексея",
-          "answer": "die beiden jüngeren Söhne"
+          "answer": "die beiden jüngeren Söhne",
+          "choices": [
+            "die beiden jüngeren Söhne",
+            "drei Söhne, Dmitri von der ersten Frau",
+            "Mitja bleibt beim Vater zurück",
+            "Diener, der Mitja aufnahm",
+            "Iwan und Alexej",
+            "der älteste Sohn",
+            "Söhne von Sofja und Fjodor",
+            "nur Iwan",
+            "die Generalin kam in die Stadt",
+            "beide Kinder werden mitgenommen"
+          ]
         }
       ]
     },
@@ -4289,7 +5271,19 @@
       "reviewItems": [
         {
           "prompt": "двадцать восьмой",
-          "answer": "achtundzwanzigstes Lebensjahr"
+          "answer": "achtundzwanzigstes Lebensjahr",
+          "choices": [
+            "achtundzwanzigstes Lebensjahr",
+            "zwanzigstes Lebensjahr",
+            "vierundzwanzigstes Lebensjahr",
+            "neunzehnjährig",
+            "ungefähr fünfundsechzig",
+            "blieb zwei Jahre am Gymnasium",
+            "drei Söhne, Dmitri von der ersten Frau",
+            "je tausend Rubel",
+            "zum ersten Mal zusammen",
+            "etwa hunderttausend Rubel"
+          ]
         }
       ]
     },
@@ -4350,11 +5344,35 @@
       "reviewItems": [
         {
           "prompt": "до ста тысяч рублей",
-          "answer": "etwa hunderttausend Rubel"
+          "answer": "etwa hunderttausend Rubel",
+          "choices": [
+            "etwa hunderttausend Rubel",
+            "je tausend Rubel",
+            "gar nichts mehr",
+            "achtundzwanzigstes Lebensjahr",
+            "drei Söhne, Dmitri von der ersten Frau",
+            "das Haus der Mutter",
+            "die beiden jüngeren Söhne",
+            "blieb zwei Jahre am Gymnasium",
+            "auf wessen Kosten er lebte",
+            "wohnt im Haus des Vaters"
+          ]
         },
         {
           "prompt": "нет ничего",
-          "answer": "gar nichts mehr"
+          "answer": "gar nichts mehr",
+          "choices": [
+            "gar nichts mehr",
+            "etwa hunderttausend Rubel",
+            "je tausend Rubel",
+            "das Haus der Mutter",
+            "dort gibt es keine Haken",
+            "hat den Kurs nicht beendet",
+            "auf wessen Kosten er lebte",
+            "die beiden jüngeren Söhne",
+            "Mitja bleibt beim Vater zurück",
+            "blieb zwei Jahre am Gymnasium"
+          ]
         }
       ]
     },
@@ -4436,11 +5454,35 @@
         },
         {
           "prompt": "Ивана и Алексея",
-          "answer": "die beiden jüngeren Söhne"
+          "answer": "die beiden jüngeren Söhne",
+          "choices": [
+            "die beiden jüngeren Söhne",
+            "Diener, der Mitja aufnahm",
+            "drei Söhne, Dmitri von der ersten Frau",
+            "Mitja bleibt beim Vater zurück",
+            "der älteste Sohn",
+            "Söhne von Sofja und Fjodor",
+            "Iwan und Alexej",
+            "beide Kinder werden mitgenommen",
+            "die Generalin kam in die Stadt",
+            "nur Alexej"
+          ]
         },
         {
           "prompt": "Григорий",
-          "answer": "Diener, der Mitja aufnahm"
+          "answer": "Diener, der Mitja aufnahm",
+          "choices": [
+            "Diener, der Mitja aufnahm",
+            "die beiden jüngeren Söhne",
+            "Vater der drei Söhne",
+            "Mutter der jüngeren Söhne",
+            "ältester Sohn",
+            "Generalin, die die Kinder holte",
+            "Starez im Kloster",
+            "Wohltäter der Kinder",
+            "der Diener zeigte das Grab",
+            "Gutsbesitzer des Kreises"
+          ]
         }
       ]
     },
@@ -4500,11 +5542,35 @@
       "reviewItems": [
         {
           "prompt": "генеральша вдруг явилась в наш город",
-          "answer": "die Generalin kam in die Stadt"
+          "answer": "die Generalin kam in die Stadt",
+          "choices": [
+            "die Generalin kam in die Stadt",
+            "beide Kinder werden mitgenommen",
+            "Mitja bleibt beim Vater zurück",
+            "wohnt im Haus des Vaters",
+            "die Mutter war zu Hause",
+            "drei Söhne, Dmitri von der ersten Frau",
+            "ins Kloster eintreten",
+            "in der Zelle des Starez",
+            "der Diener zeigte das Grab",
+            "zum ersten Mal zusammen"
+          ]
         },
         {
           "prompt": "увозит обоих детей к себе",
-          "answer": "beide Kinder werden mitgenommen"
+          "answer": "beide Kinder werden mitgenommen",
+          "choices": [
+            "beide Kinder werden mitgenommen",
+            "die Generalin kam in die Stadt",
+            "Mitja bleibt beim Vater zurück",
+            "nur Mitja bleibt",
+            "nur Grigori geht mit",
+            "die beiden jüngeren Söhne",
+            "Diener, der Mitja aufnahm",
+            "wohnt im Haus des Vaters",
+            "je tausend Rubel",
+            "wie ein eigenes Kind"
+          ]
         }
       ]
     },
@@ -4563,7 +5629,19 @@
       "reviewItems": [
         {
           "prompt": "по тысяче рублей каждому",
-          "answer": "je tausend Rubel"
+          "answer": "je tausend Rubel",
+          "choices": [
+            "je tausend Rubel",
+            "etwa hunderttausend Rubel",
+            "gar nichts mehr",
+            "beide Kinder werden mitgenommen",
+            "achtundzwanzigstes Lebensjahr",
+            "auf wessen Kosten er lebte",
+            "blieb zwei Jahre am Gymnasium",
+            "die Generalin kam in die Stadt",
+            "wie ein eigenes Kind",
+            "drei Söhne, Dmitri von der ersten Frau"
+          ]
         },
         {
           "prompt": "Алексея",
@@ -4626,11 +5704,35 @@
       "reviewItems": [
         {
           "prompt": "поселяется в доме такого отца",
-          "answer": "wohnt im Haus des Vaters"
+          "answer": "wohnt im Haus des Vaters",
+          "choices": [
+            "wohnt im Haus des Vaters",
+            "in Angelegenheiten des ältesten Bruders",
+            "Vermittler zwischen Vater und Bruder",
+            "zum ersten Mal zusammen",
+            "im Kloster",
+            "die Generalin kam in die Stadt",
+            "Mitja bleibt beim Vater zurück",
+            "blieb zwei Jahre am Gymnasium",
+            "ins Kloster eintreten",
+            "in der Zelle des Starez"
+          ]
         },
         {
           "prompt": "по делам своего старшего брата",
-          "answer": "in Angelegenheiten des ältesten Bruders"
+          "answer": "in Angelegenheiten des ältesten Bruders",
+          "choices": [
+            "in Angelegenheiten des ältesten Bruders",
+            "wohnt im Haus des Vaters",
+            "Vermittler zwischen Vater und Bruder",
+            "zum ersten Mal zusammen",
+            "auf Bitten der Mutter",
+            "um Geld vom Vater zu holen",
+            "die beiden jüngeren Söhne",
+            "beide Kinder werden mitgenommen",
+            "Sorge um den Starez",
+            "im Kloster"
+          ]
         }
       ]
     },
@@ -4701,15 +5803,51 @@
       "reviewItems": [
         {
           "prompt": "вид посредника и примирителя",
-          "answer": "Vermittler zwischen Vater und Bruder"
+          "answer": "Vermittler zwischen Vater und Bruder",
+          "choices": [
+            "Vermittler zwischen Vater und Bruder",
+            "wohnt im Haus des Vaters",
+            "in Angelegenheiten des ältesten Bruders",
+            "zum ersten Mal zusammen",
+            "im Kloster",
+            "alle liebten den Jüngling",
+            "Sorge um den Starez",
+            "der ehrlichste Mönch",
+            "Diener, der Mitja aufnahm",
+            "wie ein eigenes Kind"
+          ]
         },
         {
           "prompt": "в первый раз в жизни",
-          "answer": "zum ersten Mal zusammen"
+          "answer": "zum ersten Mal zusammen",
+          "choices": [
+            "zum ersten Mal zusammen",
+            "Vermittler zwischen Vater und Bruder",
+            "wohnt im Haus des Vaters",
+            "im Kloster",
+            "achtundzwanzigstes Lebensjahr",
+            "blieb zwei Jahre am Gymnasium",
+            "alle liebten den Jüngling",
+            "in der Zelle des Starez",
+            "die Generalin kam in die Stadt",
+            "Aljoscha wurde bestürzt"
+          ]
         },
         {
           "prompt": "в нашем монастыре",
-          "answer": "im Kloster"
+          "answer": "im Kloster",
+          "choices": [
+            "im Kloster",
+            "im Haus des Vaters",
+            "in der Zelle des Starez",
+            "in der Stadt",
+            "zu Hause",
+            "auf dem Friedhof",
+            "zum ersten Mal zusammen",
+            "ins Kloster eintreten",
+            "bei Jefim",
+            "das Grab der Mutter"
+          ]
         }
       ]
     },
@@ -4768,11 +5906,35 @@
       "reviewItems": [
         {
           "prompt": "все этого юношу любили",
-          "answer": "alle liebten den Jüngling"
+          "answer": "alle liebten den Jüngling",
+          "choices": [
+            "alle liebten den Jüngling",
+            "wie ein eigenes Kind",
+            "Aljoscha wurde bestürzt",
+            "Sorge um den Starez",
+            "böse und sentimental",
+            "das Gesicht war aufgedunsen",
+            "Vermittler zwischen Vater und Bruder",
+            "zum ersten Mal zusammen",
+            "der ehrlichste Mönch",
+            "nimmt die Seele auf"
+          ]
         },
         {
           "prompt": "как бы за родное дитя",
-          "answer": "wie ein eigenes Kind"
+          "answer": "wie ein eigenes Kind",
+          "choices": [
+            "wie ein eigenes Kind",
+            "alle liebten den Jüngling",
+            "wie ein Diener",
+            "wie ein Fremder",
+            "beide Kinder werden mitgenommen",
+            "Mitja bleibt beim Vater zurück",
+            "das Grab der Mutter",
+            "auf wessen Kosten er lebte",
+            "im Kloster",
+            "Aljoscha wurde bestürzt"
+          ]
         }
       ]
     },
@@ -4831,11 +5993,35 @@
       "reviewItems": [
         {
           "prompt": "два года еще пробыл в губернской гимназии",
-          "answer": "blieb zwei Jahre am Gymnasium"
+          "answer": "blieb zwei Jahre am Gymnasium",
+          "choices": [
+            "blieb zwei Jahre am Gymnasium",
+            "auf wessen Kosten er lebte",
+            "hat den Kurs nicht beendet",
+            "achtundzwanzigstes Lebensjahr",
+            "neunzehnjährig",
+            "wohnt im Haus des Vaters",
+            "im Kloster",
+            "zum ersten Mal zusammen",
+            "ins Kloster eintreten",
+            "je tausend Rubel"
+          ]
         },
         {
           "prompt": "на чьи средства живет",
-          "answer": "auf wessen Kosten er lebte"
+          "answer": "auf wessen Kosten er lebte",
+          "choices": [
+            "auf wessen Kosten er lebte",
+            "blieb zwei Jahre am Gymnasium",
+            "ob Iwan studierte",
+            "wo Mitja wohnte",
+            "gar nichts mehr",
+            "etwa hunderttausend Rubel",
+            "wie ein eigenes Kind",
+            "das Grab der Mutter",
+            "hat den Kurs nicht beendet",
+            "Sorge um den Starez"
+          ]
         }
       ]
     },
@@ -4907,7 +6093,19 @@
       "reviewItems": [
         {
           "prompt": "могилу своей матери",
-          "answer": "das Grab der Mutter"
+          "answer": "das Grab der Mutter",
+          "choices": [
+            "das Grab der Mutter",
+            "der Diener zeigte das Grab",
+            "im Kloster",
+            "in der Zelle des Starez",
+            "auf dem Friedhof",
+            "das Haus der Mutter",
+            "wie ein eigenes Kind",
+            "die Generalin kam in die Stadt",
+            "wohnt im Haus des Vaters",
+            "beide Kinder werden mitgenommen"
+          ]
         },
         {
           "prompt": "Федор",
@@ -4919,7 +6117,19 @@
         },
         {
           "prompt": "лакей Григорий",
-          "answer": "der Diener zeigte das Grab"
+          "answer": "der Diener zeigte das Grab",
+          "choices": [
+            "der Diener zeigte das Grab",
+            "das Grab der Mutter",
+            "Diener, der Mitja aufnahm",
+            "der Vater zeigte das Grab",
+            "Iwan zeigte das Grab",
+            "wie ein eigenes Kind",
+            "im Kloster",
+            "die Generalin kam in die Stadt",
+            "Sorge um den Starez",
+            "alle liebten den Jüngling"
+          ]
         }
       ]
     },
@@ -4978,11 +6188,35 @@
       "reviewItems": [
         {
           "prompt": "он очень обрюзг",
-          "answer": "das Gesicht war aufgedunsen"
+          "answer": "das Gesicht war aufgedunsen",
+          "choices": [
+            "das Gesicht war aufgedunsen",
+            "ins Kloster eintreten",
+            "böse und sentimental",
+            "neunzehnjährig",
+            "alle liebten den Jüngling",
+            "Aljoscha wurde bestürzt",
+            "der ehrlichste Mönch",
+            "ungefähr fünfundsechzig",
+            "hat den Kurs nicht beendet",
+            "wie ein eigenes Kind"
+          ]
         },
         {
           "prompt": "поступить в монастырь",
-          "answer": "ins Kloster eintreten"
+          "answer": "ins Kloster eintreten",
+          "choices": [
+            "ins Kloster eintreten",
+            "das Gesicht war aufgedunsen",
+            "nach Italien fahren",
+            "das Gymnasium beenden",
+            "im Kloster",
+            "in der Zelle des Starez",
+            "zum ersten Mal zusammen",
+            "wohnt im Haus des Vaters",
+            "das Grab der Mutter",
+            "hat den Kurs nicht beendet"
+          ]
         }
       ]
     },
@@ -5053,19 +6287,67 @@
       "reviewItems": [
         {
           "prompt": "самый честный монах",
-          "answer": "der ehrlichste Mönch"
+          "answer": "der ehrlichste Mönch",
+          "choices": [
+            "der ehrlichste Mönch",
+            "dort gibt es keine Haken",
+            "Schatten der Haken",
+            "böse und sentimental",
+            "nimmt die Seele auf",
+            "Starez im Kloster",
+            "ins Kloster eintreten",
+            "in der Zelle des Starez",
+            "Sorge um den Starez",
+            "alle liebten den Jüngling"
+          ]
         },
         {
           "prompt": "там нет крючьев",
-          "answer": "dort gibt es keine Haken"
+          "answer": "dort gibt es keine Haken",
+          "choices": [
+            "dort gibt es keine Haken",
+            "dort gibt es welche",
+            "Schatten der Haken",
+            "der ehrlichste Mönch",
+            "böse und sentimental",
+            "gar nichts mehr",
+            "im Kloster",
+            "ins Kloster eintreten",
+            "nimmt die Seele auf",
+            "Sorge um den Starez"
+          ]
         },
         {
           "prompt": "тени крючьев",
-          "answer": "Schatten der Haken"
+          "answer": "Schatten der Haken",
+          "choices": [
+            "Schatten der Haken",
+            "dort gibt es keine Haken",
+            "der ehrlichste Mönch",
+            "böse und sentimental",
+            "nimmt die Seele auf",
+            "das Grab der Mutter",
+            "im Kloster",
+            "in der Zelle des Starez",
+            "Sorge um den Starez",
+            "Aljoscha wurde bestürzt"
+          ]
         },
         {
           "prompt": "Он был зол и сентиментален",
-          "answer": "böse und sentimental"
+          "answer": "böse und sentimental",
+          "choices": [
+            "böse und sentimental",
+            "das Gesicht war aufgedunsen",
+            "der ehrlichste Mönch",
+            "alle liebten den Jüngling",
+            "Aljoscha wurde bestürzt",
+            "wie ein eigenes Kind",
+            "nimmt die Seele auf",
+            "dort gibt es keine Haken",
+            "Sorge um den Starez",
+            "neunzehnjährig"
+          ]
         }
       ]
     },
@@ -5124,11 +6406,35 @@
       "reviewItems": [
         {
           "prompt": "девятнадцатилетний подросток",
-          "answer": "neunzehnjährig"
+          "answer": "neunzehnjährig",
+          "choices": [
+            "neunzehnjährig",
+            "ungefähr fünfundsechzig",
+            "achtundzwanzigstes Lebensjahr",
+            "hat den Kurs nicht beendet",
+            "blieb zwei Jahre am Gymnasium",
+            "das Gesicht war aufgedunsen",
+            "drei Söhne, Dmitri von der ersten Frau",
+            "alle liebten den Jüngling",
+            "wie ein eigenes Kind",
+            "zum ersten Mal zusammen"
+          ]
         },
         {
           "prompt": "не кончил курса",
-          "answer": "hat den Kurs nicht beendet"
+          "answer": "hat den Kurs nicht beendet",
+          "choices": [
+            "hat den Kurs nicht beendet",
+            "neunzehnjährig",
+            "blieb zwei Jahre am Gymnasium",
+            "auf wessen Kosten er lebte",
+            "ins Kloster eintreten",
+            "gar nichts mehr",
+            "das Gymnasium beenden",
+            "alle liebten den Jüngling",
+            "wohnt im Haus des Vaters",
+            "Sorge um den Starez"
+          ]
         }
       ]
     },
@@ -5199,15 +6505,51 @@
       "reviewItems": [
         {
           "prompt": "берущий вашу душу",
-          "answer": "nimmt die Seele auf"
+          "answer": "nimmt die Seele auf",
+          "choices": [
+            "nimmt die Seele auf",
+            "ungefähr fünfundsechzig",
+            "in der Zelle des Starez",
+            "der ehrlichste Mönch",
+            "Sorge um den Starez",
+            "ins Kloster eintreten",
+            "im Kloster",
+            "böse und sentimental",
+            "alle liebten den Jüngling",
+            "Aljoscha wurde bestürzt"
+          ]
         },
         {
           "prompt": "лет шестидесяти пяти",
-          "answer": "ungefähr fünfundsechzig"
+          "answer": "ungefähr fünfundsechzig",
+          "choices": [
+            "ungefähr fünfundsechzig",
+            "neunzehnjährig",
+            "achtundzwanzigstes Lebensjahr",
+            "zwanzigstes Lebensjahr",
+            "nimmt die Seele auf",
+            "in der Zelle des Starez",
+            "blieb zwei Jahre am Gymnasium",
+            "je tausend Rubel",
+            "etwa hunderttausend Rubel",
+            "drei Söhne, Dmitri von der ersten Frau"
+          ]
         },
         {
           "prompt": "в самой келье старца",
-          "answer": "in der Zelle des Starez"
+          "answer": "in der Zelle des Starez",
+          "choices": [
+            "in der Zelle des Starez",
+            "nimmt die Seele auf",
+            "ungefähr fünfundsechzig",
+            "im Kloster",
+            "im Haus Dmitris",
+            "auf dem Friedhof",
+            "wohnt im Haus des Vaters",
+            "Sorge um den Starez",
+            "Aljoscha wurde bestürzt",
+            "das Grab der Mutter"
+          ]
         }
       ]
     },
@@ -5279,15 +6621,51 @@
       "reviewItems": [
         {
           "prompt": "в келье старца",
-          "answer": "in der Zelle des Starez"
+          "answer": "in der Zelle des Starez",
+          "choices": [
+            "in der Zelle des Starez",
+            "Aljoscha wurde bestürzt",
+            "Sorge um den Starez",
+            "im Haus Dmitris",
+            "auf dem Friedhof",
+            "im Kloster",
+            "nimmt die Seele auf",
+            "wohnt im Haus des Vaters",
+            "zum ersten Mal zusammen",
+            "das Grab der Mutter"
+          ]
         },
         {
           "prompt": "Алеша очень смутился",
-          "answer": "Aljoscha wurde bestürzt"
+          "answer": "Aljoscha wurde bestürzt",
+          "choices": [
+            "Aljoscha wurde bestürzt",
+            "in der Zelle des Starez",
+            "Sorge um den Starez",
+            "alle liebten den Jüngling",
+            "wie ein eigenes Kind",
+            "böse und sentimental",
+            "das Gesicht war aufgedunsen",
+            "zum ersten Mal zusammen",
+            "nimmt die Seele auf",
+            "der ehrlichste Mönch"
+          ]
         },
         {
           "prompt": "забота его была о старце",
-          "answer": "Sorge um den Starez"
+          "answer": "Sorge um den Starez",
+          "choices": [
+            "Sorge um den Starez",
+            "in der Zelle des Starez",
+            "Aljoscha wurde bestürzt",
+            "nimmt die Seele auf",
+            "der ehrlichste Mönch",
+            "im Kloster",
+            "alle liebten den Jüngling",
+            "auf wessen Kosten er lebte",
+            "ins Kloster eintreten",
+            "wie ein eigenes Kind"
+          ]
         }
       ]
     }

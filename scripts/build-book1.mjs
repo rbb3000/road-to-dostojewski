@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { attachReviewChoices } from "./review-choices.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ru = JSON.parse(readFileSync(join(root, "content/ru.json"), "utf8"));
@@ -669,7 +670,7 @@ const reviewByDay = {
 };
 
 for (const session of sessions) {
-  session.reviewItems = reviewByDay[session.day];
+  session.reviewItems = attachReviewChoices(session.day, reviewByDay[session.day]);
   if (!session.reviewItems?.length) throw new Error(`Wiederholung fehlt: Tag ${session.day}`);
 }
 
