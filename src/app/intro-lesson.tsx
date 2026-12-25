@@ -6,6 +6,14 @@ import { isIsolatedLetter } from "@/lib/russian";
 import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
+import {
+  introLessonSteps,
+  learnForms,
+  learnNote,
+  letterPracticeItems,
+  sessionLearningTextIds,
+  wordPracticeItems,
+} from "@/lib/lesson-steps";
 import { makeReviewCard, meaningChoices, preparedReview, resolvedReviewItems, reviewQuestion, syncReviewCards } from "@/lib/review";
 import {
   addDays,
@@ -43,8 +51,14 @@ export function IntroLesson({
   const { progress, setProgress, ready } = useProgress();
   const session = course.sessions.find((item) => item.day === progress.day) ?? course.sessions[0];
   const lastDay = course.sessions[course.sessions.length - 1]?.day ?? 12;
-  const steps = useMemo(() => buildSteps(session), [session]);
+  const steps = useMemo(() => introLessonSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
+  const practiceItems =
+    step.kind === "letters-practice"
+      ? letterPracticeItems(session)
+      : step.kind === "practice"
+        ? wordPracticeItems(session)
+        : [];
   const checks = session.closing.checks ?? [];
   const check = checks[Math.min(progress.closeIndex, Math.max(checks.length - 1, 0))];
   const [choice, setChoice] = useState<string | null>(null);
@@ -284,27 +298,21 @@ export function IntroLesson({
       ) : null}
 
       {step.kind === "forms" ? (
-        <div className="stack">
-          {(session.forms ?? []).map((form) => (
-            <div key={form} className="form-row">
-              <div className="form-hear">
-                <RussianHear text={form} />
-                <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
-              </div>
-              {session.formNotes?.[form] ? <p className="note">{session.formNotes[form]}</p> : null}
-            </div>
-          ))}
-        </div>
+        <LearnForms
+          session={session}
+          course={course}
+          introduced={introduced}
+        />
       ) : null}
 
-      {step.kind === "practice" ? (
+      {step.kind === "letters-practice" || step.kind === "practice" ? (
         <PracticeView
-          item={session.practice?.[Math.min(progress.practiceIndex, (session.practice?.length ?? 1) - 1)]}
-          total={session.practice?.length ?? 0}
+          item={practiceItems[Math.min(progress.practiceIndex, Math.max(practiceItems.length - 1, 0))]}
+          total={practiceItems.length}
           index={progress.practiceIndex}
           feedback={feedback}
           onPick={(value) => {
-            const item = session.practice?.[progress.practiceIndex];
+            const item = practiceItems[progress.practiceIndex];
             if (!item) return;
             if (value !== item.answer) {
               setFeedback(WRONG_FEEDBACK);
@@ -312,7 +320,7 @@ export function IntroLesson({
             }
             speak(item.speak);
             setFeedback(null);
-            if (progress.practiceIndex + 1 < (session.practice?.length ?? 0)) {
+            if (progress.practiceIndex + 1 < practiceItems.length) {
               setProgress((prev) => ({ ...prev, practiceIndex: prev.practiceIndex + 1 }));
               return;
             }
@@ -363,7 +371,7 @@ export function IntroLesson({
         {progress.step > 0 ? (
           <button type="button" onClick={() => go(progress.step - 1)}>Zurück</button>
         ) : null}
-        {step.kind !== "close" && step.kind !== "practice" ? (
+        {step.kind !== "close" && step.kind !== "practice" && step.kind !== "letters-practice" ? (
           <button
             type="button"
             className="primary"
@@ -517,6 +525,51 @@ function AidPanel({
   );
 }
 
+function LearnForms({
+  session,
+  course,
+  introduced,
+}: {
+  session: SessionDef;
+  course: Course;
+  introduced: string[];
+}) {
+  const forms = learnForms(session);
+  const learningIds = sessionLearningTextIds(session);
+  return (
+    <div className="stack">
+      {forms.map((form) => {
+        const note = learnNote(session, form, course);
+        return (
+          <div key={form} className="form-row">
+            <div className="form-hear">
+              <RussianHear text={form} />
+              <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
+            </div>
+            {note ? <p className="note">{note}</p> : null}
+          </div>
+        );
+      })}
+      {learningIds.map((id) => {
+        const item = course.learningTexts.find((text) => text.id === id);
+        if (!item) return null;
+        return (
+          <div key={id} className="lern">
+            <p className="muted">Lerntext</p>
+            <RussianText
+              text={item.text}
+              introduced={introduced}
+              glossary={course.glossary}
+              showTranslit={false}
+            />
+            <p className="muted">{item.note}</p>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 function PracticeView({
   item,
   total,
@@ -642,16 +695,6 @@ function SourceView({
       ) : null}
     </div>
   );
-}
-
-function buildSteps(session: SessionDef) {
-  const steps = [];
-  if (session.introduce.length) steps.push({ kind: "letters" as const, title: "Zeichen" });
-  if (session.practice?.length) steps.push({ kind: "practice" as const, title: "Üben" });
-  if (session.forms?.length) steps.push({ kind: "forms" as const, title: "Formen" });
-  steps.push({ kind: "source" as const, title: "Original" });
-  steps.push({ kind: "close" as const, title: "Abschluss" });
-  return steps;
 }
 
 function sliceSpan(texts: Record<string, string>, span: Span) {

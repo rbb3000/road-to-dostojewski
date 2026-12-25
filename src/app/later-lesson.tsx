@@ -6,6 +6,7 @@ import { useProgress } from "@/components/ProgressProvider";
 import { transliterate } from "@/lib/cyrillic";
 import { addDays, checkCardId, missedCheckCard, recoverCheckCard, todayIso, upsertMissedCheck } from "@/lib/progress";
 import { ChoiceButtons } from "@/app/intro-lesson";
+import { laterLessonSteps, learnNote, sessionLearningTextIds } from "@/lib/lesson-steps";
 import { makeReviewCard, resolvedReviewItems } from "@/lib/review";
 import type { Card, Course, SessionDef, Span } from "@/lib/types";
 
@@ -38,7 +39,7 @@ export function LaterLesson({
       .map((id) => germanByParagraph[id])
       .filter(Boolean)
       .join("\n\n") || null;
-  const steps = useMemo(() => buildSteps(session), [session]);
+  const steps = useMemo(() => laterLessonSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
   const [choice, setChoice] = useState<string | null>(null);
   const [marks, setMarks] = useState<string[]>([]);
@@ -177,16 +178,25 @@ export function LaterLesson({
 
       {step.kind === "forms" ? (
         <div className="stack">
-          {(session.forms ?? session.nameForms?.map((n) => n.form) ?? []).map((form) => (
-            <div key={form} className="form-hear">
-              <RussianHear text={form} />
-              <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
-            </div>
-          ))}
+          {(session.forms ?? session.nameForms?.map((n) => n.form) ?? []).map((form) => {
+            const note = learnNote(session, form, course);
+            return (
+              <div key={form} className="form-row">
+                <div className="form-hear">
+                  <RussianHear text={form} />
+                  <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
+                </div>
+                {note ? <p className="note">{note}</p> : null}
+              </div>
+            );
+          })}
           {session.nameForms?.map((item) => (
             <p key={item.form}>
               <RussianHear text={item.form} /> {item.role}
             </p>
+          ))}
+          {sessionLearningTextIds(session).map((id) => (
+            <Lerntext key={id} course={course} id={id} introduced={introduced} showTranslit={showTranslit} />
           ))}
         </div>
       ) : null}
@@ -199,7 +209,7 @@ export function LaterLesson({
         <Lerntext course={course} id={session.closing.learningTextId} introduced={introduced} showTranslit={showTranslit} />
       ) : null}
 
-      {step.kind === "close" && session.learningTextIds ? (
+      {(step.kind === "source" || step.kind === "close") && session.learningTextIds ? (
         session.learningTextIds.map((id) => (
           <Lerntext key={id} course={course} id={id} introduced={introduced} showTranslit={showTranslit} />
         ))
@@ -413,15 +423,6 @@ function AidPanel({
       ))}
     </div>
   );
-}
-
-function buildSteps(session: SessionDef) {
-  const steps = [];
-  if (session.introduce.length) steps.push({ kind: "letters" as const, title: "Zeichen" });
-  if (session.forms?.length || session.nameForms?.length) steps.push({ kind: "forms" as const, title: "Formen" });
-  steps.push({ kind: "source" as const, title: "Original" });
-  steps.push({ kind: "close" as const, title: "Abschluss" });
-  return steps;
 }
 
 function sliceSpan(texts: Record<string, string>, sp: Span) {
