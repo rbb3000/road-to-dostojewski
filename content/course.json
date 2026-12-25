@@ -3755,9 +3755,9 @@
       "openingSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
-          "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "paragraphId": "ru-ca608a634523f1e2:p:4",
           "start": 0,
-          "end": 27
+          "end": 98
         }
       ]
     },
@@ -4194,15 +4194,9 @@
       "openingSpans": [
         {
           "editionId": "ru-ca608a634523f1e2",
-          "paragraphId": "ru-ca608a634523f1e2:p:10",
-          "start": 0,
-          "end": 27
-        },
-        {
-          "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:11",
-          "start": 111,
-          "end": 125
+          "start": 0,
+          "end": 137
         }
       ]
     },
@@ -4660,7 +4654,7 @@
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
+          "end": 45
         }
       ]
     },
@@ -4992,8 +4986,14 @@
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
+          "start": 68,
+          "end": 95
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
+          "end": 45
         }
       ]
     },
@@ -5325,13 +5325,7 @@
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
-        },
-        {
-          "editionId": "ru-ca608a634523f1e2",
-          "paragraphId": "ru-ca608a634523f1e2:p:11",
-          "start": 0,
-          "end": 137
+          "end": 45
         }
       ]
     },
@@ -5723,13 +5717,19 @@
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
+          "end": 27
         },
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 111,
+          "end": 115
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 137
+          "end": 45
         }
       ]
     },
@@ -6547,13 +6547,13 @@
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
+          "end": 45
         },
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:11",
           "start": 0,
-          "end": 137
+          "end": 45
         }
       ]
     },
@@ -6877,7 +6877,7 @@
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
+          "end": 126
         }
       ]
     },
@@ -7213,13 +7213,19 @@
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
+          "end": 45
         },
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:11",
           "start": 0,
-          "end": 137
+          "end": 45
+        },
+        {
+          "editionId": "ru-ca608a634523f1e2",
+          "paragraphId": "ru-ca608a634523f1e2:p:11",
+          "start": 138,
+          "end": 257
         }
       ]
     },
@@ -7482,13 +7488,13 @@
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
           "start": 0,
-          "end": 280
+          "end": 126
         },
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:11",
-          "start": 0,
-          "end": 137
+          "start": 138,
+          "end": 257
         }
       ]
     },
@@ -7997,14 +8003,14 @@
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:10",
-          "start": 683,
-          "end": 910
+          "start": 856,
+          "end": 909
         },
         {
           "editionId": "ru-ca608a634523f1e2",
           "paragraphId": "ru-ca608a634523f1e2:p:14",
-          "start": 1450,
-          "end": 2092
+          "start": 1626,
+          "end": 1809
         }
       ]
     },

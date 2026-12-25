@@ -21,12 +21,6 @@ function spanSlice(paragraph, start, end) {
   };
 }
 
-function spanNeedle(paragraph, needle) {
-  const start = paragraph.text.indexOf(needle);
-  if (start < 0) throw new Error(`Stelle nicht gefunden: ${needle} in ${paragraph.id}`);
-  return spanSlice(paragraph, start, start + needle.length);
-}
-
 function sentenceSpans(paragraph) {
   const text = paragraph.text;
   const spans = [];
@@ -64,47 +58,78 @@ function whole(paragraph) {
   return spanSlice(paragraph, 0, paragraph.text.length);
 }
 
-export function attachOpeningSpans(sessions, ru) {
-  const title = paraById(ru, "ru-ca608a634523f1e2:title");
+function taughtPassage(session) {
+  if (!session?.sourceSpans?.length) throw new Error(`Quelle fehlt: Tag ${session?.day}`);
+  return session.sourceSpans;
+}
+
+function openingFor(session, ru) {
   const author = paraById(ru, "ru-ca608a634523f1e2:p:4");
   const p = (n) => paraById(ru, `ru-ca608a634523f1e2:p:${n}`);
+  switch (session.day) {
+    case 1:
+      return pickSentences(author, [0]);
+    case 2:
+      return pickSentences(p(11), [0]);
+    case 3:
+    case 4:
+    case 5:
+    case 6:
+    case 9:
+    case 10:
+    case 18:
+      return taughtPassage(session);
+    case 7:
+      return pickSentences(p(11), [0, 1]);
+    case 8:
+      return [...pickSentences(author, [0]), ...pickSentences(p(22), [1])];
+    case 11:
+    case 12:
+      return [...taughtPassage(session), ...pickSentences(p(11), [1])];
+    case 13:
+      return pickSentences(p(11), [0]);
+    case 14:
+      return pickSentences(p(12), [7]);
+    case 15:
+      return pickSentences(p(13), [0, 2]);
+    case 16:
+      return pickSentences(p(15), [2, 18]);
+    case 17:
+      return pickSentences(p(22), [0, 1]);
+    case 19:
+      return [...pickSentences(p(11), [0]), ...pickSentences(p(15), [18]), ...pickSentences(p(13), [2])];
+    case 20:
+      return pickSentences(p(16), [0, 4]);
+    case 21:
+      return pickSentences(p(17), [0, 4]);
+    case 22:
+      return [...pickSentences(p(18), [3]), ...pickSentences(p(19), [0])];
+    case 23:
+      return [...pickSentences(p(20), [0]), ...pickSentences(p(21), [0, 4])];
+    case 24:
+      return pickSentences(p(23), [0, 1]);
+    case 25:
+      return pickSentences(p(24), [0, 2]);
+    case 26:
+      return [...pickSentences(p(25), [6, 10]), ...pickSentences(p(26), [16])];
+    case 27:
+      return [...pickSentences(p(27), [0]), ...pickSentences(p(28), [0])];
+    case 28:
+      return [...pickSentences(p(29), [0]), whole(p(30)), ...pickSentences(p(31), [0])];
+    case 29:
+      return [...pickSentences(p(33), [1]), ...pickSentences(p(34), [1])];
+    case 30:
+      return [...pickSentences(p(35), [10]), ...pickSentences(p(36), [0, 2])];
+    case 31:
+      return [...pickSentences(p(38), [0]), ...pickSentences(p(39), [0, 7])];
+    default:
+      throw new Error(`Eröffnung fehlt: Tag ${session.day}`);
+  }
+}
 
-  const openings = {
-    1: [spanNeedle(p(10), "Алексей Федорович Карамазов")],
-    2: [spanNeedle(p(10), "Алексей Федорович Карамазов"), spanNeedle(p(11), "Иван и Алексей")],
-    3: [spanNeedle(title, "Братья Карамазовы"), ...pickSentences(p(10), [0])],
-    4: pickSentences(p(10), [0]),
-    5: [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0])],
-    6: [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0])],
-    7: pickSentences(p(11), [0, 1]),
-    8: [...pickSentences(author, [0]), ...pickSentences(p(22), [1])],
-    9: [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0])],
-    10: pickSentences(p(10), [0]),
-    11: [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0])],
-    12: [...pickSentences(p(10), [0]), ...pickSentences(p(11), [0])],
-    13: pickSentences(p(11), [0]),
-    14: pickSentences(p(12), [7]),
-    15: pickSentences(p(13), [0, 2]),
-    16: pickSentences(p(15), [2, 18]),
-    17: pickSentences(p(22), [0, 1]),
-    18: [...pickSentences(p(10), [2]), ...pickSentences(p(14), [8])],
-    19: [...pickSentences(p(11), [0]), ...pickSentences(p(15), [18]), ...pickSentences(p(13), [2])],
-    20: pickSentences(p(16), [0, 4]),
-    21: pickSentences(p(17), [0, 4]),
-    22: [...pickSentences(p(18), [3]), ...pickSentences(p(19), [0])],
-    23: [...pickSentences(p(20), [0]), ...pickSentences(p(21), [0, 4])],
-    24: pickSentences(p(23), [0, 1]),
-    25: pickSentences(p(24), [0, 2]),
-    26: [...pickSentences(p(25), [6, 10]), ...pickSentences(p(26), [16])],
-    27: [...pickSentences(p(27), [0]), ...pickSentences(p(28), [0])],
-    28: [...pickSentences(p(29), [0]), whole(p(30)), ...pickSentences(p(31), [0])],
-    29: [...pickSentences(p(33), [1]), ...pickSentences(p(34), [1])],
-    30: [...pickSentences(p(35), [10]), ...pickSentences(p(36), [0, 2])],
-    31: [...pickSentences(p(38), [0]), ...pickSentences(p(39), [0, 7])],
-  };
-
+export function attachOpeningSpans(sessions, ru) {
   for (const session of sessions) {
-    const spans = openings[session.day];
+    const spans = openingFor(session, ru);
     if (!spans?.length) throw new Error(`Eröffnung fehlt: Tag ${session.day}`);
     session.openingSpans = spans;
   }
