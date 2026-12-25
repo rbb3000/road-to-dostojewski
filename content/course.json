@@ -5000,14 +5000,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "können",
+            "bekannten",
+            "werde sagen",
+            "Sache / Angelegenheit",
+            "tausend",
             "Sohn",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "kleine Geschäfte",
+            "lebte"
           ],
           "answer": "Sohn",
           "speak": "сыном",
@@ -5016,14 +5016,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "dessen man sich erinnert",
+            "nannten",
+            "lebte",
+            "ersten",
+            "vornehmen",
             "Gutsbesitzer",
-            "Geld",
-            "Ende",
-            "Grab"
+            "dritter",
+            "vorkommender"
           ],
           "answer": "Gutsbesitzer",
           "speak": "помещика",
@@ -5032,14 +5032,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "zweiten",
             "Vorname in der Zugehörigkeitsform",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "bekannten",
+            "vermögensrechtliche",
+            "Menschen",
+            "dunklen",
+            "tragischen",
+            "begann"
           ],
           "answer": "Vorname in der Zugehörigkeitsform",
           "speak": "Федора",
@@ -5072,14 +5072,14 @@
           "answer": "Sohn",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Braut",
             "Sohn",
-            "Geld"
+            "die sich ereignet hatte",
+            "Zeit",
+            "konfusen",
+            "des Kreises",
+            "dessen man sich erinnert",
+            "Geschlechts"
           ]
         }
       ],
@@ -5182,14 +5182,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "begann",
+            "Gutsbesitzer",
+            "verheiratet",
+            "Adligen",
             "Vorname. Schreibvariante zu Фёдор.",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "lief",
+            "kleiner",
+            "es stellte sich heraus / es fanden sich"
           ],
           "answer": "Vorname. Schreibvariante zu Фёдор.",
           "speak": "Федор",
@@ -5198,14 +5198,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "Gutsbesitzer",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Schmarotzer / Kostgänger",
+            "lief",
+            "Rubel",
+            "fuhr fort",
+            "konfusesten",
+            "reichen",
+            "Adligen"
           ],
           "answer": "Gutsbesitzer",
           "speak": "помещик",
@@ -5214,14 +5214,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "kleiner",
-            "Geld",
-            "Ende",
-            "Grab"
+            "es stellte sich heraus / es fanden sich",
+            "Todes",
+            "Augenblick",
+            "trachtete",
+            "Zeit",
+            "gegenseitigen",
+            "tragischen",
+            "kleiner"
           ],
           "answer": "kleiner",
           "speak": "маленький",
@@ -5230,14 +5230,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Rubel"
+            "dunklen",
+            "wusste",
+            "Rubel",
+            "Leben",
+            "es stellte sich heraus / es fanden sich",
+            "Tischen",
+            "hundert",
+            "begann"
           ],
           "answer": "Rubel",
           "speak": "рублей",
@@ -5260,14 +5260,14 @@
           "answer": "Gutsbesitzer",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Gutsbesitzer"
+            "trachtete",
+            "in Geld",
+            "Landgut",
+            "bestand",
+            "Gutsbesitzer",
+            "baren / reinen",
+            "konfusesten",
+            "Leben"
           ]
         },
         {
@@ -5275,14 +5275,14 @@
           "answer": "kleiner",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Schmarotzer / Kostgänger",
+            "zweiten",
+            "scheint",
             "kleiner",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Gutsbesitzer",
+            "trachtete",
+            "fuhr fort",
+            "Rubel"
           ]
         }
       ],
@@ -5385,14 +5385,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Tod / Ende",
+            "nannten",
             "verheiratet",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Adligen",
+            "reichen",
+            "drei",
+            "ältester",
+            "zweiten"
           ],
           "answer": "verheiratet",
           "speak": "женат",
@@ -5401,14 +5401,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "ersten",
+            "erkannte",
+            "Hunger",
             "Sohnes / Sohn",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "die übrigen",
+            "Geschlechts",
+            "reichen",
+            "Gutsbesitzer"
           ],
           "answer": "Sohnes / Sohn",
           "speak": "сына",
@@ -5417,14 +5417,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "ältester"
+            "Aussehen / Eindruck",
+            "Kreis",
+            "ältester",
+            "vornehmen",
+            "zweiten",
+            "war / es gab",
+            "Ehefrau",
+            "Adligen"
           ],
           "answer": "ältester",
           "speak": "старший",
@@ -5433,14 +5433,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "bekannten",
             "Ehefrau",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "ältester",
+            "des Kreises",
+            "drei",
+            "Geschlechts",
+            "Gutsbesitzer",
+            "fünf"
           ],
           "answer": "Ehefrau",
           "speak": "супруги",
@@ -5453,14 +5453,14 @@
           "answer": "verheiratet",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "drei",
+            "erste",
+            "Ehefrau",
+            "Adligen",
+            "Tischen",
+            "fuhr fort",
             "verheiratet",
-            "Geld",
-            "Ende"
+            "ältester"
           ]
         },
         {
@@ -5468,14 +5468,14 @@
           "answer": "Sohnes / Sohn",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
             "Male",
-            "Fall",
-            "Name",
-            "Sohnes / Sohn",
-            "Geld"
+            "des Kreises",
+            "Geschlechts",
+            "war / es gab",
+            "Gutsbesitzer",
+            "dreizehn",
+            "Schönheit",
+            "Sohnes / Sohn"
           ]
         },
         {
@@ -5483,14 +5483,14 @@
           "answer": "ältester",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Adligen",
             "Male",
-            "Fall",
-            "Name",
+            "zwei",
+            "des Kreises",
+            "werde sagen",
+            "zugrunde gehenden",
             "ältester",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "vornehmen"
           ]
         }
       ],
@@ -5589,14 +5589,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "ging vonstatten",
+            "Hunger",
+            "Flüchtigen / Entlaufenen",
             "Sache / Angelegenheit",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "gegenseitigen",
+            "Seite",
+            "war / es gab",
+            "bestand"
           ],
           "answer": "Sache / Angelegenheit",
           "speak": "дело",
@@ -5605,14 +5605,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Mannes / Ehemanns",
             "Entführung",
-            "Geld"
+            "Braut",
+            "bestand",
+            "ging vonstatten",
+            "das Pikante",
+            "scheint",
+            "drei"
           ],
           "answer": "Entführung",
           "speak": "увозом",
@@ -5621,14 +5621,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Adelaida"
+            "Landgut",
+            "ältester",
+            "Adelaida",
+            "Seite",
+            "Schönheit",
+            "scheint",
+            "das Pikante",
+            "Liebe"
           ],
           "answer": "Adelaida",
           "speak": "Аделаиду",
@@ -5637,14 +5637,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "war / es gab",
+            "die übrigen",
+            "drei",
             "bestand",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Seite",
+            "gegenseitigen",
+            "reizte",
+            "Entführung"
           ],
           "answer": "bestand",
           "speak": "состояло",
@@ -5657,14 +5657,14 @@
           "answer": "Sache / Angelegenheit",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Sache / Angelegenheit",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Liebe",
+            "Entführung",
+            "Braut",
+            "reizte",
+            "das Pikante",
+            "Typhus",
+            "freute sich",
+            "Sache / Angelegenheit"
           ]
         },
         {
@@ -5672,14 +5672,14 @@
           "answer": "Entführung",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
+            "war / es gab",
+            "bestand",
+            "gegenseitigen",
+            "dunklen",
+            "trachtete",
             "Entführung",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Sache / Angelegenheit",
+            "das Pikante"
           ]
         },
         {
@@ -5784,14 +5784,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "erster",
+            "musste / sollte",
             "erste Frau von Fjodor",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "erkannte",
+            "Mannes / Ehemanns",
+            "Entführung",
+            "zeichneten sich ab",
+            "Schnelligkeit"
           ],
           "answer": "erste Frau von Fjodor",
           "speak": "Аделаида",
@@ -5800,14 +5800,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Entführung"
+            "zeichneten sich ab",
+            "erkannte",
+            "erster",
+            "Seminaristen",
+            "Entführung",
+            "der Ehe",
+            "außerordentlicher",
+            "Weise; таким образом"
           ],
           "answer": "Entführung",
           "speak": "увоза",
@@ -5816,14 +5816,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Mannes / Ehemanns",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Folgen",
+            "Schnelligkeit",
+            "außerordentlicher",
+            "Weise; таким образом",
+            "Entführung",
+            "vornehmen",
+            "wurde / begann",
+            "Mannes / Ehemanns"
           ],
           "answer": "Mannes / Ehemanns",
           "speak": "мужа",
@@ -5832,14 +5832,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Seminaristen",
+            "Mutter",
             "erkannte",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Schnelligkeit",
+            "der Ehe",
+            "Folgen",
+            "außerordentlicher",
+            "zeichneten sich ab"
           ],
           "answer": "erkannte",
           "speak": "разглядела",
@@ -5862,14 +5862,14 @@
           "answer": "Entführung",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "Entführung",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "erkannte",
+            "außerordentlicher",
+            "Schnelligkeit",
+            "zeichneten sich ab",
+            "verachtet",
+            "Zeit; до тех пор",
+            "belästigte"
           ]
         },
         {
@@ -5877,14 +5877,14 @@
           "answer": "Mannes / Ehemanns",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "verachtet",
+            "Landgut",
+            "erfuhr / erkannte",
             "Mannes / Ehemanns",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Schnelligkeit",
+            "Folgen",
+            "Weise; таким образом",
+            "zeichneten sich ab"
           ]
         }
       ],
@@ -5981,14 +5981,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "zugrunde gehenden",
+            "tausend",
+            "Dachboden",
             "Haus",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "dreijährigen",
+            "Lehrer",
+            "lief davon",
+            "Händen"
           ],
           "answer": "Haus",
           "speak": "дом",
@@ -5997,14 +5997,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Kurzform von Дмитрий",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Händen",
+            "Flüchtigen / Entlaufenen",
+            "Haus",
+            "Armut",
+            "Lehrer",
+            "Verachtung",
+            "Hemdchen",
+            "Kurzform von Дмитрий"
           ],
           "answer": "Kurzform von Дмитрий",
           "speak": "Митю",
@@ -6013,14 +6013,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "dreijährigen"
+            "Verachtung",
+            "Tränen",
+            "dreijährigen",
+            "Spuren",
+            "Händen",
+            "Haus",
+            "zurücklassend",
+            "zugrunde gehenden"
           ],
           "answer": "dreijährigen",
           "speak": "трехлетнего",
@@ -6029,14 +6029,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Vorname in der Zugehörigkeitsform",
-            "Geld",
-            "Ende"
+            "verließ",
+            "Lehrer",
+            "gelang",
+            "Händen",
+            "zurücklassend",
+            "Jahre",
+            "geschah"
           ],
           "answer": "Vorname in der Zugehörigkeitsform",
           "speak": "Федора",
@@ -6049,14 +6049,14 @@
           "answer": "Haus",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Haus",
-            "Geld"
+            "gelang",
+            "dreijährigen",
+            "lief davon",
+            "zurücklassend",
+            "Seminaristen",
+            "ehelichen",
+            "Augenblick",
+            "Haus"
           ]
         },
         {
@@ -6074,14 +6074,14 @@
           "answer": "dreijährigen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "verließ",
+            "gelang",
+            "Spuren",
+            "Haus",
+            "festgesetzt",
+            "verachtet",
             "dreijährigen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Armut"
           ]
         }
       ],
@@ -6192,14 +6192,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
             "Nachricht",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "es gibt / ist vorhanden",
+            "Ehefrau",
+            "ergab sich",
+            "Befreiung",
+            "Hunger",
+            "lernte kennen",
+            "Hütte"
           ],
           "answer": "Nachricht",
           "speak": "известие",
@@ -6208,14 +6208,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Petersburg",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Dachboden",
+            "freute sich",
+            "Ehefrau",
+            "Befreierin",
+            "Nachricht",
+            "Bruder",
+            "Mensch",
+            "Petersburg"
           ],
           "answer": "Petersburg",
           "speak": "Петербурге",
@@ -6224,14 +6224,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Dachboden",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Typhus",
+            "Familie",
+            "Befreierin",
+            "Befreiung",
+            "Berichten",
+            "nehmen",
+            "nannten",
+            "Dachboden"
           ],
           "answer": "Dachboden",
           "speak": "чердаке",
@@ -6240,14 +6240,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Hunger",
+            "Befreierin",
+            "Ehefrau",
+            "Familie",
+            "musste / sollte",
+            "zeichneten sich ab",
             "Typhus",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Zeit"
           ],
           "answer": "Typhus",
           "speak": "тифа",
@@ -6260,14 +6260,14 @@
           "answer": "Nachricht",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Berichten",
+            "starb",
+            "Hemdchen",
+            "Diener",
             "Nachricht",
-            "Geld",
-            "Ende"
+            "Ehefrau",
+            "freute sich",
+            "Typhus"
           ]
         },
         {
@@ -6275,14 +6275,14 @@
           "answer": "Tod",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Tod"
+            "Berichten",
+            "Dachboden",
+            "freute sich",
+            "starb",
+            "begann",
+            "Diener",
+            "Tod",
+            "Typhus"
           ]
         },
         {
@@ -6397,14 +6397,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ehelichen",
+            "zeitweiligen",
+            "Befreierin",
             "Vater",
-            "Geld"
+            "vergaß",
+            "es gibt / ist vorhanden",
+            "ließ / warf",
+            "Mensch"
           ],
           "answer": "Vater",
           "speak": "отцом",
@@ -6413,14 +6413,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Jahr",
             "Kindes",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Mensch",
+            "es gibt / ist vorhanden",
+            "war / es gab",
+            "musste / sollte",
+            "Gefühle",
+            "lief davon"
           ],
           "answer": "Kindes",
           "speak": "ребенка",
@@ -6429,14 +6429,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Bosheit",
+            "geschehen",
+            "ehelichen",
+            "Gefühle",
+            "zeitweiligen",
+            "erhalten",
             "Erzieher",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "war / es gab"
           ],
           "answer": "Erzieher",
           "speak": "воспитателем",
@@ -6445,14 +6445,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "Gymnasium",
+            "Verachtung",
             "ließ / warf",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Erzieher",
+            "vergaß",
+            "Bosheit",
+            "Kindes",
+            "ehelichen"
           ],
           "answer": "ließ / warf",
           "speak": "бросил",
@@ -6465,14 +6465,14 @@
           "answer": "Vater",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
-            "Vater",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "geschah",
+            "konnte",
+            "Bosheit",
+            "ließ / warf",
+            "sich vorstellen",
+            "Lasterhöhle",
+            "Leben",
+            "Vater"
           ]
         },
         {
@@ -6480,14 +6480,14 @@
           "answer": "Kindes",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "ehelichen",
+            "geschah",
+            "Erzieher",
+            "wird sein",
+            "treuer",
             "Kindes",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Mensch",
+            "vergaß"
           ]
         },
         {
@@ -6495,14 +6495,14 @@
           "answer": "Erzieher",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "blieb",
+            "Hütte",
             "Erzieher",
-            "Geld",
-            "Ende"
+            "es gibt / ist vorhanden",
+            "Bosheit",
+            "sich vorstellen",
+            "konnte",
+            "geschah"
           ]
         }
       ],
@@ -6602,13 +6602,13 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Name",
+            "erklärte",
             "Kurzform von Дмитрий",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Kindes",
+            "Zeit",
+            "Jungen",
+            "Lasterhöhle",
+            "lasterhaften"
           ],
           "answer": "Kurzform von Дмитрий",
           "speak": "Митю",
@@ -6617,14 +6617,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Diener im Haus",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Jungen",
+            "Klagen",
+            "war / es gab",
+            "geschah",
+            "Tränen",
+            "Seminaristen",
+            "hatte",
+            "Diener im Haus"
           ],
           "answer": "Diener im Haus",
           "speak": "Григорий",
@@ -6633,14 +6633,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "nahm",
+            "vergaß",
+            "und so weiter",
+            "blieb",
             "Diener",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "wechseln",
+            "dreijährigen",
+            "Zeit"
           ],
           "answer": "Diener",
           "speak": "слуга",
@@ -6649,14 +6649,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Obhut",
-            "Geld"
+            "wechseln",
+            "geschah",
+            "Diener",
+            "nahm",
+            "dreijährigen",
+            "verachtet",
+            "vier",
+            "Obhut"
           ],
           "answer": "Obhut",
           "speak": "попечение",
@@ -6689,14 +6689,14 @@
           "answer": "Diener",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
+            "Diener",
+            "dreijährigen",
+            "belästigte",
+            "Hemdchen",
+            "nahm",
+            "Zeit",
             "Fall",
-            "Name",
-            "Diener"
+            "Enden"
           ]
         }
       ],
@@ -6793,14 +6793,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "lernte kennen",
+            "erklärte",
+            "schuldig / muss",
+            "bestürzt / getroffen",
             "Erziehung",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "wünschte",
+            "Kindes",
+            "nehmen"
           ],
           "answer": "Erziehung",
           "speak": "воспитание",
@@ -6809,14 +6809,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "Erziehung",
+            "wünschte",
+            "dreijährigen",
+            "Entführung",
             "Kindes",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "erster",
+            "lernte kennen",
+            "nehmen"
           ],
           "answer": "Kindes",
           "speak": "ребенка",
@@ -6825,14 +6825,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Kindes",
+            "wünschte",
+            "lernte kennen",
+            "Bruder",
+            "ich gehe über",
             "erklärte",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Erziehung",
+            "nehmen"
           ],
           "answer": "erklärte",
           "speak": "объявил",
@@ -6841,14 +6841,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "wünschte",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Kindes",
+            "erster",
+            "Erziehung",
+            "lernte kennen",
+            "erklärte",
+            "Händen",
+            "Erzieher",
+            "wünschte"
           ],
           "answer": "wünschte",
           "speak": "желал",
@@ -6861,14 +6861,14 @@
           "answer": "Erziehung",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Erziehung",
-            "Geld",
-            "Ende"
+            "erklärte",
+            "erster",
+            "wünschte",
+            "nehmen",
+            "lernte kennen",
+            "kleiner",
+            "erfuhr / erkannte"
           ]
         },
         {
@@ -6876,14 +6876,14 @@
           "answer": "Kindes",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Kindes"
+            "Kindes",
+            "lernte kennen",
+            "erster",
+            "Erziehung",
+            "wünschte",
+            "erklärte",
+            "Befreierin",
+            "Zusendungen"
           ]
         },
         {
@@ -6891,14 +6891,14 @@
           "answer": "erklärte",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "machte",
             "erklärte",
-            "Geld",
-            "Ende",
-            "Grab"
+            "lernte kennen",
+            "wünschte",
+            "Erziehung",
+            "nehmen",
+            "erster",
+            "weinte"
           ]
         }
       ],
@@ -6999,14 +6999,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ersten",
+            "ein / allein",
+            "fordern",
+            "erschien",
             "Söhne",
-            "Geld",
-            "Ende"
+            "drei",
+            "Jahre",
+            "wird sein"
           ],
           "answer": "Söhne",
           "speak": "сыновей",
@@ -7015,14 +7015,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "wurde / begann",
+            "vollendeten / vollen",
+            "kam / fuhr hin",
+            "Tränen",
             "Vermögen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "wuchs auf",
+            "drei",
+            "erhalten"
           ],
           "answer": "Vermögen",
           "speak": "состояние",
@@ -7031,14 +7031,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Jahre",
+            "Vermögen",
+            "machte",
+            "erzählen",
+            "Vater / Erzeuger",
             "unabhängig",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Söhne",
+            "drei"
           ],
           "answer": "unabhängig",
           "speak": "независим",
@@ -7047,14 +7047,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "wuchs auf",
-            "Geld",
-            "Ende"
+            "Volljährigkeit",
+            "erhalten",
+            "wird sein",
+            "Söhne",
+            "vollendeten / vollen",
+            "es gibt / ist vorhanden",
+            "Diener"
           ],
           "answer": "wuchs auf",
           "speak": "рос",
@@ -7077,14 +7077,14 @@
           "answer": "Söhne",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
             "Söhne",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "ein / allein",
+            "wird sein",
+            "wurde / begann",
+            "erhalten",
+            "wuchs auf",
+            "liebte",
+            "Vaters"
           ]
         },
         {
@@ -7092,14 +7092,14 @@
           "answer": "Vermögen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Vermögen"
+            "Vermögen",
+            "erhalten",
+            "Überzeugung",
+            "ein / allein",
+            "drei",
+            "Volljährigkeit",
+            "und so weiter",
+            "Roman"
           ]
         }
       ],
@@ -7198,14 +7198,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ausnutzen",
+            "erschien",
             "Vaters",
-            "Geld",
-            "Ende"
+            "übertriebenes",
+            "Vermögen",
+            "erster",
+            "Begriff / Vorstellung",
+            "behalten / merken"
           ],
           "answer": "Vaters",
           "speak": "отца",
@@ -7214,14 +7214,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Volljährigkeit"
+            "kam an",
+            "übertriebenes",
+            "bemerkte",
+            "Vermögens",
+            "nehmen",
+            "Aussehen / Eindruck",
+            "Volljährigkeit",
+            "Vaters"
           ],
           "answer": "Volljährigkeit",
           "speak": "совершеннолетия",
@@ -7230,14 +7230,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Almosen / Zuwendungen",
+            "Gymnasium",
             "Vermögens",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Orte / Stelle",
+            "Mal; с первого разу",
+            "bemerkte",
+            "sich aussprechen",
+            "erfuhr / erkannte"
           ],
           "answer": "Vermögens",
           "speak": "имущества",
@@ -7246,14 +7246,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Volljährigkeit",
+            "Mal; с первого разу",
+            "Person",
+            "Schlaf / Traum",
             "erfuhr / erkannte",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "ersten",
+            "sich aussprechen",
+            "erster"
           ],
           "answer": "erfuhr / erkannte",
           "speak": "узнал",
@@ -7266,14 +7266,14 @@
           "answer": "Vaters",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
+            "bemerkte",
+            "Volljährigkeit",
+            "übertriebenes",
+            "Mal; с первого разу",
+            "Schulden",
+            "Kindes",
             "Vaters",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Vermögens"
           ]
         },
         {
@@ -7281,14 +7281,14 @@
           "answer": "Volljährigkeit",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "Person",
+            "Tränen",
             "Volljährigkeit",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "übertriebenes",
+            "erfuhr / erkannte",
+            "Orte / Stelle",
+            "Vermögen",
+            "behalten / merken"
           ]
         },
         {
@@ -7296,14 +7296,14 @@
           "answer": "Vermögens",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "erster",
+            "bemerkte",
+            "sich aussprechen",
+            "Begriff / Vorstellung",
+            "fordern",
+            "starb",
             "Vermögens",
-            "Geld",
-            "Ende"
+            "erfuhr / erkannte"
           ]
         }
       ],
@@ -7404,14 +7404,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "erzählen",
+            "verlor",
+            "versteht sich",
+            "dauerte",
             "Söhnen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "junger",
+            "Verstand",
+            "ging hinaus / kam heraus"
           ],
           "answer": "Söhnen",
           "speak": "сыновьях",
@@ -7420,14 +7420,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Brüdern"
+            "Kindes",
+            "abschließen",
+            "Brüdern",
+            "erklären",
+            "erzählen",
+            "junger",
+            "argwöhnte",
+            "übrigen"
           ],
           "answer": "Brüdern",
           "speak": "братьях",
@@ -7436,14 +7436,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Betrug",
+            "Unwahrheit",
+            "ging hinaus / kam heraus",
+            "Jungen",
+            "Gouvernement",
             "Mitjas",
-            "Geld",
-            "Ende",
-            "Grab"
+            "junger",
+            "zwei"
           ],
           "answer": "Mitjas",
           "speak": "Мити",
@@ -7452,14 +7452,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "es stellte sich heraus / es fanden sich",
             "Roman",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Verstand",
+            "argwöhnte",
+            "Betrug",
+            "bestürzt / getroffen",
+            "ging hinaus / kam heraus",
+            "hatte"
           ],
           "answer": "Roman",
           "speak": "роману",
@@ -7472,14 +7472,14 @@
           "answer": "Söhnen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Söhnen",
-            "Geld",
-            "Ende"
+            "bestürzt / getroffen",
+            "argwöhnte",
+            "herkamen",
+            "verlor",
+            "Roman",
+            "fand",
+            "Vermögen"
           ]
         },
         {
@@ -7487,14 +7487,14 @@
           "answer": "Brüdern",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "erzählen",
+            "Söhnen",
+            "Unwahrheit",
+            "bestürzt / getroffen",
+            "und so weiter",
             "Male",
-            "Fall",
-            "Name",
             "Brüdern",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Roman"
           ]
         },
         {
@@ -7613,14 +7613,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "sehr junge",
+            "anderen",
+            "kleinen Liefer-",
+            "Hände",
+            "wurde / begann",
+            "Wohltäterin",
             "Kurzform von Дмитрий",
-            "Geld",
-            "Ende"
+            "heiratete"
           ],
           "answer": "Kurzform von Дмитрий",
           "speak": "Митю",
@@ -7629,14 +7629,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "acht",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "nahm",
+            "dauerte",
+            "anderen",
+            "heiratete",
+            "zweite",
+            "erklärte",
+            "starb"
           ],
           "answer": "acht",
           "speak": "восемь",
@@ -7645,14 +7645,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "anderen",
+            "Wohltäters",
+            "machte",
             "zweiten",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Person",
+            "Hände",
+            "Gouvernement",
+            "nahm"
           ],
           "answer": "zweiten",
           "speak": "второй",
@@ -7661,14 +7661,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "sehr junge",
+            "anderen",
+            "Sache / Geschäft",
+            "begann",
+            "Kinder",
             "heiratete",
-            "Geld"
+            "nachdem er fortgeschafft hatte",
+            "nahm"
           ],
           "answer": "heiratete",
           "speak": "женился",
@@ -7691,14 +7691,14 @@
           "answer": "Ehe",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
-            "Ehe",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "zweite",
+            "Gouvernement",
+            "vierjährigen",
+            "kam / fuhr hin",
+            "Hände",
+            "ging hinaus / kam heraus",
+            "es gibt / ist vorhanden",
+            "Ehe"
           ]
         },
         {
@@ -7706,14 +7706,14 @@
           "answer": "acht",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "acht"
+            "dauerte",
+            "Sache / Geschäft",
+            "übrigen",
+            "Enden",
+            "acht",
+            "Hände",
+            "Gesellschaft",
+            "kleinen Liefer-"
           ]
         }
       ],
@@ -7806,14 +7806,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
             "Söhne",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "starb",
+            "zwei",
+            "Jahr",
+            "drei",
+            "versteht sich",
+            "sehr junge",
+            "nimmt mit / fährt weg"
           ],
           "answer": "Söhne",
           "speak": "сыновей",
@@ -7822,14 +7822,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Betrug",
+            "waren",
             "Iwan",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "zweiten",
+            "vierten",
+            "ersten",
+            "erster",
+            "Söhne"
           ],
           "answer": "Iwan",
           "speak": "Ивана",
@@ -7838,14 +7838,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
             "Alexej",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Leben",
+            "Schlaf / Traum",
+            "Mutter",
+            "erster",
+            "Junge",
+            "abschließen",
+            "Vermögen"
           ],
           "answer": "Alexej",
           "speak": "Алексея",
@@ -7854,14 +7854,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Schlaf / Traum",
+            "behielt im Gedächtnis",
+            "ich gehe über",
+            "machte",
             "der Ehe",
-            "Geld",
-            "Ende"
+            "zwei",
+            "Junge",
+            "Leben"
           ],
           "answer": "der Ehe",
           "speak": "брака",
@@ -7874,14 +7874,14 @@
           "answer": "Söhne",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "gebar",
+            "behielt im Gedächtnis",
+            "Monate",
+            "es stellte sich heraus / es fanden sich",
             "Söhne",
-            "Geld",
-            "Ende"
+            "drei",
+            "versteht sich",
+            "Junge"
           ]
         },
         {
@@ -8006,14 +8006,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Knaben"
+            "der Ehe",
+            "Angelegenheiten",
+            "Knaben",
+            "Erzieherin",
+            "waren",
+            "vergessen",
+            "Vater",
+            "geschah"
           ],
           "answer": "Knaben",
           "speak": "мальчиками",
@@ -8022,14 +8022,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "Mitja",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Hütte",
+            "gerieten",
+            "Generalin",
+            "vernachlässigt",
+            "vergessen",
+            "erschien",
+            "Junge"
           ],
           "answer": "Mitja",
           "speak": "Митей",
@@ -8038,14 +8038,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ich werde berichten",
+            "Gesellschaft",
             "Grigori",
-            "Geld",
-            "Ende"
+            "Erzieherin",
+            "Hütte",
+            "gerieten",
+            "herrische Alte",
+            "geschah"
           ],
           "answer": "Grigori",
           "speak": "Григорию",
@@ -8054,14 +8054,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Hütte",
-            "Geld",
-            "Ende",
-            "Grab"
+            "herrische Alte",
+            "Wohltäterin",
+            "fand",
+            "gerieten",
+            "geschah",
+            "sagen",
+            "ausnutzen",
+            "Hütte"
           ],
           "answer": "Hütte",
           "speak": "избу",
@@ -8074,14 +8074,14 @@
           "answer": "Knaben",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "vernachlässigt",
+            "herrische Alte",
+            "geschah",
+            "beiden",
+            "abschließen",
+            "wünschte",
             "Knaben",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Vater"
           ]
         },
         {
@@ -8202,14 +8202,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Ohrfeige",
+            "Blicks",
+            "Anführer / Marschall",
+            "lasterhaften",
             "Generalin",
-            "Geld",
-            "Ende"
+            "erklärte",
+            "erschien",
+            "Wäsche"
           ],
           "answer": "Generalin",
           "speak": "генеральша",
@@ -8218,14 +8218,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "beide",
+            "Blicks",
+            "halbe Stunde",
+            "brachte weg",
+            "äußersten",
+            "Mutter",
             "Stadt",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "als sie bemerkte"
           ],
           "answer": "Stadt",
           "speak": "город",
@@ -8234,14 +8234,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Sofja"
+            "kindlichen",
+            "Menschen",
+            "Sofja",
+            "Generalin",
+            "Städtchen",
+            "Kutsche",
+            "brachte weg",
+            "Wohnung"
           ],
           "answer": "Sofja",
           "speak": "Софьи",
@@ -8250,14 +8250,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Blicks",
+            "wickelte",
+            "führte hinaus",
+            "zögerte / zog hin",
+            "Leser",
             "halbe Stunde",
-            "Geld"
+            "drei",
+            "Generalin"
           ],
           "answer": "halbe Stunde",
           "speak": "полчаса",
@@ -8270,14 +8270,14 @@
           "answer": "Generalin",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
             "Generalin",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "als sie bemerkte",
+            "Blicks",
+            "Wohnung",
+            "nimmt mit / fährt weg",
+            "blieb",
+            "es gibt / ist vorhanden",
+            "gewann lieb"
           ]
         },
         {
@@ -8285,14 +8285,14 @@
           "answer": "Stadt",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Stadt"
+            "Gebürtiger",
+            "Rubel",
+            "Stadt",
+            "wickelte",
+            "Monate",
+            "Ohrfeige",
+            "brachte weg",
+            "drei"
           ]
         },
         {
@@ -8397,14 +8397,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "ehrlicher",
+            "Enden",
+            "wahr / Wahrheit",
             "Erben",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "hauptsächlichen",
+            "Gouvernement",
+            "Zinsen",
+            "Geld"
           ],
           "answer": "Erben",
           "speak": "наследником",
@@ -8413,14 +8413,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
-            "der Alten",
             "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Erben",
+            "hauptsächlichen",
+            "ich werde berichten",
+            "gewaschen",
+            "der Alten",
+            "Mensch",
+            "tausend"
           ],
           "answer": "der Alten",
           "speak": "старухи",
@@ -8429,14 +8429,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "wusste",
             "Vorname des Wohltäters",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Kleinen / Kleinkindern",
+            "verbrauchte",
+            "Generalin",
+            "hauptsächlichen",
+            "tausend",
+            "Rubel"
           ],
           "answer": "Vorname des Wohltäters",
           "speak": "Ефим",
@@ -8445,14 +8445,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "ehrlicher",
-            "Geld",
-            "Ende"
+            "wuchsen an",
+            "hinterlassenen",
+            "bewahrte",
+            "Mensch",
+            "Erben",
+            "Hütte",
+            "jüngeren"
           ],
           "answer": "ehrlicher",
           "speak": "честный",
@@ -8465,14 +8465,14 @@
           "answer": "Erben",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Erben",
-            "Geld"
+            "Generalin",
+            "verbrauchte",
+            "Mensch",
+            "Geld",
+            "Anführer / Marschall",
+            "und so weiter",
+            "wahr / Wahrheit",
+            "Erben"
           ]
         },
         {
@@ -8480,14 +8480,14 @@
           "answer": "der Alten",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Junge",
             "der Alten",
-            "Geld"
+            "verbrauchte",
+            "Adels",
+            "tausend",
+            "hauptsächlichen",
+            "Anführer / Marschall",
+            "Erziehers"
           ]
         },
         {
@@ -8600,14 +8600,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
+            "Sohn",
+            "Stadt",
+            "Gebürtiger",
             "Name",
-            "Autors",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "erschien",
+            "Leben",
+            "herausholst",
+            "Autors"
           ],
           "answer": "Autors",
           "speak": "автора",
@@ -8616,14 +8616,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "erschien",
+            "Fällen",
+            "fürchtete",
             "Gebürtiger",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Zeit",
+            "Sohn",
+            "als er erfahren hatte",
+            "Autor"
           ],
           "answer": "Gebürtiger",
           "speak": "уроженец",
@@ -8632,14 +8632,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
             "Stadt",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Sohn",
+            "Gebürtiger",
+            "interessierten sich",
+            "Autors",
+            "Name",
+            "Erziehung",
+            "Angelegenheiten"
           ],
           "answer": "Stadt",
           "speak": "города",
@@ -8648,14 +8648,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
+            "interessierten sich",
+            "Zeit",
+            "Autors",
             "Name",
+            "Haus",
+            "Fällen",
             "Sohn",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "erschien"
           ],
           "answer": "Sohn",
           "speak": "сын",
@@ -8668,14 +8668,14 @@
           "answer": "Autors",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Gebürtiger",
+            "Jugend",
+            "Alter / Greis",
             "Autors",
-            "Geld"
+            "als er erfahren hatte",
+            "Sohn",
+            "interessierten sich",
+            "erschien"
           ]
         },
         {
@@ -8683,14 +8683,14 @@
           "answer": "Gebürtiger",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
+            "Zeit",
+            "Autor",
+            "als er erfahren hatte",
+            "Stadt",
             "Name",
-            "Gebürtiger",
-            "Geld",
-            "Ende",
-            "Grab"
+            "herausholst",
+            "ging hinaus / kam heraus",
+            "Gebürtiger"
           ]
         },
         {
@@ -8698,14 +8698,14 @@
           "answer": "Stadt",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
             "Name",
+            "erschien",
+            "Ende",
+            "Blicks",
             "Stadt",
-            "Geld",
-            "Ende"
+            "Autors",
+            "Sohn",
+            "Gebürtiger"
           ]
         }
       ],
@@ -8804,14 +8804,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "lebt",
+            "junger",
+            "lässt sich nieder / wohnt",
+            "in Geld",
+            "beendete",
+            "beiden",
             "Haus",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "anderen"
           ],
           "answer": "Haus",
           "speak": "доме",
@@ -8820,14 +8820,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Monat",
+            "Erben",
+            "herausholst",
             "Vaters",
-            "Geld"
+            "Fall",
+            "kommen miteinander aus",
+            "junger",
+            "kam an"
           ],
           "answer": "Vaters",
           "speak": "отца",
@@ -8836,14 +8836,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "lässt sich nieder / wohnt",
+            "Vaters",
+            "Mensch",
+            "in Geld",
+            "beendete",
+            "waren",
             "Monat",
-            "Geld",
-            "Ende"
+            "anderen"
           ],
           "answer": "Monat",
           "speak": "месяц",
@@ -8852,14 +8852,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Haus",
+            "Zinsen",
+            "wusste",
             "lässt sich nieder / wohnt",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Vaters",
+            "Monat",
+            "anderen",
+            "Fall"
           ],
           "answer": "lässt sich nieder / wohnt",
           "speak": "поселяется",
@@ -8872,14 +8872,14 @@
           "answer": "Haus",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Jugend",
+            "wichtigen",
             "Haus",
-            "Geld",
-            "Ende"
+            "Mensch",
+            "anderen",
+            "junger",
+            "Monat",
+            "lässt sich nieder / wohnt"
           ]
         },
         {
@@ -8888,13 +8888,13 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Fall",
-            "Name",
-            "Vaters",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "beide",
+            "kam an",
+            "junger",
+            "anderen",
+            "Jahre",
+            "Einfluss",
+            "Vaters"
           ]
         },
         {
@@ -8902,14 +8902,14 @@
           "answer": "Monat",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
+            "wahr / Wahrheit",
+            "Gouvernements-",
             "Monat",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Fall",
+            "junger",
+            "in Geld",
+            "anderen",
+            "Haus"
           ]
         }
       ],
@@ -9012,14 +9012,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "in Geld",
+            "sagte",
             "Bitte",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "wichtigen",
+            "wird erfahren",
+            "trat ein",
+            "es klärte sich",
+            "Sache / Angelegenheit"
           ],
           "answer": "Bitte",
           "speak": "просьбе",
@@ -9028,14 +9028,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Briefwechsel",
+            "erfuhr / erkannte",
+            "Sache / Angelegenheit",
+            "hatte",
+            "blieb",
             "Bruders",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Fall / Anlass",
+            "wird erfahren"
           ],
           "answer": "Bruders",
           "speak": "брата",
@@ -9044,14 +9044,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
-            "Dmitri",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "wird erfahren",
+            "Fall / Anlass",
+            "Zeit",
+            "Leser",
+            "Sache / Angelegenheit",
+            "Monat",
+            "in Geld",
+            "Dmitri"
           ],
           "answer": "Dmitri",
           "speak": "Дмитрия",
@@ -9060,14 +9060,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Ankunft",
+            "Einzelheiten",
+            "lässt sich nieder / wohnt",
+            "ich füge hinzu",
             "Moskau",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Fall / Anlass",
+            "wichtigen",
+            "Leser"
           ],
           "answer": "Moskau",
           "speak": "Москвы",
@@ -9090,14 +9090,14 @@
           "answer": "Bitte",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Bitte"
+            "Zeit",
+            "der betraf",
+            "wichtigen",
+            "Sache / Angelegenheit",
+            "anderen",
+            "Aussehen / Eindruck",
+            "Bitte",
+            "Einzelheiten"
           ]
         },
         {
@@ -9105,14 +9105,14 @@
           "answer": "Bruders",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ich füge hinzu",
             "Bruders",
-            "Geld",
-            "Ende",
-            "Grab"
+            "wichtigen",
+            "Sache / Angelegenheit",
+            "Fall / Anlass",
+            "trat ein",
+            "es klärte sich",
+            "hatte"
           ]
         }
       ],
@@ -9205,14 +9205,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Brüder",
             "Vermittler",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Bruder",
+            "ich füge hinzu",
+            "älteren",
+            "Versöhners",
+            "hatte",
+            "Lebens"
           ],
           "answer": "Vermittler",
           "speak": "посредника",
@@ -9221,14 +9221,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Versöhners",
-            "Geld"
+            "Vater",
+            "förmlichen",
+            "ich füge hinzu",
+            "großen",
+            "Aussehen / Eindruck",
+            "trat ein",
+            "Lebens",
+            "Versöhners"
           ],
           "answer": "Versöhners",
           "speak": "примирителя",
@@ -9237,14 +9237,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "war / es gab",
             "Vater",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Klage",
+            "förmlichen",
+            "älteren",
+            "Streit",
+            "Vermittler",
+            "Leben"
           ],
           "answer": "Vater",
           "speak": "отцом",
@@ -9253,14 +9253,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Bruder",
-            "Geld",
-            "Ende"
+            "älteren",
+            "Streit",
+            "hatte",
+            "Aussehen / Eindruck",
+            "förmlichen",
+            "der betraf",
+            "Sache / Angelegenheit"
           ],
           "answer": "Bruder",
           "speak": "братом",
@@ -9273,14 +9273,14 @@
           "answer": "Vermittler",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Bruder",
+            "Klage",
+            "Streit",
+            "trat ein",
+            "wusste",
             "Vermittler",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Aussehen / Eindruck",
+            "hatte"
           ]
         },
         {
@@ -9288,14 +9288,14 @@
           "answer": "Versöhners",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
+            "Klage",
+            "bereitete sich vor",
+            "erfuhr / erkannte",
             "Versöhners",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Streit",
+            "älteren",
+            "Vermittler",
+            "ich füge hinzu"
           ]
         },
         {
@@ -9303,14 +9303,14 @@
           "answer": "Vater",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Aussehen / Eindruck",
+            "Klage",
+            "der angezettelt hatte",
+            "ein / allein",
+            "sahen",
             "Vater",
-            "Geld"
+            "älteren",
+            "Bruder"
           ]
         }
       ],
@@ -9407,14 +9407,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Familie"
+            "behielt im Gedächtnis",
+            "sich erinnern",
+            "Familie",
+            "Leben",
+            "schien",
+            "Mitglieder",
+            "bereitete sich vor",
+            "lebte / wohnte"
           ],
           "answer": "Familie",
           "speak": "Семейка",
@@ -9423,14 +9423,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "zusammen",
-            "Geld"
+            "Jahr",
+            "bereitete sich vor",
+            "sahen",
+            "schien",
+            "Leben",
+            "ich erkläre",
+            "konnte",
+            "zusammen"
           ],
           "answer": "zusammen",
           "speak": "вместе",
@@ -9439,14 +9439,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Lebens"
+            "Klage",
+            "sich erinnern",
+            "Lebens",
+            "Kloster",
+            "Jahr",
+            "sich einschließen",
+            "schien",
+            "bereitete sich vor"
           ],
           "answer": "Lebens",
           "speak": "жизни",
@@ -9455,14 +9455,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
-            "Mitglieder",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Lebens",
+            "kam zusammen",
+            "lebte / wohnte",
+            "schien",
+            "Jahr",
+            "konnte",
+            "behielt im Gedächtnis",
+            "Mitglieder"
           ],
           "answer": "Mitglieder",
           "speak": "члены",
@@ -9475,14 +9475,14 @@
           "answer": "Familie",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "Kloster",
+            "erster",
+            "bereitete sich vor",
+            "Leben",
+            "ersten",
+            "verzücktes",
             "Familie",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "sich einschließen"
           ]
         },
         {
@@ -9490,14 +9490,14 @@
           "answer": "zusammen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
+            "Mitglieder",
+            "Mutter",
+            "war / es gab",
             "zusammen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "erster",
+            "sahen",
+            "Jahr",
+            "lebte / wohnte"
           ]
         },
         {
@@ -9505,14 +9505,14 @@
           "answer": "Lebens",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "Mitglieder",
+            "schien",
+            "erster",
+            "sahen",
+            "Jugend",
+            "Jüngling",
             "Lebens",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "ich wiederhole"
           ]
         }
       ],
@@ -9623,14 +9623,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
-            "zwanzig",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Mystiker",
+            "Jüngling",
+            "ich erkläre",
+            "achter",
+            "Jahre",
+            "Lasterhöhle",
+            "lebte",
+            "zwanzig"
           ],
           "answer": "zwanzig",
           "speak": "двадцать",
@@ -9639,14 +9639,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "vierten",
             "Jahre",
-            "Geld"
+            "Jüngling",
+            "achter",
+            "war / es gab",
+            "ältesten",
+            "ging / lief",
+            "Lebens"
           ],
           "answer": "Jahre",
           "speak": "лет",
@@ -9655,14 +9655,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "war / es gab",
+            "ich erkläre",
+            "ältesten",
+            "Verachtung",
+            "ein / allein",
             "Iwan",
-            "Geld"
+            "zwanzig",
+            "Mystiker"
           ],
           "answer": "Iwan",
           "speak": "Ивану",
@@ -9671,14 +9671,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Jüngling",
+            "Mutter",
+            "Zug / Eigenschaft",
             "Dmitri",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Mystiker",
+            "ging / lief",
+            "Fanatiker",
+            "Jahr"
           ],
           "answer": "Dmitri",
           "speak": "Дмитрию",
@@ -9691,14 +9691,14 @@
           "answer": "zwanzig",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ich erkläre",
+            "schien",
+            "Brüder",
             "zwanzig",
-            "Geld"
+            "Jahre",
+            "ältesten",
+            "war / es gab",
+            "achter"
           ]
         },
         {
@@ -9706,14 +9706,14 @@
           "answer": "Jahre",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
+            "Bruder",
+            "ging / lief",
+            "ältesten",
+            "band / gewann",
+            "wurde nachdenklich",
             "Jahre",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "zwanzig",
+            "äußersten"
           ]
         },
         {
@@ -9830,14 +9830,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "urteilend; судя по",
+            "Fanatiker",
+            "vierter",
             "Gesicht",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Erinnerung",
+            "Mutter",
+            "sagte",
+            "anvertrauen"
           ],
           "answer": "Gesicht",
           "speak": "лицо",
@@ -9846,14 +9846,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "eigenes / verwandtes",
             "Mutter",
-            "Geld",
-            "Ende",
-            "Grab"
+            "sich erinnern",
+            "schönes",
+            "sagte",
+            "Augenblick",
+            "Gesicht",
+            "Sohn"
           ],
           "answer": "Mutter",
           "speak": "матери",
@@ -9862,14 +9862,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Mutter",
+            "Gesicht",
+            "Augenblick",
+            "ältesten",
+            "Zug / Eigenschaft",
             "Erinnerung",
-            "Geld"
+            "schönes",
+            "war / es gab"
           ],
           "answer": "Erinnerung",
           "speak": "воспоминание",
@@ -9878,14 +9878,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "schönes",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "sagte",
+            "Gesicht",
+            "war / es gab",
+            "Augenblick",
+            "urteilend; судя по",
+            "Liebe",
+            "werde sagen",
+            "schönes"
           ],
           "answer": "schönes",
           "speak": "прекрасное",
@@ -9898,14 +9898,14 @@
           "answer": "Gesicht",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Gesicht",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Mutter",
+            "konnte",
+            "anvertrauen",
+            "Erinnerung",
+            "urteilend; судя по",
+            "sich vorstellen",
+            "schien",
+            "Gesicht"
           ]
         },
         {
@@ -9913,14 +9913,14 @@
           "answer": "Mutter",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "behielt im Gedächtnis",
+            "urteilend; судя по",
+            "verzücktes",
+            "Lasterhöhle",
+            "frühen",
             "Mutter",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "sagte",
+            "sich erinnern"
           ]
         },
         {
@@ -9928,14 +9928,14 @@
           "answer": "Erinnerung",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
+            "es gibt / ist vorhanden",
             "Erinnerung",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "schönes",
+            "anvertrauen",
+            "sich erinnern",
+            "urteilend; судя по",
+            "Augenblick",
+            "nehmen"
           ]
         }
       ],
@@ -10042,14 +10042,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "Erinnerung",
             "Jüngling",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "liebten",
+            "Kind",
+            "hielten",
+            "Jahre",
+            "eigenes / verwandtes",
+            "Mutter"
           ],
           "answer": "Jüngling",
           "speak": "юношу",
@@ -10058,14 +10058,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Wohltäters"
+            "eigenes / verwandtes",
+            "erschien",
+            "hielten",
+            "Jahre",
+            "trat ein",
+            "lasterhaften",
+            "Wohltäters",
+            "Erziehers"
           ],
           "answer": "Wohltäters",
           "speak": "благодетеля",
@@ -10074,14 +10074,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Familie",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Haus",
+            "erschien",
+            "eigenes / verwandtes",
+            "Erziehers",
+            "Jahre",
+            "Gesicht",
+            "Aussehen / Eindruck",
+            "Familie"
           ],
           "answer": "Familie",
           "speak": "семействе",
@@ -10090,14 +10090,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "Stunde",
+            "anvertrauen",
             "Kind",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "liebten",
+            "erschien",
+            "Wohltäters",
+            "als er sich wiederfand",
+            "Haus"
           ],
           "answer": "Kind",
           "speak": "дитя",
@@ -10110,14 +10110,14 @@
           "answer": "Jüngling",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "erschien",
+            "Kind",
+            "liebten",
+            "behielt im Gedächtnis",
+            "war / es gab",
             "Jüngling",
-            "Geld"
+            "Jahre",
+            "band / gewann"
           ]
         },
         {
@@ -10125,14 +10125,14 @@
           "answer": "Wohltäters",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "Stunde",
+            "Hunger",
             "Wohltäters",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Erziehers",
+            "Jüngling",
+            "Haus",
+            "Kind",
+            "Jahre"
           ]
         },
         {
@@ -10140,14 +10140,14 @@
           "answer": "Familie",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "erschien",
+            "Weise; таким образом",
+            "Zeit",
             "Familie",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "hielten",
+            "liebten",
+            "kindlichen",
+            "eigenes / verwandtes"
           ]
         }
       ],
@@ -10258,14 +10258,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Kurzform von Алексей in dieser Ausgabe",
-            "Geld",
-            "Ende"
+            "Jahre",
+            "charakteristische",
+            "kümmerte sich",
+            "Gymnasium",
+            "zwei",
+            "hielten",
+            "band / gewann"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
@@ -10274,14 +10274,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
-            "Gymnasium",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Jahre",
+            "starb",
+            "Gouvernements-",
+            "blieb",
+            "lebt",
+            "Haus",
+            "erster",
+            "Gymnasium"
           ],
           "answer": "Gymnasium",
           "speak": "гимназии",
@@ -10290,14 +10290,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "zwei",
+            "Kurs / Lehrgang",
+            "erster",
             "Mittel; на чьи средства",
-            "Geld"
+            "Gymnasium",
+            "Jahre",
+            "starb",
+            "kümmerte sich"
           ],
           "answer": "Mittel; на чьи средства",
           "speak": "средства",
@@ -10306,14 +10306,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "kümmerte sich",
+            "ganzer",
+            "liebten",
             "Jahre",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Gymnasium",
+            "Mittel; на чьи средства",
+            "zwei",
+            "Zug / Eigenschaft"
           ],
           "answer": "Jahre",
           "speak": "года",
@@ -10336,14 +10336,14 @@
           "answer": "Gymnasium",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "starb",
+            "hielten",
+            "Länge der Zeit",
             "Gymnasium",
-            "Geld"
+            "lebt",
+            "kümmerte sich",
+            "Gouvernements-",
+            "charakteristische"
           ]
         },
         {
@@ -10351,14 +10351,14 @@
           "answer": "Mittel; на чьи средства",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
-            "Mittel; на чьи средства",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "Gymnasium",
+            "kümmerte sich",
+            "lebt",
+            "Gouvernements-",
+            "starb",
+            "schien",
+            "sprechen",
+            "Mittel; на чьи средства"
           ]
         }
       ],
@@ -10459,14 +10459,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "zeigen",
+            "Bruder",
             "Gymnasium",
-            "Geld",
-            "Ende",
+            "blieb",
+            "es stellte sich heraus",
             "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Jahr",
+            "Mutter"
           ],
           "answer": "Gymnasium",
           "speak": "гимназии",
@@ -10475,14 +10475,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "kam in den Sinn",
+            "begann",
+            "will",
             "Kurs / Lehrgang",
-            "Geld"
+            "es stellte sich heraus",
+            "sucht",
+            "Grab",
+            "Gymnasium"
           ],
           "answer": "Kurs / Lehrgang",
           "speak": "курса",
@@ -10491,14 +10491,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "fährt",
+            "kam in den Sinn",
+            "Steinplatte",
+            "Wohltäters",
             "Vater",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Kopf",
+            "sucht",
+            "erklärte"
           ],
           "answer": "Vater",
           "speak": "отцу",
@@ -10507,14 +10507,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "fährt",
             "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ganzer",
+            "beendete",
+            "zeigte",
+            "Städtchen",
             "Sache / Geschäft",
-            "Geld",
-            "Ende"
+            "Mutter"
           ],
           "answer": "Sache / Geschäft",
           "speak": "делу",
@@ -10527,14 +10527,14 @@
           "answer": "Gymnasium",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "ganzer",
+            "Jahr",
+            "Vater",
+            "fährt",
+            "Hunger",
+            "kleiner",
             "Gymnasium",
-            "Geld",
-            "Ende"
+            "kam in den Sinn"
           ]
         },
         {
@@ -10542,14 +10542,14 @@
           "answer": "Kurs / Lehrgang",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Fall",
-            "Name",
-            "Kurs / Lehrgang",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "beendete",
+            "ganzer",
+            "Gymnasium",
+            "Mutter",
+            "Vater",
+            "zuschütteten",
+            "kleines Grab",
+            "Kurs / Lehrgang"
           ]
         },
         {
@@ -10557,14 +10557,14 @@
           "answer": "Vater",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
+            "Vater",
+            "erklärte",
             "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Vater"
+            "Gymnasium",
+            "Damen",
+            "Mutter",
+            "Mittel; на чьи средства",
+            "lernte kennen"
           ]
         }
       ],
@@ -10661,14 +10661,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Ehefrau"
+            "war / pflegte zu sein",
+            "zeigen",
+            "Steinplatte",
+            "kleiner",
+            "Ehefrau",
+            "Jahre",
+            "konnte",
+            "vergaß"
           ],
           "answer": "Ehefrau",
           "speak": "супругу",
@@ -10677,14 +10677,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Papa",
+            "konnte",
+            "begruben",
+            "Ehefrau",
+            "Geld",
+            "wurde aufgedunsen",
             "Grab",
-            "Geld"
+            "vergaß",
+            "Jahre"
           ],
           "answer": "Grab",
           "speak": "могиле",
@@ -10693,14 +10693,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
-            "Sarg",
+            "Jahre",
+            "vergaß",
             "Geld",
-            "Ende",
+            "versteht sich",
+            "Sarg",
             "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "begrub",
+            "zweite"
           ],
           "answer": "Sarg",
           "speak": "гроб",
@@ -10709,14 +10709,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "zeigen",
+            "drei",
+            "Geld",
             "konnte",
-            "Geld"
+            "Ehefrau",
+            "Sarg",
+            "Grab",
+            "begruben"
           ],
           "answer": "konnte",
           "speak": "мог",
@@ -10729,14 +10729,14 @@
           "answer": "Ehefrau",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "Ehefrau",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "war / pflegte zu sein",
+            "begruben",
+            "Sarg",
+            "zweite",
+            "zuschütteten",
+            "drei",
+            "Rubel"
           ]
         },
         {
@@ -10744,14 +10744,14 @@
           "answer": "Grab",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
-            "Papa",
+            "kam an",
             "Grab",
-            "Geld",
-            "Ende",
-            "Echo",
-            "Male",
-            "Fall"
+            "begruben",
+            "Jahre",
+            "zeigen",
+            "konnte",
+            "Länge der Zeit",
+            "blieb"
           ]
         },
         {
@@ -10759,14 +10759,14 @@
           "answer": "Sarg",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Sarg",
-            "Geld",
-            "Ende"
+            "Grab",
+            "vergaß",
+            "zeigen",
+            "zuschütteten",
+            "Länge der Zeit",
+            "Erstaunen",
+            "erschien"
           ]
         }
       ],
@@ -10857,14 +10857,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "kehrte zurück",
+            "Friedhof",
+            "Wohltäters",
             "Städtchen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "lebte / verbrachte",
+            "Ankunft",
+            "in der Stadt",
+            "Zeit"
           ],
           "answer": "Städtchen",
           "speak": "городок",
@@ -10873,14 +10873,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Städtchen",
+            "ersten",
+            "Weise; таким образом",
             "Ankunft",
-            "Geld",
-            "Ende",
-            "Grab"
+            "kehrte zurück",
+            "lange",
+            "lebte / verbrachte",
+            "drei"
           ],
           "answer": "Ankunft",
           "speak": "приезда",
@@ -10889,14 +10889,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "Aljoschas",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Jahre",
+            "drei",
+            "lange",
+            "in der Stadt",
+            "kehrte zurück",
+            "Weise; таким образом",
+            "wusste"
           ],
           "answer": "Aljoschas",
           "speak": "Алеши",
@@ -10905,14 +10905,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "kehrte zurück",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Städtchen",
+            "lebte / verbrachte",
+            "drei",
+            "in der Stadt",
+            "Zeit",
+            "Alter / Greis",
+            "sucht",
+            "kehrte zurück"
           ],
           "answer": "kehrte zurück",
           "speak": "Воротился",
@@ -10925,14 +10925,14 @@
           "answer": "Städtchen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Städtchen",
-            "Geld",
-            "Ende",
-            "Grab"
+            "lebte / verbrachte",
+            "Ankunft",
+            "in der Stadt",
+            "Jahre",
+            "lange",
+            "Mutter",
+            "ersten",
+            "Städtchen"
           ]
         },
         {
@@ -10940,14 +10940,14 @@
           "answer": "Ankunft",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ankunft",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "lange",
+            "Zeit",
+            "in der Stadt",
+            "Städtchen",
+            "lebte / verbrachte",
+            "ersten",
+            "Familie",
+            "Ankunft"
           ]
         },
         {
@@ -11060,14 +11060,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Papa",
+            "kam an",
+            "wurde / begann",
             "kleines Grab",
-            "Geld",
-            "Ende"
+            "Erstaunen",
+            "Steinplatte",
+            "zeigte",
+            "Besessene / Schreierin",
+            "stellte sich heraus"
           ],
           "answer": "kleines Grab",
           "speak": "Могилку",
@@ -11076,14 +11076,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Aljoscha",
-            "Geld",
-            "Ende"
+            "stellte sich heraus",
+            "Diener",
+            "Erstaunen",
+            "Besessene / Schreierin",
+            "kleines Grab",
+            "Aussehen / Eindruck",
+            "Lebens"
           ],
           "answer": "Aljoscha",
           "speak": "Алеше",
@@ -11092,14 +11092,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "sucht",
+            "Gefühle",
             "Diener im Haus",
-            "Geld",
-            "Ende"
+            "stellte sich heraus",
+            "Steinplatte",
+            "Besessene / Schreierin",
+            "kleines Grab",
+            "Erstaunen"
           ],
           "answer": "Diener im Haus",
           "speak": "Григорий",
@@ -11108,14 +11108,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "zeigte",
+            "Besessene / Schreierin",
+            "kleines Grab",
+            "Rubel",
+            "drei",
             "Steinplatte",
-            "Geld"
+            "Sache",
+            "Diener"
           ],
           "answer": "Steinplatte",
           "speak": "плита",
@@ -11128,14 +11128,14 @@
           "answer": "kleines Grab",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Papa",
+            "stellte sich heraus",
+            "Sache",
+            "Besessene / Schreierin",
+            "zeigte",
+            "war / es gab",
+            "konnte",
             "kleines Grab",
-            "Geld",
-            "Ende",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Steinplatte"
           ]
         },
         {
@@ -11260,14 +11260,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "sprechen",
+            "sagte",
+            "begann",
+            "spritzte",
+            "es gibt / ist vorhanden",
+            "war / es gab",
             "Speichel",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "wurde aufgedunsen"
           ],
           "answer": "Speichel",
           "speak": "слюной",
@@ -11276,14 +11276,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "sprechen",
+            "spritzte",
+            "Mensch",
+            "will",
             "sagte",
-            "Geld",
-            "Ende"
+            "begann",
+            "wurde aufgedunsen",
+            "Speichel"
           ],
           "answer": "sagte",
           "speak": "говорил",
@@ -11292,14 +11292,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "Erlaubnis",
             "wurde aufgedunsen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "sprechen",
+            "Speichel",
+            "begann",
+            "spritzte",
+            "sagte",
+            "erbittet"
           ],
           "answer": "wurde aufgedunsen",
           "speak": "обрюзг",
@@ -11308,14 +11308,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Speichel",
+            "begann",
+            "wurde aufgedunsen",
+            "erschien",
+            "Novize",
             "spritzte",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "sprechen",
+            "sagte"
           ],
           "answer": "spritzte",
           "speak": "брызгался",
@@ -11328,14 +11328,14 @@
           "answer": "Speichel",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Speichel"
+            "tausend",
+            "Eindruck",
+            "Speichel",
+            "sagte",
+            "sprechen",
+            "spritzte",
+            "wurde aufgedunsen",
+            "begann"
           ]
         },
         {
@@ -11343,14 +11343,14 @@
           "answer": "sagte",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
             "sagte",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "begann",
+            "Speichel",
+            "spritzte",
+            "sprechen",
+            "wurde aufgedunsen",
+            "Kloster",
+            "Erlaubnis"
           ]
         },
         {
@@ -11358,14 +11358,14 @@
           "answer": "wurde aufgedunsen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "spritzte",
+            "sprechen",
+            "Speichel",
+            "Einsiedelei",
+            "zeigte",
             "wurde aufgedunsen",
-            "Geld"
+            "sagte",
+            "begann"
           ]
         }
       ],
@@ -11484,14 +11484,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Papa",
             "Grabes",
-            "Geld",
-            "Ende"
+            "besonderes",
+            "Einsiedelei",
+            "Jungen",
+            "machte / erzeugte",
+            "eintreten",
+            "gewann lieb",
+            "sprechen"
           ],
           "answer": "Grabes",
           "speak": "могилы",
@@ -11500,14 +11500,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Nase",
+            "spritzte",
             "Mutter",
-            "Geld",
-            "Ende"
+            "erklärte",
+            "Grabes",
+            "Erlaubnis",
+            "besonderes",
+            "Novize"
           ],
           "answer": "Mutter",
           "speak": "матери",
@@ -11516,14 +11516,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Kloster"
+            "Kloster",
+            "Auffindung",
+            "außerordentlichen",
+            "Mönche",
+            "der sich rettete / lebte",
+            "wusste",
+            "dumm",
+            "verwundert"
           ],
           "answer": "Kloster",
           "speak": "монастырь",
@@ -11532,14 +11532,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "Novize",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Wunsch",
+            "Jungen",
+            "klösterlichen",
+            "will",
+            "Starez",
+            "weißt",
+            "nachdem er angehört hatte"
           ],
           "answer": "Novize",
           "speak": "послушником",
@@ -11552,14 +11552,14 @@
           "answer": "Grabes",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Papa",
+            "Eindruck",
+            "Vaters",
+            "Mensch",
+            "wurde aufgedunsen",
             "Grabes",
-            "Geld",
-            "Ende",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "besonderes",
+            "Kloster",
+            "bereit"
           ]
         },
         {
@@ -11567,14 +11567,14 @@
           "answer": "Mutter",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
+            "Starez",
+            "Novize",
+            "Grabes",
+            "Auffindung",
+            "wird sein",
+            "Zeit",
             "Mutter",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Eindruck"
           ]
         },
         {
@@ -11582,14 +11582,14 @@
           "answer": "Kloster",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "besonderes",
+            "Grabes",
+            "verwundert",
+            "sprechen",
             "Kloster",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Vaters",
+            "Auffindung",
+            "außerordentlichen"
           ]
         }
       ],
@@ -11676,14 +11676,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "sagte",
+            "ehrlicher",
+            "stillen",
+            "Auffindung",
             "Starez",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "verwundert",
+            "Mönch",
+            "nachdem er angehört hatte"
           ],
           "answer": "Starez",
           "speak": "старец",
@@ -11692,14 +11692,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "nachdem er angehört hatte",
+            "verwundert",
+            "ehrlicher",
+            "sagte",
+            "Wunsch",
+            "Auffindung",
             "Mönch",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "Starez"
           ],
           "answer": "Mönch",
           "speak": "монах",
@@ -11708,14 +11708,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "nachdem er angehört hatte",
+            "zulassen",
+            "außerordentlichen",
             "Aljoscha",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Mönch",
+            "Bitte",
+            "sagte",
+            "ehrlicher"
           ],
           "answer": "Aljoscha",
           "speak": "Алешу",
@@ -11724,14 +11724,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Bitte"
+            "Bitte",
+            "sagte",
+            "Starez",
+            "nachdem er angehört hatte",
+            "Mönch",
+            "ehrlicher",
+            "versteht sich",
+            "Junge"
           ],
           "answer": "Bitte",
           "speak": "просьбе",
@@ -11744,14 +11744,14 @@
           "answer": "Starez",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Starez",
-            "Geld",
-            "Ende"
+            "Bitte",
+            "verwundert",
+            "Mönch",
+            "sagte",
+            "nachdem er angehört hatte",
+            "Eindruck",
+            "besonderes"
           ]
         },
         {
@@ -11759,14 +11759,14 @@
           "answer": "Mönch",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Mönch"
+            "Erlaubnis",
+            "sich vorstellen",
+            "Mönch",
+            "Bitte",
+            "Starez",
+            "ehrlicher",
+            "verwundert",
+            "nachdem er angehört hatte"
           ]
         },
         {
@@ -11861,14 +11861,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Geldes",
             "Haken",
-            "Geld",
-            "Ende",
-            "Grab"
+            "den Vater ansehend",
+            "sprach aus",
+            "dumm",
+            "weißt",
+            "Lieber / Täubchen",
+            "sagte"
           ],
           "answer": "Haken",
           "speak": "крючьев",
@@ -11877,14 +11877,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "sprach aus",
+            "Wahrheit",
+            "wusste",
+            "verwundert",
+            "erzählen",
             "Kurzform von Алексей in dieser Ausgabe",
-            "Geld"
+            "Haken",
+            "Vater"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
@@ -11893,14 +11893,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "sprach aus",
+            "Wahrheit",
+            "erzählen",
+            "Mensch",
+            "sich vorstellen",
+            "weißt",
             "Vater",
-            "Geld",
-            "Ende"
+            "Haken"
           ],
           "answer": "Vater",
           "speak": "отцу",
@@ -11909,14 +11909,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "sprach aus",
-            "Geld",
-            "Ende"
+            "Haken",
+            "Vater",
+            "gelange hin",
+            "erzählen",
+            "Kloster",
+            "sagte",
+            "weißt"
           ],
           "answer": "sprach aus",
           "speak": "выговорил",
@@ -11929,14 +11929,14 @@
           "answer": "Haken",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Lieber / Täubchen",
+            "dumm",
+            "nur / allein",
+            "Mönch",
+            "sich vorstellen",
             "Haken",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "den Vater ansehend",
+            "sprach aus"
           ]
         },
         {
@@ -11954,14 +11954,14 @@
           "answer": "Vater",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
+            "verwundert",
+            "gelange hin",
             "Vater",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "sprach aus",
+            "Haken",
+            "gewann lieb",
+            "dumm",
+            "Welt / Licht"
           ]
         }
       ],
@@ -12064,14 +12064,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "erzählen",
+            "Welt / Licht",
+            "Haken",
+            "wird sein",
+            "den Vater ansehend",
+            "sprach aus",
             "Schatten",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "nur / allein"
           ],
           "answer": "Schatten",
           "speak": "тени",
@@ -12080,14 +12080,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "komm",
+            "Wahrheit",
+            "erzählen",
+            "nur / allein",
+            "sentimental",
+            "Verstand",
             "Haken",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "weißt"
           ],
           "answer": "Haken",
           "speak": "крючьев",
@@ -12096,14 +12096,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "gelange hin",
+            "gehen",
+            "Haken",
+            "sprach aus",
+            "Verstand",
             "Lieber / Täubchen",
-            "Geld",
-            "Ende",
-            "Grab"
+            "nur / allein",
+            "Welt / Licht"
           ],
           "answer": "Lieber / Täubchen",
           "speak": "голубчик",
@@ -12112,14 +12112,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "weißt",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "komm",
+            "nur / allein",
+            "erzählen",
+            "wird sein",
+            "Welt / Licht",
+            "Mensch",
+            "sentimental",
+            "weißt"
           ],
           "answer": "weißt",
           "speak": "знаешь",
@@ -12132,14 +12132,14 @@
           "answer": "Schatten",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Vater",
+            "ein / allein",
             "Schatten",
-            "Geld",
-            "Ende"
+            "gehen",
+            "wird sein",
+            "Haken",
+            "Wahrheit",
+            "komm"
           ]
         },
         {
@@ -12147,14 +12147,14 @@
           "answer": "Haken",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Haken"
+            "ein / allein",
+            "den Vater ansehend",
+            "Haken",
+            "nur / allein",
+            "erzählen",
+            "Wahrheit",
+            "Schatten",
+            "wird sein"
           ]
         },
         {
@@ -12162,14 +12162,14 @@
           "answer": "Lieber / Täubchen",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Junge",
             "Lieber / Täubchen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "gelange hin",
+            "erzählen",
+            "Haken",
+            "weißt",
+            "nur / allein",
+            "Vater"
           ]
         }
       ],
@@ -12280,14 +12280,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "wird sein",
+            "hellem",
+            "gehen",
             "sentimental",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "fing an zu wimmern",
+            "böse",
+            "ausgemergelt",
+            "Jugendlicher"
           ],
           "answer": "sentimental",
           "speak": "сентиментален",
@@ -12296,14 +12296,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Gesundheit",
+            "zulassen",
+            "Verstand",
+            "wird denken",
+            "Zeit",
             "böse",
-            "Geld",
-            "Ende",
-            "Grab"
+            "sentimental",
+            "fing an zu wimmern"
           ],
           "answer": "böse",
           "speak": "зол",
@@ -12312,14 +12312,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "ekstatische",
+            "Verstand",
+            "Kloster",
+            "ausgemergelt",
             "fing an zu wimmern",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "sentimental",
+            "böse",
+            "wünschte"
           ],
           "answer": "fing an zu wimmern",
           "speak": "расхныкался",
@@ -12332,14 +12332,14 @@
           "answer": "sentimental",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "sentimental",
-            "Geld"
+            "böse",
+            "fing an zu wimmern",
+            "siech",
+            "Welt / Licht",
+            "scheint",
+            "werden sagen",
+            "gehen",
+            "sentimental"
           ]
         },
         {
@@ -12347,14 +12347,14 @@
           "answer": "böse",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Wahrheit",
             "böse",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "sentimental",
+            "fing an zu wimmern",
+            "ein / allein",
+            "ekstatische",
+            "scheint",
+            "ausgemergelt"
           ]
         },
         {
@@ -12362,14 +12362,14 @@
           "answer": "fing an zu wimmern",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "fing an zu wimmern",
-            "Geld",
-            "Ende"
+            "böse",
+            "sentimental",
+            "Natur / Wesen",
+            "werden sagen",
+            "Kloster",
+            "wird denken",
+            "rotwangig"
           ]
         }
       ],
@@ -12464,14 +12464,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
             "Kurzform von Алексей in dieser Ausgabe",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "hellem",
+            "Träumer",
+            "Blick",
+            "Natur / Wesen",
+            "Mensch",
+            "Kurs / Lehrgang",
+            "schuldig / muss"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
@@ -12480,14 +12480,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "stattlich",
-            "Geld",
-            "Ende"
+            "Leser",
+            "Jugendlicher",
+            "Blick",
+            "rotwangig",
+            "neunzehnjährig",
+            "werden sagen",
+            "schuldig / muss"
           ],
           "answer": "stattlich",
           "speak": "статный",
@@ -12496,14 +12496,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "rotwangig",
-            "Geld",
-            "Ende",
-            "Grab"
+            "blass",
+            "Menschlein",
+            "Zeit",
+            "Gesundheit",
+            "ekstatische",
+            "Lebens",
+            "Ungerechtigkeit",
+            "rotwangig"
           ],
           "answer": "rotwangig",
           "speak": "краснощекий",
@@ -12512,14 +12512,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Natur / Wesen",
+            "Leser",
+            "ekstatische",
+            "strotzend",
+            "sentimental",
+            "Jahre",
             "Gesundheit",
-            "Geld",
-            "Ende"
+            "Blick"
           ],
           "answer": "Gesundheit",
           "speak": "здоровьем",
@@ -12542,14 +12542,14 @@
           "answer": "stattlich",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
+            "hellem",
+            "ausgemergelt",
+            "war / es gab",
+            "Mutter",
             "stattlich",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "Zeit",
+            "Natur / Wesen",
+            "Träumer"
           ]
         },
         {
@@ -12557,14 +12557,14 @@
           "answer": "rotwangig",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "strotzend",
+            "Jahre",
+            "sagen",
             "rotwangig",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "junger",
+            "Zeit",
+            "Gesundheit",
+            "hellem"
           ]
         }
       ],
@@ -12673,14 +12673,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "gebt hin",
             "Kurzform von Алексей in dieser Ausgabe",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "sagen",
+            "dumm",
+            "großen",
+            "unentwickelt",
+            "Kurs / Lehrgang",
+            "der nimmt"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
@@ -12689,14 +12689,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "beendete",
+            "dumm",
+            "Ungerechtigkeit",
+            "ausgemergelt",
+            "zwei",
             "Kurs / Lehrgang",
-            "Geld",
-            "Ende",
-            "Grab"
+            "großen",
+            "unentwickelt"
           ],
           "answer": "Kurs / Lehrgang",
           "speak": "курса",
@@ -12705,14 +12705,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "war / es gab",
+            "Ungerechtigkeit",
+            "der nimmt",
+            "schuldig / muss",
             "wahr / Wahrheit",
-            "Geld",
-            "Ende"
+            "großen",
+            "dumm",
+            "sagen"
           ],
           "answer": "wahr / Wahrheit",
           "speak": "правда",
@@ -12721,14 +12721,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "stumpf / beschränkt",
+            "war / es gab",
+            "Gehorsam",
+            "schien",
             "Ungerechtigkeit",
-            "Geld",
-            "Ende"
+            "werden sagen",
+            "Kurs / Lehrgang",
+            "unentwickelt"
           ],
           "answer": "Ungerechtigkeit",
           "speak": "несправедливостью",
@@ -12751,14 +12751,14 @@
           "answer": "Kurs / Lehrgang",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "ehrlicher",
             "Kurs / Lehrgang",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "sagen",
+            "Ungerechtigkeit",
+            "und so weiter",
+            "wahr / Wahrheit",
+            "unentwickelt",
+            "ersten"
           ]
         },
         {
@@ -12766,14 +12766,14 @@
           "answer": "wahr / Wahrheit",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
             "wahr / Wahrheit",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "sagen",
+            "war / es gab",
+            "unentwickelt",
+            "Kurs / Lehrgang",
+            "beendete",
+            "Selbstverzicht",
+            "konnte"
           ]
         }
       ],
@@ -12876,14 +12876,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "löst euch",
+            "Zeit",
+            "Mutter",
             "Starez",
-            "Geld",
-            "Ende",
-            "Grab"
+            "der nimmt",
+            "Willen",
+            "Seele",
+            "vollem"
           ],
           "answer": "Starez",
           "speak": "старец",
@@ -12892,14 +12892,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "vollem",
+            "sagte",
+            "Kloster",
             "Seele",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "volles",
+            "Gehorsam",
+            "löst euch",
+            "gebt hin"
           ],
           "answer": "Seele",
           "speak": "душу",
@@ -12908,14 +12908,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
+            "der nimmt",
+            "vollem",
+            "ersten",
+            "achten",
             "Willen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "nachdem man gewählt hat",
+            "Starez",
+            "löst euch"
           ],
           "answer": "Willen",
           "speak": "волю",
@@ -12924,14 +12924,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "der nimmt"
+            "Orte / Stelle",
+            "diente",
+            "der nimmt",
+            "vollem",
+            "Seele",
+            "nachdem man gewählt hat",
+            "Willen",
+            "gebt hin"
           ],
           "answer": "der nimmt",
           "speak": "берущий",
@@ -12944,14 +12944,14 @@
           "answer": "Starez",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Starez",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "volles",
+            "gebt hin",
+            "Willen",
+            "vollem",
+            "Seele",
+            "Kurs / Lehrgang",
+            "Gesicht",
+            "Starez"
           ]
         },
         {
@@ -12959,14 +12959,14 @@
           "answer": "Seele",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Seele",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Gehorsam",
+            "löst euch",
+            "volles",
+            "vollem",
+            "Willens",
+            "Lebens",
+            "fünf",
+            "Seele"
           ]
         },
         {
@@ -12974,14 +12974,14 @@
           "answer": "Willen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Willen",
-            "Geld",
-            "Ende"
+            "Starez",
+            "Seele",
+            "volles",
+            "Gehorsam",
+            "löst euch",
+            "Ruhm",
+            "frühen"
           ]
         }
       ],
@@ -13074,14 +13074,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
             "Starzen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "wurden / begannen",
+            "endete",
+            "setzt sich fest",
+            "russischen",
+            "Volk",
+            "werden sagen",
+            "Weise; таким образом"
           ],
           "answer": "Starzen",
           "speak": "старцев",
@@ -13090,14 +13090,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "wurden / begannen",
+            "Starzen",
+            "gewann lieb",
+            "Novize",
             "Volk",
-            "Geld",
-            "Ende"
+            "russischen",
+            "hielt sich",
+            "setzt sich fest"
           ],
           "answer": "Volk",
           "speak": "народе",
@@ -13106,14 +13106,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "und so weiter",
+            "gewann lieb",
             "wurden / begannen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "russischen",
+            "Volk",
+            "achten",
+            "hielt sich",
+            "endete"
           ],
           "answer": "wurden / begannen",
           "speak": "стали",
@@ -13122,14 +13122,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "dumm",
             "achten",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "russischen",
+            "hielt sich",
+            "wurden / begannen",
+            "Starzentum",
+            "endete",
+            "Novize"
           ],
           "answer": "achten",
           "speak": "уважать",
@@ -13142,14 +13142,14 @@
           "answer": "Starzen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "hielt sich",
+            "endete",
+            "ersten",
+            "großen",
             "Starzen",
-            "Geld",
-            "Ende"
+            "Volk",
+            "achten",
+            "setzt sich fest"
           ]
         },
         {
@@ -13157,14 +13157,14 @@
           "answer": "Volk",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
             "Volk",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "wurden / begannen",
+            "Klöstern",
+            "endete",
+            "Starzentum",
+            "setzt sich fest",
+            "wird sein",
+            "Tränen"
           ]
         },
         {
@@ -13172,14 +13172,14 @@
           "answer": "wurden / begannen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "wurden / begannen"
+            "russischen",
+            "hielt sich",
+            "Starzen",
+            "Volk",
+            "war / pflegte zu sein",
+            "Blicks",
+            "wurden / begannen",
+            "achten"
           ]
         }
       ],
@@ -13292,14 +13292,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Jugend",
+            "Militär / Soldat",
+            "sechzig",
+            "Wahrheit",
+            "Ruhm",
             "Starez im Kloster",
-            "Geld"
+            "lebte",
+            "fünf"
           ],
           "answer": "Starez im Kloster",
           "speak": "Зосима",
@@ -13308,14 +13308,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
             "Zelle",
-            "Geld",
-            "Ende"
+            "Militär / Soldat",
+            "gewann lieb",
+            "lebte",
+            "Ober-",
+            "Gutsbesitzer",
+            "Willen",
+            "Atheisten"
           ],
           "answer": "Zelle",
           "speak": "келье",
@@ -13324,14 +13324,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Starez"
+            "Gutsbesitzer",
+            "Offizier",
+            "ließ zu",
+            "lebte",
+            "Bruder",
+            "Blicks",
+            "Starez",
+            "fünf"
           ],
           "answer": "Starez",
           "speak": "старца",
@@ -13340,14 +13340,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Kurzform von Алексей in dieser Ausgabe",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Gutsbesitzer",
+            "diente",
+            "sechzig",
+            "Militär / Soldat",
+            "Offizier",
+            "Fällen",
+            "Brüder",
+            "Kurzform von Алексей in dieser Ausgabe"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
@@ -13370,14 +13370,14 @@
           "answer": "Zelle",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Name",
+            "frühen",
+            "Militär / Soldat",
+            "Selbstverzicht",
+            "Fällen",
             "Zelle",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "stammte",
+            "Jahre",
+            "lebte"
           ]
         },
         {
@@ -13385,14 +13385,14 @@
           "answer": "Starez",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "wahr / Wahrheit",
+            "wurde nachdenklich",
             "Starez",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "stammte",
+            "frühen",
+            "Ober-",
+            "sechzig",
+            "Gutsbesitzer"
           ]
         }
       ],
@@ -13503,14 +13503,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Name",
             "Brüder",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall"
+            "kam an",
+            "wusste",
+            "scheint",
+            "Ankunft",
+            "machte / erzeugte",
+            "Kloster",
+            "zwei"
           ],
           "answer": "Brüder",
           "speak": "братьев",
@@ -13519,14 +13519,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Dmitri",
-            "Geld",
-            "Ende",
-            "Grab"
+            "kam an",
+            "machte / erzeugte",
+            "beide",
+            "kam näher / fand Anschluss",
+            "Ankunft",
+            "abschließen",
+            "Monate",
+            "Dmitri"
           ],
           "answer": "Dmitri",
           "speak": "Дмитрием",
@@ -13535,14 +13535,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Eindruck",
+            "Mönche",
+            "Starez",
             "Iwan",
-            "Geld"
+            "Ankunft",
+            "scheint",
+            "Bruder",
+            "machte / erzeugte"
           ],
           "answer": "Iwan",
           "speak": "Иваном",
@@ -13551,14 +13551,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ankunft",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Eindruck",
+            "machte / erzeugte",
+            "scheint",
+            "stärkstes",
+            "Brüder",
+            "waren",
+            "Ruhm",
+            "Ankunft"
           ],
           "answer": "Ankunft",
           "speak": "приезд",
@@ -13571,14 +13571,14 @@
           "answer": "Brüder",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "scheint",
+            "Eindruck",
+            "die hatte",
+            "erfuhr / erkannte",
             "Brüder",
-            "Geld",
-            "Ende"
+            "beide",
+            "wusste",
+            "stärkstes"
           ]
         },
         {
@@ -13711,14 +13711,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "war / es gab",
+            "Atheisten",
+            "gelehrten",
+            "bemerkte",
+            "wahr / Wahrheit",
+            "gewann lieb",
             "Bruder",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "wusste"
           ],
           "answer": "Bruder",
           "speak": "брат",
@@ -13727,14 +13727,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Atheist",
-            "Geld",
-            "Ende",
-            "Grab"
+            "bemerkte",
+            "wusste",
+            "Bruder",
+            "war / es gab",
+            "Verlegenheit",
+            "machte / erzeugte",
+            "festgesetzt",
+            "Atheist"
           ],
           "answer": "Atheist",
           "speak": "атеист",
@@ -13743,14 +13743,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "dummen / einfältigen",
+            "erfuhr / erkannte",
+            "diente",
             "Novizen",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Atheist",
+            "war / es gab",
+            "Verlegenheit",
+            "wurde nachdenklich"
           ],
           "answer": "Novizen",
           "speak": "послушнику",
@@ -13759,14 +13759,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
+            "Atheisten",
+            "Zeit",
+            "Kinder",
             "Verachtung",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "wusste",
+            "Novizen",
+            "gelehrten",
+            "bemerkte"
           ],
           "answer": "Verachtung",
           "speak": "презрения",
@@ -13779,14 +13779,14 @@
           "answer": "Bruder",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Bruder"
+            "fand statt",
+            "ließ zu",
+            "Bruder",
+            "Atheisten",
+            "gelehrten",
+            "wusste",
+            "dummen / einfältigen",
+            "Verlegenheit"
           ]
         },
         {
@@ -13794,14 +13794,14 @@
           "answer": "Atheist",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Verlegenheit",
+            "sechzig",
+            "Militär / Soldat",
             "Atheist",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "war / es gab",
+            "bemerkte",
+            "gelehrten",
+            "Verachtung"
           ]
         },
         {
@@ -13809,14 +13809,14 @@
           "answer": "Novizen",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Novizen",
-            "Geld",
-            "Ende",
-            "Grab"
+            "dummen / einfältigen",
+            "war / es gab",
+            "Verlegenheit",
+            "gelehrten",
+            "Verachtung",
+            "Blicks",
+            "anderen",
+            "Novizen"
           ]
         }
       ],
@@ -13911,14 +13911,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Angelegenheiten",
             "Zusammenkunft",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Familie",
+            "Zelle",
+            "endete",
+            "festgesetzt",
+            "Zeit",
+            "Einzelheiten"
           ],
           "answer": "Zusammenkunft",
           "speak": "свидание",
@@ -13927,14 +13927,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Male",
-            "Fall",
-            "Name",
+            "die hatte",
+            "Zeit",
+            "fand statt",
+            "festgesetzt",
+            "Mensch",
+            "Haus",
             "Zusammenkunft",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo"
+            "endete"
           ],
           "answer": "Zusammenkunft",
           "speak": "сходка",
@@ -13943,14 +13943,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Mitglieder",
+            "Atheist",
+            "Einzelheiten",
             "Familie",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Starez",
+            "Zelle",
+            "Zusammenkunft",
+            "Einwilligung"
           ],
           "answer": "Familie",
           "speak": "семейства",
@@ -13959,14 +13959,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fall",
-            "Name",
-            "Zelle",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male"
+            "ungeordneten",
+            "Starez",
+            "Zusammenkunft",
+            "die hatte",
+            "Zeit",
+            "waren",
+            "Gesicht",
+            "Zelle"
           ],
           "answer": "Zelle",
           "speak": "келье",
@@ -13979,14 +13979,14 @@
           "answer": "Zusammenkunft",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "ungeordneten",
+            "Mitglieder",
+            "sagen",
+            "Eindruck",
+            "bemerkte",
             "Zusammenkunft",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "außerordentlichen",
+            "festgesetzt"
           ]
         },
         {
@@ -13994,14 +13994,14 @@
           "answer": "Zusammenkunft",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Zusammenkunft"
+            "Atheist",
+            "ein / allein",
+            "Zusammenkunft",
+            "Einwilligung",
+            "sagen",
+            "Familie",
+            "die hatte",
+            "fand statt"
           ]
         },
         {
@@ -14009,14 +14009,14 @@
           "answer": "Familie",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
-            "Familie",
-            "Geld",
-            "Ende",
-            "Grab"
+            "Mitglieder",
+            "außerordentlichen",
+            "Zusammenkunft",
+            "Einfluss",
+            "sagen",
+            "Tages",
+            "gelehrten",
+            "Familie"
           ]
         }
       ],
@@ -14135,14 +14135,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Andeutungen / Verschweigen",
+            "Beleidigungen",
+            "feinen",
+            "Junge",
+            "Zeit",
             "Zusammenkunft",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "Ruhm",
+            "gelehrten"
           ],
           "answer": "Zusammenkunft",
           "speak": "свидании",
@@ -14151,14 +14151,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Starez",
+            "Einwilligung",
+            "Familien-",
             "Kurzform von Алексей in dieser Ausgabe",
-            "Geld",
-            "Ende",
-            "Grab"
+            "höflichen",
+            "wurde bestürzt",
+            "feinen",
+            "erschien"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
@@ -14167,14 +14167,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Ruhm",
+            "Mitglieder",
+            "nahm",
             "Sorge",
-            "Geld",
-            "Ende",
-            "Grab"
+            "wartete",
+            "schwerem",
+            "als er erfahren hatte",
+            "höflichen"
           ],
           "answer": "Sorge",
           "speak": "забота",
@@ -14183,14 +14183,14 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "festgesetzten",
+            "wusste",
+            "Vater",
             "Starez",
-            "Geld"
+            "fürchtete",
+            "Tages",
+            "wartete",
+            "Ruhm"
           ],
           "answer": "Starez",
           "speak": "старце",
@@ -14203,14 +14203,14 @@
           "answer": "Zusammenkunft",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Echo",
-            "Male",
-            "Fall",
-            "Name",
+            "Vater",
             "Zusammenkunft",
-            "Geld",
-            "Ende",
-            "Grab"
+            "feinen",
+            "gelehrten",
+            "Sorge",
+            "Ruhm",
+            "höflichen",
+            "und so weiter"
           ]
         },
         {
@@ -14228,14 +14228,14 @@
           "answer": "Sorge",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Sorge",
-            "Geld",
-            "Ende",
-            "Grab",
-            "Echo",
-            "Male",
-            "Fall",
-            "Name"
+            "feinen",
+            "Zusammenkunft",
+            "Beleidigungen",
+            "erschien",
+            "Ruhm",
+            "fand statt",
+            "Kongress",
+            "Sorge"
           ]
         }
       ],

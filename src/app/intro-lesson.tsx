@@ -261,7 +261,7 @@ export function IntroLesson({
       ) : null}
 
       {step.kind === "verbs" ? (
-        <LearnVerbs session={session} course={course} />
+        <LearnVerbs session={session} course={course} introduced={introduced} />
       ) : null}
 
       {step.kind === "practice" ? (
@@ -430,10 +430,13 @@ function LearnForms({
         const note = learnNote(session, form, course);
         return (
           <div key={form} className="form-row">
-            <div className="form-hear">
-              <RussianHear text={form} />
-              <button type="button" className="quiet" onClick={() => speak(form)}>Hören</button>
-            </div>
+            <RussianText
+              text={form}
+              introduced={introduced}
+              glossary={course.glossary}
+              showTranslit={false}
+              fadeUnknown={false}
+            />
             {note ? <p className="note">{note}</p> : null}
           </div>
         );
@@ -462,9 +465,11 @@ function LearnForms({
 function LearnVerbs({
   session,
   course,
+  introduced,
 }: {
   session: SessionDef;
   course: Course;
+  introduced: string[];
 }) {
   return (
     <div className="stack">
@@ -472,10 +477,13 @@ function LearnVerbs({
         const note = session.verbNotes?.[verb] ?? learnNote(session, verb, course);
         return (
           <div key={verb} className="form-row">
-            <div className="form-hear">
-              <RussianHear text={verb} />
-              <button type="button" className="quiet" onClick={() => speak(verb)}>Hören</button>
-            </div>
+            <RussianText
+              text={verb}
+              introduced={introduced}
+              glossary={course.glossary}
+              showTranslit={false}
+              fadeUnknown={false}
+            />
             {note ? <p className="note">{note}</p> : null}
           </div>
         );

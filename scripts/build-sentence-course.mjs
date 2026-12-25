@@ -10,7 +10,7 @@ import { book1Lessons } from "./book1-lessons.mjs";
 import { book1LessonWords } from "./book1-lesson-words.mjs";
 import { mergeBook1Glossary } from "./book1-word-notes.mjs";
 import { mergeOpeningGlossary } from "./opening-glossary.mjs";
-import { normalizeKey, pickSentences, sliceSpan, wordsIn } from "./sentence-spans.mjs";
+import { normalizeKey, pickSentences, sentenceSpans, sliceSpan, wordsIn } from "./sentence-spans.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ru = JSON.parse(readFileSync(join(root, "content/ru.json"), "utf8"));
@@ -84,42 +84,103 @@ function unique(items) {
 }
 
 function hash(text) {
-  return [...text].reduce((sum, ch) => sum + ch.charCodeAt(0), 0);
+  let value = 2166136261;
+  for (const ch of text) {
+    value ^= ch.charCodeAt(0);
+    value = Math.imul(value, 16777619);
+  }
+  return value >>> 0;
 }
 
-function pickChoices(answer, pool, seed, count = 8) {
-  const blocked = new Set([answer]);
+const CONTENT_POS = new Set(["Nomen", "Verb", "Adjektiv", "Partizip", "Zahlwort"]);
+const WEAK_LABELS = new Set(["sein", "kann", "einem", "einen", "eine", "weiß", "wird", "bin", "ist", "sind"]);
+
+function overlaps(left, right) {
+  const a = left.toLowerCase();
+  const b = right.toLowerCase();
+  return a === b || a.includes(b) || b.includes(a);
+}
+
+function contentLabel(meaning) {
+  const label = cleanMeaning(meaning);
+  return usefulMeaning(label) ? label : null;
+}
+
+function labelsFromText(text, glossary) {
+  const labels = [];
+  for (const word of wordsIn(text)) {
+    const hit = glossaryHit(glossary, word);
+    if (!hit || !CONTENT_POS.has(hit.pos)) continue;
+    const label = contentLabel(hit.meaning);
+    if (!label || WEAK_LABELS.has(label) || labels.includes(label)) continue;
+    labels.push(label);
+  }
+  return labels;
+}
+
+function lessonTexts(lesson) {
+  const paragraph = paraByNumber(lesson.paragraph);
+  const opening = pickSentences(paragraph, lesson.opening);
+  const more = lesson.more?.length ? pickSentences(paragraph, lesson.more) : [];
+  return {
+    paragraph,
+    source: [...opening, ...more].map((span) => sliceSpan(paragraph, span)).join(" "),
+  };
+}
+
+function nearbyTexts(index) {
+  const lesson = book1Lessons[index];
+  const paragraph = paraByNumber(lesson.paragraph);
+  const used = new Set([...(lesson.opening ?? []), ...(lesson.more ?? [])]);
+  const texts = sentenceSpans(paragraph)
+    .filter((_, sentenceIndex) => !used.has(sentenceIndex))
+    .map((span) => sliceSpan(paragraph, span));
+  for (const neighbor of [book1Lessons[index - 1], book1Lessons[index + 1]]) {
+    if (neighbor) texts.push(lessonTexts(neighbor).source);
+  }
+  const paragraphs = ru.paragraphs.filter((item) => item.book === 1);
+  const at = paragraphs.findIndex((item) => item.id === paragraph.id);
+  for (const neighbor of [paragraphs[at - 1], paragraphs[at + 1]]) {
+    if (neighbor) texts.push(neighbor.text);
+  }
+  return texts;
+}
+
+function pickChoices(answer, lessonPool, nearbyPool, seed, blockedExtra = [], count = 8) {
+  const blocked = [answer, ...blockedExtra];
   const choices = [answer];
-  const ordered = [...pool].sort((a, b) => hash(a + seed) - hash(b + seed));
-  for (const item of ordered) {
-    if (choices.length >= count) break;
-    if (!item || blocked.has(item)) continue;
-    if (choices.some((seen) => seen === item || seen.includes(item) || item.includes(seen))) continue;
-    choices.push(item);
-    blocked.add(item);
-  }
-  const fallback = [
-    "Vater", "Mutter", "Bruder", "Sohn", "Haus", "Stadt", "Kloster", "Diener",
-    "Grab", "Geld", "Kind", "Frau", "Tag", "Jahr", "Wort", "Name",
-  ];
-  for (const item of fallback) {
-    if (choices.length >= count) break;
-    if (blocked.has(item)) continue;
-    choices.push(item);
-    blocked.add(item);
-  }
+  const take = (pool, limit) => {
+    const ordered = [...pool].sort((a, b) => hash(a + seed) - hash(b + seed));
+    let added = 0;
+    for (const item of ordered) {
+      if (choices.length >= count || added >= limit) break;
+      if (!item || blocked.some((block) => overlaps(item, block))) continue;
+      if (choices.some((seen) => overlaps(item, seen))) continue;
+      choices.push(item);
+      blocked.push(item);
+      added += 1;
+    }
+  };
+  const nearbyWanted = nearbyPool.length ? 2 : 0;
+  take(lessonPool, Math.max(0, count - 1 - nearbyWanted));
+  take(nearbyPool, nearbyWanted);
+  take(lessonPool, count);
+  take(nearbyPool, count);
   if (choices.length < count) throw new Error(`Zu wenige Wahlen für ${answer}`);
   const shift = hash(seed) % choices.length;
   return [...choices.slice(shift), ...choices.slice(0, shift)];
 }
 
-const glossary = mergeBook1Glossary(mergeOpeningGlossary(previous.glossary ?? {}));
+function blockedMeanings(glossary, word, answer) {
+  const hit = glossaryHit(glossary, word);
+  const parts = (hit?.meaning ?? "")
+    .split(/[,/:;]/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+  return [answer, hit?.meaning ?? "", ...parts].filter(Boolean);
+}
 
-const meaningPool = unique(
-  Object.values(glossary)
-    .map((item) => cleanMeaning(item.meaning))
-    .filter((item) => usefulMeaning(item)),
-);
+const glossary = mergeBook1Glossary(mergeOpeningGlossary(previous.glossary ?? {}));
 
 const sessions = [];
 for (const [index, lesson] of book1Lessons.entries()) {
@@ -164,6 +225,9 @@ for (const [index, lesson] of book1Lessons.entries()) {
     verbNotes[verb] = `${hit.meaning}. Grundform ${hit.lemma}.`;
   }
 
+  const lessonPool = labelsFromText(sourceText, glossary);
+  const nearbyPool = unique(nearbyTexts(index).flatMap((text) => labelsFromText(text, glossary)))
+    .filter((label) => !lessonPool.includes(label));
   const practiceWords = forms.filter((word) => {
     const meaning = meaningOf(glossary, word);
     return meaning && usefulMeaning(meaning);
@@ -173,7 +237,7 @@ for (const [index, lesson] of book1Lessons.entries()) {
     const meaning = cleanMeaning(meaningOf(glossary, word));
     return {
       promptDe: "Was bedeutet dieses Wort?",
-      choices: pickChoices(meaning, meaningPool, `${day}:${word}`),
+      choices: pickChoices(meaning, lessonPool, nearbyPool, `${day}:${word}`, blockedMeanings(glossary, word, meaning)),
       answer: meaning,
       speak: word,
       text: word,
@@ -197,7 +261,7 @@ for (const [index, lesson] of book1Lessons.entries()) {
       prompt: word,
       answer: meaning,
       question: "Was bedeutet diese Form?",
-      choices: pickChoices(meaning, meaningPool, `review:${day}:${word}`),
+      choices: pickChoices(meaning, lessonPool, nearbyPool, `review:${day}:${word}`, blockedMeanings(glossary, word, meaning)),
     };
   });
 
