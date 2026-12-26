@@ -116,7 +116,7 @@
     },
     "помещика": {
       "lemma": "помещик",
-      "meaning": "Gutsbesitzer, historisches Wort",
+      "meaning": "Gutsbesitzer, Herr eines поместье",
       "pos": "Nomen"
     },
     "братья": {
@@ -201,7 +201,7 @@
     },
     "помещик": {
       "lemma": "помещик",
-      "meaning": "Gutsbesitzer, historisches Wort",
+      "meaning": "Gutsbesitzer, Herr eines поместье",
       "pos": "Nomen"
     },
     "и": {
@@ -271,7 +271,7 @@
     },
     "да": {
       "lemma": "да",
-      "meaning": "ja",
+      "meaning": "ja / und, auch: und sogar",
       "pos": "Partikel"
     },
     "ты": {
@@ -361,7 +361,7 @@
     },
     "городе": {
       "lemma": "город",
-      "meaning": "in der Stadt",
+      "meaning": "in der Stadt, Ortsform",
       "pos": "Nomen"
     },
     "тоже": {
@@ -396,7 +396,7 @@
     },
     "раза": {
       "lemma": "раз",
-      "meaning": "Male",
+      "meaning": "Male, два раза: zweimal",
       "pos": "Nomen"
     },
     "было": {
@@ -426,7 +426,7 @@
     },
     "бегал": {
       "lemma": "бегать",
-      "meaning": "lief",
+      "meaning": "lief, hier: ging immer wieder",
       "pos": "Verb"
     },
     "белье": {
@@ -436,7 +436,7 @@
     },
     "берущий": {
       "lemma": "брать",
-      "meaning": "der nimmt",
+      "meaning": "der nimmt, hier: aufnimmt",
       "pos": "Partizip"
     },
     "благодетеля": {
@@ -481,7 +481,7 @@
     },
     "братьях": {
       "lemma": "брат",
-      "meaning": "Brüdern",
+      "meaning": "Brüdern, Form von брат",
       "pos": "Nomen"
     },
     "брату": {
@@ -491,17 +491,17 @@
     },
     "бросила": {
       "lemma": "бросить",
-      "meaning": "verließ",
+      "meaning": "verließ, ließ zurück",
       "pos": "Verb"
     },
     "бы": {
       "lemma": "бы",
-      "meaning": "würde / wohl",
+      "meaning": "würde / wohl, будто бы: angeblich",
       "pos": "Partikel"
     },
     "бывал": {
       "lemma": "бывать",
-      "meaning": "war / pflegte zu sein",
+      "meaning": "war / pflegte zu sein, nie wieder dort gewesen",
       "pos": "Verb"
     },
     "быть": {
@@ -551,22 +551,22 @@
     },
     "вертеп": {
       "lemma": "вертеп",
-      "meaning": "Lasterhöhle",
+      "meaning": "Lasterhöhle, Ort des Lasters",
       "pos": "Nomen"
     },
     "взялись": {
       "lemma": "взяться",
-      "meaning": "herkamen",
+      "meaning": "herkamen, откуда взялись: woher sie kamen",
       "pos": "Verb"
     },
     "взгляда": {
       "lemma": "взгляд",
-      "meaning": "Blicks",
+      "meaning": "Blicks, с первого взгляда: auf den ersten Blick",
       "pos": "Nomen"
     },
     "взором": {
       "lemma": "взор",
-      "meaning": "Blick",
+      "meaning": "Blick, со светлым взором: mit hellem Blick",
       "pos": "Nomen"
     },
     "взял": {
@@ -576,7 +576,7 @@
     },
     "вид": {
       "lemma": "вид",
-      "meaning": "Aussehen / Eindruck",
+      "meaning": "Aussehen / Eindruck, имел вид: hatte den Anschein",
       "pos": "Nomen"
     },
     "влияние": {
@@ -586,7 +586,7 @@
     },
     "вместе": {
       "lemma": "вместе",
-      "meaning": "zusammen",
+      "meaning": "zusammen, вместе с тем: zugleich",
       "pos": "Adverb"
     },
     "вовсе": {
@@ -596,17 +596,17 @@
     },
     "военным": {
       "lemma": "военный",
-      "meaning": "Militär / Soldat",
+      "meaning": "Militär / Soldat, beim Militär",
       "pos": "Nomen"
     },
     "волю": {
       "lemma": "воля",
-      "meaning": "Willen",
+      "meaning": "Willen, den eigenen Willen",
       "pos": "Nomen"
     },
     "воспитание": {
       "lemma": "воспитание",
-      "meaning": "Erziehung",
+      "meaning": "Erziehung, die Erziehung übernehmen",
       "pos": "Nomen"
     },
     "воспитателем": {
@@ -621,7 +621,7 @@
     },
     "вот": {
       "lemma": "вот",
-      "meaning": "da / siehe",
+      "meaning": "da / siehe, eben zu dieser Zeit",
       "pos": "Partikel"
     },
     "вплоть": {
@@ -631,7 +631,7 @@
     },
     "впоследствии": {
       "lemma": "впоследствии",
-      "meaning": "später",
+      "meaning": "später, erst später",
       "pos": "Adverb"
     },
     "временными": {
@@ -651,7 +651,7 @@
     },
     "всего": {
       "lemma": "всего",
-      "meaning": "insgesamt / nur",
+      "meaning": "insgesamt / nur, всего-то: nur",
       "pos": "Adverb"
     },
     "всем": {
@@ -671,7 +671,7 @@
     },
     "вступил": {
       "lemma": "вступить",
-      "meaning": "trat ein",
+      "meaning": "trat ein, вступил в переписку: begann Briefwechsel",
       "pos": "Verb"
     },
     "вступить": {
@@ -696,7 +696,7 @@
     },
     "вывела": {
       "lemma": "вывести",
-      "meaning": "führte hinaus",
+      "meaning": "führte hinaus, nahm mit",
       "pos": "Verb"
     },
     "выговорив": {
@@ -706,7 +706,7 @@
     },
     "выговорил": {
       "lemma": "выговорить",
-      "meaning": "sprach aus",
+      "meaning": "sprach aus, sagte",
       "pos": "Verb"
     },
     "вымыты": {
@@ -746,12 +746,12 @@
     },
     "главная": {
       "lemma": "главный",
-      "meaning": "wichtigste",
+      "meaning": "wichtigste, Hauptsorge",
       "pos": "Adjektiv"
     },
     "глуп": {
       "lemma": "глупый",
-      "meaning": "dumm",
+      "meaning": "dumm, Form von глупый",
       "pos": "Adjektiv"
     },
     "говорил": {
@@ -771,7 +771,7 @@
     },
     "городке": {
       "lemma": "городок",
-      "meaning": "Städtchen",
+      "meaning": "Städtchen, Form von городок",
       "pos": "Nomen"
     },
     "городок": {
@@ -781,7 +781,7 @@
     },
     "готовился": {
       "lemma": "готовиться",
-      "meaning": "bereitete sich vor",
+      "meaning": "bereitete sich vor, wollte eintreten",
       "pos": "Verb"
     },
     "готовы": {
@@ -806,17 +806,17 @@
     },
     "губернии": {
       "lemma": "губерния",
-      "meaning": "Gouvernement",
+      "meaning": "Gouvernement, Verwaltungsbezirk",
       "pos": "Nomen"
     },
     "губернской": {
       "lemma": "губернский",
-      "meaning": "Gouvernements-",
+      "meaning": "Gouvernements-, von губерния",
       "pos": "Adjektiv"
     },
     "давностью": {
       "lemma": "давность",
-      "meaning": "Länge der Zeit",
+      "meaning": "Länge der Zeit, за давностью лет: nach so vielen Jahren",
       "pos": "Nomen"
     },
     "даже": {
@@ -831,7 +831,7 @@
     },
     "дворян": {
       "lemma": "дворянин",
-      "meaning": "Adligen",
+      "meaning": "Adligen, Form von дворянин",
       "pos": "Nomen"
     },
     "двух": {
@@ -851,7 +851,7 @@
     },
     "делу": {
       "lemma": "дело",
-      "meaning": "Sache / Geschäft",
+      "meaning": "Sache / Geschäft, eine Angelegenheit",
       "pos": "Nomen"
     },
     "денег": {
@@ -861,17 +861,17 @@
     },
     "деньгами": {
       "lemma": "деньги",
-      "meaning": "in Geld",
+      "meaning": "Geld, чистыми деньгами: bares Geld",
       "pos": "Nomen"
     },
     "деньги": {
       "lemma": "деньги",
-      "meaning": "Geld",
+      "meaning": "Geld, на свои деньги: auf eigene Kosten",
       "pos": "Nomen"
     },
     "детских": {
       "lemma": "детский",
-      "meaning": "kindlichen",
+      "meaning": "kindlichen, с детских лет: von Kindheit an",
       "pos": "Adjektiv"
     },
     "для": {
@@ -896,7 +896,7 @@
     },
     "до": {
       "lemma": "до",
-      "meaning": "bis",
+      "meaning": "bis, до того: bis dahin",
       "pos": "Präposition"
     },
     "довольно": {
@@ -931,12 +931,12 @@
     },
     "допустил": {
       "lemma": "допустить",
-      "meaning": "ließ zu",
+      "meaning": "ließ zu, nahm zu sich",
       "pos": "Verb"
     },
     "допустить": {
       "lemma": "допустить",
-      "meaning": "zulassen",
+      "meaning": "zulassen, als Novize aufnehmen",
       "pos": "Verb"
     },
     "друг": {
@@ -1006,7 +1006,7 @@
     },
     "жизни": {
       "lemma": "жизнь",
-      "meaning": "Lebens",
+      "meaning": "Lebens, в первый раз в жизни: zum ersten Mal im Leben",
       "pos": "Nomen"
     },
     "жизнь": {
@@ -1021,17 +1021,17 @@
     },
     "за": {
       "lemma": "за",
-      "meaning": "für / hinter",
+      "meaning": "für / hinter, не за деньгами: nicht wegen des Geldes",
       "pos": "Präposition"
     },
     "забота": {
       "lemma": "забота",
-      "meaning": "Sorge",
+      "meaning": "Sorge, Hauptsorge",
       "pos": "Nomen"
     },
     "завернула": {
       "lemma": "завернуть",
-      "meaning": "wickelte",
+      "meaning": "wickelte, wickelte ein",
       "pos": "Verb"
     },
     "завещании": {
@@ -1041,7 +1041,7 @@
     },
     "заехал": {
       "lemma": "заехать",
-      "meaning": "kam / fuhr hin",
+      "meaning": "kam hin, war hingefahren",
       "pos": "Verb"
     },
     "заметив": {
@@ -1051,17 +1051,17 @@
     },
     "запамятовал": {
       "lemma": "запамятовать",
-      "meaning": "vergaß",
+      "meaning": "vergaß, altertümlich für забыл",
       "pos": "Verb"
     },
     "засыпали": {
       "lemma": "засыпать",
-      "meaning": "zuschütteten",
+      "meaning": "zuschütteten, das Grab zuschütteten",
       "pos": "Verb"
     },
     "затвориться": {
       "lemma": "затвориться",
-      "meaning": "sich einschließen",
+      "meaning": "sich einschließen, im Kloster bleiben",
       "pos": "Verb"
     },
     "затем": {
@@ -1071,12 +1071,12 @@
     },
     "затеявшим": {
       "lemma": "затеять",
-      "meaning": "der angezettelt hatte",
+      "meaning": "der angezettelt hatte, den Streit begonnen",
       "pos": "Partizip"
     },
     "здоровьем": {
       "lemma": "здоровье",
-      "meaning": "Gesundheit",
+      "meaning": "Gesundheit, Form nach пышущий",
       "pos": "Nomen"
     },
     "знатного": {
@@ -1121,7 +1121,7 @@
     },
     "имевшая": {
       "lemma": "иметь",
-      "meaning": "die hatte",
+      "meaning": "die hatte, die Einfluss hatte",
       "pos": "Partizip"
     },
     "имеет": {
@@ -1136,7 +1136,7 @@
     },
     "имущества": {
       "lemma": "имущество",
-      "meaning": "Vermögens",
+      "meaning": "Vermögens, Form von имущество",
       "pos": "Nomen"
     },
     "иногда": {
@@ -1146,7 +1146,7 @@
     },
     "иск": {
       "lemma": "иск",
-      "meaning": "Klage",
+      "meaning": "Klage, Gerichtsprozess",
       "pos": "Nomen"
     },
     "истрачены": {
@@ -1191,7 +1191,7 @@
     },
     "касавшемуся": {
       "lemma": "касаться",
-      "meaning": "der betraf",
+      "meaning": "der betraf, Form von касаться",
       "pos": "Partizip"
     },
     "квартиру": {
@@ -1211,7 +1211,7 @@
     },
     "компании": {
       "lemma": "компания",
-      "meaning": "Gesellschaft",
+      "meaning": "Gesellschaft, в компании: in Begleitung",
       "pos": "Nomen"
     },
     "кому": {
@@ -1236,17 +1236,17 @@
     },
     "кончил": {
       "lemma": "кончить",
-      "meaning": "beendete",
+      "meaning": "beendete, das Gymnasium nicht beendet",
       "pos": "Verb"
     },
     "кончине": {
       "lemma": "кончина",
-      "meaning": "Tod / Ende",
+      "meaning": "Tod, hier das Lebensende",
       "pos": "Nomen"
     },
     "кончины": {
       "lemma": "кончина",
-      "meaning": "Todes",
+      "meaning": "Todes, Form von кончина",
       "pos": "Nomen"
     },
     "которого": {
@@ -1286,7 +1286,7 @@
     },
     "краснощекий": {
       "lemma": "краснощекий",
-      "meaning": "rotwangig",
+      "meaning": "rotwangig, красный + щека",
       "pos": "Adjektiv"
     },
     "лично": {
@@ -1296,12 +1296,12 @@
     },
     "лучше": {
       "lemma": "лучше",
-      "meaning": "besser",
+      "meaning": "besser, как не надо лучше: so gut wie möglich",
       "pos": "Adverb"
     },
     "маленький": {
       "lemma": "маленький",
-      "meaning": "kleiner",
+      "meaning": "kleiner, самый маленький: der kleinste",
       "pos": "Adjektiv"
     },
     "малыми": {
@@ -1311,7 +1311,7 @@
     },
     "малюткам": {
       "lemma": "малютка",
-      "meaning": "Kleinen / Kleinkindern",
+      "meaning": "Kleinen, den Kindern",
       "pos": "Nomen"
     },
     "матери": {
@@ -1321,12 +1321,12 @@
     },
     "между": {
       "lemma": "между",
-      "meaning": "zwischen",
+      "meaning": "zwischen, между тем: indessen",
       "pos": "Präposition"
     },
     "мелкоподрядному": {
       "lemma": "мелкоподрядный",
-      "meaning": "kleinen Liefer-",
+      "meaning": "kleinen Liefergeschäfts, мелко + подряд",
       "pos": "Adjektiv"
     },
     "менее": {
@@ -1356,7 +1356,7 @@
     },
     "мигом": {
       "lemma": "мигом",
-      "meaning": "im Nu",
+      "meaning": "im Nu, sofort",
       "pos": "Adverb"
     },
     "мистик": {
@@ -1456,12 +1456,12 @@
     },
     "надо": {
       "lemma": "надо",
-      "meaning": "man muss",
+      "meaning": "man muss, как не надо лучше: so gut wie möglich",
       "pos": "Adverb"
     },
     "назад": {
       "lemma": "назад",
-      "meaning": "zurück / vor",
+      "meaning": "zurück, лет назад: vor ... Jahren",
       "pos": "Adverb"
     },
     "наконец": {
@@ -1516,7 +1516,7 @@
     },
     "недомолвок": {
       "lemma": "недомолвка",
-      "meaning": "Andeutungen / Verschweigen",
+      "meaning": "Andeutungen / Verschweigen, hochmütiges Schweigen",
       "pos": "Nomen"
     },
     "недоумении": {
@@ -1531,7 +1531,7 @@
     },
     "некому": {
       "lemma": "некого",
-      "meaning": "niemand",
+      "meaning": "niemand, некому было: es gab niemanden",
       "pos": "Pronomen"
     },
     "некотором": {
@@ -1556,17 +1556,17 @@
     },
     "несправедливостью": {
       "lemma": "несправедливость",
-      "meaning": "Ungerechtigkeit",
+      "meaning": "Ungerechtigkeit, höchst ungerecht",
       "pos": "Nomen"
     },
     "нестройного": {
       "lemma": "нестройный",
-      "meaning": "ungeordneten",
+      "meaning": "ungeordneten, zerstrittenen",
       "pos": "Adjektiv"
     },
     "ни": {
       "lemma": "ни",
-      "meaning": "auch nicht / auch immer",
+      "meaning": "auch nicht, ни с чем: mit nichts",
       "pos": "Partikel"
     },
     "никогда": {
@@ -1596,7 +1596,7 @@
     },
     "норовил": {
       "lemma": "норовить",
-      "meaning": "trachtete",
+      "meaning": "trachtete, suchte zu werden",
       "pos": "Verb"
     },
     "нужно": {
@@ -1631,12 +1631,12 @@
     },
     "одни": {
       "lemma": "один",
-      "meaning": "nur / allein",
+      "meaning": "nur / allein, одни эти: nur diese",
       "pos": "Zahlwort"
     },
     "обнаружилось": {
       "lemma": "обнаружиться",
-      "meaning": "es stellte sich heraus",
+      "meaning": "es stellte sich heraus, es zeigte sich",
       "pos": "Verb"
     },
     "обоим": {
@@ -1646,17 +1646,17 @@
     },
     "обратил": {
       "lemma": "обратить",
-      "meaning": "verwandelte",
+      "meaning": "verwandelte, обратил в: machte zu",
       "pos": "Verb"
     },
     "обретения": {
       "lemma": "обретение",
-      "meaning": "Auffindung",
+      "meaning": "Auffindung, nach dem Finden des Grabes",
       "pos": "Nomen"
     },
     "обрюзг": {
       "lemma": "обрюзгнуть",
-      "meaning": "wurde aufgedunsen",
+      "meaning": "wurde aufgedunsen, war aufgedunsen",
       "pos": "Verb"
     },
     "обучение": {
@@ -1686,7 +1686,7 @@
     },
     "объяснилось": {
       "lemma": "объясниться",
-      "meaning": "es klärte sich",
+      "meaning": "es klärte sich, stellte sich heraus",
       "pos": "Verb"
     },
     "однако": {
@@ -1696,7 +1696,7 @@
     },
     "одним": {
       "lemma": "один",
-      "meaning": "einem",
+      "meaning": "einem, по одним: nach den einen",
       "pos": "Zahlwort"
     },
     "одному": {
@@ -1716,7 +1716,7 @@
     },
     "особу": {
       "lemma": "особа",
-      "meaning": "Person",
+      "meaning": "Person, junge Person",
       "pos": "Nomen"
     },
     "оставив": {
@@ -1751,7 +1751,7 @@
     },
     "отроду": {
       "lemma": "отроду",
-      "meaning": "zeitlebens / von Geburt",
+      "meaning": "von Geburt, в первый раз отроду: zum ersten Mal im Leben",
       "pos": "Adverb"
     },
     "отца": {
@@ -1776,7 +1776,7 @@
     },
     "офицером": {
       "lemma": "офицер",
-      "meaning": "Offizier",
+      "meaning": "Offizier, обер-офицером: als Oberoffizier",
       "pos": "Nomen"
     },
     "очень": {
@@ -1786,7 +1786,7 @@
     },
     "очутившись": {
       "lemma": "очутиться",
-      "meaning": "als er sich wiederfand",
+      "meaning": "als er sich wiederfand, als er hinkam",
       "pos": "Verb"
     },
     "павловичем": {
@@ -1806,12 +1806,12 @@
     },
     "первого": {
       "lemma": "первый",
-      "meaning": "ersten",
+      "meaning": "ersten, в первый раз / с первого разу",
       "pos": "Zahlwort"
     },
     "перейду": {
       "lemma": "перейти",
-      "meaning": "ich gehe über",
+      "meaning": "ich gehe über, zum nächsten Thema",
       "pos": "Verb"
     },
     "перебрал": {
@@ -1821,12 +1821,12 @@
     },
     "переменить": {
       "lemma": "переменить",
-      "meaning": "wechseln",
+      "meaning": "wechseln, das Hemd wechseln",
       "pos": "Verb"
     },
     "переписку": {
       "lemma": "переписка",
-      "meaning": "Briefwechsel",
+      "meaning": "Briefwechsel, in Briefwechsel treten",
       "pos": "Nomen"
     },
     "петрович": {
@@ -1856,7 +1856,7 @@
     },
     "погибавшим": {
       "lemma": "погибать",
-      "meaning": "zugrunde gehenden",
+      "meaning": "zugrunde gehenden, von Armut",
       "pos": "Partizip"
     },
     "подачками": {
@@ -1881,7 +1881,7 @@
     },
     "позаботься": {
       "lemma": "позаботиться",
-      "meaning": "hätte sich gekümmert",
+      "meaning": "kümmere dich, не позаботься: hätte er sich nicht gekümmert",
       "pos": "Verb"
     },
     "пока": {
@@ -1901,7 +1901,7 @@
     },
     "полчаса": {
       "lemma": "полчаса",
-      "meaning": "halbe Stunde",
+      "meaning": "halbe Stunde, пол + час",
       "pos": "Nomen"
     },
     "полюбил": {
@@ -1926,7 +1926,7 @@
     },
     "поступить": {
       "lemma": "поступить",
-      "meaning": "eintreten",
+      "meaning": "eintreten, ins Kloster eintreten",
       "pos": "Verb"
     },
     "потеряв": {
@@ -1951,7 +1951,7 @@
     },
     "пощечину": {
       "lemma": "пощечина",
-      "meaning": "Ohrfeige",
+      "meaning": "Ohrfeige, Schlag ins Gesicht",
       "pos": "Nomen"
     },
     "появился": {
@@ -1976,7 +1976,7 @@
     },
     "представлялось": {
       "lemma": "представляться",
-      "meaning": "erschien",
+      "meaning": "erschien, stand ihm vor Augen",
       "pos": "Verb"
     },
     "прежде": {
@@ -1991,7 +1991,7 @@
     },
     "привязал": {
       "lemma": "привязать",
-      "meaning": "band / gewann",
+      "meaning": "gewann, привязал к себе: gewann für sich",
       "pos": "Verb"
     },
     "приглядываясь": {
@@ -2011,12 +2011,12 @@
     },
     "приезжал": {
       "lemma": "приезжать",
-      "meaning": "kam an",
+      "meaning": "kam an, war gekommen",
       "pos": "Verb"
     },
     "приживальщики": {
       "lemma": "приживальщик",
-      "meaning": "Schmarotzer / Kostgänger",
+      "meaning": "Schmarotzer / Kostgänger, wer sich durchfüttern lässt",
       "pos": "Nomen"
     },
     "приключившейся": {
@@ -2051,27 +2051,27 @@
     },
     "проживал": {
       "lemma": "проживать",
-      "meaning": "lebte / wohnte",
+      "meaning": "lebte / wohnte, schon seit einem Jahr",
       "pos": "Verb"
     },
     "происходил": {
       "lemma": "происходить",
-      "meaning": "stammte",
+      "meaning": "stammte, происходил из: stammte aus",
       "pos": "Verb"
     },
     "промолвил": {
       "lemma": "промолвить",
-      "meaning": "sagte",
+      "meaning": "sagte, erwiderte",
       "pos": "Verb"
     },
     "проч": {
       "lemma": "прочее",
-      "meaning": "und so weiter",
+      "meaning": "und so weiter, и проч.",
       "pos": "Nomen"
     },
     "прямо": {
       "lemma": "прямо",
-      "meaning": "direkt",
+      "meaning": "direkt, ohne Umschweife",
       "pos": "Adverb"
     },
     "пусть": {
@@ -2081,12 +2081,12 @@
     },
     "пышущий": {
       "lemma": "пыхать",
-      "meaning": "strotzend",
+      "meaning": "strotzend, пышущий здоровьем: strotzend vor Gesundheit",
       "pos": "Partizip"
     },
     "раз": {
       "lemma": "раз",
-      "meaning": "Mal",
+      "meaning": "Mal, в первый раз: zum ersten Mal",
       "pos": "Nomen"
     },
     "развратный": {
@@ -2096,12 +2096,12 @@
     },
     "разыскивает": {
       "lemma": "разыскивать",
-      "meaning": "sucht",
+      "meaning": "sucht, sucht nach",
       "pos": "Verb"
     },
     "ранней": {
       "lemma": "ранний",
-      "meaning": "frühen",
+      "meaning": "frühen, в самой ранней юности: in frühester Jugend",
       "pos": "Adjektiv"
     },
     "раскошеливается": {
@@ -2126,7 +2126,7 @@
     },
     "решительно": {
       "lemma": "решительно",
-      "meaning": "geradezu",
+      "meaning": "geradezu, völlig",
       "pos": "Adverb"
     },
     "ровно": {
@@ -2136,7 +2136,7 @@
     },
     "рода": {
       "lemma": "род",
-      "meaning": "Geschlechts",
+      "meaning": "Geschlechts, Herkunft der Familie",
       "pos": "Nomen"
     },
     "роману": {
@@ -2156,12 +2156,12 @@
     },
     "рубашонку": {
       "lemma": "рубашонка",
-      "meaning": "Hemdchen",
+      "meaning": "Hemdchen, Verkleinerung von рубашка",
       "pos": "Nomen"
     },
     "руках": {
       "lemma": "рука",
-      "meaning": "Händen",
+      "meaning": "Händen, на руках: in der Obhut",
       "pos": "Nomen"
     },
     "с": {
@@ -2176,7 +2176,7 @@
     },
     "самая": {
       "lemma": "самый",
-      "meaning": "die wichtigste / selbst",
+      "meaning": "die wichtigste / selbst, самая главная: die wichtigste",
       "pos": "Pronomen"
     },
     "самое": {
@@ -2186,7 +2186,7 @@
     },
     "самой": {
       "lemma": "самый",
-      "meaning": "derselben / eigenen",
+      "meaning": "derselben / eigenen, самой ранней: der frühesten",
       "pos": "Pronomen"
     },
     "самому": {
@@ -2196,12 +2196,12 @@
     },
     "самый": {
       "lemma": "самый",
-      "meaning": "selbst / der ...ste",
+      "meaning": "selbst / der ...ste, самый маленький: der kleinste",
       "pos": "Pronomen"
     },
     "самых": {
       "lemma": "самый",
-      "meaning": "frühesten / selbst",
+      "meaning": "frühesten / selbst, с самых детских лет: von frühester Kindheit",
       "pos": "Pronomen"
     },
     "сбежала": {
@@ -2216,7 +2216,7 @@
     },
     "свидание": {
       "lemma": "свидание",
-      "meaning": "Zusammenkunft",
+      "meaning": "Zusammenkunft, Wiedersehen",
       "pos": "Nomen"
     },
     "свидании": {
@@ -2261,7 +2261,7 @@
     },
     "свысока": {
       "lemma": "свысока",
-      "meaning": "von oben herab",
+      "meaning": "von oben herab, hochmütig",
       "pos": "Adverb"
     },
     "сделала": {
@@ -2286,12 +2286,12 @@
     },
     "семейная": {
       "lemma": "семейный",
-      "meaning": "Familien-",
+      "meaning": "Familien-, Familientreffen",
       "pos": "Adjektiv"
     },
     "семейства": {
       "lemma": "семейство",
-      "meaning": "Familie",
+      "meaning": "Familie, Form von семейство",
       "pos": "Nomen"
     },
     "семействе": {
@@ -2301,7 +2301,7 @@
     },
     "семинаристом": {
       "lemma": "семинарист",
-      "meaning": "Seminaristen",
+      "meaning": "Seminaristen, Form nach с",
       "pos": "Nomen"
     },
     "сентиментален": {
@@ -2331,7 +2331,7 @@
     },
     "славу": {
       "lemma": "слава",
-      "meaning": "Ruhm",
+      "meaning": "Ruhm, um seinen Ruf",
       "pos": "Nomen"
     },
     "слезами": {
@@ -2351,7 +2351,7 @@
     },
     "случаю": {
       "lemma": "случай",
-      "meaning": "Fall / Anlass",
+      "meaning": "Fall / Anlass, по случаю: wegen",
       "pos": "Nomen"
     },
     "случаях": {
@@ -2376,7 +2376,7 @@
     },
     "совершеннолетия": {
       "lemma": "совершеннолетие",
-      "meaning": "Volljährigkeit",
+      "meaning": "Volljährigkeit, совершить + лет",
       "pos": "Nomen"
     },
     "совсем": {
@@ -2391,7 +2391,7 @@
     },
     "состоялось": {
       "lemma": "состояться",
-      "meaning": "fand statt",
+      "meaning": "fand statt, kam zustande",
       "pos": "Verb"
     },
     "сосчитать": {
@@ -2401,7 +2401,7 @@
     },
     "сошлась": {
       "lemma": "сойтись",
-      "meaning": "kam zusammen",
+      "meaning": "kam zusammen, traf sich",
       "pos": "Verb"
     },
     "списавшись": {
@@ -2411,22 +2411,22 @@
     },
     "спустя": {
       "lemma": "спустя",
-      "meaning": "später",
+      "meaning": "später, три года спустя: drei Jahre später",
       "pos": "Präposition"
     },
     "ссору": {
       "lemma": "ссора",
-      "meaning": "Streit",
+      "meaning": "Streit, großen Streit",
       "pos": "Nomen"
     },
     "сыновьях": {
       "lemma": "сын",
-      "meaning": "Söhnen",
+      "meaning": "Söhnen, Form von сын",
       "pos": "Nomen"
     },
     "ста": {
       "lemma": "сто",
-      "meaning": "hundert",
+      "meaning": "hundert, Form von сто",
       "pos": "Zahlwort"
     },
     "старце": {
@@ -2461,12 +2461,12 @@
     },
     "столам": {
       "lemma": "стол",
-      "meaning": "Tischen",
+      "meaning": "Tischen, по чужим столам: an fremden Tischen",
       "pos": "Nomen"
     },
     "считали": {
       "lemma": "считать",
-      "meaning": "hielten",
+      "meaning": "hielten, считали за: hielten für",
       "pos": "Verb"
     },
     "так": {
@@ -2496,7 +2496,7 @@
     },
     "тени": {
       "lemma": "тень",
-      "meaning": "Schatten",
+      "meaning": "Schatten, nur ein Schatten davon",
       "pos": "Nomen"
     },
     "темной": {
@@ -2576,7 +2576,7 @@
     },
     "трепетал": {
       "lemma": "трепетать",
-      "meaning": "zitterte",
+      "meaning": "zitterte, zitterte um ihn",
       "pos": "Verb"
     },
     "тринадцать": {
@@ -2666,7 +2666,7 @@
     },
     "указать": {
       "lemma": "указать",
-      "meaning": "zeigen",
+      "meaning": "zeigen, den Ort zeigen",
       "pos": "Verb"
     },
     "умер": {
@@ -2686,12 +2686,12 @@
     },
     "ученого": {
       "lemma": "ученый",
-      "meaning": "gelehrten",
+      "meaning": "gelehrten, des gelehrten Atheisten",
       "pos": "Adjektiv"
     },
     "учителем": {
       "lemma": "учитель",
-      "meaning": "Lehrer",
+      "meaning": "Lehrer, Form nach с",
       "pos": "Nomen"
     },
     "фанатик": {
@@ -2716,7 +2716,7 @@
     },
     "формальный": {
       "lemma": "формальный",
-      "meaning": "förmlichen",
+      "meaning": "förmlichen, формальный иск: förmliche Klage",
       "pos": "Adjektiv"
     },
     "характерная": {
@@ -2751,7 +2751,7 @@
     },
     "чем": {
       "lemma": "что",
-      "meaning": "was / als",
+      "meaning": "was / als, ни с чем: mit nichts",
       "pos": "Pronomen"
     },
     "черта": {
@@ -2771,7 +2771,7 @@
     },
     "чистыми": {
       "lemma": "чистый",
-      "meaning": "baren / reinen",
+      "meaning": "bar, чистыми деньгами: in bar",
       "pos": "Adjektiv"
     },
     "членов": {
@@ -2806,17 +2806,17 @@
     },
     "чужим": {
       "lemma": "чужой",
-      "meaning": "fremden",
+      "meaning": "fremden, по чужим столам: an fremden Tischen",
       "pos": "Adjektiv"
     },
     "чьи": {
       "lemma": "чей",
-      "meaning": "wessen",
+      "meaning": "wessen, на чьи средства: auf wessen Kosten",
       "pos": "Pronomen"
     },
     "шел": {
       "lemma": "идти",
-      "meaning": "ging / lief",
+      "meaning": "war im Lebensjahr, Form von идти",
       "pos": "Verb"
     },
     "эксплуатировать": {
@@ -2946,12 +2946,12 @@
     },
     "трехлетнего": {
       "lemma": "трехлетний",
-      "meaning": "dreijährigen",
+      "meaning": "dreijährigen, три + лет",
       "pos": "Adjektiv"
     },
     "мальчика": {
       "lemma": "мальчик",
-      "meaning": "Jungen",
+      "meaning": "Jungen, Form von мальчик",
       "pos": "Nomen"
     },
     "григорий": {
@@ -2966,17 +2966,17 @@
     },
     "лакей": {
       "lemma": "лакей",
-      "meaning": "Diener",
+      "meaning": "Diener, hier Grigori",
       "pos": "Nomen"
     },
     "попечение": {
       "lemma": "попечение",
-      "meaning": "Obhut",
+      "meaning": "Obhut, на попечение: in Obhut",
       "pos": "Nomen"
     },
     "родила": {
       "lemma": "родить",
-      "meaning": "gebar",
+      "meaning": "gebar, Form von родить",
       "pos": "Verb"
     },
     "ивана": {
@@ -2986,7 +2986,7 @@
     },
     "лет": {
       "lemma": "год",
-      "meaning": "Jahre, Altersangabe",
+      "meaning": "Jahre, Altersangabe, von год",
       "pos": "Nomen"
     },
     "год": {
@@ -2996,22 +2996,22 @@
     },
     "двадцать": {
       "lemma": "двадцать",
-      "meaning": "zwanzig",
+      "meaning": "zwanzig, Altersangabe",
       "pos": "Zahlwort"
     },
     "четвертый": {
       "lemma": "четвертый",
-      "meaning": "vierter",
+      "meaning": "vierter, двадцать четвертый: vierundzwanzigster",
       "pos": "Zahlwort"
     },
     "восьмой": {
       "lemma": "восьмой",
-      "meaning": "achter",
+      "meaning": "achter, двадцать восьмой: achtundzwanzigster",
       "pos": "Zahlwort"
     },
     "нет": {
       "lemma": "нет",
-      "meaning": "es gibt nicht / kein",
+      "meaning": "es gibt nicht / kein, там нет: dort gibt es keine",
       "pos": "Partikel"
     },
     "ничего": {
@@ -3021,12 +3021,12 @@
     },
     "есть": {
       "lemma": "есть",
-      "meaning": "es gibt / ist vorhanden",
+      "meaning": "es gibt, может быть: vielleicht",
       "pos": "Verb"
     },
     "оказалось": {
       "lemma": "оказаться",
-      "meaning": "es stellte sich heraus / es fanden sich",
+      "meaning": "es stellte sich heraus, hier: es fanden sich",
       "pos": "Verb"
     },
     "тысяч": {
@@ -3086,12 +3086,12 @@
     },
     "детей": {
       "lemma": "дети",
-      "meaning": "Kinder",
+      "meaning": "Kinder, Form von дети",
       "pos": "Nomen"
     },
     "обоих": {
       "lemma": "оба",
-      "meaning": "beide",
+      "meaning": "beide, Form von оба",
       "pos": "Zahlwort"
     },
     "младшего": {
@@ -3106,12 +3106,12 @@
     },
     "просьбе": {
       "lemma": "просьба",
-      "meaning": "Bitte",
+      "meaning": "Bitte, auf Bitte des Bruders",
       "pos": "Nomen"
     },
     "посредника": {
       "lemma": "посредник",
-      "meaning": "Vermittler",
+      "meaning": "Vermittler, Mittelsmann",
       "pos": "Nomen"
     },
     "монастыре": {
@@ -3131,22 +3131,22 @@
     },
     "родное": {
       "lemma": "родной",
-      "meaning": "eigenes / verwandtes",
+      "meaning": "eigenes / verwandtes, как родное дитя: wie ein eigenes Kind",
       "pos": "Adjektiv"
     },
     "дитя": {
       "lemma": "дитя",
-      "meaning": "Kind",
+      "meaning": "Kind, родное дитя: eigenes Kind",
       "pos": "Nomen"
     },
     "средства": {
       "lemma": "средство",
-      "meaning": "Mittel; на чьи средства: auf wessen Kosten",
+      "meaning": "Mittel, на чьи средства: auf wessen Kosten",
       "pos": "Nomen"
     },
     "заботился": {
       "lemma": "заботиться",
-      "meaning": "kümmerte sich",
+      "meaning": "kümmerte sich, fragte nicht danach",
       "pos": "Verb"
     },
     "могилу": {
@@ -3156,7 +3156,7 @@
     },
     "могилку": {
       "lemma": "могилка",
-      "meaning": "kleines Grab",
+      "meaning": "kleines Grab, Verkleinerung von могила",
       "pos": "Nomen"
     },
     "кладбище": {
@@ -3171,7 +3171,7 @@
     },
     "крючьев": {
       "lemma": "крюк",
-      "meaning": "Haken, Mehrzahl Genitiv",
+      "meaning": "Feuerhaken, Mehrzahl von крюк",
       "pos": "Nomen"
     },
     "старец": {
@@ -3186,37 +3186,37 @@
     },
     "девятнадцатилетний": {
       "lemma": "девятнадцатилетний",
-      "meaning": "neunzehnjährig",
+      "meaning": "neunzehnjährig, девятнадцать + лет",
       "pos": "Adjektiv"
     },
     "курса": {
       "lemma": "курс",
-      "meaning": "Kurs / Lehrgang",
+      "meaning": "Kurs / Lehrgang, die Schulzeit",
       "pos": "Nomen"
     },
     "шестидесяти": {
       "lemma": "шестьдесят",
-      "meaning": "sechzig",
+      "meaning": "sechzig, лет шестидесяти пяти: etwa fünfundsechzig",
       "pos": "Zahlwort"
     },
     "пяти": {
       "lemma": "пять",
-      "meaning": "fünf",
+      "meaning": "fünf, шестидесяти пяти: fünfundsechzig",
       "pos": "Zahlwort"
     },
     "келье": {
       "lemma": "келья",
-      "meaning": "Zelle, Ortsform",
+      "meaning": "Zelle, Ortsform, Klosterzelle",
       "pos": "Nomen"
     },
     "сходка": {
       "lemma": "сходка",
-      "meaning": "Zusammenkunft",
+      "meaning": "Zusammenkunft, Familientreffen",
       "pos": "Nomen"
     },
     "смутился": {
       "lemma": "смутиться",
-      "meaning": "wurde bestürzt",
+      "meaning": "wurde bestürzt, war bestürzt",
       "pos": "Verb"
     },
     "зосима": {
@@ -3236,7 +3236,7 @@
     },
     "автора": {
       "lemma": "автор",
-      "meaning": "Autors",
+      "meaning": "Autors, Form von автор",
       "pos": "Nomen"
     },
     "аделаидой": {
@@ -3266,37 +3266,37 @@
     },
     "атеиста": {
       "lemma": "атеист",
-      "meaning": "Atheisten",
+      "meaning": "Atheisten, Form von атеист",
       "pos": "Nomen"
     },
     "беглянки": {
       "lemma": "беглянка",
-      "meaning": "Flüchtigen / Entlaufenen",
+      "meaning": "Flüchtigen / Entlaufenen, der davongelaufenen Frau",
       "pos": "Nomen"
     },
     "бедно": {
       "lemma": "бедно",
-      "meaning": "ärmlich",
+      "meaning": "ärmlich, бедно развитая: dürftig entwickelt",
       "pos": "Adverb"
     },
     "бестолковейших": {
       "lemma": "бестолковый",
-      "meaning": "konfusesten",
+      "meaning": "konfusesten, ohne klaren Verstand",
       "pos": "Adjektiv"
     },
     "бестолкового": {
       "lemma": "бестолковый",
-      "meaning": "konfusen",
+      "meaning": "konfusen, ohne klaren Verstand",
       "pos": "Adjektiv"
     },
     "бестолковых": {
       "lemma": "бестолковый",
-      "meaning": "konfusen",
+      "meaning": "konfusen, ohne klaren Verstand",
       "pos": "Adjektiv"
     },
     "благодетельница": {
       "lemma": "благодетельница",
-      "meaning": "Wohltäterin",
+      "meaning": "Wohltäterin, die Wohltäterin der Mutter",
       "pos": "Nomen"
     },
     "бледный": {
@@ -3306,7 +3306,7 @@
     },
     "ближе": {
       "lemma": "близко",
-      "meaning": "näher",
+      "meaning": "näher, enger",
       "pos": "Adverb"
     },
     "болезненная": {
@@ -3316,7 +3316,7 @@
     },
     "больше": {
       "lemma": "больше",
-      "meaning": "mehr",
+      "meaning": "mehr, больше ничего: weiter nichts",
       "pos": "Adverb"
     },
     "брак": {
@@ -3326,17 +3326,17 @@
     },
     "братьев": {
       "lemma": "брат",
-      "meaning": "Brüder",
+      "meaning": "Brüder, Form von брат",
       "pos": "Nomen"
     },
     "бросил": {
       "lemma": "бросить",
-      "meaning": "ließ / warf",
+      "meaning": "ließ, hier: vernachlässigte",
       "pos": "Verb"
     },
     "брызгался": {
       "lemma": "брызгаться",
-      "meaning": "spritzte",
+      "meaning": "spritzte, брызгался слюной: sprühte Speichel",
       "pos": "Verb"
     },
     "будет": {
@@ -3346,37 +3346,37 @@
     },
     "будто": {
       "lemma": "будто",
-      "meaning": "als ob",
+      "meaning": "als ob, будто бы: angeblich",
       "pos": "Konjunktion"
     },
     "быстротой": {
       "lemma": "быстрота",
-      "meaning": "Schnelligkeit",
+      "meaning": "Schnelligkeit, Form von быстрота",
       "pos": "Nomen"
     },
     "взбрело": {
       "lemma": "взбрести",
-      "meaning": "kam in den Sinn",
+      "meaning": "kam in den Sinn, взбрело в голову: fiel ihm ein",
       "pos": "Verb"
     },
     "взять": {
       "lemma": "взять",
-      "meaning": "nehmen",
+      "meaning": "nehmen, hier: übernehmen",
       "pos": "Verb"
     },
     "во": {
       "lemma": "в",
-      "meaning": "in",
+      "meaning": "in, Form von в",
       "pos": "Präposition"
     },
     "водворяется": {
       "lemma": "водворяться",
-      "meaning": "setzt sich fest",
+      "meaning": "setzt sich fest, breitet sich aus",
       "pos": "Verb"
     },
     "возросли": {
       "lemma": "возрасти",
-      "meaning": "wuchsen an",
+      "meaning": "wuchsen an, durch Zinsen",
       "pos": "Verb"
     },
     "воли": {
@@ -3386,7 +3386,7 @@
     },
     "воротился": {
       "lemma": "воротиться",
-      "meaning": "kehrte zurück",
+      "meaning": "kehrte zurück, Form von воротиться",
       "pos": "Verb"
     },
     "восемь": {
@@ -3396,12 +3396,12 @@
     },
     "воспитал": {
       "lemma": "воспитать",
-      "meaning": "erzog",
+      "meaning": "erzog, zog auf",
       "pos": "Verb"
     },
     "воспитательница": {
       "lemma": "воспитательница",
-      "meaning": "Erzieherin",
+      "meaning": "Erzieherin, die Erzieherin der Mutter",
       "pos": "Nomen"
     },
     "воспоминание": {
@@ -3411,12 +3411,12 @@
     },
     "впечатление": {
       "lemma": "впечатление",
-      "meaning": "Eindruck",
+      "meaning": "Eindruck, произвел впечатление",
       "pos": "Nomen"
     },
     "вполне": {
       "lemma": "вполне",
-      "meaning": "völlig",
+      "meaning": "völlig, vollständig",
       "pos": "Adverb"
     },
     "впрочем": {
@@ -3436,12 +3436,12 @@
     },
     "встречающийся": {
       "lemma": "встречаться",
-      "meaning": "vorkommender",
+      "meaning": "vorkommender, Form von встречаться",
       "pos": "Partizip"
     },
     "всяком": {
       "lemma": "всякий",
-      "meaning": "jedem",
+      "meaning": "jedem, во всяком случае: jedenfalls",
       "pos": "Pronomen"
     },
     "вы": {
@@ -3451,12 +3451,12 @@
     },
     "высоко": {
       "lemma": "высоко",
-      "meaning": "hoch",
+      "meaning": "hoch, hochachten",
       "pos": "Adverb"
     },
     "вышел": {
       "lemma": "выйти",
-      "meaning": "ging hinaus / kam heraus",
+      "meaning": "ging hinaus, вышел из себя: geriet außer sich",
       "pos": "Verb"
     },
     "генеральшей": {
@@ -3466,7 +3466,7 @@
     },
     "главным": {
       "lemma": "главный",
-      "meaning": "hauptsächlichen",
+      "meaning": "hauptsächlichen, главным наследником: Haupterben",
       "pos": "Adjektiv"
     },
     "глупенькому": {
@@ -3476,32 +3476,32 @@
     },
     "говорить": {
       "lemma": "говорить",
-      "meaning": "sprechen",
+      "meaning": "sprechen, zu reden anfangen",
       "pos": "Verb"
     },
     "году": {
       "lemma": "год",
-      "meaning": "Jahr, Orts- oder Zeitform",
+      "meaning": "Jahr, Orts- oder Zeitform, по четвертому году: im vierten Lebensjahr",
       "pos": "Nomen"
     },
     "голову": {
       "lemma": "голова",
-      "meaning": "Kopf, Wenfall",
+      "meaning": "Kopf, Wenfall, в голову: in den Sinn",
       "pos": "Nomen"
     },
     "голоду": {
       "lemma": "голод",
-      "meaning": "Hunger",
+      "meaning": "Hunger, с голоду: vor Hunger",
       "pos": "Nomen"
     },
     "голубчик": {
       "lemma": "голубчик",
-      "meaning": "Lieber / Täubchen",
+      "meaning": "Lieber / Täubchen, zärtliche Anrede",
       "pos": "Nomen"
     },
     "гораздо": {
       "lemma": "гораздо",
-      "meaning": "viel / weit",
+      "meaning": "viel / weit, гораздо более: weit mehr",
       "pos": "Adverb"
     },
     "города": {
@@ -3516,7 +3516,7 @@
     },
     "губернский": {
       "lemma": "губернский",
-      "meaning": "Gouvernements-",
+      "meaning": "Gouvernements-, von губерния",
       "pos": "Adjektiv"
     },
     "дал": {
@@ -3526,22 +3526,22 @@
     },
     "дамам": {
       "lemma": "дама",
-      "meaning": "Damen",
+      "meaning": "Damen, den Damen des Hauses",
       "pos": "Nomen"
     },
     "даст": {
       "lemma": "дать",
-      "meaning": "wird geben",
+      "meaning": "wird geben, не даст: wird nicht geben",
       "pos": "Verb"
     },
     "дворянства": {
       "lemma": "дворянство",
-      "meaning": "Adels",
+      "meaning": "Adels, предводитель дворянства: Adelsmarschall",
       "pos": "Nomen"
     },
     "делишки": {
       "lemma": "делишки",
-      "meaning": "kleine Geschäfte",
+      "meaning": "kleine Geschäfte, Verkleinerung von дела",
       "pos": "Nomen"
     },
     "дело": {
@@ -3551,7 +3551,7 @@
     },
     "делом": {
       "lemma": "дело",
-      "meaning": "Sache, Form nach der Präposition",
+      "meaning": "Werk / Sache, hier: Grigoris Stiftung",
       "pos": "Nomen"
     },
     "день": {
@@ -3561,37 +3561,37 @@
     },
     "дня": {
       "lemma": "день",
-      "meaning": "Tages",
+      "meaning": "Tages, Form von день",
       "pos": "Nomen"
     },
     "доберись": {
       "lemma": "добраться",
-      "meaning": "gelange hin",
+      "meaning": "gelange hin, finde es heraus",
       "pos": "Verb"
     },
     "дожидался": {
       "lemma": "дожидаться",
-      "meaning": "wartete",
+      "meaning": "wartete, wartete auf den Tag",
       "pos": "Verb"
     },
     "долгов": {
       "lemma": "долг",
-      "meaning": "Schulden",
+      "meaning": "Schulden, Form von долг",
       "pos": "Nomen"
     },
     "должно": {
       "lemma": "должный",
-      "meaning": "musste / sollte",
+      "meaning": "musste / sollte, должно было: musste",
       "pos": "Adjektiv"
     },
     "достигнет": {
       "lemma": "достигнуть",
-      "meaning": "erreicht",
+      "meaning": "erreicht, wenn er erreicht",
       "pos": "Verb"
     },
     "другим": {
       "lemma": "другой",
-      "meaning": "anderen",
+      "meaning": "anderen, по другим: nach anderen",
       "pos": "Pronomen"
     },
     "другое": {
@@ -3621,7 +3621,7 @@
     },
     "желание": {
       "lemma": "желание",
-      "meaning": "Wunsch",
+      "meaning": "Wunsch, innigster Wunsch",
       "pos": "Nomen"
     },
     "женился": {
@@ -3631,7 +3631,7 @@
     },
     "заброшены": {
       "lemma": "забросить",
-      "meaning": "vernachlässigt",
+      "meaning": "vernachlässigt, liegengelassen",
       "pos": "Partizip"
     },
     "забыл": {
@@ -3646,17 +3646,17 @@
     },
     "забыты": {
       "lemma": "забыть",
-      "meaning": "vergessen",
+      "meaning": "vergessen, liegengelassen",
       "pos": "Partizip"
     },
     "задумывался": {
       "lemma": "задумываться",
-      "meaning": "wurde nachdenklich",
+      "meaning": "wurde nachdenklich, grübelte",
       "pos": "Verb"
     },
     "заинтересовались": {
       "lemma": "заинтересоваться",
-      "meaning": "interessierten sich",
+      "meaning": "interessierten sich, Form von заинтересоваться",
       "pos": "Verb"
     },
     "заметил": {
@@ -3676,17 +3676,17 @@
     },
     "запомнить": {
       "lemma": "запомнить",
-      "meaning": "behalten / merken",
+      "meaning": "behalten, это надо запомнить: das merke man sich",
       "pos": "Verb"
     },
     "злобе": {
       "lemma": "злоба",
-      "meaning": "Bosheit",
+      "meaning": "Bosheit, не по злобе: nicht aus Bosheit",
       "pos": "Nomen"
     },
     "знаешь": {
       "lemma": "знать",
-      "meaning": "weißt",
+      "meaning": "weißt, Form von знать",
       "pos": "Verb"
     },
     "знал": {
@@ -3716,22 +3716,22 @@
     },
     "идти": {
       "lemma": "идти",
-      "meaning": "gehen",
+      "meaning": "gehen, идти на тот свет: sterben",
       "pos": "Verb"
     },
     "избе": {
       "lemma": "изба",
-      "meaning": "Hütte, Ortsform",
+      "meaning": "Hütte, Ortsform, Gesindehaus",
       "pos": "Nomen"
     },
     "избрав": {
       "lemma": "избрать",
-      "meaning": "nachdem man gewählt hat",
+      "meaning": "nachdem man gewählt hat, nach der Wahl des Starez",
       "pos": "Verb"
     },
     "избу": {
       "lemma": "изба",
-      "meaning": "Hütte, Wenfall",
+      "meaning": "Hütte, Wenfall, Gesindehaus",
       "pos": "Nomen"
     },
     "известие": {
@@ -3741,7 +3741,7 @@
     },
     "издержал": {
       "lemma": "издержать",
-      "meaning": "verbrauchte",
+      "meaning": "gab aus, verwendete",
       "pos": "Verb"
     },
     "именно": {
@@ -3751,7 +3751,7 @@
     },
     "имущественные": {
       "lemma": "имущественный",
-      "meaning": "vermögensrechtliche",
+      "meaning": "vermögensrechtliche, von имущество",
       "pos": "Adjektiv"
     },
     "имя": {
@@ -3761,17 +3761,17 @@
     },
     "испитой": {
       "lemma": "испитой",
-      "meaning": "ausgemergelt",
+      "meaning": "ausgemergelt, hager",
       "pos": "Adjektiv"
     },
     "испрашивает": {
       "lemma": "испрашивать",
-      "meaning": "erbittet",
+      "meaning": "erbittet, bittet förmlich",
       "pos": "Verb"
     },
     "исступленное": {
       "lemma": "исступленный",
-      "meaning": "verzücktes",
+      "meaning": "verzücktes, außer sich vor Erregung",
       "pos": "Adjektiv"
     },
     "итак": {
@@ -3806,7 +3806,7 @@
     },
     "какого": {
       "lemma": "какой",
-      "meaning": "welches",
+      "meaning": "welches, какого-нибудь: irgendeines",
       "pos": "Pronomen"
     },
     "какое": {
@@ -3816,12 +3816,12 @@
     },
     "коли": {
       "lemma": "коли",
-      "meaning": "wenn",
+      "meaning": "wenn, umgangssprachlich",
       "pos": "Konjunktion"
     },
     "кончилось": {
       "lemma": "кончиться",
-      "meaning": "endete",
+      "meaning": "endete, кончилось тем: am Ende",
       "pos": "Verb"
     },
     "которое": {
@@ -3836,27 +3836,27 @@
     },
     "красивость": {
       "lemma": "красивость",
-      "meaning": "Schönheit",
+      "meaning": "Schönheit, äußere Schönheit",
       "pos": "Nomen"
     },
     "кто": {
       "lemma": "кто",
-      "meaning": "wer",
+      "meaning": "wer, кто из читателей: mancher Leser",
       "pos": "Pronomen"
     },
     "легче": {
       "lemma": "легко",
-      "meaning": "leichter",
+      "meaning": "leichter, dann fällt es leichter",
       "pos": "Adverb"
     },
     "ли": {
       "lemma": "ли",
-      "meaning": "ob",
+      "meaning": "ob, не было ли: ob nicht",
       "pos": "Partikel"
     },
     "лицо": {
       "lemma": "лицо",
-      "meaning": "Gesicht",
+      "meaning": "Gesicht, das Gesicht der Mutter",
       "pos": "Nomen"
     },
     "лишь": {
@@ -3876,7 +3876,7 @@
     },
     "мало": {
       "lemma": "мало",
-      "meaning": "wenig",
+      "meaning": "wenig, мало-помалу: nach und nach",
       "pos": "Adverb"
     },
     "мальчик": {
@@ -3891,7 +3891,7 @@
     },
     "места": {
       "lemma": "место",
-      "meaning": "Orte / Stelle",
+      "meaning": "Orte, наши места: unsere Gegend",
       "pos": "Nomen"
     },
     "мечтатель": {
@@ -3916,7 +3916,7 @@
     },
     "монастырском": {
       "lemma": "монастырский",
-      "meaning": "klösterlichen",
+      "meaning": "klösterlichen, von монастырь",
       "pos": "Adjektiv"
     },
     "монастырям": {
@@ -3936,17 +3936,17 @@
     },
     "наделал": {
       "lemma": "наделать",
-      "meaning": "machte",
+      "meaning": "machte, наделал долгов: machte Schulden",
       "pos": "Verb"
     },
     "назначен": {
       "lemma": "назначить",
-      "meaning": "festgesetzt",
+      "meaning": "festgesetzt, der Tag wurde festgesetzt",
       "pos": "Partizip"
     },
     "назначенного": {
       "lemma": "назначенный",
-      "meaning": "festgesetzten",
+      "meaning": "festgesetzten, des festgesetzten Tages",
       "pos": "Adjektiv"
     },
     "называли": {
@@ -3961,7 +3961,7 @@
     },
     "народе": {
       "lemma": "народ",
-      "meaning": "Volk, Ortsform",
+      "meaning": "Volk, Ortsform, im Volk",
       "pos": "Nomen"
     },
     "нарочно": {
@@ -3971,12 +3971,12 @@
     },
     "наследником": {
       "lemma": "наследник",
-      "meaning": "Erben",
+      "meaning": "Erben, Form nach оказался",
       "pos": "Nomen"
     },
     "насчет": {
       "lemma": "насчет",
-      "meaning": "wegen / betreffs",
+      "meaning": "wegen / betreffs, über",
       "pos": "Präposition"
     },
     "натура": {
@@ -3986,7 +3986,7 @@
     },
     "начинал": {
       "lemma": "начинать",
-      "meaning": "begann",
+      "meaning": "begann, начинал говорить: zu reden anfing",
       "pos": "Verb"
     },
     "нашему": {
@@ -4006,7 +4006,7 @@
     },
     "неверное": {
       "lemma": "неверный",
-      "meaning": "falsches",
+      "meaning": "falsches, unrichtiges",
       "pos": "Adjektiv"
     },
     "невесты": {
@@ -4036,32 +4036,32 @@
     },
     "неправду": {
       "lemma": "неправда",
-      "meaning": "Unwahrheit",
+      "meaning": "Unwahrheit, Lüge",
       "pos": "Nomen"
     },
     "неприкосновенно": {
       "lemma": "неприкосновенно",
-      "meaning": "unangetastet",
+      "meaning": "unangetastet, nicht angebrochen",
       "pos": "Adverb"
     },
     "неразвит": {
       "lemma": "неразвитый",
-      "meaning": "unentwickelt",
+      "meaning": "unentwickelt, geistig unentwickelt",
       "pos": "Adjektiv"
     },
     "несмотря": {
       "lemma": "несмотря",
-      "meaning": "trotz",
+      "meaning": "trotz, несмотря на",
       "pos": "Präposition"
     },
     "нибудь": {
       "lemma": "нибудь",
-      "meaning": "irgend-",
+      "meaning": "irgend-, каких-нибудь: irgendwelche",
       "pos": "Partikel"
     },
     "обделывать": {
       "lemma": "обделывать",
-      "meaning": "erledigen / drehen",
+      "meaning": "erledigen, Geschäfte abwickeln",
       "pos": "Verb"
     },
     "обман": {
@@ -4081,7 +4081,7 @@
     },
     "обошлось": {
       "lemma": "обойтись",
-      "meaning": "ging vonstatten",
+      "meaning": "ging vonstatten, обошлось увозом: geschah durch Entführung",
       "pos": "Verb"
     },
     "обоюдной": {
@@ -4101,12 +4101,12 @@
     },
     "объясниться": {
       "lemma": "объясниться",
-      "meaning": "sich aussprechen",
+      "meaning": "sich aussprechen, sich einigen",
       "pos": "Verb"
     },
     "один": {
       "lemma": "один",
-      "meaning": "ein / allein",
+      "meaning": "ein / allein, один только: als Einziger",
       "pos": "Zahlwort"
     },
     "оказалась": {
@@ -4121,7 +4121,7 @@
     },
     "окончательно": {
       "lemma": "окончательно",
-      "meaning": "endgültig",
+      "meaning": "endgültig, für immer",
       "pos": "Adverb"
     },
     "оно": {
@@ -4131,17 +4131,17 @@
     },
     "освободительнице": {
       "lemma": "освободительница",
-      "meaning": "Befreierin",
+      "meaning": "Befreierin, spöttisch für die tote Frau",
       "pos": "Nomen"
     },
     "освобождению": {
       "lemma": "освобождение",
-      "meaning": "Befreiung",
+      "meaning": "Befreiung, hier vom Tod der Frau",
       "pos": "Nomen"
     },
     "оскорбленно": {
       "lemma": "оскорбленно",
-      "meaning": "gekränkt",
+      "meaning": "gekränkt, gekränkter Gattenstolz",
       "pos": "Adverb"
     },
     "особенное": {
@@ -4161,12 +4161,12 @@
     },
     "отдаете": {
       "lemma": "отдавать",
-      "meaning": "gebt hin",
+      "meaning": "gebt hin, übergebt",
       "pos": "Verb"
     },
     "открыть": {
       "lemma": "открыть",
-      "meaning": "finden / öffnen",
+      "meaning": "finden, следы открыть: Spuren finden",
       "pos": "Verb"
     },
     "отлично": {
@@ -4176,17 +4176,17 @@
     },
     "отрешаетесь": {
       "lemma": "отрешаться",
-      "meaning": "löst euch",
+      "meaning": "löst euch, gebt euren Willen auf",
       "pos": "Verb"
     },
     "первое": {
       "lemma": "первый",
-      "meaning": "erstes",
+      "meaning": "erstes, в первое время: anfangs",
       "pos": "Zahlwort"
     },
     "первых": {
       "lemma": "первый",
-      "meaning": "ersten",
+      "meaning": "ersten, во-первых: erstens",
       "pos": "Zahlwort"
     },
     "петербурге": {
@@ -4196,7 +4196,7 @@
     },
     "пикантное": {
       "lemma": "пикантный",
-      "meaning": "das Pikante",
+      "meaning": "das Pikante, der besondere Reiz",
       "pos": "Adjektiv"
     },
     "плакал": {
@@ -4206,12 +4206,12 @@
     },
     "плита": {
       "lemma": "плита",
-      "meaning": "Steinplatte",
+      "meaning": "Steinplatte, Grabplatte",
       "pos": "Nomen"
     },
     "поверять": {
       "lemma": "поверять",
-      "meaning": "anvertrauen",
+      "meaning": "anvertrauen, jemandem anvertrauen",
       "pos": "Verb"
     },
     "подробности": {
@@ -4226,7 +4226,7 @@
     },
     "позволение": {
       "lemma": "позволение",
-      "meaning": "Erlaubnis",
+      "meaning": "Erlaubnis, förmliche Erlaubnis",
       "pos": "Nomen"
     },
     "позже": {
@@ -4246,37 +4246,37 @@
     },
     "полное": {
       "lemma": "полный",
-      "meaning": "volles",
+      "meaning": "volles, полное послушание: voller Gehorsam",
       "pos": "Adjektiv"
     },
     "полным": {
       "lemma": "полный",
-      "meaning": "vollem",
+      "meaning": "vollem, с полным самоотрешением",
       "pos": "Adjektiv"
     },
     "получать": {
       "lemma": "получать",
-      "meaning": "erhalten",
+      "meaning": "erhalten, hier: Geld bekommen",
       "pos": "Verb"
     },
     "получилось": {
       "lemma": "получиться",
-      "meaning": "ergab sich",
+      "meaning": "traf ein, hier von einer Nachricht",
       "pos": "Verb"
     },
     "помалу": {
       "lemma": "помалу",
-      "meaning": "nach und nach",
+      "meaning": "nach und nach, мало-помалу",
       "pos": "Adverb"
     },
     "померла": {
       "lemma": "помереть",
-      "meaning": "starb",
+      "meaning": "starb, umgangssprachlich",
       "pos": "Verb"
     },
     "поместье": {
       "lemma": "поместье",
-      "meaning": "Landgut",
+      "meaning": "Landgut, Besitz eines помещик",
       "pos": "Nomen"
     },
     "помещике": {
@@ -4286,12 +4286,12 @@
     },
     "понятие": {
       "lemma": "понятие",
-      "meaning": "Begriff / Vorstellung",
+      "meaning": "Begriff / Vorstellung, eine übertriebene Vorstellung",
       "pos": "Nomen"
     },
     "попали": {
       "lemma": "попасть",
-      "meaning": "gerieten",
+      "meaning": "gerieten, kamen",
       "pos": "Verb"
     },
     "пор": {
@@ -4301,17 +4301,17 @@
     },
     "поражен": {
       "lemma": "поразить",
-      "meaning": "bestürzt / getroffen",
+      "meaning": "bestürzt / getroffen, erschüttert",
       "pos": "Partizip"
     },
     "послушание": {
       "lemma": "послушание",
-      "meaning": "Gehorsam",
+      "meaning": "Gehorsam, klösterlicher Gehorsam",
       "pos": "Nomen"
     },
     "послушнику": {
       "lemma": "послушник",
-      "meaning": "Novizen",
+      "meaning": "Novizen, Form von послушник",
       "pos": "Nomen"
     },
     "потерял": {
@@ -4331,17 +4331,17 @@
     },
     "правды": {
       "lemma": "правда",
-      "meaning": "Wahrheit",
+      "meaning": "Wahrheit, до правды: zur Wahrheit",
       "pos": "Nomen"
     },
     "пред": {
       "lemma": "перед",
-      "meaning": "vor",
+      "meaning": "vor, пред тем: zuvor",
       "pos": "Präposition"
     },
     "предводитель": {
       "lemma": "предводитель",
-      "meaning": "Anführer / Marschall",
+      "meaning": "Adelsmarschall, предводитель дворянства",
       "pos": "Nomen"
     },
     "презирает": {
@@ -4351,7 +4351,7 @@
     },
     "презрения": {
       "lemma": "презрение",
-      "meaning": "Verachtung",
+      "meaning": "Verachtung, Verachtung für ihn",
       "pos": "Nomen"
     },
     "прекрасное": {
@@ -4381,27 +4381,27 @@
     },
     "приди": {
       "lemma": "прийти",
-      "meaning": "komm",
+      "meaning": "komm, komm zurück",
       "pos": "Verb"
     },
     "приехал": {
       "lemma": "приехать",
-      "meaning": "kam an",
+      "meaning": "kam an, kam her",
       "pos": "Verb"
     },
     "прижитого": {
       "lemma": "прижитый",
-      "meaning": "gezeugten",
+      "meaning": "gezeugten, прижитого с: gezeugt mit",
       "pos": "Adjektiv"
     },
     "припомнить": {
       "lemma": "припомнить",
-      "meaning": "sich erinnern",
+      "meaning": "sich erinnern, soweit er sich erinnern konnte",
       "pos": "Verb"
     },
     "продолжал": {
       "lemma": "продолжать",
-      "meaning": "fuhr fort",
+      "meaning": "fuhr fort, blieb weiter",
       "pos": "Verb"
     },
     "продолжался": {
@@ -4411,22 +4411,22 @@
     },
     "прожил": {
       "lemma": "прожить",
-      "meaning": "lebte / verbrachte",
+      "meaning": "lebte / verbrachte, lebte lange",
       "pos": "Verb"
     },
     "произвел": {
       "lemma": "произвести",
-      "meaning": "machte / erzeugte",
+      "meaning": "machte, произвел впечатление: machte Eindruck",
       "pos": "Verb"
     },
     "просто": {
       "lemma": "просто",
-      "meaning": "einfach",
+      "meaning": "einfach, просто потому: einfach weil",
       "pos": "Adverb"
     },
     "процентами": {
       "lemma": "процент",
-      "meaning": "Zinsen",
+      "meaning": "Zinsen, durch Zinsen angewachsen",
       "pos": "Nomen"
     },
     "радовался": {
@@ -4436,7 +4436,7 @@
     },
     "развитая": {
       "lemma": "развитый",
-      "meaning": "entwickelte",
+      "meaning": "entwickelte, бедно развитая: dürftig entwickelt",
       "pos": "Adjektiv"
     },
     "развратного": {
@@ -4446,7 +4446,7 @@
     },
     "разглядела": {
       "lemma": "разглядеть",
-      "meaning": "erkannte",
+      "meaning": "erkannte, sah klar",
       "pos": "Verb"
     },
     "разу": {
@@ -4456,12 +4456,12 @@
     },
     "разумеется": {
       "lemma": "разуметься",
-      "meaning": "versteht sich",
+      "meaning": "versteht sich, natürlich",
       "pos": "Verb"
     },
     "раньше": {
       "lemma": "рано",
-      "meaning": "früher",
+      "meaning": "früher, не раньше: nicht vor",
       "pos": "Adverb"
     },
     "ребенка": {
@@ -4476,12 +4476,12 @@
     },
     "родня": {
       "lemma": "родня",
-      "meaning": "Verwandtschaft",
+      "meaning": "Verwandtschaft, die Verwandten",
       "pos": "Nomen"
     },
     "рук": {
       "lemma": "рука",
-      "meaning": "Hände",
+      "meaning": "Hände, с рук: losgeworden",
       "pos": "Nomen"
     },
     "русским": {
@@ -4491,22 +4491,22 @@
     },
     "самого": {
       "lemma": "сам",
-      "meaning": "selbst / gerade",
+      "meaning": "selbst / gerade, вот этого самого: eben dieses",
       "pos": "Pronomen"
     },
     "самодурка": {
       "lemma": "самодурка",
-      "meaning": "herrische Alte",
+      "meaning": "herrische Alte, selbstherrliche Frau",
       "pos": "Nomen"
     },
     "самоотрешением": {
       "lemma": "самоотрешение",
-      "meaning": "Selbstverzicht",
+      "meaning": "Selbstverzicht, völlige Hingabe",
       "pos": "Nomen"
     },
     "свет": {
       "lemma": "свет",
-      "meaning": "Welt / Licht",
+      "meaning": "Welt / Licht, тот свет: das Jenseits",
       "pos": "Nomen"
     },
     "своему": {
@@ -4521,7 +4521,7 @@
     },
     "себя": {
       "lemma": "себя",
-      "meaning": "sich",
+      "meaning": "sich, на себя: auf sich",
       "pos": "Pronomen"
     },
     "семейством": {
@@ -4531,7 +4531,7 @@
     },
     "сильнейшее": {
       "lemma": "сильный",
-      "meaning": "stärkstes",
+      "meaning": "stärkstes, einen sehr starken Eindruck",
       "pos": "Adjektiv"
     },
     "скажу": {
@@ -4546,12 +4546,12 @@
     },
     "сказаниям": {
       "lemma": "сказание",
-      "meaning": "Berichten",
+      "meaning": "Erzählungen, Gerüchten",
       "pos": "Nomen"
     },
     "сквозь": {
       "lemma": "сквозь",
-      "meaning": "durch",
+      "meaning": "durch, сквозь сон: wie im Traum",
       "pos": "Präposition"
     },
     "ските": {
@@ -4566,22 +4566,22 @@
     },
     "скорее": {
       "lemma": "скоро",
-      "meaning": "schneller / eher",
+      "meaning": "schneller / eher, rascher",
       "pos": "Adverb"
     },
     "следствия": {
       "lemma": "следствие",
-      "meaning": "Folgen",
+      "meaning": "Folgen, Folgen der Ehe",
       "pos": "Nomen"
     },
     "следы": {
       "lemma": "след",
-      "meaning": "Spuren",
+      "meaning": "Spuren, следы открыть: Spuren finden",
       "pos": "Nomen"
     },
     "случае": {
       "lemma": "случай",
-      "meaning": "Fall",
+      "meaning": "Fall, во всяком случае: jedenfalls",
       "pos": "Nomen"
     },
     "случиться": {
@@ -4591,12 +4591,12 @@
     },
     "слюной": {
       "lemma": "слюна",
-      "meaning": "Speichel",
+      "meaning": "Speichel, Form nach брызгался",
       "pos": "Nomen"
     },
     "смущением": {
       "lemma": "смущение",
-      "meaning": "Verlegenheit",
+      "meaning": "Verlegenheit, mit einiger Betroffenheit",
       "pos": "Nomen"
     },
     "снова": {
@@ -4611,67 +4611,67 @@
     },
     "совершеннолетию": {
       "lemma": "совершеннолетие",
-      "meaning": "Volljährigkeit",
+      "meaning": "Volljährigkeit, совершить + лет",
       "pos": "Nomen"
     },
     "совершенных": {
       "lemma": "совершенный",
-      "meaning": "vollendeten / vollen",
+      "meaning": "vollen, совершенных лет: der Volljährigkeit",
       "pos": "Adjektiv"
     },
     "согласие": {
       "lemma": "согласие",
-      "meaning": "Einwilligung",
+      "meaning": "Einwilligung, Zustimmung",
       "pos": "Nomen"
     },
     "сон": {
       "lemma": "сон",
-      "meaning": "Schlaf / Traum",
+      "meaning": "Schlaf / Traum, сквозь сон: wie im Traum",
       "pos": "Nomen"
     },
     "состояло": {
       "lemma": "состоять",
-      "meaning": "bestand",
+      "meaning": "bestand, состояло в том: bestand darin",
       "pos": "Verb"
     },
     "состояние": {
       "lemma": "состояние",
-      "meaning": "Vermögen",
+      "meaning": "Vermögen, nicht der Zustand",
       "pos": "Nomen"
     },
     "состоянии": {
       "lemma": "состояние",
-      "meaning": "Vermögen, Ortsform",
+      "meaning": "Vermögen, о состоянии: über das Vermögen",
       "pos": "Nomen"
     },
     "сохранил": {
       "lemma": "сохранить",
-      "meaning": "bewahrte",
+      "meaning": "bewahrte, ließ unangetastet",
       "pos": "Verb"
     },
     "спасавшийся": {
       "lemma": "спасаться",
-      "meaning": "der sich rettete / lebte",
+      "meaning": "der als Asket lebte, im Skit",
       "pos": "Partizip"
     },
     "спровадив": {
       "lemma": "спровадить",
-      "meaning": "nachdem er fortgeschafft hatte",
+      "meaning": "nachdem er fortgeschafft hatte, losgeworden war",
       "pos": "Verb"
     },
     "стал": {
       "lemma": "стать",
-      "meaning": "wurde / begann",
+      "meaning": "wurde / begann, стал получать: begann zu bekommen",
       "pos": "Verb"
     },
     "стали": {
       "lemma": "стать",
-      "meaning": "wurden / begannen",
+      "meaning": "wurden / begannen, стали уважать: begannen zu achten",
       "pos": "Verb"
     },
     "старик": {
       "lemma": "старик",
-      "meaning": "Alter / Greis",
+      "meaning": "Alter / Greis, hier der Vater",
       "pos": "Nomen"
     },
     "старуха": {
@@ -4681,22 +4681,22 @@
     },
     "старухи": {
       "lemma": "старуха",
-      "meaning": "der Alten",
+      "meaning": "der Alten, Form von старуха",
       "pos": "Nomen"
     },
     "старцев": {
       "lemma": "старец",
-      "meaning": "Starzen",
+      "meaning": "Starzen, Form von старец",
       "pos": "Nomen"
     },
     "старчество": {
       "lemma": "старчество",
-      "meaning": "Starzentum",
+      "meaning": "Starzentum, die Einrichtung der Starzen",
       "pos": "Nomen"
     },
     "стороны": {
       "lemma": "сторона",
-      "meaning": "Seite",
+      "meaning": "Seite, со стороны: vonseiten",
       "pos": "Nomen"
     },
     "странно": {
@@ -4711,7 +4711,7 @@
     },
     "ступай": {
       "lemma": "ступать",
-      "meaning": "geh",
+      "meaning": "geh, geh hin",
       "pos": "Verb"
     },
     "судя": {
@@ -4726,7 +4726,7 @@
     },
     "супружеских": {
       "lemma": "супружеский",
-      "meaning": "ehelichen",
+      "meaning": "ehelichen, von супруг",
       "pos": "Adjektiv"
     },
     "также": {
@@ -4746,7 +4746,7 @@
     },
     "такое": {
       "lemma": "такой",
-      "meaning": "solches",
+      "meaning": "solches, что там такое: was dort ist",
       "pos": "Pronomen"
     },
     "тех": {
@@ -4756,7 +4756,7 @@
     },
     "тип": {
       "lemma": "тип",
-      "meaning": "Typ",
+      "meaning": "Typ, hier Menschenschlag",
       "pos": "Nomen"
     },
     "тифа": {
@@ -4766,7 +4766,7 @@
     },
     "тихого": {
       "lemma": "тихий",
-      "meaning": "stillen",
+      "meaning": "stillen, seines stillen Jungen",
       "pos": "Adjektiv"
     },
     "той": {
@@ -4776,12 +4776,12 @@
     },
     "тому": {
       "lemma": "тот",
-      "meaning": "dem",
+      "meaning": "dem, к тому же: außerdem",
       "pos": "Pronomen"
     },
     "торжественное": {
       "lemma": "торжественный",
-      "meaning": "feierliches",
+      "meaning": "feierliches, förmliches",
       "pos": "Adjektiv"
     },
     "точь": {
@@ -4796,27 +4796,27 @@
     },
     "тут": {
       "lemma": "тут",
-      "meaning": "hier",
+      "meaning": "hier, тут-то: gerade da",
       "pos": "Adverb"
     },
     "тяжелым": {
       "lemma": "тяжелый",
-      "meaning": "schwerem",
+      "meaning": "schwerem, mit schwerem Gefühl",
       "pos": "Adjektiv"
     },
     "убеждении": {
       "lemma": "убеждение",
-      "meaning": "Überzeugung",
+      "meaning": "Überzeugung, в убеждении: in dem Glauben",
       "pos": "Nomen"
     },
     "уважать": {
       "lemma": "уважать",
-      "meaning": "achten",
+      "meaning": "achten, hochachten",
       "pos": "Verb"
     },
     "увоза": {
       "lemma": "увоз",
-      "meaning": "Entführung",
+      "meaning": "Entführung, Form von увоз",
       "pos": "Nomen"
     },
     "увозом": {
@@ -4826,22 +4826,22 @@
     },
     "удалось": {
       "lemma": "удаться",
-      "meaning": "gelang",
+      "meaning": "gelang, ему удалось: es gelang ihm",
       "pos": "Verb"
     },
     "удержалось": {
       "lemma": "удержаться",
-      "meaning": "hielt sich",
+      "meaning": "hielt sich, blieb bestehen",
       "pos": "Verb"
     },
     "удивлению": {
       "lemma": "удивление",
-      "meaning": "Erstaunen",
+      "meaning": "Erstaunen, к удивлению: zu seiner Verwunderung",
       "pos": "Nomen"
     },
     "уезду": {
       "lemma": "уезд",
-      "meaning": "Kreis",
+      "meaning": "Kreis, Verwaltungsbezirk",
       "pos": "Nomen"
     },
     "узнает": {
@@ -4851,17 +4851,17 @@
     },
     "ум": {
       "lemma": "ум",
-      "meaning": "Verstand",
+      "meaning": "Verstand, потерял ум: verlor den Verstand",
       "pos": "Nomen"
     },
     "умеют": {
       "lemma": "уметь",
-      "meaning": "können",
+      "meaning": "können, verstehen zu",
       "pos": "Verb"
     },
     "уроженец": {
       "lemma": "уроженец",
-      "meaning": "Gebürtiger",
+      "meaning": "Gebürtiger, aus dieser Stadt",
       "pos": "Nomen"
     },
     "хоть": {
@@ -4871,7 +4871,7 @@
     },
     "целый": {
       "lemma": "целый",
-      "meaning": "ganzer",
+      "meaning": "ganzer, целый год: ein ganzes Jahr",
       "pos": "Adjektiv"
     },
     "часто": {
@@ -4881,7 +4881,7 @@
     },
     "чахлый": {
       "lemma": "чахлый",
-      "meaning": "siech",
+      "meaning": "siech, kränklich",
       "pos": "Adjektiv"
     },
     "человека": {
@@ -4891,22 +4891,22 @@
     },
     "человечек": {
       "lemma": "человечек",
-      "meaning": "Menschlein",
+      "meaning": "Menschlein, Verkleinerung von человек",
       "pos": "Nomen"
     },
     "чердаке": {
       "lemma": "чердак",
-      "meaning": "Dachboden, Ortsform",
+      "meaning": "Dachboden, Ortsform, ärmliche Kammer",
       "pos": "Nomen"
     },
     "четвертому": {
       "lemma": "четвертый",
-      "meaning": "vierten",
+      "meaning": "vierten, по четвертому году: im vierten Lebensjahr",
       "pos": "Zahlwort"
     },
     "четырехлетнего": {
       "lemma": "четырехлетний",
-      "meaning": "vierjährigen",
+      "meaning": "vierjährigen, четыре + лет",
       "pos": "Adjektiv"
     },
     "читателей": {
@@ -4921,22 +4921,22 @@
     },
     "чрезвычайною": {
       "lemma": "чрезвычайный",
-      "meaning": "außerordentlicher",
+      "meaning": "außerordentlicher, mit großer Schnelligkeit",
       "pos": "Adjektiv"
     },
     "чувств": {
       "lemma": "чувство",
-      "meaning": "Gefühle",
+      "meaning": "Gefühle, hier gekränkte Gefühle",
       "pos": "Nomen"
     },
     "чувством": {
       "lemma": "чувство",
-      "meaning": "Gefühl",
+      "meaning": "Gefühl, mit schwerem Gefühl",
       "pos": "Nomen"
     },
     "экстазная": {
       "lemma": "экстазный",
-      "meaning": "ekstatische",
+      "meaning": "ekstatische, verzückte",
       "pos": "Adjektiv"
     },
     "ясно": {
@@ -4964,7 +4964,7 @@
         "Алексей": "Vorname",
         "Карамазов": "Familienname",
         "сыном": "Sohn, Form nach был",
-        "помещика": "Gutsbesitzer, historisches Wort",
+        "помещика": "Gutsbesitzer, Herr eines поместье",
         "Федора": "Vorname in der Zugehörigkeitsform",
         "был": "war"
       },
@@ -5191,13 +5191,13 @@
       ],
       "formNotes": {
         "Федор": "Vorname. Schreibvariante zu Фёдор.",
-        "помещик": "Gutsbesitzer, historisches Wort",
-        "маленький": "kleiner",
+        "помещик": "Gutsbesitzer, Herr eines поместье",
+        "маленький": "kleiner, самый маленький: der kleinste",
         "рублей": "Rubel",
-        "деньгами": "in Geld",
+        "деньгами": "Geld, чистыми деньгами: bares Geld",
         "начал": "begann",
         "был": "war",
-        "оказалось": "es stellte sich heraus / es fanden sich"
+        "оказалось": "es stellte sich heraus, hier: es fanden sich"
       },
       "verbs": [
         "начал",
@@ -5207,7 +5207,7 @@
       "verbNotes": {
         "начал": "begann. Grundform начать.",
         "был": "war. Grundform быть.",
-        "оказалось": "es stellte sich heraus / es fanden sich. Grundform оказаться."
+        "оказалось": "es stellte sich heraus, hier: es fanden sich. Grundform оказаться."
       },
       "openingSpans": [
         {
@@ -5237,8 +5237,8 @@
           "choices": [
             "Vorname. Schreibvariante zu Фёдор.",
             "kleiner",
-            "es stellte sich heraus / es fanden sich",
-            "war"
+            "war",
+            "begann"
           ],
           "answer": "Vorname. Schreibvariante zu Фёдор.",
           "speak": "Федор",
@@ -5249,7 +5249,7 @@
           "choices": [
             "Gutsbesitzer",
             "Rubel",
-            "es stellte sich heraus / es fanden sich",
+            "Geld",
             "Vorname. Schreibvariante zu Фёдор."
           ],
           "answer": "Gutsbesitzer",
@@ -5259,9 +5259,9 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "es stellte sich heraus / es fanden sich",
+            "Geld",
             "begann",
-            "in Geld",
+            "Rubel",
             "kleiner"
           ],
           "answer": "kleiner",
@@ -5271,10 +5271,10 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Vorname. Schreibvariante zu Фёдор.",
             "war",
+            "begann",
             "Rubel",
-            "es stellte sich heraus / es fanden sich"
+            "Vorname. Schreibvariante zu Фёдор."
           ],
           "answer": "Rubel",
           "speak": "рублей",
@@ -5283,12 +5283,12 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "in Geld",
+            "Geld",
             "Gutsbesitzer",
             "begann",
-            "war"
+            "es stellte sich heraus"
           ],
-          "answer": "in Geld",
+          "answer": "Geld",
           "speak": "деньгами",
           "text": "деньгами"
         },
@@ -5296,7 +5296,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "begann",
-            "es stellte sich heraus / es fanden sich",
+            "es stellte sich heraus",
             "kleiner",
             "Rubel"
           ],
@@ -5307,8 +5307,8 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "es stellte sich heraus",
             "Rubel",
-            "begann",
             "war",
             "Vorname. Schreibvariante zu Фёдор."
           ],
@@ -5319,12 +5319,12 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "es stellte sich heraus / es fanden sich",
+            "es stellte sich heraus",
             "begann",
-            "Gutsbesitzer",
-            "kleiner"
+            "Geld",
+            "Gutsbesitzer"
           ],
-          "answer": "es stellte sich heraus / es fanden sich",
+          "answer": "es stellte sich heraus",
           "speak": "оказалось",
           "text": "оказалось"
         }
@@ -5346,9 +5346,9 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Gutsbesitzer",
-            "in Geld",
+            "Geld",
             "kleiner",
-            "es stellte sich heraus / es fanden sich"
+            "es stellte sich heraus"
           ]
         },
         {
@@ -5367,21 +5367,21 @@
           "answer": "Rubel",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "in Geld",
             "Gutsbesitzer",
+            "war",
             "Rubel",
             "Vorname. Schreibvariante zu Фёдор."
           ]
         },
         {
           "prompt": "деньгами",
-          "answer": "in Geld",
+          "answer": "Geld",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "in Geld",
+            "Geld",
             "war",
-            "es stellte sich heraus / es fanden sich",
-            "begann"
+            "begann",
+            "es stellte sich heraus"
           ]
         },
         {
@@ -5390,9 +5390,9 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "begann",
-            "es stellte sich heraus / es fanden sich",
+            "es stellte sich heraus",
             "kleiner",
-            "Vorname. Schreibvariante zu Фёдор."
+            "Geld"
           ]
         },
         {
@@ -5408,10 +5408,10 @@
         },
         {
           "prompt": "оказалось",
-          "answer": "es stellte sich heraus / es fanden sich",
+          "answer": "es stellte sich heraus",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "es stellte sich heraus / es fanden sich",
+            "es stellte sich heraus",
             "Rubel",
             "begann",
             "Gutsbesitzer"
@@ -5778,8 +5778,8 @@
         "дело": "Sache / Angelegenheit",
         "увозом": "Entführung, Form nach der Präposition",
         "Аделаиду": "Adelaida, Wenfall",
-        "состояло": "bestand",
-        "обошлось": "ging vonstatten",
+        "состояло": "bestand, состояло в том: bestand darin",
+        "обошлось": "ging vonstatten, обошлось увозом: geschah durch Entführung",
         "прельстило": "reizte"
       },
       "verbs": [
@@ -5788,8 +5788,8 @@
         "прельстило"
       ],
       "verbNotes": {
-        "состояло": "bestand. Grundform состоять.",
-        "обошлось": "ging vonstatten. Grundform обойтись.",
+        "состояло": "bestand, состояло в том: bestand darin. Grundform состоять.",
+        "обошлось": "ging vonstatten, обошлось увозом: geschah durch Entführung. Grundform обойтись.",
         "прельстило": "reizte. Grundform прельстить."
       },
       "openingSpans": [
@@ -6008,9 +6008,9 @@
       ],
       "formNotes": {
         "Аделаида": "erste Frau von Fjodor",
-        "увоза": "Entführung",
+        "увоза": "Entführung, Form von увоз",
         "мужа": "Mannes / Ehemanns",
-        "разглядела": "erkannte",
+        "разглядела": "erkannte, sah klar",
         "презирает": "verachtet"
       },
       "verbs": [
@@ -6018,7 +6018,7 @@
         "презирает"
       ],
       "verbNotes": {
-        "разглядела": "erkannte. Grundform разглядеть.",
+        "разглядела": "erkannte, sah klar. Grundform разглядеть.",
         "презирает": "verachtet. Grundform презирать."
       },
       "openingSpans": [
@@ -6216,9 +6216,9 @@
       "formNotes": {
         "дом": "Haus",
         "Митю": "Kurzform von Дмитрий, Wenfall",
-        "трехлетнего": "dreijährigen",
+        "трехлетнего": "dreijährigen, три + лет",
         "Федора": "Vorname in der Zugehörigkeitsform",
-        "бросила": "verließ",
+        "бросила": "verließ, ließ zurück",
         "сбежала": "lief davon"
       },
       "verbs": [
@@ -6226,7 +6226,7 @@
         "сбежала"
       ],
       "verbNotes": {
-        "бросила": "verließ. Grundform бросить.",
+        "бросила": "verließ, ließ zurück. Grundform бросить.",
         "сбежала": "lief davon. Grundform сбежать."
       },
       "openingSpans": [
@@ -6448,9 +6448,9 @@
         "известие": "Nachricht",
         "смерти": "Tod",
         "Петербурге": "Petersburg, Ortsform",
-        "чердаке": "Dachboden, Ortsform",
+        "чердаке": "Dachboden, Ortsform, ärmliche Kammer",
         "тифа": "Typhus",
-        "получилось": "ergab sich",
+        "получилось": "traf ein, hier von einer Nachricht",
         "умерла": "starb"
       },
       "verbs": [
@@ -6458,7 +6458,7 @@
         "умерла"
       ],
       "verbNotes": {
-        "получилось": "ergab sich. Grundform получиться.",
+        "получилось": "traf ein, hier von einer Nachricht. Grundform получиться.",
         "умерла": "starb. Grundform умереть."
       },
       "openingSpans": [
@@ -6500,7 +6500,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Nachricht",
-            "ergab sich",
+            "traf ein",
             "Typhus",
             "Petersburg"
           ],
@@ -6512,7 +6512,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Petersburg",
-            "ergab sich",
+            "Nachricht",
             "Tod",
             "Typhus"
           ],
@@ -6535,9 +6535,9 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "traf ein",
             "Typhus",
             "Tod",
-            "Petersburg",
             "Dachboden"
           ],
           "answer": "Dachboden",
@@ -6559,21 +6559,21 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "ergab sich",
+            "traf ein",
             "Nachricht",
             "Dachboden",
             "Typhus"
           ],
-          "answer": "ergab sich",
+          "answer": "traf ein",
           "speak": "получилось",
           "text": "получилось"
         },
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "traf ein",
             "Typhus",
             "Dachboden",
-            "ergab sich",
             "starb"
           ],
           "answer": "starb",
@@ -6598,10 +6598,10 @@
           "answer": "Tod",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Typhus",
             "Dachboden",
-            "starb",
             "Tod",
-            "Typhus"
+            "traf ein"
           ]
         },
         {
@@ -6619,9 +6619,9 @@
           "answer": "Dachboden",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "ergab sich",
             "Petersburg",
             "Tod",
+            "Typhus",
             "Dachboden"
           ]
         },
@@ -6630,18 +6630,18 @@
           "answer": "Typhus",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Dachboden",
             "Petersburg",
+            "Nachricht",
             "Typhus",
-            "ergab sich"
+            "Dachboden"
           ]
         },
         {
           "prompt": "получилось",
-          "answer": "ergab sich",
+          "answer": "traf ein",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "ergab sich",
+            "traf ein",
             "Dachboden",
             "Typhus",
             "Petersburg"
@@ -6652,7 +6652,7 @@
           "answer": "starb",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "ergab sich",
+            "traf ein",
             "Petersburg",
             "Typhus",
             "starb"
@@ -6715,7 +6715,7 @@
         "отцом": "Vater, Instrumental",
         "ребенка": "Kindes",
         "воспитателем": "Erzieher",
-        "бросил": "ließ / warf",
+        "бросил": "ließ, hier: vernachlässigte",
         "забыл": "vergaß",
         "случилось": "geschah"
       },
@@ -6725,7 +6725,7 @@
         "случилось"
       ],
       "verbNotes": {
-        "бросил": "ließ / warf. Grundform бросить.",
+        "бросил": "ließ, hier: vernachlässigte. Grundform бросить.",
         "забыл": "vergaß. Grundform забыть.",
         "случилось": "geschah. Grundform случиться."
       },
@@ -6762,7 +6762,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "vergaß",
-            "ließ / warf",
+            "ließ",
             "geschah",
             "Vater"
           ],
@@ -6773,10 +6773,10 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "vergaß",
+            "ließ",
             "Kindes",
             "geschah",
-            "ließ / warf"
+            "vergaß"
           ],
           "answer": "Kindes",
           "speak": "ребенка",
@@ -6799,10 +6799,10 @@
           "choices": [
             "vergaß",
             "Kindes",
-            "ließ / warf",
+            "ließ",
             "Erzieher"
           ],
-          "answer": "ließ / warf",
+          "answer": "ließ",
           "speak": "бросил",
           "text": "бросил"
         },
@@ -6821,7 +6821,7 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Erzieher",
+            "ließ",
             "geschah",
             "Vater",
             "Kindes"
@@ -6838,8 +6838,8 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "geschah",
-            "ließ / warf",
             "Kindes",
+            "Erzieher",
             "Vater"
           ]
         },
@@ -6867,12 +6867,12 @@
         },
         {
           "prompt": "бросил",
-          "answer": "ließ / warf",
+          "answer": "ließ",
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Vater",
             "Kindes",
-            "ließ / warf",
+            "ließ",
             "Erzieher"
           ]
         },
@@ -6881,8 +6881,8 @@
           "answer": "vergaß",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "ließ / warf",
             "Erzieher",
+            "ließ",
             "geschah",
             "vergaß"
           ]
@@ -6892,10 +6892,10 @@
           "answer": "geschah",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Kindes",
+            "ließ",
             "geschah",
             "Erzieher",
-            "ließ / warf"
+            "Kindes"
           ]
         }
       ],
@@ -6956,10 +6956,10 @@
         "Митю": "Kurzform von Дмитрий, Wenfall",
         "Григорий": "Diener im Haus",
         "слуга": "Diener",
-        "попечение": "Obhut",
-        "мальчика": "Jungen",
+        "попечение": "Obhut, на попечение: in Obhut",
+        "мальчика": "Jungen, Form von мальчик",
         "взял": "nahm",
-        "обратил": "verwandelte"
+        "обратил": "verwandelte, обратил в: machte zu"
       },
       "verbs": [
         "взял",
@@ -6967,7 +6967,7 @@
       ],
       "verbNotes": {
         "взял": "nahm. Grundform взять.",
-        "обратил": "verwandelte. Grundform обратить."
+        "обратил": "verwandelte, обратил в: machte zu. Grundform обратить."
       },
       "openingSpans": [
         {
@@ -7206,11 +7206,11 @@
         "взять"
       ],
       "formNotes": {
-        "воспитание": "Erziehung",
+        "воспитание": "Erziehung, die Erziehung übernehmen",
         "ребенка": "Kindes",
         "объявил": "erklärte",
         "желал": "wünschte",
-        "взять": "nehmen"
+        "взять": "nehmen, hier: übernehmen"
       },
       "verbs": [
         "объявил",
@@ -7220,7 +7220,7 @@
       "verbNotes": {
         "объявил": "erklärte. Grundform объявить.",
         "желал": "wünschte. Grundform желать.",
-        "взять": "nehmen. Grundform взять."
+        "взять": "nehmen, hier: übernehmen. Grundform взять."
       },
       "openingSpans": [
         {
@@ -7363,7 +7363,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Erziehung",
+      "reviewMeaningDe": "Erziehung, die Erziehung übernehmen",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -7419,7 +7419,7 @@
       "formNotes": {
         "Дмитрий": "Vorname",
         "сыновей": "Söhne",
-        "состояние": "Vermögen",
+        "состояние": "Vermögen, nicht der Zustand",
         "независим": "unabhängig",
         "был": "war",
         "рос": "wuchs auf",
@@ -7675,8 +7675,8 @@
       ],
       "formNotes": {
         "отца": "Vaters",
-        "совершеннолетия": "Volljährigkeit",
-        "имущества": "Vermögens",
+        "совершеннолетия": "Volljährigkeit, совершить + лет",
+        "имущества": "Vermögens, Form von имущество",
         "узнал": "erfuhr / erkannte",
         "увидал": "sah",
         "прибыл": "kam an"
@@ -7909,11 +7909,11 @@
         "объяснить"
       ],
       "formNotes": {
-        "сыновьях": "Söhnen",
-        "братьях": "Brüdern",
+        "сыновьях": "Söhnen, Form von сын",
+        "братьях": "Brüdern, Form von брат",
         "Мити": "Mitjas",
         "роману": "Roman",
-        "перейду": "ich gehe über",
+        "перейду": "ich gehe über, zum nächsten Thema",
         "рассказать": "erzählen",
         "объяснить": "erklären"
       },
@@ -7923,7 +7923,7 @@
         "объяснить"
       ],
       "verbNotes": {
-        "перейду": "ich gehe über. Grundform перейти.",
+        "перейду": "ich gehe über, zum nächsten Thema. Grundform перейти.",
         "рассказать": "erzählen. Grundform рассказать.",
         "объяснить": "erklären. Grundform объяснить."
       },
@@ -8113,7 +8113,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Söhnen",
+      "reviewMeaningDe": "Söhnen, Form von сын",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -8412,13 +8412,13 @@
         "Ивана": "Iwan, Wenfall",
         "Алексея": "Alexej, Wenfall oder Zugehörigkeit",
         "брака": "der Ehe",
-        "Родила": "gebar"
+        "Родила": "gebar, Form von родить"
       },
       "verbs": [
         "Родила"
       ],
       "verbNotes": {
-        "Родила": "gebar. Grundform родить."
+        "Родила": "gebar, Form von родить. Grundform родить."
       },
       "openingSpans": [
         {
@@ -8616,7 +8616,7 @@
         "мальчиками": "Knaben, Form nach с",
         "Митей": "Mitja, Form nach с",
         "Григорию": "Grigori, Wemfall",
-        "избу": "Hütte, Wenfall",
+        "избу": "Hütte, Wenfall, Gesindehaus",
         "генеральша": "Generalin, hier die Wohltäterin Sofjas",
         "случилось": "geschah",
         "нашла": "fand, weiblich"
@@ -8877,7 +8877,7 @@
         "генеральша": "Generalin, hier die Wohltäterin Sofjas",
         "город": "Stadt",
         "Софьи": "Sofja, Zugehörigkeit",
-        "полчаса": "halbe Stunde",
+        "полчаса": "halbe Stunde, пол + час",
         "явилась": "erschien",
         "пробыла": "blieb",
         "сделала": "tat"
@@ -9131,8 +9131,8 @@
         "оказался"
       ],
       "formNotes": {
-        "наследником": "Erben",
-        "старухи": "der Alten",
+        "наследником": "Erben, Form nach оказался",
+        "старухи": "der Alten, Form von старуха",
         "Ефим": "Vorname des Wohltäters",
         "Поленов": "Familienname",
         "честный": "ehrlicher",
@@ -9306,7 +9306,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Erben",
+      "reviewMeaningDe": "Erben, Form nach оказался",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -9359,11 +9359,11 @@
         "явился"
       ],
       "formNotes": {
-        "автора": "Autors",
-        "уроженец": "Gebürtiger",
+        "автора": "Autors, Form von автор",
+        "уроженец": "Gebürtiger, aus dieser Stadt",
         "города": "Stadt",
         "сын": "Sohn",
-        "заинтересовались": "interessierten sich",
+        "заинтересовались": "interessierten sich, Form von заинтересоваться",
         "явился": "erschien"
       },
       "verbs": [
@@ -9371,7 +9371,7 @@
         "явился"
       ],
       "verbNotes": {
-        "заинтересовались": "interessierten sich. Grundform заинтересоваться.",
+        "заинтересовались": "interessierten sich, Form von заинтересоваться. Grundform заинтересоваться.",
         "явился": "erschien. Grundform явиться."
       },
       "openingSpans": [
@@ -9544,7 +9544,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Autors",
+      "reviewMeaningDe": "Autors, Form von автор",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -9834,12 +9834,12 @@
       ],
       "formNotes": {
         "Иван": "Vorname",
-        "просьбе": "Bitte",
+        "просьбе": "Bitte, auf Bitte des Bruders",
         "брата": "Bruders",
         "Дмитрия": "Dmitri, Wesfall",
         "Москвы": "Moskau",
-        "объяснилось": "es klärte sich",
-        "приезжал": "kam an",
+        "объяснилось": "es klärte sich, stellte sich heraus",
+        "приезжал": "kam an, war gekommen",
         "узнал": "erfuhr / erkannte"
       },
       "verbs": [
@@ -9848,8 +9848,8 @@
         "узнал"
       ],
       "verbNotes": {
-        "объяснилось": "es klärte sich. Grundform объясниться.",
-        "приезжал": "kam an. Grundform приезжать.",
+        "объяснилось": "es klärte sich, stellte sich heraus. Grundform объясниться.",
+        "приезжал": "kam an, war gekommen. Grundform приезжать.",
         "узнал": "erfuhr / erkannte. Grundform узнать."
       },
       "openingSpans": [
@@ -10113,13 +10113,13 @@
         "затеявшим"
       ],
       "formNotes": {
-        "посредника": "Vermittler",
+        "посредника": "Vermittler, Mittelsmann",
         "примирителя": "Versöhners",
         "отцом": "Vater, Instrumental",
         "братом": "Bruder, Form nach с",
-        "ссору": "Streit",
+        "ссору": "Streit, großen Streit",
         "имел": "hatte",
-        "затеявшим": "der angezettelt hatte"
+        "затеявшим": "der angezettelt hatte, den Streit begonnen"
       },
       "verbs": [
         "имел",
@@ -10127,7 +10127,7 @@
       ],
       "verbNotes": {
         "имел": "hatte. Grundform иметь.",
-        "затеявшим": "der angezettelt hatte. Grundform затеять."
+        "затеявшим": "der angezettelt hatte, den Streit begonnen. Grundform затеять."
       },
       "openingSpans": [
         {
@@ -10310,7 +10310,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Vermittler",
+      "reviewMeaningDe": "Vermittler, Mittelsmann",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -10364,10 +10364,10 @@
       ],
       "formNotes": {
         "Семейка": "Familie, verkleinernd",
-        "вместе": "zusammen",
-        "жизни": "Lebens",
+        "вместе": "zusammen, вместе с тем: zugleich",
+        "жизни": "Lebens, в первый раз в жизни: zum ersten Mal im Leben",
         "члены": "Mitglieder",
-        "сошлась": "kam zusammen",
+        "сошлась": "kam zusammen, traf sich",
         "увидали": "sahen"
       },
       "verbs": [
@@ -10375,7 +10375,7 @@
         "увидали"
       ],
       "verbNotes": {
-        "сошлась": "kam zusammen. Grundform сойтись.",
+        "сошлась": "kam zusammen, traf sich. Grundform сойтись.",
         "увидали": "sahen. Grundform увидать."
       },
       "openingSpans": [
@@ -10598,14 +10598,14 @@
         "был"
       ],
       "formNotes": {
-        "двадцать": "zwanzig",
-        "лет": "Jahre, Altersangabe",
+        "двадцать": "zwanzig, Altersangabe",
+        "лет": "Jahre, Altersangabe, von год",
         "Ивану": "Iwan, Wemfall",
         "Дмитрию": "Dmitri, Wemfall",
         "Алеша": "Kurzform von Алексей in dieser Ausgabe",
         "фанатик": "Fanatiker",
         "Было": "war / es gab",
-        "шел": "ging / lief",
+        "шел": "war im Lebensjahr, Form von идти",
         "был": "war"
       },
       "verbs": [
@@ -10615,7 +10615,7 @@
       ],
       "verbNotes": {
         "Было": "war / es gab. Grundform быть.",
-        "шел": "ging / lief. Grundform идти.",
+        "шел": "war im Lebensjahr, Form von идти. Grundform идти.",
         "был": "war. Grundform быть."
       },
       "openingSpans": [
@@ -10652,7 +10652,7 @@
           "choices": [
             "Dmitri",
             "Jahre",
-            "ging / lief",
+            "war im Lebensjahr",
             "zwanzig"
           ],
           "answer": "zwanzig",
@@ -10674,7 +10674,7 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Fanatiker",
+            "war im Lebensjahr",
             "Iwan",
             "zwanzig",
             "war / es gab"
@@ -10686,9 +10686,9 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "ging / lief",
             "Fanatiker",
             "Jahre",
+            "Iwan",
             "Dmitri"
           ],
           "answer": "Dmitri",
@@ -10700,7 +10700,7 @@
           "choices": [
             "war / es gab",
             "Iwan",
-            "ging / lief",
+            "war im Lebensjahr",
             "Kurzform von Алексей in dieser Ausgabe"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
@@ -10723,7 +10723,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Jahre",
-            "ging / lief",
+            "Fanatiker",
             "war / es gab",
             "Dmitri"
           ],
@@ -10734,12 +10734,12 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "war",
             "zwanzig",
             "Fanatiker",
-            "ging / lief"
+            "Iwan",
+            "war im Lebensjahr"
           ],
-          "answer": "ging / lief",
+          "answer": "war im Lebensjahr",
           "speak": "шел",
           "text": "шел"
         },
@@ -10749,7 +10749,7 @@
             "war",
             "Iwan",
             "Jahre",
-            "ging / lief"
+            "Dmitri"
           ],
           "answer": "war",
           "speak": "был",
@@ -10763,8 +10763,8 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Jahre",
+            "war im Lebensjahr",
             "Dmitri",
-            "war / es gab",
             "zwanzig"
           ]
         },
@@ -10814,10 +10814,10 @@
           "answer": "Fanatiker",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Iwan",
             "Kurzform von Алексей in dieser Ausgabe",
+            "zwanzig",
             "Fanatiker",
-            "ging / lief"
+            "Iwan"
           ]
         },
         {
@@ -10833,13 +10833,13 @@
         },
         {
           "prompt": "шел",
-          "answer": "ging / lief",
+          "answer": "war im Lebensjahr",
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Iwan",
             "Kurzform von Алексей in dieser Ausgabe",
             "zwanzig",
-            "ging / lief"
+            "war im Lebensjahr"
           ]
         },
         {
@@ -10854,7 +10854,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "zwanzig",
+      "reviewMeaningDe": "zwanzig, Altersangabe",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -10908,7 +10908,7 @@
         "любил"
       ],
       "formNotes": {
-        "лицо": "Gesicht",
+        "лицо": "Gesicht, das Gesicht der Mutter",
         "матери": "Mutter, Wesfall",
         "воспоминание": "Erinnerung",
         "прекрасное": "schönes",
@@ -11119,7 +11119,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Gesicht",
+      "reviewMeaningDe": "Gesicht, das Gesicht der Mutter",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -11176,10 +11176,10 @@
         "юношу": "Jüngling, Wenfall",
         "благодетеля": "Wohltäters",
         "семействе": "Familie, Ortsform",
-        "дитя": "Kind",
+        "дитя": "Kind, родное дитя: eigenes Kind",
         "любили": "liebten",
-        "считали": "hielten",
-        "привязал": "band / gewann"
+        "считали": "hielten, считали за: hielten für",
+        "привязал": "gewann, привязал к себе: gewann für sich"
       },
       "verbs": [
         "любили",
@@ -11188,8 +11188,8 @@
       ],
       "verbNotes": {
         "любили": "liebten. Grundform любить.",
-        "считали": "hielten. Grundform считать.",
-        "привязал": "band / gewann. Grundform привязать."
+        "считали": "hielten, считали за: hielten für. Grundform считать.",
+        "привязал": "gewann, привязал к себе: gewann für sich. Grundform привязать."
       },
       "openingSpans": [
         {
@@ -11247,9 +11247,9 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "gewann",
             "Jüngling",
             "liebten",
-            "Kind",
             "Familie"
           ],
           "answer": "Familie",
@@ -11260,7 +11260,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Wohltäters",
-            "hielten",
+            "gewann",
             "Kind",
             "liebten"
           ],
@@ -11271,8 +11271,8 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "gewann",
             "Familie",
-            "hielten",
             "liebten",
             "Wohltäters"
           ],
@@ -11296,11 +11296,11 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Jüngling",
-            "band / gewann",
+            "gewann",
             "liebten",
             "Familie"
           ],
-          "answer": "band / gewann",
+          "answer": "gewann",
           "speak": "привязал",
           "text": "привязал"
         }
@@ -11313,7 +11313,7 @@
           "choices": [
             "liebten",
             "Jüngling",
-            "band / gewann",
+            "gewann",
             "Kind"
           ]
         },
@@ -11323,7 +11323,7 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Kind",
-            "liebten",
+            "gewann",
             "Wohltäters",
             "Jüngling"
           ]
@@ -11355,10 +11355,10 @@
           "answer": "liebten",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Wohltäters",
             "Jüngling",
-            "Familie",
             "liebten",
-            "Wohltäters"
+            "gewann"
           ]
         },
         {
@@ -11366,19 +11366,19 @@
           "answer": "hielten",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Wohltäters",
+            "gewann",
             "Familie",
             "hielten",
-            "band / gewann"
+            "Wohltäters"
           ]
         },
         {
           "prompt": "привязал",
-          "answer": "band / gewann",
+          "answer": "gewann",
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Jüngling",
-            "band / gewann",
+            "gewann",
             "Wohltäters",
             "liebten"
           ]
@@ -11441,11 +11441,11 @@
       "formNotes": {
         "Алеша": "Kurzform von Алексей in dieser Ausgabe",
         "гимназии": "Gymnasium",
-        "средства": "Mittel; на чьи средства: auf wessen Kosten",
+        "средства": "Mittel, на чьи средства: auf wessen Kosten",
         "года": "Jahre",
         "умер": "starb",
         "пробыл": "blieb",
-        "заботился": "kümmerte sich",
+        "заботился": "kümmerte sich, fragte nicht danach",
         "живет": "lebt"
       },
       "verbs": [
@@ -11457,7 +11457,7 @@
       "verbNotes": {
         "умер": "starb. Grundform умереть.",
         "пробыл": "blieb. Grundform пробыть.",
-        "заботился": "kümmerte sich. Grundform заботиться.",
+        "заботился": "kümmerte sich, fragte nicht danach. Grundform заботиться.",
         "живет": "lebt. Grundform жить."
       },
       "openingSpans": [
@@ -11495,7 +11495,7 @@
             "Kurzform von Алексей in dieser Ausgabe",
             "Jahre",
             "kümmerte sich",
-            "Gymnasium"
+            "Mittel"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
           "speak": "Алеша",
@@ -11519,9 +11519,9 @@
             "Gymnasium",
             "Jahre",
             "starb",
-            "Mittel; на чьи средства"
+            "Mittel"
           ],
-          "answer": "Mittel; на чьи средства",
+          "answer": "Mittel",
           "speak": "средства",
           "text": "средства"
         },
@@ -11529,7 +11529,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Gymnasium",
-            "Mittel; на чьи средства",
+            "Mittel",
             "kümmerte sich",
             "Jahre"
           ],
@@ -11540,8 +11540,8 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
+            "Mittel",
             "lebt",
-            "Gymnasium",
             "starb",
             "Kurzform von Алексей in dieser Ausgabe"
           ],
@@ -11564,10 +11564,10 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Gymnasium",
+            "Jahre",
             "kümmerte sich",
             "starb",
-            "Jahre"
+            "Mittel"
           ],
           "answer": "kümmerte sich",
           "speak": "заботился",
@@ -11576,7 +11576,7 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "starb",
+            "Mittel",
             "lebt",
             "Jahre",
             "Kurzform von Алексей in dieser Ausgabe"
@@ -11610,13 +11610,13 @@
         },
         {
           "prompt": "средства",
-          "answer": "Mittel; на чьи средства",
+          "answer": "Mittel",
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Gymnasium",
             "Kurzform von Алексей in dieser Ausgabe",
             "kümmerte sich",
-            "Mittel; на чьи средства"
+            "Mittel"
           ]
         },
         {
@@ -11648,8 +11648,8 @@
           "choices": [
             "blieb",
             "starb",
-            "kümmerte sich",
-            "Jahre"
+            "Mittel",
+            "kümmerte sich"
           ]
         },
         {
@@ -11668,10 +11668,10 @@
           "answer": "lebt",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "blieb",
+            "Mittel",
             "lebt",
             "Gymnasium",
-            "Mittel; на чьи средства"
+            "blieb"
           ]
         }
       ],
@@ -11730,10 +11730,10 @@
       ],
       "formNotes": {
         "гимназии": "Gymnasium",
-        "курса": "Kurs / Lehrgang",
+        "курса": "Kurs / Lehrgang, die Schulzeit",
         "отцу": "Vater, Wemfall",
-        "делу": "Sache / Geschäft",
-        "кончил": "beendete",
+        "делу": "Sache / Geschäft, eine Angelegenheit",
+        "кончил": "beendete, das Gymnasium nicht beendet",
         "объявил": "erklärte",
         "едет": "fährt"
       },
@@ -11743,7 +11743,7 @@
         "едет"
       ],
       "verbNotes": {
-        "кончил": "beendete. Grundform кончить.",
+        "кончил": "beendete, das Gymnasium nicht beendet. Grundform кончить.",
         "объявил": "erklärte. Grundform объявить.",
         "едет": "fährt. Grundform ехать."
       },
@@ -11992,9 +11992,9 @@
         "могиле": "Grab, Ortsform",
         "гроб": "Sarg",
         "мог": "konnte",
-        "указать": "zeigen",
+        "указать": "zeigen, den Ort zeigen",
         "похоронил": "begrub",
-        "бывал": "war / pflegte zu sein"
+        "бывал": "war / pflegte zu sein, nie wieder dort gewesen"
       },
       "verbs": [
         "мог",
@@ -12004,9 +12004,9 @@
       ],
       "verbNotes": {
         "мог": "konnte. Grundform мочь.",
-        "указать": "zeigen. Grundform указать.",
+        "указать": "zeigen, den Ort zeigen. Grundform указать.",
         "похоронил": "begrub. Grundform похоронить.",
-        "бывал": "war / pflegte zu sein. Grundform бывать."
+        "бывал": "war / pflegte zu sein, nie wieder dort gewesen. Grundform бывать."
       },
       "openingSpans": [
         {
@@ -12243,13 +12243,13 @@
         "городок": "Städtchen",
         "приезда": "Ankunft, Wesfall",
         "Алеши": "Aljoschas",
-        "Воротился": "kehrte zurück"
+        "Воротился": "kehrte zurück, Form von воротиться"
       },
       "verbs": [
         "Воротился"
       ],
       "verbNotes": {
-        "Воротился": "kehrte zurück. Grundform воротиться."
+        "Воротился": "kehrte zurück, Form von воротиться. Grundform воротиться."
       },
       "openingSpans": [
         {
@@ -12421,10 +12421,10 @@
         "оказалась"
       ],
       "formNotes": {
-        "Могилку": "kleines Grab",
+        "Могилку": "kleines Grab, Verkleinerung von могила",
         "Алеше": "Aljoscha, Wemfall",
         "Григорий": "Diener im Haus",
-        "плита": "Steinplatte",
+        "плита": "Steinplatte, Grabplatte",
         "указал": "zeigte",
         "оказалась": "stellte sich heraus, weiblich"
       },
@@ -12604,7 +12604,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "kleines Grab",
+      "reviewMeaningDe": "kleines Grab, Verkleinerung von могила",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -12656,11 +12656,11 @@
         "начинал"
       ],
       "formNotes": {
-        "слюной": "Speichel",
+        "слюной": "Speichel, Form nach брызгался",
         "говорил": "sagte",
-        "обрюзг": "wurde aufgedunsen",
-        "брызгался": "spritzte",
-        "начинал": "begann"
+        "обрюзг": "wurde aufgedunsen, war aufgedunsen",
+        "брызгался": "spritzte, брызгался слюной: sprühte Speichel",
+        "начинал": "begann, начинал говорить: zu reden anfing"
       },
       "verbs": [
         "говорил",
@@ -12670,9 +12670,9 @@
       ],
       "verbNotes": {
         "говорил": "sagte. Grundform говорить.",
-        "обрюзг": "wurde aufgedunsen. Grundform обрюзгнуть.",
-        "брызгался": "spritzte. Grundform брызгаться.",
-        "начинал": "begann. Grundform начинать."
+        "обрюзг": "wurde aufgedunsen, war aufgedunsen. Grundform обрюзгнуть.",
+        "брызгался": "spritzte, брызгался слюной: sprühte Speichel. Grundform брызгаться.",
+        "начинал": "begann, начинал говорить: zu reden anfing. Grundform начинать."
       },
       "openingSpans": [
         {
@@ -12821,7 +12821,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Speichel",
+      "reviewMeaningDe": "Speichel, Form nach брызгался",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -12884,8 +12884,8 @@
         "отца": "Vaters",
         "объявил": "erklärte",
         "хочет": "will",
-        "поступить": "eintreten",
-        "испрашивает": "erbittet"
+        "поступить": "eintreten, ins Kloster eintreten",
+        "испрашивает": "erbittet, bittet förmlich"
       },
       "verbs": [
         "объявил",
@@ -12896,8 +12896,8 @@
       "verbNotes": {
         "объявил": "erklärte. Grundform объявить.",
         "хочет": "will. Grundform хотеть.",
-        "поступить": "eintreten. Grundform поступить.",
-        "испрашивает": "erbittet. Grundform испрашивать."
+        "поступить": "eintreten, ins Kloster eintreten. Grundform поступить.",
+        "испрашивает": "erbittet, bittet förmlich. Grundform испрашивать."
       },
       "openingSpans": [
         {
@@ -13199,14 +13199,14 @@
         "старец": "Starez, geistlicher Vater im Kloster",
         "монах": "Mönch",
         "Алешу": "Aljoscha, Wenfall",
-        "просьбе": "Bitte",
-        "промолвил": "sagte"
+        "просьбе": "Bitte, auf Bitte des Bruders",
+        "промолвил": "sagte, erwiderte"
       },
       "verbs": [
         "промолвил"
       ],
       "verbNotes": {
-        "промолвил": "sagte. Grundform промолвить."
+        "промолвил": "sagte, erwiderte. Grundform промолвить."
       },
       "openingSpans": [
         {
@@ -13393,16 +13393,16 @@
         "выговорил"
       ],
       "formNotes": {
-        "крючьев": "Haken, Mehrzahl Genitiv",
+        "крючьев": "Feuerhaken, Mehrzahl von крюк",
         "Алеша": "Kurzform von Алексей in dieser Ausgabe",
         "отцу": "Vater, Wemfall",
-        "выговорил": "sprach aus"
+        "выговорил": "sprach aus, sagte"
       },
       "verbs": [
         "выговорил"
       ],
       "verbNotes": {
-        "выговорил": "sprach aus. Grundform выговорить."
+        "выговорил": "sprach aus, sagte. Grundform выговорить."
       },
       "openingSpans": [
         {
@@ -13425,11 +13425,11 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "sprach aus",
-            "Haken",
+            "Feuerhaken",
             "Kurzform von Алексей in dieser Ausgabe",
             "Vater"
           ],
-          "answer": "Haken",
+          "answer": "Feuerhaken",
           "speak": "крючьев",
           "text": "крючьев"
         },
@@ -13438,7 +13438,7 @@
           "choices": [
             "sprach aus",
             "Kurzform von Алексей in dieser Ausgabe",
-            "Haken",
+            "Feuerhaken",
             "Vater"
           ],
           "answer": "Kurzform von Алексей in dieser Ausgabe",
@@ -13448,10 +13448,10 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "sprach aus",
             "Kurzform von Алексей in dieser Ausgabe",
+            "Feuerhaken",
             "Vater",
-            "Haken"
+            "sprach aus"
           ],
           "answer": "Vater",
           "speak": "отцу",
@@ -13461,7 +13461,7 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "sprach aus",
-            "Haken",
+            "Feuerhaken",
             "Vater",
             "Kurzform von Алексей in dieser Ausgabe"
           ],
@@ -13473,11 +13473,11 @@
       "reviewItems": [
         {
           "prompt": "крючьев",
-          "answer": "Haken",
+          "answer": "Feuerhaken",
           "question": "Was bedeutet diese Form?",
           "choices": [
             "sprach aus",
-            "Haken",
+            "Feuerhaken",
             "Vater",
             "Kurzform von Алексей in dieser Ausgabe"
           ]
@@ -13497,8 +13497,8 @@
           "answer": "Vater",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Feuerhaken",
             "sprach aus",
-            "Haken",
             "Vater",
             "Kurzform von Алексей in dieser Ausgabe"
           ]
@@ -13509,13 +13509,13 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "sprach aus",
-            "Haken",
+            "Feuerhaken",
             "Vater",
             "Kurzform von Алексей in dieser Ausgabe"
           ]
         }
       ],
-      "reviewMeaningDe": "Haken, Mehrzahl Genitiv",
+      "reviewMeaningDe": "Feuerhaken, Mehrzahl von крюк",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -13566,16 +13566,16 @@
         "знаешь"
       ],
       "formNotes": {
-        "тени": "Schatten",
-        "крючьев": "Haken, Mehrzahl Genitiv",
-        "голубчик": "Lieber / Täubchen",
-        "знаешь": "weißt"
+        "тени": "Schatten, nur ein Schatten davon",
+        "крючьев": "Feuerhaken, Mehrzahl von крюк",
+        "голубчик": "Lieber / Täubchen, zärtliche Anrede",
+        "знаешь": "weißt, Form von знать"
       },
       "verbs": [
         "знаешь"
       ],
       "verbNotes": {
-        "знаешь": "weißt. Grundform знать."
+        "знаешь": "weißt, Form von знать. Grundform знать."
       },
       "openingSpans": [
         {
@@ -13618,7 +13618,7 @@
             "Lieber / Täubchen",
             "weißt",
             "Schatten",
-            "Haken"
+            "Feuerhaken"
           ],
           "answer": "Schatten",
           "speak": "тени",
@@ -13629,10 +13629,10 @@
           "choices": [
             "Schatten",
             "Lieber / Täubchen",
-            "Haken",
+            "Feuerhaken",
             "weißt"
           ],
-          "answer": "Haken",
+          "answer": "Feuerhaken",
           "speak": "крючьев",
           "text": "крючьев"
         },
@@ -13641,8 +13641,8 @@
           "choices": [
             "weißt",
             "Lieber / Täubchen",
-            "Haken",
-            "Schatten"
+            "Schatten",
+            "Feuerhaken"
           ],
           "answer": "Lieber / Täubchen",
           "speak": "голубчик",
@@ -13651,7 +13651,7 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "Haken",
+            "Feuerhaken",
             "Lieber / Täubchen",
             "Schatten",
             "weißt"
@@ -13670,17 +13670,17 @@
             "weißt",
             "Lieber / Täubchen",
             "Schatten",
-            "Haken"
+            "Feuerhaken"
           ]
         },
         {
           "prompt": "крючьев",
-          "answer": "Haken",
+          "answer": "Feuerhaken",
           "question": "Was bedeutet diese Form?",
           "choices": [
             "weißt",
             "Lieber / Täubchen",
-            "Haken",
+            "Feuerhaken",
             "Schatten"
           ]
         },
@@ -13691,7 +13691,7 @@
           "choices": [
             "Schatten",
             "Lieber / Täubchen",
-            "Haken",
+            "Feuerhaken",
             "weißt"
           ]
         },
@@ -13700,14 +13700,14 @@
           "answer": "weißt",
           "question": "Was bedeutet diese Form?",
           "choices": [
+            "Feuerhaken",
             "Lieber / Täubchen",
-            "Haken",
             "Schatten",
             "weißt"
           ]
         }
       ],
-      "reviewMeaningDe": "Schatten",
+      "reviewMeaningDe": "Schatten, nur ein Schatten davon",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -13962,8 +13962,8 @@
       "formNotes": {
         "Алеша": "Kurzform von Алексей in dieser Ausgabe",
         "статный": "stattlich",
-        "краснощекий": "rotwangig",
-        "здоровьем": "Gesundheit",
+        "краснощекий": "rotwangig, красный + щека",
+        "здоровьем": "Gesundheit, Form nach пышущий",
         "подросток": "Jugendlicher",
         "был": "war"
       },
@@ -14192,12 +14192,12 @@
       ],
       "formNotes": {
         "Алеша": "Kurzform von Алексей in dieser Ausgabe",
-        "курса": "Kurs / Lehrgang",
+        "курса": "Kurs / Lehrgang, die Schulzeit",
         "правда": "wahr / Wahrheit",
-        "несправедливостью": "Ungerechtigkeit",
-        "глуп": "dumm",
+        "несправедливостью": "Ungerechtigkeit, höchst ungerecht",
+        "глуп": "dumm, Form von глупый",
         "был": "war",
-        "кончил": "beendete",
+        "кончил": "beendete, das Gymnasium nicht beendet",
         "сказать": "sagen"
       },
       "verbs": [
@@ -14207,7 +14207,7 @@
       ],
       "verbNotes": {
         "был": "war. Grundform быть.",
-        "кончил": "beendete. Grundform кончить.",
+        "кончил": "beendete, das Gymnasium nicht beendet. Grundform кончить.",
         "сказать": "sagen. Grundform сказать."
       },
       "openingSpans": [
@@ -14478,14 +14478,14 @@
       "formNotes": {
         "старец": "Starez, geistlicher Vater im Kloster",
         "душу": "Seele",
-        "волю": "Willen",
-        "берущий": "der nimmt"
+        "волю": "Willen, den eigenen Willen",
+        "берущий": "der nimmt, hier: aufnimmt"
       },
       "verbs": [
         "берущий"
       ],
       "verbNotes": {
-        "берущий": "der nimmt. Grundform брать."
+        "берущий": "der nimmt, hier: aufnimmt. Grundform брать."
       },
       "openingSpans": [
         {
@@ -14668,18 +14668,18 @@
         "уважать"
       ],
       "formNotes": {
-        "старцев": "Starzen",
-        "народе": "Volk, Ortsform",
-        "стали": "wurden / begannen",
-        "уважать": "achten"
+        "старцев": "Starzen, Form von старец",
+        "народе": "Volk, Ortsform, im Volk",
+        "стали": "wurden / begannen, стали уважать: begannen zu achten",
+        "уважать": "achten, hochachten"
       },
       "verbs": [
         "стали",
         "уважать"
       ],
       "verbNotes": {
-        "стали": "wurden / begannen. Grundform стать.",
-        "уважать": "achten. Grundform уважать."
+        "стали": "wurden / begannen, стали уважать: begannen zu achten. Grundform стать.",
+        "уважать": "achten, hochachten. Grundform уважать."
       },
       "openingSpans": [
         {
@@ -14799,7 +14799,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Starzen",
+      "reviewMeaningDe": "Starzen, Form von старец",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -14856,12 +14856,12 @@
       ],
       "formNotes": {
         "Зосима": "Starez im Kloster",
-        "келье": "Zelle, Ortsform",
+        "келье": "Zelle, Ortsform, Klosterzelle",
         "старца": "Starez, Zugehörigkeit oder Wenfall",
         "Алеша": "Kurzform von Алексей in dieser Ausgabe",
         "помещиков": "Gutsbesitzer, Mehrzahl",
         "был": "war",
-        "происходил": "stammte",
+        "происходил": "stammte, происходил из: stammte aus",
         "служил": "diente",
         "жил": "lebte"
       },
@@ -14873,7 +14873,7 @@
       ],
       "verbNotes": {
         "был": "war. Grundform быть.",
-        "происходил": "stammte. Grundform происходить.",
+        "происходил": "stammte, происходил из: stammte aus. Grundform происходить.",
         "служил": "diente. Grundform служить.",
         "жил": "lebte. Grundform жить."
       },
@@ -15169,14 +15169,14 @@
         "приехал"
       ],
       "formNotes": {
-        "братьев": "Brüder",
+        "братьев": "Brüder, Form von брат",
         "Дмитрием": "Dmitri, Instrumental",
         "Иваном": "Iwan, Form nach с",
         "приезд": "Ankunft",
-        "произвел": "machte / erzeugte",
+        "произвел": "machte, произвел впечатление: machte Eindruck",
         "знал": "wusste",
         "сошелся": "kam näher / fand Anschluss",
-        "приехал": "kam an"
+        "приехал": "kam an, kam her"
       },
       "verbs": [
         "произвел",
@@ -15185,10 +15185,10 @@
         "приехал"
       ],
       "verbNotes": {
-        "произвел": "machte / erzeugte. Grundform произвести.",
+        "произвел": "machte, произвел впечатление: machte Eindruck. Grundform произвести.",
         "знал": "wusste. Grundform знать.",
         "сошелся": "kam näher / fand Anschluss. Grundform сойтись.",
-        "приехал": "kam an. Grundform приехать."
+        "приехал": "kam an, kam her. Grundform приехать."
       },
       "openingSpans": [
         {
@@ -15223,9 +15223,9 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Brüder",
+            "machte",
             "kam an",
-            "wusste",
-            "Ankunft"
+            "wusste"
           ],
           "answer": "Brüder",
           "speak": "братьев",
@@ -15236,7 +15236,7 @@
           "choices": [
             "Iwan",
             "kam an",
-            "machte / erzeugte",
+            "kam näher / fand Anschluss",
             "Dmitri"
           ],
           "answer": "Dmitri",
@@ -15247,8 +15247,8 @@
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
             "Ankunft",
-            "machte / erzeugte",
             "Brüder",
+            "wusste",
             "Iwan"
           ],
           "answer": "Iwan",
@@ -15258,7 +15258,7 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "machte / erzeugte",
+            "machte",
             "Brüder",
             "Dmitri",
             "Ankunft"
@@ -15272,10 +15272,10 @@
           "choices": [
             "kam näher / fand Anschluss",
             "Brüder",
-            "machte / erzeugte",
+            "machte",
             "Ankunft"
           ],
-          "answer": "machte / erzeugte",
+          "answer": "machte",
           "speak": "произвел",
           "text": "произвел"
         },
@@ -15294,7 +15294,7 @@
         {
           "promptDe": "Was bedeutet dieses Wort?",
           "choices": [
-            "machte / erzeugte",
+            "machte",
             "kam näher / fand Anschluss",
             "Dmitri",
             "Iwan"
@@ -15308,8 +15308,8 @@
           "choices": [
             "kam an",
             "Ankunft",
-            "kam näher / fand Anschluss",
-            "Dmitri"
+            "machte",
+            "kam näher / fand Anschluss"
           ],
           "answer": "kam an",
           "speak": "приехал",
@@ -15324,8 +15324,8 @@
           "choices": [
             "Brüder",
             "wusste",
-            "Dmitri",
-            "kam näher / fand Anschluss"
+            "machte",
+            "Dmitri"
           ]
         },
         {
@@ -15354,19 +15354,19 @@
           "question": "Was bedeutet diese Form?",
           "choices": [
             "kam an",
-            "machte / erzeugte",
             "kam näher / fand Anschluss",
+            "Dmitri",
             "Ankunft"
           ]
         },
         {
           "prompt": "произвел",
-          "answer": "machte / erzeugte",
+          "answer": "machte",
           "question": "Was bedeutet diese Form?",
           "choices": [
             "Dmitri",
             "kam näher / fand Anschluss",
-            "machte / erzeugte",
+            "machte",
             "wusste"
           ]
         },
@@ -15375,7 +15375,7 @@
           "answer": "wusste",
           "question": "Was bedeutet diese Form?",
           "choices": [
-            "Iwan",
+            "machte",
             "wusste",
             "kam an",
             "Brüder"
@@ -15399,12 +15399,12 @@
           "choices": [
             "kam an",
             "Brüder",
-            "Ankunft",
-            "kam näher / fand Anschluss"
+            "machte",
+            "Ankunft"
           ]
         }
       ],
-      "reviewMeaningDe": "Brüder",
+      "reviewMeaningDe": "Brüder, Form von брат",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -15460,10 +15460,10 @@
       "formNotes": {
         "брат": "Bruder",
         "атеист": "Atheist",
-        "послушнику": "Novizen",
-        "презрения": "Verachtung",
+        "послушнику": "Novizen, Form von послушник",
+        "презрения": "Verachtung, Verachtung für ihn",
         "знал": "wusste",
-        "Задумывался": "wurde nachdenklich",
+        "Задумывался": "wurde nachdenklich, grübelte",
         "было": "war / es gab"
       },
       "verbs": [
@@ -15473,7 +15473,7 @@
       ],
       "verbNotes": {
         "знал": "wusste. Grundform знать.",
-        "Задумывался": "wurde nachdenklich. Grundform задумываться.",
+        "Задумывался": "wurde nachdenklich, grübelte. Grundform задумываться.",
         "было": "war / es gab. Grundform быть."
       },
       "openingSpans": [
@@ -15728,18 +15728,18 @@
         "состоялось"
       ],
       "formNotes": {
-        "свидание": "Zusammenkunft",
-        "сходка": "Zusammenkunft",
-        "семейства": "Familie",
-        "келье": "Zelle, Ortsform",
+        "свидание": "Zusammenkunft, Wiedersehen",
+        "сходка": "Zusammenkunft, Familientreffen",
+        "семейства": "Familie, Form von семейство",
+        "келье": "Zelle, Ortsform, Klosterzelle",
         "старца": "Starez, Zugehörigkeit oder Wenfall",
-        "состоялось": "fand statt"
+        "состоялось": "fand statt, kam zustande"
       },
       "verbs": [
         "состоялось"
       ],
       "verbNotes": {
-        "состоялось": "fand statt. Grundform состояться."
+        "состоялось": "fand statt, kam zustande. Grundform состояться."
       },
       "openingSpans": [
         {
@@ -15905,7 +15905,7 @@
           ]
         }
       ],
-      "reviewMeaningDe": "Zusammenkunft",
+      "reviewMeaningDe": "Zusammenkunft, Wiedersehen",
       "closing": {
         "kind": "checks",
         "status": "ready",
@@ -15963,12 +15963,12 @@
       "formNotes": {
         "свидании": "Zusammenkunft, Ortsform",
         "Алеша": "Kurzform von Алексей in dieser Ausgabe",
-        "забота": "Sorge",
+        "забота": "Sorge, Hauptsorge",
         "старце": "Starez, Ortsform",
         "Ивана": "Iwan, Wenfall",
-        "смутился": "wurde bestürzt",
+        "смутился": "wurde bestürzt, war bestürzt",
         "была": "war, weiblich",
-        "трепетал": "zitterte",
+        "трепетал": "zitterte, zitterte um ihn",
         "боялся": "fürchtete"
       },
       "verbs": [
@@ -15978,9 +15978,9 @@
         "боялся"
       ],
       "verbNotes": {
-        "смутился": "wurde bestürzt. Grundform смутиться.",
+        "смутился": "wurde bestürzt, war bestürzt. Grundform смутиться.",
         "была": "war, weiblich. Grundform быть.",
-        "трепетал": "zitterte. Grundform трепетать.",
+        "трепетал": "zitterte, zitterte um ihn. Grundform трепетать.",
         "боялся": "fürchtete. Grundform бояться."
       },
       "openingSpans": [

@@ -8,6 +8,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { book1Lessons } from "./book1-lessons.mjs";
 import { book1LessonWords } from "./book1-lesson-words.mjs";
+import { applyBook1WordContext } from "./book1-word-context.mjs";
 import { mergeBook1Glossary } from "./book1-word-notes.mjs";
 import { mergeOpeningGlossary } from "./opening-glossary.mjs";
 import { attachOpeningDe } from "./opening-de.mjs";
@@ -138,7 +139,7 @@ function blockedMeanings(glossary, word, answer) {
   return [answer, clean, ...parts].filter(Boolean);
 }
 
-const glossary = mergeBook1Glossary(mergeOpeningGlossary(previous.glossary ?? {}));
+const glossary = applyBook1WordContext(mergeBook1Glossary(mergeOpeningGlossary(previous.glossary ?? {})));
 
 const sessions = [];
 for (const [index, lesson] of book1Lessons.entries()) {
