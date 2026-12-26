@@ -10,6 +10,7 @@ import { book1Lessons } from "./book1-lessons.mjs";
 import { book1LessonWords } from "./book1-lesson-words.mjs";
 import { mergeBook1Glossary } from "./book1-word-notes.mjs";
 import { mergeOpeningGlossary } from "./opening-glossary.mjs";
+import { attachOpeningDe } from "./opening-de.mjs";
 import { normalizeKey, pickSentences, sliceSpan, wordsIn } from "./sentence-spans.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -265,6 +266,8 @@ for (const [index, lesson] of book1Lessons.entries()) {
     },
   });
 }
+
+attachOpeningDe(sessions);
 
 const figures = [
   { id: "alexey", name: "Алексей Федорович Карамазов", forms: ["Алексей", "Алеша", "Алексей Федорович"], note: "In der Quelle ohne ё." },

@@ -27,6 +27,7 @@ export function OpeningPassage({
           fadeUnknown={false}
         />
       ))}
+      {session.openingDe ? <p className="opening-de">{session.openingDe}</p> : null}
     </div>
   );
 }

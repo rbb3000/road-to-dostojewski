@@ -19,10 +19,8 @@ import { makeReviewCard, meaningChoices, preparedReview, resolvedReviewItems, re
 import {
   addDays,
   checkCardId,
-  dueCards,
   missedCheckCard,
   recoverCheckCard,
-  scheduleCard,
   todayIso,
   upsertMissedCheck,
 } from "@/lib/progress";
@@ -53,19 +51,7 @@ export function IntroLesson({
   const [choice, setChoice] = useState<string | null>(null);
   const [marks, setMarks] = useState<string[]>([]);
   const [feedback, setFeedback] = useState<string | null>(null);
-  const [reviewChoice, setReviewChoice] = useState<string | null>(null);
-  const [reviewMarks, setReviewMarks] = useState<string[]>([]);
-  const [reviewFeedback, setReviewFeedback] = useState<string | null>(null);
   const solved = progress.solvedDay === session.day;
-  const today = todayIso();
-  const due = dueCards(progress.cards, today);
-  const attemptedToday = progress.attempts.some((item) => item.day === session.day);
-  const reviewing =
-    due.length > 0 &&
-    progress.reviewClearedOn !== today &&
-    progress.step === 0 &&
-    !attemptedToday &&
-    progress.solvedDay !== session.day;
 
   useEffect(() => {
     if (!ready) return;
@@ -84,20 +70,6 @@ export function IntroLesson({
     setMarks([]);
     setFeedback(null);
     setProgress((prev) => ({ ...prev, step: nextStep, showTranslit: false, closeIndex: 0, practiceIndex: 0 }));
-  }
-
-  function gradeReview(card: Card, correct: boolean) {
-    setReviewChoice(null);
-    setReviewMarks([]);
-    setReviewFeedback(correct ? "Richtig." : WRONG_FEEDBACK);
-    if (correct && (card.ask === "sound" || card.id.startsWith("letter:"))) {
-      speak(card.prompt.split(" ")[0]);
-    }
-    setProgress((prev) => {
-      const cards = prev.cards.map((item) => (item.id === card.id ? scheduleCard(item, correct, false) : item));
-      const stillDue = dueCards(cards).length > 0;
-      return { ...prev, cards, reviewClearedOn: stillDue ? prev.reviewClearedOn : todayIso() };
-    });
   }
 
   function finishSession() {
@@ -191,39 +163,6 @@ export function IntroLesson({
       reviewClearedOn: null,
       cards: prev.cards.map((card) => (card.due > todayIso() ? { ...card, due: todayIso() } : card)),
     }));
-  }
-
-  if (reviewing) {
-    const card = due[0];
-    const prepared = prepareCard(card, course);
-    const reviewCorrect =
-      prepared.kind === "mark"
-        ? prepared.answer.split("|").every((item) => reviewMarks.includes(item))
-        : reviewChoice === prepared.answer;
-    return (
-      <div className="stack">
-        <p className="muted">Tag {session.day} · Wiederholung</p>
-        <h1>Wiederholen</h1>
-        <ReviewPrompt prepared={prepared} course={course} introduced={introduced} marks={reviewMarks} onToggleMark={(word) =>
-          setReviewMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
-        } />
-        {prepared.kind === "mark" ? null : (
-          <ChoiceButtons
-            choices={prepared.choices}
-            selected={reviewChoice}
-            onPick={setReviewChoice}
-          />
-        )}
-        <button
-          type="button"
-          className="primary"
-          onClick={() => gradeReview(card, reviewCorrect)}
-        >
-          Prüfen
-        </button>
-        {reviewFeedback ? <p>{reviewFeedback}</p> : null}
-      </div>
-    );
   }
 
   if (solved) {

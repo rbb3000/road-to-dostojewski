@@ -97,6 +97,7 @@ export type SessionDef = {
   verbs?: string[];
   verbNotes?: Record<string, string>;
   openingSpans?: Span[];
+  openingDe?: string;
   sourceSpans: Span[];
   practice?: PracticeItem[];
   audio?: string[];

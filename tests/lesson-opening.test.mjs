@@ -68,6 +68,25 @@ test("jede Lektion beginnt mit einem Eröffnungstext aus der russischen Quelle",
   assert.match(day1, /^Алексей Федорович Карамазов был третьим сыном/);
 });
 
+test("jede Eröffnung hat eine ganze deutsche Übersetzung unter dem russischen Text", () => {
+  const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
+  const opening = readFileSync(new URL("../src/components/OpeningPassage.tsx", import.meta.url), "utf8");
+  assert.match(opening, /session\.openingDe/);
+  assert.match(opening, /opening-de/);
+  assert.equal(intro.includes("Tag {session.day} · Wiederholung"), false);
+  assert.equal(intro.includes("const reviewing"), false);
+  for (const session of course.sessions) {
+    assert.equal(typeof session.openingDe, "string", `Tag ${session.day}: openingDe fehlt`);
+    assert.ok(session.openingDe.trim().length >= 20, `Tag ${session.day}: deutsche Eröffnung zu kurz`);
+    assert.equal(/[А-Яа-яЁё]/.test(session.openingDe), false, `Tag ${session.day}: deutsche Eröffnung enthält Kyrillisch`);
+    assert.match(session.openingDe, /[.!?…]["»«)]*$/, `Tag ${session.day}: deutsche Eröffnung endet nicht als Satz`);
+  }
+  const day1 = course.sessions.find((item) => item.day === 1);
+  assert.match(day1.openingDe, /dritte Sohn/);
+  const later = course.sessions.find((item) => item.day === 13);
+  assert.match(later.openingDe, /anderen beiden Söhnen/);
+});
+
 test("Lernen bleibt vor dem Raten, danach folgen Verben und Weiterlesen", () => {
   for (const session of course.sessions) {
     const kinds = lessonSteps(session).map((step) => step.kind);

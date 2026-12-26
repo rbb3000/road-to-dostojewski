@@ -45,6 +45,12 @@ button.primary { background: var(--ink); color: #fffdf8; border-color: var(--ink
 button.quiet { background: transparent; }
 
 .ru-line { font-size: 1.35rem; line-height: 1.7; margin: 0; color: var(--ink); }
+.opening-de {
+  margin: 6px 0 0;
+  color: var(--ink);
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
 .ru-sentence { cursor: pointer; padding: 2px 0; }
 .ru-block .ru-sentence + .ru-sentence { margin-top: 0.2em; }
 .ru-hear { display: block; }
