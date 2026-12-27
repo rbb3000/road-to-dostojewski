@@ -34,6 +34,19 @@ test("die Lautschrift zeigt die Aussprache, nicht nur die Buchstaben", () => {
   assert.equal(pronounce("день"), "djén'");
   assert.equal(pronounce("свое"), "swajó");
   assert.equal(pronounce("своем"), "swajóm");
+  assert.equal(pronounce("потом"), "patóm");
+  assert.equal(pronounce("города"), "górada");
+  assert.equal(pronounce("нашего города"), "náschewa górada");
+  assert.equal(pronounce("три года спустя"), "trí gadá spustjá");
+  assert.equal(pronounce("восьмого года"), "was'mówa góda");
+  assert.equal(pronounce("они"), "aní");
+  assert.equal(pronounce("или"), "ilí");
+  assert.equal(pronounce("старик"), "starík");
+  assert.equal(pronounce("взялись"), "wsjalís'");
+  assert.equal(pronounce("сегодня"), "sjewódnja");
+  assert.equal(pronounce("меня"), "mjenjá");
+  assert.equal(pronounce("сказал"), "skasál");
+  assert.equal(pronounce("сейчас"), "sjejtschás");
 });
 
 test("Zurück geht in einem Fragenblock nur eine Übung zurück", () => {

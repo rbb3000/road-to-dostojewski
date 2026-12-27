@@ -64,7 +64,7 @@ export function RussianText({
               const spoken = speakableWord(token);
               const wordKey = `${sentenceIndex}:${tokenIndex}`;
               const marked = Boolean(spoken && selectedMarks?.includes(spoken));
-              const phonetic = showTranslit && spoken ? pronounce(spoken) : "";
+              const phonetic = showTranslit && spoken ? pronounce(spoken, sentence, occurrenceOf(tokens, tokenIndex, spoken)) : "";
               return (
                 <button
                   key={tokenIndex}
@@ -268,6 +268,14 @@ function assignListenVoice(
   } catch {
     // Keep lang=ru-RU if the engine rejects the chosen voice object.
   }
+}
+
+function occurrenceOf(tokens: string[], tokenIndex: number, spoken: string): number {
+  let seen = 0;
+  for (let i = 0; i < tokenIndex; i++) {
+    if (speakableWord(tokens[i]) === spoken) seen += 1;
+  }
+  return seen;
 }
 
 function schedule(ms: number, fn: () => void) {

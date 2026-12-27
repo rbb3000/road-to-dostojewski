@@ -1,3 +1,5 @@
+import bookStress from "./book-stress.json" with { type: "json" };
+
 const VOWELS = new Set(["а", "е", "ё", "и", "о", "у", "ы", "э", "ю", "я"]);
 const HARD = new Set(["ж", "ш", "ц"]);
 const CONSONANTS: Record<string, string> = {
@@ -20,16 +22,30 @@ const WHOLE_WORD: Record<string, string> = {
   ничего: "nitschewó",
 };
 
-export function pronounce(text: string): string {
-  return text.replace(/[А-Яа-яЁё]+/g, (word) => pronounceWord(word));
+type StressHint = { form: string; stress: number };
+
+const BOOK_STRESS = bookStress as unknown as Record<string, [string, number]>;
+
+export function pronounce(text: string, context?: string, occurrence = 0): string {
+  const scope = context ?? text;
+  const words = [...text.matchAll(/[А-Яа-яЁё]+/g)];
+  if (words.length === 1 && context) {
+    const word = words[0][0];
+    const near = neighborsOf(scope, word, occurrence);
+    return text.replace(word, pronounceWord(word, near.prev, near.next));
+  }
+  return text.replace(/[А-Яа-яЁё]+/g, (word, offset: number) => {
+    const near = neighborsAt(text, offset);
+    return pronounceWord(word, near.prev, near.next);
+  });
 }
 
-function pronounceWord(word: string): string {
+function pronounceWord(word: string, prevWord = "", nextWord = ""): string {
   const lower = word.toLowerCase();
-  const whole = WHOLE_WORD[lower];
+  const whole = WHOLE_WORD[lower] ?? WHOLE_WORD[stressKey(lower)];
   if (whole) return matchCase(word, whole);
 
-  const hint = LESSON_STRESS[lower];
+  const hint = contextualHint(stressKey(lower), prevWord, nextWord) ?? stressHint(stressKey(lower));
   const form = hint?.form ?? lower;
   const stress = hint?.stress ?? fallbackStress(form);
   const letters = [...form];
@@ -46,7 +62,7 @@ function pronounceWord(word: string): string {
       out += vowelSound(ch, prev, i === stress);
       continue;
     }
-    if (ch === "г" && isGenitiveGe(letters, i)) {
+    if (ch === "г" && (isGenitiveGe(letters, i) || isSegodnyaGe(letters, i))) {
       out += "w";
       continue;
     }
@@ -55,6 +71,87 @@ function pronounceWord(word: string): string {
 
   if (stress >= 0) out = accentLastVowel(out, stressedVowelIndex(letters, stress));
   return matchCase(word, out);
+}
+
+function stressKey(word: string): string {
+  return word.toLowerCase().replace(/ё/g, "е");
+}
+
+function stressHint(key: string): StressHint | undefined {
+  const lesson = LESSON_STRESS[key];
+  if (lesson) return lesson;
+  const book = BOOK_STRESS[key];
+  if (!book) return undefined;
+  return { form: book[0], stress: book[1] };
+}
+
+function contextualHint(key: string, prevWord: string, nextWord: string): StressHint | undefined {
+  const prev = stressKey(prevWord);
+  const next = stressKey(nextWord);
+  if (key === "города" && (prev === "посещает" || prev === "другие" || next === "россии")) {
+    return { form: "города", stress: 5 };
+  }
+  if (key === "года" && (prev.endsWith("ого") || prev.endsWith("его"))) {
+    return { form: "года", stress: 1 };
+  }
+  if (key === "года" && (prev === "два" || prev === "две" || prev === "три" || prev === "четыре" || next === "спустя" || next === "назад" || next === "за" || next === "три" || next === "четыре" || next === "два")) {
+    return { form: "года", stress: 3 };
+  }
+  if (key === "самому") {
+    return next === "этому" ? { form: "самому", stress: 1 } : { form: "самому", stress: 5 };
+  }
+  if (key === "самого" && (prev === "этого" || prev === "этой" || prev === "этим")) {
+    return { form: "самого", stress: 1 };
+  }
+  if (key === "самого" && next === "себя") {
+    return { form: "самого", stress: 5 };
+  }
+  if (key === "чем") {
+    const prep = prev === "в" || prev === "во" || prev === "о" || prev === "об" || prev === "обо" || prev === "при";
+    return prep ? { form: "чём", stress: 1 } : { form: "чем", stress: 1 };
+  }
+  if (key === "все" && (next === "же" || next === "таки" || next === "равно" || next === "вместе" || prev === "это")) {
+    return { form: "всё", stress: 2 };
+  }
+  if (key === "дела" && (prev === "важного" || prev === "этого" || prev === "того" || prev === "какого")) {
+    return { form: "дела", stress: 1 };
+  }
+  if (key === "права" && (next === "не" || prev === "не" || prev === "имеет")) {
+    return { form: "права", stress: 2 };
+  }
+  if (key === "засыпали" && next === "гроб") {
+    return { form: "засыпали", stress: 3 };
+  }
+  return undefined;
+}
+
+function neighborsAt(text: string, offset: number): { prev: string; next: string } {
+  const tokens = [...text.matchAll(/[А-Яа-яЁё]+/g)];
+  const index = tokens.findIndex((token) => token.index === offset);
+  return {
+    prev: index > 0 ? tokens[index - 1][0] : "",
+    next: index >= 0 && index < tokens.length - 1 ? tokens[index + 1][0] : "",
+  };
+}
+
+function neighborsOf(text: string, word: string, occurrence: number): { prev: string; next: string } {
+  const key = stressKey(word);
+  const tokens = [...text.matchAll(/[А-Яа-яЁё]+/g)].map((token) => token[0]);
+  let seen = 0;
+  for (let i = 0; i < tokens.length; i++) {
+    if (stressKey(tokens[i]) !== key) continue;
+    if (seen === occurrence) {
+      return { prev: tokens[i - 1] ?? "", next: tokens[i + 1] ?? "" };
+    }
+    seen += 1;
+  }
+  return { prev: "", next: "" };
+}
+
+function isSegodnyaGe(letters: string[], index: number): boolean {
+  if (letters[index] !== "г") return false;
+  if (letters[index - 1] !== "е" || letters[index + 1] !== "о") return false;
+  return letters.join("").includes("сегодня");
 }
 
 function fallbackStress(form: string): number {
@@ -125,7 +222,8 @@ function matchCase(original: string, spoken: string): string {
 }
 
 // Stress positions for Book I lesson words.
-// Derived from Wiktionary stress data (CC BY-SA 4.0) with name and ё corrections.
+// Dictionary readings were checked against the lesson sentences.
+// Book I reader words outside this list use book-stress.json.
 const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "а": { form: "а", stress: 0 },
   "автор": { form: "автор", stress: 0 },
@@ -148,7 +246,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "беглянки": { form: "беглянки", stress: 4 },
   "бедно": { form: "бедно", stress: 1 },
   "бестолковейших": { form: "бестолковейших", stress: 7 },
-  "белье": { form: "белье", stress: 4 },
+  "белье": { form: "бельё", stress: 4 },
   "берущий": { form: "берущий", stress: 3 },
   "бестолкового": { form: "бестолкового", stress: 7 },
   "бестолковых": { form: "бестолковых", stress: 7 },
@@ -198,7 +296,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "взгляда": { form: "взгляда", stress: 4 },
   "взором": { form: "взором", stress: 2 },
   "взял": { form: "взял", stress: 2 },
-  "взялись": { form: "взялись", stress: 2 },
+  "взялись": { form: "взялись", stress: 4 },
   "взять": { form: "взять", stress: 2 },
   "вид": { form: "вид", stress: 1 },
   "влияние": { form: "влияние", stress: 3 },
@@ -267,14 +365,14 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "говорил": { form: "говорил", stress: 5 },
   "говорить": { form: "говорить", stress: 5 },
   "год": { form: "год", stress: 1 },
-  "года": { form: "года", stress: 1 },
-  "году": { form: "году", stress: 1 },
+  "года": { form: "года", stress: 3 },
+  "году": { form: "году", stress: 3 },
   "голову": { form: "голову", stress: 1 },
   "голоду": { form: "голоду", stress: 1 },
   "голубчик": { form: "голубчик", stress: 3 },
   "гораздо": { form: "гораздо", stress: 3 },
   "город": { form: "город", stress: 1 },
-  "города": { form: "города", stress: 5 },
+  "города": { form: "города", stress: 1 },
   "городе": { form: "городе", stress: 1 },
   "городке": { form: "городке", stress: 6 },
   "городок": { form: "городок", stress: 5 },
@@ -301,7 +399,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "дворянства": { form: "дворянства", stress: 4 },
   "двух": { form: "двух", stress: 2 },
   "девятнадцатилетний": { form: "девятнадцатилетний", stress: 13 },
-  "дела": { form: "дела", stress: 1 },
+  "дела": { form: "дела", stress: 3 },
   "делам": { form: "делам", stress: 3 },
   "делишки": { form: "делишки", stress: 3 },
   "дело": { form: "дело", stress: 1 },
@@ -309,7 +407,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "делу": { form: "делу", stress: 1 },
   "денег": { form: "денег", stress: 1 },
   "день": { form: "день", stress: 1 },
-  "деньгами": { form: "деньгами", stress: 1 },
+  "деньгами": { form: "деньгами", stress: 5 },
   "деньги": { form: "деньги", stress: 1 },
   "детей": { form: "детей", stress: 3 },
   "детских": { form: "детских", stress: 1 },
@@ -383,7 +481,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "заподозрил": { form: "заподозрил", stress: 5 },
   "запомнил": { form: "запомнил", stress: 3 },
   "запомнить": { form: "запомнить", stress: 3 },
-  "засыпали": { form: "засыпали", stress: 5 },
+  "засыпали": { form: "засыпали", stress: 3 },
   "затвориться": { form: "затвориться", stress: 6 },
   "затем": { form: "затем", stress: 3 },
   "затеявшим": { form: "затеявшим", stress: 3 },
@@ -415,7 +513,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "издержал": { form: "издержал", stress: 6 },
   "изливаясь": { form: "изливаясь", stress: 5 },
   "изумлению": { form: "изумлению", stress: 5 },
-  "или": { form: "или", stress: 0 },
+  "или": { form: "или", stress: 2 },
   "имевшая": { form: "имевшая", stress: 2 },
   "имеет": { form: "имеет", stress: 2 },
   "имел": { form: "имел", stress: 2 },
@@ -455,7 +553,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "когда": { form: "когда", stress: 4 },
   "коли": { form: "коли", stress: 1 },
   "компании": { form: "компании", stress: 4 },
-  "кому": { form: "кому", stress: 1 },
+  "кому": { form: "кому", stress: 3 },
   "конечно": { form: "конечно", stress: 3 },
   "конце": { form: "конце", stress: 4 },
   "концов": { form: "концов", stress: 4 },
@@ -560,7 +658,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "насчет": { form: "насчёт", stress: 4 },
   "натура": { form: "натура", stress: 3 },
   "нахожусь": { form: "нахожусь", stress: 5 },
-  "начал": { form: "начал", stress: 3 },
+  "начал": { form: "начал", stress: 1 },
   "начинал": { form: "начинал", stress: 5 },
   "начиная": { form: "начиная", stress: 5 },
   "наш": { form: "наш", stress: 1 },
@@ -640,7 +738,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "окончательно": { form: "окончательно", stress: 5 },
   "он": { form: "он", stress: 0 },
   "она": { form: "она", stress: 2 },
-  "они": { form: "они", stress: 0 },
+  "они": { form: "они", stress: 2 },
   "оно": { form: "оно", stress: 2 },
   "освободительнице": { form: "освободительнице", stress: 7 },
   "освобождению": { form: "освобождению", stress: 8 },
@@ -741,14 +839,14 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "поступить": { form: "поступить", stress: 6 },
   "потеряв": { form: "потеряв", stress: 5 },
   "потерял": { form: "потерял", stress: 5 },
-  "потом": { form: "потом", stress: 1 },
+  "потом": { form: "потом", stress: 3 },
   "потому": { form: "потому", stress: 5 },
   "похоронил": { form: "похоронил", stress: 7 },
   "почему": { form: "почему", stress: 5 },
   "почти": { form: "почти", stress: 4 },
   "пощечину": { form: "пощёчину", stress: 3 },
   "появился": { form: "появился", stress: 4 },
-  "права": { form: "права", stress: 4 },
+  "права": { form: "права", stress: 2 },
   "правда": { form: "правда", stress: 2 },
   "правды": { form: "правды", stress: 2 },
   "пред": { form: "пред", stress: 2 },
@@ -798,7 +896,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "радовался": { form: "радовался", stress: 1 },
   "раз": { form: "раз", stress: 1 },
   "раза": { form: "раза", stress: 1 },
-  "развитая": { form: "развитая", stress: 1 },
+  "развитая": { form: "развитая", stress: 6 },
   "развратного": { form: "развратного", stress: 5 },
   "развратный": { form: "развратный", stress: 5 },
   "разглядела": { form: "разглядела", stress: 7 },
@@ -835,7 +933,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "самодурка": { form: "самодурка", stress: 5 },
   "самое": { form: "самое", stress: 1 },
   "самой": { form: "самой", stress: 1 },
-  "самому": { form: "самому", stress: 1 },
+  "самому": { form: "самому", stress: 5 },
   "самоотрешением": { form: "самоотрешением", stress: 9 },
   "самый": { form: "самый", stress: 1 },
   "самых": { form: "самых", stress: 1 },
@@ -927,7 +1025,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "стал": { form: "стал", stress: 2 },
   "стали": { form: "стали", stress: 2 },
   "старец": { form: "старец", stress: 2 },
-  "старик": { form: "старик", stress: 2 },
+  "старик": { form: "старик", stress: 4 },
   "старуха": { form: "старуха", stress: 4 },
   "старухи": { form: "старухи", stress: 4 },
   "старца": { form: "старца", stress: 2 },
@@ -1068,7 +1166,7 @@ const LESSON_STRESS: Record<string, { form: string; stress: number }> = {
   "человек": { form: "человек", stress: 5 },
   "человека": { form: "человека", stress: 5 },
   "человечек": { form: "человечек", stress: 5 },
-  "чем": { form: "чём", stress: 1 },
+  "чем": { form: "чем", stress: 1 },
   "чердаке": { form: "чердаке", stress: 6 },
   "черта": { form: "черта", stress: 4 },
   "честный": { form: "честный", stress: 1 },
