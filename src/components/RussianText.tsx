@@ -51,7 +51,7 @@ export function RussianText({
         return (
           <p
             key={`${sentenceIndex}-${sentence}`}
-            className="ru-line ru-sentence"
+            className={showTranslit ? "ru-line ru-sentence with-phonetic" : "ru-line ru-sentence"}
             lang="ru"
             data-hear="sentence"
             onClick={() => {
@@ -63,11 +63,12 @@ export function RussianText({
               const spoken = speakableWord(token);
               const wordKey = `${sentenceIndex}:${tokenIndex}`;
               const marked = Boolean(spoken && selectedMarks?.includes(spoken));
+              const phonetic = showTranslit && spoken ? transliterate(spoken) : "";
               return (
                 <button
                   key={tokenIndex}
                   type="button"
-                  className={`word${marked ? " marked" : ""}`}
+                  className={`word${marked ? " marked" : ""}${phonetic ? " word-stack" : ""}`}
                   data-hear="word"
                   onClick={(event: MouseEvent<HTMLButtonElement>) => {
                     event.stopPropagation();
@@ -83,14 +84,17 @@ export function RussianText({
                     if (gloss) setOpen({ key: wordKey, word: spoken || token });
                   }}
                 >
-                  {[...token].map((ch, charIndex) => (
-                    <span
-                      key={charIndex}
-                      className={fadeUnknown && isCyrillicLetter(ch) && !known.has(ch) ? "pale" : undefined}
-                    >
-                      {ch}
-                    </span>
-                  ))}
+                  <span className="word-ru">
+                    {[...token].map((ch, charIndex) => (
+                      <span
+                        key={charIndex}
+                        className={fadeUnknown && isCyrillicLetter(ch) && !known.has(ch) ? "pale" : undefined}
+                      >
+                        {ch}
+                      </span>
+                    ))}
+                  </span>
+                  {phonetic ? <span className="phonetic">{phonetic}</span> : null}
                 </button>
               );
             })}
@@ -100,7 +104,6 @@ export function RussianText({
       {gloss && open ? (
         <p className="gloss">
           {explain(open.word, glossary)}
-          {showTranslit ? ` · Umschrift: ${transliterate(open.word)}` : ""}
         </p>
       ) : null}
     </div>
@@ -110,9 +113,11 @@ export function RussianText({
 export function RussianHear({
   text,
   className,
+  showTranslit = false,
 }: {
   text: string;
   className?: string;
+  showTranslit?: boolean;
 }) {
   if (!hasCyrillic(text)) return <span className={className}>{text}</span>;
   return (
@@ -121,7 +126,7 @@ export function RussianHear({
         text={text}
         introduced={[]}
         glossary={{}}
-        showTranslit={false}
+        showTranslit={showTranslit}
         gloss={false}
         fadeUnknown={false}
       />

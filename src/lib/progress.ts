@@ -20,7 +20,7 @@ export function emptyProgress(): ProgressState {
     step: 0,
     completedDays: [],
     introduced: [],
-    translitOn: true,
+    translitOn: false,
     showTranslit: false,
     cards: [],
     confusions: [],
@@ -49,8 +49,8 @@ export function normalizeProgress(value: unknown): ProgressState {
     step: numberOr(parsed.step, empty.step),
     completedDays: arrayOr(parsed.completedDays, empty.completedDays),
     introduced: arrayOr(parsed.introduced, empty.introduced),
-    translitOn: booleanOr(parsed.translitOn, empty.translitOn),
-    showTranslit: booleanOr(parsed.showTranslit, empty.showTranslit),
+    translitOn: phoneticsFromSaved(parsed, empty.translitOn),
+    showTranslit: phoneticsFromSaved(parsed, empty.showTranslit),
     cards: arrayOr(parsed.cards, empty.cards),
     confusions: arrayOr(parsed.confusions, empty.confusions),
     romanUnit: typeof parsed.romanUnit === "string" ? parsed.romanUnit : empty.romanUnit,
@@ -86,7 +86,8 @@ export function replayProgress(progress: ProgressState, day: number, today = tod
     ...progress,
     day,
     step: 0,
-    showTranslit: false,
+    showTranslit: progress.showTranslit,
+    translitOn: progress.translitOn,
     solvedDay: null,
     closeIndex: 0,
     practiceIndex: 0,
@@ -172,6 +173,21 @@ export function upsertMissedCheck(cards: Card[], card: Card, today = todayIso())
 
 export function recoverCheckCard(cards: Card[], id: string, usedHelp: boolean, today = todayIso()): Card[] {
   return cards.map((item) => (item.id === id ? scheduleCard(item, true, usedHelp, today) : item));
+}
+
+export function phoneticsOn(progress: Pick<ProgressState, "translitOn" | "showTranslit">): boolean {
+  return Boolean(progress.translitOn || progress.showTranslit);
+}
+
+export function withPhonetics<T extends ProgressState>(progress: T, on: boolean): T {
+  return { ...progress, translitOn: on, showTranslit: on };
+}
+
+function phoneticsFromSaved(parsed: Partial<ProgressState>, fallback: boolean): boolean {
+  const hasOn = typeof parsed.translitOn === "boolean";
+  const hasShow = typeof parsed.showTranslit === "boolean";
+  if (!hasOn && !hasShow) return fallback;
+  return Boolean((hasOn && parsed.translitOn) || (hasShow && parsed.showTranslit));
 }
 
 function arrayOr<T>(value: T[] | null | undefined, fallback: T[]): T[] {

@@ -9,11 +9,13 @@ export function OpeningPassage({
   texts,
   course,
   introduced,
+  showTranslit,
 }: {
   session: SessionDef;
   texts: Record<string, string>;
   course: Course;
   introduced: string[];
+  showTranslit: boolean;
 }) {
   return (
     <div className="stack">
@@ -23,7 +25,7 @@ export function OpeningPassage({
           text={sliceSpan(texts, span)}
           introduced={introduced}
           glossary={course.glossary}
-          showTranslit={false}
+          showTranslit={showTranslit}
           fadeUnknown={false}
         />
       ))}

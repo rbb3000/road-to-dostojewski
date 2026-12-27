@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { RussianText } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
+import { phoneticsOn, withPhonetics } from "@/lib/progress";
 import type { Course } from "@/lib/types";
 
 export function RomanReader({
@@ -46,7 +47,7 @@ export function RomanReader({
               text={paragraph.text}
               introduced={progress.introduced}
               glossary={glossary}
-              showTranslit={progress.showTranslit}
+              showTranslit={phoneticsOn(progress)}
               fadeUnknown={false}
             />
             {bookOne ? (
@@ -87,9 +88,9 @@ export function RomanReader({
       <button
         type="button"
         className="quiet"
-        onClick={() => setProgress((prev) => ({ ...prev, showTranslit: !prev.showTranslit }))}
+        onClick={() => setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)))}
       >
-        {progress.showTranslit ? "Umschrift aus" : "Umschrift"}
+        {phoneticsOn(progress) ? "Umschrift aus" : "Umschrift"}
       </button>
     </div>
   );

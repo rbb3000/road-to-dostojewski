@@ -44,7 +44,27 @@ button, .choice {
 button.primary { background: var(--ink); color: #fffdf8; border-color: var(--ink); }
 button.quiet { background: transparent; }
 
+.lesson-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.lesson-head .muted { margin: 0; flex: 1; }
+.phonetic-switch {
+  flex: none;
+  font-family: system-ui, sans-serif;
+  font-size: 0.78rem;
+  padding: 6px 10px;
+  min-height: 2.2rem;
+}
+.phonetic-switch[aria-checked="true"] {
+  background: var(--ink);
+  color: #fffdf8;
+  border-color: var(--ink);
+}
 .ru-line { font-size: 1.35rem; line-height: 1.7; margin: 0; color: var(--ink); }
+.ru-sentence.with-phonetic { line-height: 1.25; }
 .opening-de {
   margin: 6px 0 0;
   color: var(--ink);
@@ -62,6 +82,24 @@ button.quiet { background: transparent; }
   padding: 0;
   border-radius: 3px;
   font: inherit;
+}
+.word-stack {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: top;
+  max-width: 100%;
+}
+.word-ru { color: var(--ink); }
+.phonetic {
+  display: block;
+  margin-top: 1px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.68rem;
+  line-height: 1.15;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0.01em;
 }
 .pale { color: var(--pale); }
 .word { text-decoration: underline; text-decoration-color: transparent; }
@@ -116,6 +154,8 @@ button.quiet { background: transparent; }
 .spoken-words { font-size: 1.35rem; line-height: 1.5; margin: 0; color: var(--ink); }
 .letter-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .letter-choice { font-size: 1.6rem; min-height: 3.2rem; }
+.letter-choice .phonetic, .choice .phonetic { font-size: 0.72rem; }
+.word-table .phonetic { margin-top: 2px; }
 .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .choice-grid .choice { min-height: 2.8rem; }
 .practice-text { font-size: 1.7rem; line-height: 1.4; margin: 0; color: var(--ink); }

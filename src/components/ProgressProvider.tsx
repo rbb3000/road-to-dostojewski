@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
-import { emptyProgress, loadProgress, replayProgress, saveProgress } from "@/lib/progress";
+import { emptyProgress, loadProgress, phoneticsOn, replayProgress, saveProgress, withPhonetics } from "@/lib/progress";
 import type { ProgressState } from "@/lib/types";
 
 type Ctx = {
@@ -51,8 +51,14 @@ export function ReplayProgressProvider({ day, children }: { day: number; childre
   const [progress, setProgressState] = useState<ProgressState>(() => replayProgress(saved.progress, day));
 
   const setProgress = useCallback((update: (prev: ProgressState) => ProgressState) => {
-    setProgressState((prev) => update(prev));
-  }, []);
+    setProgressState((prev) => {
+      const next = update(prev);
+      if (phoneticsOn(next) !== phoneticsOn(prev)) {
+        saved.setProgress((current) => withPhonetics(current, phoneticsOn(next)));
+      }
+      return next;
+    });
+  }, [saved]);
 
   const value = useMemo<Ctx>(
     () => ({

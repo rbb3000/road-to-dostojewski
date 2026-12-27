@@ -85,6 +85,31 @@ export function sessionOpeningSpans(session: SessionDef) {
   return session.openingSpans?.length ? session.openingSpans : session.sourceSpans;
 }
 
+export type LessonPlace = {
+  step: number;
+  practiceIndex: number;
+  closeIndex: number;
+};
+
+export function previousLessonPlace(session: SessionDef, place: LessonPlace): LessonPlace | null {
+  const steps = lessonSteps(session);
+  const stepIndex = Math.min(Math.max(place.step, 0), Math.max(steps.length - 1, 0));
+  const step = steps[stepIndex];
+  if (!step) return null;
+  if (step.kind === "practice" && place.practiceIndex > 0) {
+    return { ...place, step: stepIndex, practiceIndex: place.practiceIndex - 1 };
+  }
+  if (step.kind === "close" && place.closeIndex > 0 && (session.closing.checks?.length ?? 0) > 1) {
+    return { ...place, step: stepIndex, closeIndex: place.closeIndex - 1 };
+  }
+  if (stepIndex <= 0) return null;
+  return {
+    step: stepIndex - 1,
+    practiceIndex: place.practiceIndex,
+    closeIndex: place.closeIndex,
+  };
+}
+
 export function lessonSteps(session: SessionDef): LessonStep[] {
   const steps: LessonStep[] = [{ kind: "opening", title: "Text" }];
   if (learnForms(session).length || sessionLearningTextIds(session).length) {

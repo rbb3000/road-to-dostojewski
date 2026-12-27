@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { speak } from "@/components/RussianText";
 import { ChoiceButtons, prepareCard, ReviewPrompt } from "@/app/intro-lesson";
-import { dueCards, scheduleCard, todayIso } from "@/lib/progress";
+import { dueCards, phoneticsOn, scheduleCard, todayIso } from "@/lib/progress";
 import { syncReviewCards } from "@/lib/review";
 import type { Course } from "@/lib/types";
 
@@ -47,6 +47,7 @@ export function ReviewClient({ course }: { course: Course }) {
             onToggleMark={(word) =>
               setMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
             }
+            showTranslit={phoneticsOn(progress)}
           />
           {prepared.kind === "mark"
             ? null

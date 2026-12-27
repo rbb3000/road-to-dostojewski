@@ -1,17 +1,19 @@
 "use client";
 
-import { Fragment, useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
-import { normalizeKey } from "@/lib/cyrillic";
+import { normalizeKey, transliterate } from "@/lib/cyrillic";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
+import { hasCyrillic } from "@/lib/russian";
 import {
   dailyWords,
   learnedWordRows,
   learnNote,
   lessonSteps,
   practiceRounds,
+  previousLessonPlace,
   sessionLearningTextIds,
   wordPracticeItems,
 } from "@/lib/lesson-steps";
@@ -20,9 +22,11 @@ import {
   addDays,
   checkCardId,
   missedCheckCard,
+  phoneticsOn,
   recoverCheckCard,
   todayIso,
   upsertMissedCheck,
+  withPhonetics,
 } from "@/lib/progress";
 import type { Card, CloseCheck, Course, PracticeItem, SessionDef, Span } from "@/lib/types";
 
@@ -52,6 +56,17 @@ export function IntroLesson({
   const [marks, setMarks] = useState<string[]>([]);
   const [feedback, setFeedback] = useState<string | null>(null);
   const solved = progress.solvedDay === session.day;
+  const showPhonetics = phoneticsOn(progress);
+  const placeRef = useRef({
+    step: progress.step,
+    practiceIndex: progress.practiceIndex,
+    closeIndex: progress.closeIndex,
+  });
+  placeRef.current = {
+    step: progress.step,
+    practiceIndex: progress.practiceIndex,
+    closeIndex: progress.closeIndex,
+  };
 
   useEffect(() => {
     if (!ready) return;
@@ -61,6 +76,25 @@ export function IntroLesson({
     });
   }, [ready, course, setProgress]);
 
+  useEffect(() => {
+    if (!ready || solved) return;
+    window.history.pushState({ rtdLesson: session.day }, "");
+    const onPop = () => {
+      const prevPlace = previousLessonPlace(session, placeRef.current);
+      setChoice(null);
+      setMarks([]);
+      setFeedback(null);
+      if (!prevPlace) {
+        window.dispatchEvent(new Event("today-overview"));
+        return;
+      }
+      setProgress((prev) => ({ ...prev, ...prevPlace }));
+      window.history.pushState({ rtdLesson: session.day }, "");
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [ready, solved, session, setProgress]);
+
   if (!ready) return <p className="muted">Laden …</p>;
 
   const introduced = [...progress.introduced, ...session.introduce, ...(session.forms ?? [])];
@@ -69,7 +103,24 @@ export function IntroLesson({
     setChoice(null);
     setMarks([]);
     setFeedback(null);
-    setProgress((prev) => ({ ...prev, step: nextStep, showTranslit: false, closeIndex: 0, practiceIndex: 0 }));
+    setProgress((prev) => ({ ...prev, step: nextStep }));
+  }
+
+  function goBack() {
+    const prevPlace = previousLessonPlace(session, {
+      step: progress.step,
+      practiceIndex: progress.practiceIndex,
+      closeIndex: progress.closeIndex,
+    });
+    if (!prevPlace) return;
+    setChoice(null);
+    setMarks([]);
+    setFeedback(null);
+    setProgress((prev) => ({ ...prev, ...prevPlace }));
+  }
+
+  function togglePhonetics() {
+    setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)));
   }
 
   function finishSession() {
@@ -85,7 +136,6 @@ export function IntroLesson({
         course,
         stamp,
       ),
-      translitOn: session.day >= 7 ? false : prev.translitOn,
       scenesNoted:
         session.day >= 5 && !prev.scenesNoted.includes("b1c1-opening")
           ? [...prev.scenesNoted, "b1c1-opening"]
@@ -100,7 +150,6 @@ export function IntroLesson({
         },
       ],
       solvedDay: session.day,
-      showTranslit: false,
       practiceIndex: 0,
     }));
     setFeedback("Richtig.");
@@ -140,8 +189,6 @@ export function IntroLesson({
         ...prev,
         cards: recoverCheckCard(prev.cards, recoveredId, false),
         closeIndex: prev.closeIndex + 1,
-        showTranslit: false,
-        practiceIndex: 0,
       }));
       return;
     }
@@ -156,7 +203,6 @@ export function IntroLesson({
       ...prev,
       day: Math.min(lastDay, prev.day + 1),
       step: 0,
-      showTranslit: false,
       solvedDay: null,
       closeIndex: 0,
       practiceIndex: 0,
@@ -168,10 +214,14 @@ export function IntroLesson({
   if (solved) {
     return (
       <div className="stack">
-        <p className="muted">Tag {session.day}{session.chapter ? ` · Kapitel ${session.chapter}` : ""} · {session.title}</p>
+        <LessonHead
+          label={`Tag ${session.day}${session.chapter ? ` · Kapitel ${session.chapter}` : ""} · ${session.title}`}
+          phoneticsOn={showPhonetics}
+          onTogglePhonetics={togglePhonetics}
+        />
         <h1>Wörter</h1>
         <p>{session.closing.explanationDe}</p>
-        <WordTable session={session} course={course} />
+        <WordTable session={session} course={course} showTranslit={showPhonetics} />
         {!replay && progress.day < lastDay ? (
           <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
         ) : null}
@@ -181,11 +231,21 @@ export function IntroLesson({
 
   return (
     <div className="stack">
-      <p className="muted">Tag {session.day}{session.chapter ? ` · Kapitel ${session.chapter}` : ""} · {session.title}</p>
+      <LessonHead
+        label={`Tag ${session.day}${session.chapter ? ` · Kapitel ${session.chapter}` : ""} · ${session.title}`}
+        phoneticsOn={showPhonetics}
+        onTogglePhonetics={togglePhonetics}
+      />
       <h1>{repeatingWords ? "Wiederholen" : step.title}</h1>
 
       {step.kind === "opening" ? (
-        <OpeningPassage session={session} texts={texts} course={course} introduced={introduced} />
+        <OpeningPassage
+          session={session}
+          texts={texts}
+          course={course}
+          introduced={introduced}
+          showTranslit={showPhonetics}
+        />
       ) : null}
 
       {step.kind === "forms" ? (
@@ -193,11 +253,12 @@ export function IntroLesson({
           session={session}
           course={course}
           introduced={introduced}
+          showTranslit={showPhonetics}
         />
       ) : null}
 
       {step.kind === "verbs" ? (
-        <LearnVerbs session={session} course={course} introduced={introduced} />
+        <LearnVerbs session={session} course={course} introduced={introduced} showTranslit={showPhonetics} />
       ) : null}
 
       {step.kind === "practice" ? (
@@ -208,6 +269,7 @@ export function IntroLesson({
           total={practiceRoundSize}
           index={practiceRoundSize ? progress.practiceIndex % practiceRoundSize : 0}
           feedback={feedback}
+          showTranslit={showPhonetics}
           onPick={(value) => {
             const item = practiceItems[progress.practiceIndex];
             if (!item) return;
@@ -227,7 +289,7 @@ export function IntroLesson({
       ) : null}
 
       {step.kind === "source" ? (
-        <SourceView session={session} texts={texts} course={course} introduced={introduced} showTranslit={progress.showTranslit} />
+        <SourceView session={session} texts={texts} course={course} introduced={introduced} showTranslit={showPhonetics} />
       ) : null}
 
       {step.kind === "close" && check ? (
@@ -243,6 +305,7 @@ export function IntroLesson({
           onToggleMark={(word) =>
             setMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
           }
+          showTranslit={showPhonetics}
         />
       ) : null}
 
@@ -254,8 +317,12 @@ export function IntroLesson({
       ) : null}
 
       <div className="row">
-        {progress.step > 0 ? (
-          <button type="button" onClick={() => go(progress.step - 1)}>Zurück</button>
+        {previousLessonPlace(session, {
+          step: progress.step,
+          practiceIndex: progress.practiceIndex,
+          closeIndex: progress.closeIndex,
+        }) ? (
+          <button type="button" onClick={goBack}>Zurück</button>
         ) : null}
         {step.kind !== "close" && step.kind !== "practice" ? (
           <button
@@ -281,6 +348,7 @@ function CloseView({
   marks,
   onChoice,
   onToggleMark,
+  showTranslit,
 }: {
   check: CloseCheck;
   session: SessionDef;
@@ -291,6 +359,7 @@ function CloseView({
   marks: string[];
   onChoice: (value: string) => void;
   onToggleMark: (word: string) => void;
+  showTranslit: boolean;
 }) {
   const learning = check.learningTextId
     ? course.learningTexts.find((item) => item.id === check.learningTextId)
@@ -306,7 +375,7 @@ function CloseView({
           text={shownText ?? ""}
           introduced={introduced}
           glossary={course.glossary}
-          showTranslit={false}
+          showTranslit={showTranslit}
           fadeUnknown={false}
           markTargets={check.kind === "mark" ? check.targets : undefined}
           selectedMarks={marks}
@@ -320,7 +389,7 @@ function CloseView({
             text={learning.text}
             introduced={introduced}
             glossary={course.glossary}
-            showTranslit={false}
+            showTranslit={showTranslit}
             fadeUnknown={false}
           />
           <p className="muted">{learning.note}</p>
@@ -352,9 +421,11 @@ function CloseView({
 function WordTable({
   session,
   course,
+  showTranslit,
 }: {
   session: SessionDef;
   course: Course;
+  showTranslit: boolean;
 }) {
   const rows = learnedWordRows(session, course);
   const [open, setOpen] = useState<string | null>(null);
@@ -367,14 +438,15 @@ function WordTable({
               <td>
                 <button
                   type="button"
-                  className="word ru-line"
+                  className={showTranslit ? "word ru-line word-stack" : "word ru-line"}
                   lang="ru"
                   onClick={() => {
                     speak(row.word);
                     setOpen(row.word);
                   }}
                 >
-                  {row.word}
+                  <span className="word-ru">{row.word}</span>
+                  {showTranslit ? <span className="phonetic">{transliterate(row.word)}</span> : null}
                 </button>
               </td>
               <td className="note">{row.meaning}</td>
@@ -402,10 +474,12 @@ function LearnForms({
   session,
   course,
   introduced,
+  showTranslit,
 }: {
   session: SessionDef;
   course: Course;
   introduced: string[];
+  showTranslit: boolean;
 }) {
   const forms = dailyWords(session);
   const learningIds = sessionLearningTextIds(session);
@@ -419,7 +493,7 @@ function LearnForms({
               text={form}
               introduced={introduced}
               glossary={course.glossary}
-              showTranslit={false}
+              showTranslit={showTranslit}
               fadeUnknown={false}
             />
             {note ? <p className="note">{note}</p> : null}
@@ -436,7 +510,7 @@ function LearnForms({
               text={item.text}
               introduced={introduced}
               glossary={course.glossary}
-              showTranslit={false}
+              showTranslit={showTranslit}
               fadeUnknown={false}
             />
             <p className="muted">{item.note}</p>
@@ -451,10 +525,12 @@ function LearnVerbs({
   session,
   course,
   introduced,
+  showTranslit,
 }: {
   session: SessionDef;
   course: Course;
   introduced: string[];
+  showTranslit: boolean;
 }) {
   return (
     <div className="stack">
@@ -466,7 +542,7 @@ function LearnVerbs({
               text={verb}
               introduced={introduced}
               glossary={course.glossary}
-              showTranslit={false}
+              showTranslit={showTranslit}
               fadeUnknown={false}
             />
             {note ? <p className="note">{note}</p> : null}
@@ -484,6 +560,7 @@ function PracticeView({
   total,
   index,
   feedback,
+  showTranslit,
   onPick,
 }: {
   item?: PracticeItem;
@@ -492,6 +569,7 @@ function PracticeView({
   total: number;
   index: number;
   feedback: string | null;
+  showTranslit: boolean;
   onPick: (value: string) => void;
 }) {
   if (!item) return null;
@@ -505,7 +583,7 @@ function PracticeView({
           text={item.text}
           introduced={introduced}
           glossary={course.glossary}
-          showTranslit={false}
+          showTranslit={showTranslit}
           fadeUnknown={false}
         />
       ) : null}
@@ -514,12 +592,12 @@ function PracticeView({
         <div className="letter-choices">
           {rotated.map((choice) => (
             <button key={choice} type="button" className="letter-choice" lang="ru" onClick={() => onPick(choice)}>
-              {choice}
+              <ChoiceLabel text={choice} lang="ru" showTranslit={showTranslit} />
             </button>
           ))}
         </div>
       ) : (
-        <ChoiceButtons choices={rotated} selected={null} onPick={onPick} lang="ru" />
+        <ChoiceButtons choices={rotated} selected={null} onPick={onPick} lang="ru" showTranslit={showTranslit} />
       )}
       {feedback ? <p>{feedback}</p> : null}
     </div>
@@ -531,11 +609,13 @@ export function ChoiceButtons({
   selected,
   onPick,
   lang,
+  showTranslit = false,
 }: {
   choices: string[];
   selected: string | null;
   onPick: (value: string) => void;
   lang?: string;
+  showTranslit?: boolean;
 }) {
   const grid = choices.length > 4 && choices.every((choice) => choice.length <= 18);
   const buttons = choices.map((choice) => (
@@ -546,10 +626,28 @@ export function ChoiceButtons({
       lang={lang}
       onClick={() => onPick(choice)}
     >
-      {choice}
+      <ChoiceLabel text={choice} lang={lang} showTranslit={showTranslit} />
     </button>
   ));
   return grid ? <div className="choice-grid">{buttons}</div> : <>{buttons}</>;
+}
+
+function ChoiceLabel({
+  text,
+  lang,
+  showTranslit,
+}: {
+  text: string;
+  lang?: string;
+  showTranslit: boolean;
+}) {
+  if (!showTranslit || lang !== "ru" || !hasCyrillic(text)) return text;
+  return (
+    <span className="word-stack">
+      <span className="word-ru">{text}</span>
+      <span className="phonetic">{transliterate(text)}</span>
+    </span>
+  );
 }
 
 function SourceView({
@@ -600,7 +698,7 @@ function SourceView({
       ) : null}
       {session.audio?.length ? (
         <div className="stack">
-          {spokenWords.length ? <RussianHear text={spokenWords.join(" · ")} className="spoken-words" /> : null}
+          {spokenWords.length ? <RussianHear text={spokenWords.join(" · ")} className="spoken-words" showTranslit={showTranslit} /> : null}
           {session.audio.map((item, index) => (
             <button key={item} type="button" className="quiet" onClick={() => speak(item)}>
               {index + 1} hören
@@ -743,12 +841,14 @@ export function ReviewPrompt({
   introduced,
   marks,
   onToggleMark,
+  showTranslit = false,
 }: {
   prepared: ReturnType<typeof prepareCard>;
   course: Course;
   introduced: string[];
   marks: string[];
   onToggleMark: (word: string) => void;
+  showTranslit?: boolean;
 }) {
   const showRussian = /[А-Яа-яЁё]/.test(prepared.prompt) && prepared.prompt !== prepared.question;
   return (
@@ -760,7 +860,7 @@ export function ReviewPrompt({
               text={prepared.prompt}
               introduced={introduced}
               glossary={course.glossary}
-              showTranslit={false}
+              showTranslit={showTranslit}
               fadeUnknown={false}
               markTargets={prepared.kind === "mark" ? prepared.targets : undefined}
               selectedMarks={marks}
@@ -775,13 +875,15 @@ export function ReviewPrompt({
       ) : (
         <>
           {prepared.ask === "sound" ? (
-            <p lang="ru" className="letters">{prepared.prompt}</p>
+            <p lang="ru" className="letters">
+              <ChoiceLabel text={prepared.prompt} lang="ru" showTranslit={showTranslit} />
+            </p>
           ) : (
             <RussianText
               text={prepared.prompt}
               introduced={introduced}
               glossary={course.glossary}
-              showTranslit={false}
+              showTranslit={showTranslit}
               fadeUnknown={false}
             />
           )}
@@ -789,6 +891,32 @@ export function ReviewPrompt({
         </>
       )}
     </>
+  );
+}
+
+function LessonHead({
+  label,
+  phoneticsOn: on,
+  onTogglePhonetics,
+}: {
+  label: string;
+  phoneticsOn: boolean;
+  onTogglePhonetics: () => void;
+}) {
+  return (
+    <div className="lesson-head">
+      <p className="muted">{label}</p>
+      <button
+        type="button"
+        className="phonetic-switch"
+        role="switch"
+        aria-checked={on}
+        aria-label="Umschrift"
+        onClick={onTogglePhonetics}
+      >
+        Umschrift
+      </button>
+    </div>
   );
 }
 
