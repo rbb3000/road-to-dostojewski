@@ -46,32 +46,38 @@ button.quiet { background: transparent; }
 
 .lesson-head {
   display: flex;
-  align-items: flex-start;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
   gap: 8px;
 }
-.lesson-head .muted { margin: 0; flex: 1; min-width: 0; }
+.lesson-head .muted { margin: 0; flex: 1 1 8rem; min-width: 0; }
 .lesson-head-tools {
   display: flex;
   align-items: center;
   gap: 8px;
   flex: none;
+  margin-left: auto;
 }
 .hear-sentence {
   flex: none;
-  width: 2.75rem;
-  height: 2.75rem;
   min-width: 2.75rem;
   min-height: 2.75rem;
-  padding: 0;
+  padding: 8px 12px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   color: var(--ink);
+  border-color: var(--ink);
+  background: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 650;
 }
 .hear-sentence svg {
-  width: 1.2rem;
-  height: 1.2rem;
+  width: 1.35rem;
+  height: 1.35rem;
   fill: currentColor;
 }
 .phonetic-switch {

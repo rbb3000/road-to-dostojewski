@@ -237,7 +237,7 @@ export function IntroLesson({
         label={`Tag ${session.day}${session.chapter ? ` · Kapitel ${session.chapter}` : ""} · ${session.title}`}
         phoneticsOn={showPhonetics}
         onTogglePhonetics={togglePhonetics}
-        speakText={session.day === 1 && step.kind === "opening" ? sessionOpeningSpeech(session, texts) : undefined}
+        speakText={step.kind === "opening" ? sessionOpeningSpeech(session, texts) : undefined}
       />
       <h1>{repeatingWords ? "Wiederholen" : step.title}</h1>
 
@@ -934,13 +934,14 @@ function LessonHead({
           <button
             type="button"
             className="hear-sentence"
-            aria-label="Satz hören"
+            aria-label="Eröffnung hören"
             data-hear="opening-sentence"
             onClick={() => speak(speakText)}
           >
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d="M4 9.2v5.6h3.4L12 19V5L7.4 9.2H4zm10.2 2.8a3.2 3.2 0 0 0-1.6-2.8v5.6a3.2 3.2 0 0 0 1.6-2.8zm-1.6-6.3v1.7a5 5 0 0 1 0 9.2v1.7a6.7 6.7 0 0 0 0-12.6z" />
             </svg>
+            <span>Hören</span>
           </button>
         ) : null}
         <button

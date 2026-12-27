@@ -69,19 +69,27 @@ test("jede Lektion beginnt mit einem Eröffnungstext aus der russischen Quelle",
   assert.match(day1, /^Алексей Федорович Карамазов был третьим сыном/);
 });
 
-test("Tag 1 hat einen Satzschalter für den ganzen russischen Eröffnungssatz", () => {
+test("jede Buch-I-Eröffnung hat einen Hörschalter für den ganzen russischen Text", () => {
   const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
-  assert.match(intro, /session\.day === 1 && step\.kind === "opening"/);
+  assert.match(intro, /speakText=\{step\.kind === "opening" \? sessionOpeningSpeech\(session, texts\) : undefined\}/);
+  assert.equal(intro.includes("session.day === 1 && step.kind === \"opening\""), false);
   assert.match(intro, /data-hear="opening-sentence"/);
   assert.match(intro, /speak\(speakText\)/);
-  assert.match(intro, /aria-label="Satz hören"/);
-  assert.equal(/Hören/.test(intro.slice(intro.indexOf("function LessonHead"), intro.indexOf("function rotate"))), false);
-  const session = course.sessions.find((item) => item.day === 1);
-  const spoken = sessionOpeningSpeech(session, byId);
-  assert.equal(spoken, openingText(session));
-  assert.equal(listenUtterance(spoken), spoken);
-  assert.match(spoken, /^Алексей Федорович Карамазов был третьим сыном/);
-  assert.match(spoken, /сообщу в своем месте\.$/);
+  assert.match(intro, /aria-label="Eröffnung hören"/);
+  assert.match(intro.slice(intro.indexOf("function LessonHead"), intro.indexOf("function rotate")), /Hören/);
+  for (const session of course.sessions) {
+    const spoken = sessionOpeningSpeech(session, byId);
+    assert.equal(
+      spoken.replace(/\s+/g, " "),
+      openingText(session).replace(/\s+/g, " "),
+      `Tag ${session.day}: Hörtext weicht vom Eröffnungstext ab`,
+    );
+    assert.equal(listenUtterance(spoken), spoken.replace(/\s+/g, " ").trim());
+    assert.deepEqual(words(spoken), words(openingText(session)), `Tag ${session.day}: Hörtext spricht nicht den ganzen Eröffnungstext`);
+  }
+  const day1 = sessionOpeningSpeech(course.sessions.find((item) => item.day === 1), byId);
+  assert.match(day1, /^Алексей Федорович Карамазов был третьим сыном/);
+  assert.match(day1, /сообщу в своем месте\.$/);
 });
 
 test("jede Eröffnung hat eine ganze deutsche Übersetzung unter dem russischen Text", () => {
