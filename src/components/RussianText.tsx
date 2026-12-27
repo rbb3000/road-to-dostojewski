@@ -28,6 +28,7 @@ export function RussianText({
   onToggleMark,
   gloss = true,
   fadeUnknown = true,
+  resetKey,
 }: {
   text: string;
   introduced: string[];
@@ -38,12 +39,21 @@ export function RussianText({
   onToggleMark?: (word: string) => void;
   gloss?: boolean;
   fadeUnknown?: boolean;
+  resetKey?: string | number;
 }) {
   const known = useMemo(() => introducedSet(introduced), [introduced]);
+  const glossId = `${resetKey ?? ""}:${text}`;
   const [open, setOpen] = useState<{ key: string; word: string } | null>(null);
   const [heardMark, setHeardMark] = useState<string | null>(null);
+  const [seenGlossId, setSeenGlossId] = useState(glossId);
   const sentences = useMemo(() => splitRussianSentences(text), [text]);
   const markable = Boolean(markTargets && onToggleMark);
+
+  if (seenGlossId !== glossId) {
+    setSeenGlossId(glossId);
+    setOpen(null);
+    setHeardMark(null);
+  }
 
   return (
     <div className="ru-block">
@@ -102,7 +112,7 @@ export function RussianText({
           </p>
         );
       })}
-      {gloss && open ? (
+      {gloss && seenGlossId === glossId && open ? (
         <p className="gloss">
           {explain(open.word, glossary)}
         </p>

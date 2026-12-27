@@ -49,6 +49,7 @@ export function RomanReader({
               glossary={glossary}
               showTranslit={phoneticsOn(progress)}
               fadeUnknown={false}
+              resetKey={paragraph.id}
             />
             {bookOne ? (
               <button type="button" className="quiet" onClick={() => setHelpFor(helpFor === paragraph.id ? null : paragraph.id)}>

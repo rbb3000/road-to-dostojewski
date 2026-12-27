@@ -223,7 +223,7 @@ export function IntroLesson({
         />
         <h1>Wörter</h1>
         <p>{session.closing.explanationDe}</p>
-        <WordTable session={session} course={course} showTranslit={showPhonetics} />
+        <WordTable key={session.day} session={session} course={course} showTranslit={showPhonetics} />
         {!replay && progress.day < lastDay ? (
           <button type="button" className="primary" onClick={goNextDay}>Nächster Tag</button>
         ) : null}
@@ -271,6 +271,7 @@ export function IntroLesson({
           introduced={introduced}
           total={practiceRoundSize}
           index={practiceRoundSize ? progress.practiceIndex % practiceRoundSize : 0}
+          practiceIndex={progress.practiceIndex}
           feedback={feedback}
           showTranslit={showPhonetics}
           onPick={(value) => {
@@ -298,6 +299,7 @@ export function IntroLesson({
       {step.kind === "close" && check ? (
         <CloseView
           check={check}
+          checkIndex={progress.closeIndex}
           session={session}
           course={course}
           texts={texts}
@@ -343,6 +345,7 @@ export function IntroLesson({
 
 function CloseView({
   check,
+  checkIndex,
   session,
   course,
   texts,
@@ -354,6 +357,7 @@ function CloseView({
   showTranslit,
 }: {
   check: CloseCheck;
+  checkIndex: number;
   session: SessionDef;
   course: Course;
   texts: Record<string, string>;
@@ -383,6 +387,7 @@ function CloseView({
           markTargets={check.kind === "mark" ? check.targets : undefined}
           selectedMarks={marks}
           onToggleMark={onToggleMark}
+          resetKey={`close:${checkIndex}`}
         />
       ) : null}
       {check.show === "lerntext" && learning ? (
@@ -394,6 +399,7 @@ function CloseView({
             glossary={course.glossary}
             showTranslit={showTranslit}
             fadeUnknown={false}
+            resetKey={`close-lern:${checkIndex}:${learning.id}`}
           />
           <p className="muted">{learning.note}</p>
         </div>
@@ -498,6 +504,7 @@ function LearnForms({
               glossary={course.glossary}
               showTranslit={showTranslit}
               fadeUnknown={false}
+              resetKey={`${session.day}:${form}`}
             />
             {note ? <p className="note">{note}</p> : null}
           </div>
@@ -515,6 +522,7 @@ function LearnForms({
               glossary={course.glossary}
               showTranslit={showTranslit}
               fadeUnknown={false}
+              resetKey={`${session.day}:${id}`}
             />
             <p className="muted">{item.note}</p>
           </div>
@@ -547,6 +555,7 @@ function LearnVerbs({
               glossary={course.glossary}
               showTranslit={showTranslit}
               fadeUnknown={false}
+              resetKey={`${session.day}:${verb}`}
             />
             {note ? <p className="note">{note}</p> : null}
           </div>
@@ -562,6 +571,7 @@ function PracticeView({
   introduced,
   total,
   index,
+  practiceIndex,
   feedback,
   showTranslit,
   onPick,
@@ -571,6 +581,7 @@ function PracticeView({
   introduced: string[];
   total: number;
   index: number;
+  practiceIndex: number;
   feedback: string | null;
   showTranslit: boolean;
   onPick: (value: string) => void;
@@ -588,6 +599,7 @@ function PracticeView({
           glossary={course.glossary}
           showTranslit={showTranslit}
           fadeUnknown={false}
+          resetKey={practiceIndex}
         />
       ) : null}
       <p>{item.promptDe}</p>
@@ -681,6 +693,7 @@ function SourceView({
             glossary={course.glossary}
             showTranslit={showTranslit}
             fadeUnknown={false}
+            resetKey={`${session.day}:${titleSpan.paragraphId}:${titleSpan.start}`}
           />
         </div>
       ) : null}
@@ -689,12 +702,13 @@ function SourceView({
           {titleSpan ? <p className="note">Stelle aus Kapitel {session.chapter ?? 1}</p> : null}
           {otherSpans.map((span, index) => (
             <RussianText
-              key={`${span.paragraphId}-${index}`}
+              key={`${session.day}-${span.paragraphId}-${index}`}
               text={sliceSpan(texts, span)}
               introduced={introduced}
               glossary={course.glossary}
               showTranslit={showTranslit}
               fadeUnknown={false}
+              resetKey={`${session.day}:${span.paragraphId}:${span.start}:${index}`}
             />
           ))}
         </div>
@@ -845,6 +859,7 @@ export function ReviewPrompt({
   marks,
   onToggleMark,
   showTranslit = false,
+  resetKey,
 }: {
   prepared: ReturnType<typeof prepareCard>;
   course: Course;
@@ -852,6 +867,7 @@ export function ReviewPrompt({
   marks: string[];
   onToggleMark: (word: string) => void;
   showTranslit?: boolean;
+  resetKey?: string | number;
 }) {
   const showRussian = /[А-Яа-яЁё]/.test(prepared.prompt) && prepared.prompt !== prepared.question;
   return (
@@ -868,6 +884,7 @@ export function ReviewPrompt({
               markTargets={prepared.kind === "mark" ? prepared.targets : undefined}
               selectedMarks={marks}
               onToggleMark={prepared.kind === "mark" ? onToggleMark : undefined}
+              resetKey={resetKey}
             />
           ) : null}
           <p>{prepared.question ?? prepared.prompt}</p>
@@ -888,6 +905,7 @@ export function ReviewPrompt({
               glossary={course.glossary}
               showTranslit={showTranslit}
               fadeUnknown={false}
+              resetKey={resetKey}
             />
           )}
           <p>{prepared.question ?? (prepared.ask === "sound" ? "Wie klingt diese Form?" : "Was bedeutet diese Form?")}</p>

@@ -21,12 +21,13 @@ export function OpeningPassage({
     <div className="stack">
       {sessionOpeningSpans(session).map((span, index) => (
         <RussianText
-          key={`${span.paragraphId}-${span.start}-${index}`}
+          key={`${session.day}-${span.paragraphId}-${span.start}-${index}`}
           text={sliceSpan(texts, span)}
           introduced={introduced}
           glossary={course.glossary}
           showTranslit={showTranslit}
           fadeUnknown={false}
+          resetKey={`${session.day}:${span.paragraphId}:${span.start}`}
         />
       ))}
       {session.openingDe ? <p className="opening-de">{session.openingDe}</p> : null}

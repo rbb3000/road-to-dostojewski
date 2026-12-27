@@ -48,6 +48,7 @@ export function ReviewClient({ course }: { course: Course }) {
               setMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
             }
             showTranslit={phoneticsOn(progress)}
+            resetKey={card.id}
           />
           {prepared.kind === "mark"
             ? null
