@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { lessonSteps, sessionOpeningSpans } from "../src/lib/lesson-steps.ts";
+import { lessonSteps, sessionOpeningSpans, sessionOpeningSpeech } from "../src/lib/lesson-steps.ts";
+import { listenUtterance } from "../src/lib/speech.ts";
 import { STORAGE_KEY } from "../src/lib/progress.ts";
 import { splitRussianSentences } from "../src/lib/russian.ts";
 
@@ -66,6 +67,21 @@ test("jede Lektion beginnt mit einem Eröffnungstext aus der russischen Quelle",
 
   const day1 = openingText(course.sessions.find((item) => item.day === 1));
   assert.match(day1, /^Алексей Федорович Карамазов был третьим сыном/);
+});
+
+test("Tag 1 hat einen Satzschalter für den ganzen russischen Eröffnungssatz", () => {
+  const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
+  assert.match(intro, /session\.day === 1 && step\.kind === "opening"/);
+  assert.match(intro, /data-hear="opening-sentence"/);
+  assert.match(intro, /speak\(speakText\)/);
+  assert.match(intro, /aria-label="Satz hören"/);
+  assert.equal(/Hören/.test(intro.slice(intro.indexOf("function LessonHead"), intro.indexOf("function rotate"))), false);
+  const session = course.sessions.find((item) => item.day === 1);
+  const spoken = sessionOpeningSpeech(session, byId);
+  assert.equal(spoken, openingText(session));
+  assert.equal(listenUtterance(spoken), spoken);
+  assert.match(spoken, /^Алексей Федорович Карамазов был третьим сыном/);
+  assert.match(spoken, /сообщу в своем месте\.$/);
 });
 
 test("jede Eröffnung hat eine ganze deutsche Übersetzung unter dem russischen Text", () => {

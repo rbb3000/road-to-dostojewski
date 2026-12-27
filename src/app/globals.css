@@ -50,7 +50,30 @@ button.quiet { background: transparent; }
   justify-content: space-between;
   gap: 8px;
 }
-.lesson-head .muted { margin: 0; flex: 1; }
+.lesson-head .muted { margin: 0; flex: 1; min-width: 0; }
+.lesson-head-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+.hear-sentence {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+}
+.hear-sentence svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  fill: currentColor;
+}
 .phonetic-switch {
   flex: none;
   font-family: system-ui, sans-serif;

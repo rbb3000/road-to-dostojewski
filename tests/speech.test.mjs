@@ -21,6 +21,10 @@ test("Hören spricht nur den Buchstaben oder das Wort", () => {
   assert.equal(listenUtterance("Ка-ра-ма-зов"), "Ка-ра-ма-зов");
   assert.equal(listenUtterance("Алексей"), "Алексей");
   assert.equal(listenUtterance("  Иван  "), "Иван");
+  const day1Sentence =
+    "Алексей Федорович Карамазов был третьим сыном помещика нашего уезда Федора Павловича Карамазова, столь известного в свое время (да и теперь еще у нас припоминаемого) по трагической и темной кончине своей, приключившейся ровно тринадцать лет назад и о которой сообщу в своем месте.";
+  assert.equal(listenUtterance(day1Sentence), day1Sentence);
+  assert.equal(listenUtterance(`  ${day1Sentence}  `), day1Sentence);
 });
 
 test("eine russische Stimme wird der Standardstimme vorgezogen", () => {

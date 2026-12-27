@@ -85,6 +85,16 @@ export function sessionOpeningSpans(session: SessionDef) {
   return session.openingSpans?.length ? session.openingSpans : session.sourceSpans;
 }
 
+export function sessionOpeningSpeech(
+  session: SessionDef,
+  texts: Record<string, string>,
+): string {
+  return sessionOpeningSpans(session)
+    .map((span) => (texts[span.paragraphId] ?? "").slice(span.start, span.end).trim())
+    .filter(Boolean)
+    .join(" ");
+}
+
 export type LessonPlace = {
   step: number;
   practiceIndex: number;

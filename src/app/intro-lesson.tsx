@@ -16,6 +16,7 @@ import {
   practiceRounds,
   previousLessonPlace,
   sessionLearningTextIds,
+  sessionOpeningSpeech,
   wordPracticeItems,
 } from "@/lib/lesson-steps";
 import { makeReviewCard, meaningChoices, preparedReview, resolvedReviewItems, reviewQuestion, syncReviewCards } from "@/lib/review";
@@ -236,6 +237,7 @@ export function IntroLesson({
         label={`Tag ${session.day}${session.chapter ? ` · Kapitel ${session.chapter}` : ""} · ${session.title}`}
         phoneticsOn={showPhonetics}
         onTogglePhonetics={togglePhonetics}
+        speakText={session.day === 1 && step.kind === "opening" ? sessionOpeningSpeech(session, texts) : undefined}
       />
       <h1>{repeatingWords ? "Wiederholen" : step.title}</h1>
 
@@ -899,24 +901,41 @@ function LessonHead({
   label,
   phoneticsOn: on,
   onTogglePhonetics,
+  speakText,
 }: {
   label: string;
   phoneticsOn: boolean;
   onTogglePhonetics: () => void;
+  speakText?: string;
 }) {
   return (
     <div className="lesson-head">
       <p className="muted">{label}</p>
-      <button
-        type="button"
-        className="phonetic-switch"
-        role="switch"
-        aria-checked={on}
-        aria-label="Umschrift"
-        onClick={onTogglePhonetics}
-      >
-        Umschrift
-      </button>
+      <div className="lesson-head-tools">
+        {speakText ? (
+          <button
+            type="button"
+            className="hear-sentence"
+            aria-label="Satz hören"
+            data-hear="opening-sentence"
+            onClick={() => speak(speakText)}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 9.2v5.6h3.4L12 19V5L7.4 9.2H4zm10.2 2.8a3.2 3.2 0 0 0-1.6-2.8v5.6a3.2 3.2 0 0 0 1.6-2.8zm-1.6-6.3v1.7a5 5 0 0 1 0 9.2v1.7a6.7 6.7 0 0 0 0-12.6z" />
+            </svg>
+          </button>
+        ) : null}
+        <button
+          type="button"
+          className="phonetic-switch"
+          role="switch"
+          aria-checked={on}
+          aria-label="Umschrift"
+          onClick={onTogglePhonetics}
+        >
+          Umschrift
+        </button>
+      </div>
     </div>
   );
 }
