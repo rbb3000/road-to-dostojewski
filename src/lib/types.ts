@@ -99,6 +99,7 @@ export type SessionDef = {
   openingSpans?: Span[];
   openingDe?: string;
   sourceSpans: Span[];
+  sourceDe?: string;
   practice?: PracticeItem[];
   audio?: string[];
   learningTextId?: string;

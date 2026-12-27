@@ -17,6 +17,7 @@ import {
   previousLessonPlace,
   sessionLearningTextIds,
   sessionOpeningSpeech,
+  sessionSourceSpeech,
   wordPracticeItems,
 } from "@/lib/lesson-steps";
 import { makeReviewCard, meaningChoices, preparedReview, resolvedReviewItems, reviewQuestion, syncReviewCards } from "@/lib/review";
@@ -237,7 +238,15 @@ export function IntroLesson({
         label={`Tag ${session.day}${session.chapter ? ` · Kapitel ${session.chapter}` : ""} · ${session.title}`}
         phoneticsOn={showPhonetics}
         onTogglePhonetics={togglePhonetics}
-        speakText={step.kind === "opening" ? sessionOpeningSpeech(session, texts) : undefined}
+        speakText={
+          step.kind === "opening"
+            ? sessionOpeningSpeech(session, texts)
+            : step.kind === "source" || (step.kind === "close" && check?.show === "source")
+              ? sessionSourceSpeech(session, texts)
+              : undefined
+        }
+        hearLabel={step.kind === "opening" ? "Eröffnung hören" : "Text hören"}
+        hearKind={step.kind === "opening" ? "opening-sentence" : "source-sentence"}
       />
       <h1>{repeatingWords ? "Wiederholen" : step.title}</h1>
 
@@ -390,6 +399,7 @@ function CloseView({
           resetKey={`close:${checkIndex}`}
         />
       ) : null}
+      {check.show === "source" && session.sourceDe ? <p className="opening-de">{session.sourceDe}</p> : null}
       {check.show === "lerntext" && learning ? (
         <div className="lern">
           <p className="muted">Lerntext</p>
@@ -711,7 +721,10 @@ function SourceView({
               resetKey={`${session.day}:${span.paragraphId}:${span.start}:${index}`}
             />
           ))}
+          {session.sourceDe ? <p className="opening-de">{session.sourceDe}</p> : null}
         </div>
+      ) : session.sourceDe ? (
+        <p className="opening-de">{session.sourceDe}</p>
       ) : null}
       {session.audio?.length ? (
         <div className="stack">
@@ -860,6 +873,7 @@ export function ReviewPrompt({
   onToggleMark,
   showTranslit = false,
   resetKey,
+  passageDe,
 }: {
   prepared: ReturnType<typeof prepareCard>;
   course: Course;
@@ -868,6 +882,7 @@ export function ReviewPrompt({
   onToggleMark: (word: string) => void;
   showTranslit?: boolean;
   resetKey?: string | number;
+  passageDe?: string;
 }) {
   const showRussian = /[А-Яа-яЁё]/.test(prepared.prompt) && prepared.prompt !== prepared.question;
   return (
@@ -887,6 +902,7 @@ export function ReviewPrompt({
               resetKey={resetKey}
             />
           ) : null}
+          {showRussian && passageDe ? <p className="opening-de">{passageDe}</p> : null}
           <p>{prepared.question ?? prepared.prompt}</p>
           {prepared.kind === "mark" ? (
             <p className="note">Tippe ein Wort zum Hören. Tippe dasselbe Wort noch einmal zum Markieren.</p>
@@ -915,16 +931,20 @@ export function ReviewPrompt({
   );
 }
 
-function LessonHead({
+export function LessonHead({
   label,
   phoneticsOn: on,
   onTogglePhonetics,
   speakText,
+  hearLabel = "Text hören",
+  hearKind = "source-sentence",
 }: {
   label: string;
   phoneticsOn: boolean;
   onTogglePhonetics: () => void;
   speakText?: string;
+  hearLabel?: string;
+  hearKind?: string;
 }) {
   return (
     <div className="lesson-head">
@@ -934,8 +954,8 @@ function LessonHead({
           <button
             type="button"
             className="hear-sentence"
-            aria-label="Eröffnung hören"
-            data-hear="opening-sentence"
+            aria-label={hearLabel}
+            data-hear={hearKind}
             onClick={() => speak(speakText)}
           >
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">

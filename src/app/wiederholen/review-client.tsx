@@ -3,8 +3,9 @@
 import { useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { speak } from "@/components/RussianText";
-import { ChoiceButtons, prepareCard, ReviewPrompt } from "@/app/intro-lesson";
-import { dueCards, phoneticsOn, scheduleCard, todayIso } from "@/lib/progress";
+import { ChoiceButtons, LessonHead, prepareCard, ReviewPrompt } from "@/app/intro-lesson";
+import { isLongRussianText } from "@/lib/lesson-steps";
+import { dueCards, phoneticsOn, scheduleCard, todayIso, withPhonetics } from "@/lib/progress";
 import { syncReviewCards } from "@/lib/review";
 import type { Course } from "@/lib/types";
 
@@ -28,6 +29,8 @@ export function ReviewClient({ course }: { course: Course }) {
   const card = due[0];
   const prepared = card ? prepareCard(card, course) : null;
   const introduced = progress.introduced;
+  const longPassage = Boolean(prepared && isLongRussianText(prepared.prompt) && prepared.prompt !== prepared.question);
+  const passageDe = card && longPassage ? reviewPassageDe(card.id, course) : undefined;
 
   return (
     <div className="stack">
@@ -38,7 +41,18 @@ export function ReviewClient({ course }: { course: Course }) {
       {!card || !prepared ? <p>Heute nichts fällig.</p> : null}
       {card && prepared ? (
         <div className="stack">
-          <p className="muted">{due.length} fällig</p>
+          {longPassage ? (
+            <LessonHead
+              label={`${due.length} fällig`}
+              phoneticsOn={phoneticsOn(progress)}
+              onTogglePhonetics={() => setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)))}
+              speakText={prepared.prompt}
+              hearLabel="Text hören"
+              hearKind="source-sentence"
+            />
+          ) : (
+            <p className="muted">{due.length} fällig</p>
+          )}
           <ReviewPrompt
             prepared={prepared}
             course={course}
@@ -49,6 +63,7 @@ export function ReviewClient({ course }: { course: Course }) {
             }
             showTranslit={phoneticsOn(progress)}
             resetKey={card.id}
+            passageDe={passageDe}
           />
           {prepared.kind === "mark"
             ? null
@@ -81,4 +96,10 @@ export function ReviewClient({ course }: { course: Course }) {
       <p className="muted">{Object.keys(course.glossary).length} Wortformen sind hinterlegt.</p>
     </div>
   );
+}
+
+function reviewPassageDe(cardId: string, course: Course) {
+  const match = /^check:(\d+):/.exec(cardId);
+  if (!match) return undefined;
+  return course.sessions.find((session) => session.day === Number(match[1]))?.sourceDe;
 }

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { lessonSteps, sessionOpeningSpans, sessionOpeningSpeech } from "../src/lib/lesson-steps.ts";
+import { lessonSteps, sessionOpeningSpans, sessionOpeningSpeech, sessionSourceSpeech } from "../src/lib/lesson-steps.ts";
 import { listenUtterance } from "../src/lib/speech.ts";
 import { STORAGE_KEY } from "../src/lib/progress.ts";
 import { splitRussianSentences } from "../src/lib/russian.ts";
@@ -71,12 +71,12 @@ test("jede Lektion beginnt mit einem Eröffnungstext aus der russischen Quelle",
 
 test("jede Buch-I-Eröffnung hat einen Hörschalter für den ganzen russischen Text", () => {
   const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
-  assert.match(intro, /speakText=\{step\.kind === "opening" \? sessionOpeningSpeech\(session, texts\) : undefined\}/);
+  assert.match(intro, /step\.kind === "opening"\s*\n\s*\? sessionOpeningSpeech\(session, texts\)/);
   assert.equal(intro.includes("session.day === 1 && step.kind === \"opening\""), false);
-  assert.match(intro, /data-hear="opening-sentence"/);
+  assert.match(intro, /hearKind=\{step\.kind === "opening" \? "opening-sentence" : "source-sentence"\}/);
   assert.match(intro, /speak\(speakText\)/);
-  assert.match(intro, /aria-label="Eröffnung hören"/);
-  assert.match(intro.slice(intro.indexOf("function LessonHead"), intro.indexOf("function rotate")), /Hören/);
+  assert.match(intro, /hearLabel=\{step\.kind === "opening" \? "Eröffnung hören" : "Text hören"\}/);
+  assert.match(intro.slice(intro.indexOf("export function LessonHead"), intro.indexOf("function rotate")), /Hören/);
   for (const session of course.sessions) {
     const spoken = sessionOpeningSpeech(session, byId);
     assert.equal(
@@ -109,6 +109,44 @@ test("jede Eröffnung hat eine ganze deutsche Übersetzung unter dem russischen 
   assert.match(day1.openingDe, /dritte Sohn/);
   const later = course.sessions.find((item) => item.day === 13);
   assert.match(later.openingDe, /anderen beiden Söhnen/);
+});
+
+function sourceText(session) {
+  return session.sourceSpans
+    .map((span) => byId[span.paragraphId].slice(span.start, span.end))
+    .join(" ");
+}
+
+test("jedes Weiterlesen hat Hören, ganze deutsche Übersetzung und Umschrift", () => {
+  const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
+  assert.match(intro, /sessionSourceSpeech\(session, texts\)/);
+  assert.match(intro, /session\.sourceDe/);
+  assert.match(intro, /step\.kind === "source" \|\| \(step\.kind === "close" && check\?\.show === "source"\)/);
+  for (const session of course.sessions) {
+    const spoken = sessionSourceSpeech(session, byId);
+    assert.equal(
+      spoken.replace(/\s+/g, " "),
+      sourceText(session).replace(/\s+/g, " "),
+      `Tag ${session.day}: Hörtext weicht vom Weiterlesen ab`,
+    );
+    assert.equal(listenUtterance(spoken), spoken.replace(/\s+/g, " ").trim());
+    assert.deepEqual(words(spoken), words(sourceText(session)), `Tag ${session.day}: Hörtext spricht nicht das ganze Weiterlesen`);
+    assert.equal(typeof session.sourceDe, "string", `Tag ${session.day}: sourceDe fehlt`);
+    assert.ok(session.sourceDe.trim().length >= 20, `Tag ${session.day}: deutsche Weiterlesen-Stelle zu kurz`);
+    assert.equal(/[А-Яа-яЁё]/.test(session.sourceDe), false, `Tag ${session.day}: deutsche Weiterlesen-Stelle enthält Kyrillisch`);
+    assert.match(session.sourceDe, /[.!?…]["»«)]*$/, `Tag ${session.day}: deutsche Weiterlesen-Stelle endet nicht als Satz`);
+    if (sourceText(session).replace(/\s+/g, " ") !== openingText(session).replace(/\s+/g, " ")) {
+      assert.ok(
+        session.sourceDe.length > session.openingDe.length,
+        `Tag ${session.day}: Weiterlesen-Übersetzung ist nicht länger als die Eröffnung`,
+      );
+    }
+  }
+  const day1 = course.sessions.find((item) => item.day === 1);
+  assert.match(day1.sourceDe, /dritte Sohn/);
+  assert.match(day1.sourceDe, /Gutsbesitzer/);
+  const later = course.sessions.find((item) => item.day === 17);
+  assert.match(later.sourceDe, /Diener Grigori/);
 });
 
 test("Lernen bleibt vor dem Raten, danach folgen Verben und Weiterlesen", () => {

@@ -1,8 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+import { LessonHead } from "@/app/intro-lesson";
 import { RussianText } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
+import { isLongRussianText } from "@/lib/lesson-steps";
 import { phoneticsOn, withPhonetics } from "@/lib/progress";
 import type { Course } from "@/lib/types";
 
@@ -22,7 +24,11 @@ export function RomanReader({
   german: { ruId?: string; de: string; alignment: string }[];
 }) {
   const { progress, setProgress, ready } = useProgress();
-  const [helpFor, setHelpFor] = useState<string | null>(null);
+  const hearText = paragraphs
+    .map((paragraph) => paragraph.text.trim())
+    .filter(Boolean)
+    .join(" ");
+  const speakWhole = isLongRussianText(hearText) ? hearText : undefined;
 
   useEffect(() => {
     if (!ready) return;
@@ -37,10 +43,18 @@ export function RomanReader({
 
   return (
     <div className="stack">
-      <h1>{heading}</h1>
+      <LessonHead
+        label={heading}
+        phoneticsOn={phoneticsOn(progress)}
+        onTogglePhonetics={() => setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)))}
+        speakText={speakWhole}
+        hearLabel="Text hören"
+        hearKind="source-sentence"
+      />
       <p className="muted">Original. Tippe ein Wort zum Hören und zur Bedeutung.</p>
       {paragraphs.map((paragraph) => {
         const help = german.find((g) => g.ruId === paragraph.id);
+        const long = isLongRussianText(paragraph.text);
         return (
           <section key={paragraph.id} className="stack">
             <RussianText
@@ -51,22 +65,7 @@ export function RomanReader({
               fadeUnknown={false}
               resetKey={paragraph.id}
             />
-            {bookOne ? (
-              <button type="button" className="quiet" onClick={() => setHelpFor(helpFor === paragraph.id ? null : paragraph.id)}>
-                {helpFor === paragraph.id ? "Deutsche Hilfe schließen" : "Deutsche Hilfe"}
-              </button>
-            ) : null}
-            {bookOne && helpFor === paragraph.id ? (
-              <div className="help">
-                <p className="muted">
-                  Deutsche Hilfe, nicht der Originaltext.
-                  {!help || help.alignment === "missing" || !help.de
-                    ? " Keine deutsche Stelle."
-                    : " Nur Kontext, keine wortgenaue Entsprechung."}
-                </p>
-                {help?.de ? <p>{help.de}</p> : null}
-              </div>
-            ) : null}
+            {bookOne && long && help?.de ? <p className="opening-de">{help.de}</p> : null}
             {bookOne ? (
               <button
                 type="button"
@@ -86,13 +85,6 @@ export function RomanReader({
           </section>
         );
       })}
-      <button
-        type="button"
-        className="quiet"
-        onClick={() => setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)))}
-      >
-        {phoneticsOn(progress) ? "Umschrift aus" : "Umschrift"}
-      </button>
     </div>
   );
 }

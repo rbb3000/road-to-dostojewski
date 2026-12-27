@@ -95,6 +95,20 @@ export function sessionOpeningSpeech(
     .join(" ");
 }
 
+export function sessionSourceSpeech(
+  session: SessionDef,
+  texts: Record<string, string>,
+): string {
+  return session.sourceSpans
+    .map((span) => (texts[span.paragraphId] ?? "").slice(span.start, span.end).trim())
+    .filter(Boolean)
+    .join(" ");
+}
+
+export function isLongRussianText(text: string): boolean {
+  return (text.match(/[А-Яа-яЁё]+/g) ?? []).length >= 8;
+}
+
 export type LessonPlace = {
   step: number;
   practiceIndex: number;
