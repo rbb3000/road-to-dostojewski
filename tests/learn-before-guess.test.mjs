@@ -41,8 +41,8 @@ test("jede Lektion zeigt die Wörter, bevor sie wiederholt werden", () => {
       `Tag ${session.day}: erste Fragerunde`,
     );
     assert.deepEqual(
-      rounds.slice(words.length).map((item) => item.speak),
-      [...words].reverse(),
+      [...rounds.slice(words.length).map((item) => item.speak)].sort(),
+      [...words].sort(),
       `Tag ${session.day}: zweite Fragerunde`,
     );
     for (const item of wordPracticeItems(session)) {

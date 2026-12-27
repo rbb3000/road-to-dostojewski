@@ -10,6 +10,7 @@ import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
 import { hasCyrillic } from "@/lib/russian";
 import {
   dailyWords,
+  isReviewOrder,
   learnedWordRows,
   learnNote,
   lessonSteps,
@@ -18,8 +19,10 @@ import {
   sessionLearningTextIds,
   sessionOpeningSpeech,
   sessionSourceSpeech,
+  shuffledReviewOrder,
   wordPracticeItems,
 } from "@/lib/lesson-steps";
+import type { LessonPlace } from "@/lib/lesson-steps";
 import { makeReviewCard, meaningChoices, preparedReview, resolvedReviewItems, reviewQuestion, syncReviewCards } from "@/lib/review";
 import {
   addDays,
@@ -31,7 +34,19 @@ import {
   upsertMissedCheck,
   withPhonetics,
 } from "@/lib/progress";
-import type { Card, CloseCheck, Course, PracticeItem, SessionDef, Span } from "@/lib/types";
+import type { Card, CloseCheck, Course, PracticeItem, ProgressState, SessionDef, Span } from "@/lib/types";
+
+function placeWithReviewOrder(
+  progress: ProgressState,
+  place: LessonPlace,
+  practiceRoundSize: number,
+): ProgressState {
+  return {
+    ...progress,
+    ...place,
+    reviewOrder: place.practiceIndex < practiceRoundSize ? [] : progress.reviewOrder,
+  };
+}
 
 const WRONG_FEEDBACK = "Falsch.";
 
@@ -50,8 +65,9 @@ export function IntroLesson({
   const steps = useMemo(() => lessonSteps(session), [session]);
   const step = steps[Math.min(progress.step, steps.length - 1)];
   const dailyPractice = wordPracticeItems(session);
-  const practiceItems = step.kind === "practice" ? practiceRounds(session) : [];
   const practiceRoundSize = dailyPractice.length;
+  const reviewOrder = isReviewOrder(progress.reviewOrder, practiceRoundSize) ? progress.reviewOrder : undefined;
+  const practiceItems = step.kind === "practice" ? practiceRounds(session, reviewOrder) : [];
   const repeatingWords = step.kind === "practice" && progress.practiceIndex >= practiceRoundSize;
   const checks = session.closing.checks ?? [];
   const check = checks[Math.min(progress.closeIndex, Math.max(checks.length - 1, 0))];
@@ -81,6 +97,17 @@ export function IntroLesson({
 
   useEffect(() => {
     if (!ready || solved) return;
+    if (step.kind !== "practice" || practiceRoundSize < 1) return;
+    if (progress.practiceIndex < practiceRoundSize) return;
+    if (isReviewOrder(progress.reviewOrder, practiceRoundSize)) return;
+    setProgress((prev) => {
+      if (isReviewOrder(prev.reviewOrder, practiceRoundSize)) return prev;
+      return { ...prev, reviewOrder: shuffledReviewOrder(practiceRoundSize) };
+    });
+  }, [ready, solved, step.kind, practiceRoundSize, progress.practiceIndex, progress.reviewOrder, setProgress]);
+
+  useEffect(() => {
+    if (!ready || solved) return;
     window.history.pushState({ rtdLesson: session.day }, "");
     const onPop = () => {
       const prevPlace = previousLessonPlace(session, placeRef.current);
@@ -91,7 +118,7 @@ export function IntroLesson({
         window.dispatchEvent(new Event("today-overview"));
         return;
       }
-      setProgress((prev) => ({ ...prev, ...prevPlace }));
+      setProgress((prev) => placeWithReviewOrder(prev, prevPlace, wordPracticeItems(session).length));
       window.history.pushState({ rtdLesson: session.day }, "");
     };
     window.addEventListener("popstate", onPop);
@@ -119,7 +146,7 @@ export function IntroLesson({
     setChoice(null);
     setMarks([]);
     setFeedback(null);
-    setProgress((prev) => ({ ...prev, ...prevPlace }));
+    setProgress((prev) => placeWithReviewOrder(prev, prevPlace, practiceRoundSize));
   }
 
   function togglePhonetics() {
@@ -154,6 +181,7 @@ export function IntroLesson({
       ],
       solvedDay: session.day,
       practiceIndex: 0,
+      reviewOrder: [],
     }));
     setFeedback("Richtig.");
   }
@@ -209,6 +237,7 @@ export function IntroLesson({
       solvedDay: null,
       closeIndex: 0,
       practiceIndex: 0,
+      reviewOrder: [],
       reviewClearedOn: null,
       cards: prev.cards.map((card) => (card.due > todayIso() ? { ...card, due: todayIso() } : card)),
     }));
@@ -273,7 +302,9 @@ export function IntroLesson({
         <LearnVerbs session={session} course={course} introduced={introduced} showTranslit={showPhonetics} />
       ) : null}
 
-      {step.kind === "practice" ? (
+      {step.kind === "practice" && repeatingWords && !reviewOrder ? <p className="muted">Laden …</p> : null}
+
+      {step.kind === "practice" && !(repeatingWords && !reviewOrder) ? (
         <PracticeView
           item={practiceItems[Math.min(progress.practiceIndex, Math.max(practiceItems.length - 1, 0))]}
           course={course}
@@ -293,7 +324,17 @@ export function IntroLesson({
             speak(item.speak);
             setFeedback(null);
             if (progress.practiceIndex + 1 < practiceItems.length) {
-              setProgress((prev) => ({ ...prev, practiceIndex: prev.practiceIndex + 1 }));
+              setProgress((prev) => {
+                const nextIndex = prev.practiceIndex + 1;
+                if (nextIndex === practiceRoundSize) {
+                  return {
+                    ...prev,
+                    practiceIndex: nextIndex,
+                    reviewOrder: shuffledReviewOrder(practiceRoundSize),
+                  };
+                }
+                return { ...prev, practiceIndex: nextIndex };
+              });
               return;
             }
             go(progress.step + 1);

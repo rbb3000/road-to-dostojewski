@@ -34,6 +34,7 @@ export function TodayClient({
       step: 0,
       closeIndex: 0,
       practiceIndex: 0,
+      reviewOrder: [],
     }));
   }, [ready, progress.day, lastDay, setProgress]);
 

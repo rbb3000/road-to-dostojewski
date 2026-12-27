@@ -34,6 +34,7 @@ export function emptyProgress(): ProgressState {
     solvedDay: null,
     closeIndex: 0,
     practiceIndex: 0,
+    reviewOrder: [],
     reviewClearedOn: null,
   };
 }
@@ -63,6 +64,7 @@ export function normalizeProgress(value: unknown): ProgressState {
     solvedDay: parsed.solvedDay === null || typeof parsed.solvedDay === "number" ? parsed.solvedDay : empty.solvedDay,
     closeIndex: numberOr(parsed.closeIndex, empty.closeIndex),
     practiceIndex: numberOr(parsed.practiceIndex, empty.practiceIndex),
+    reviewOrder: indexListOr(parsed.reviewOrder, empty.reviewOrder),
     reviewClearedOn:
       parsed.reviewClearedOn === null || typeof parsed.reviewClearedOn === "string"
         ? parsed.reviewClearedOn
@@ -91,6 +93,7 @@ export function replayProgress(progress: ProgressState, day: number, today = tod
     solvedDay: null,
     closeIndex: 0,
     practiceIndex: 0,
+    reviewOrder: [],
     reviewClearedOn: today,
     completedDays: [...progress.completedDays],
     introduced: [...progress.introduced],
@@ -196,6 +199,12 @@ function arrayOr<T>(value: T[] | null | undefined, fallback: T[]): T[] {
 
 function numberOr(value: unknown, fallback: number): number {
   return typeof value === "number" && Number.isFinite(value) ? value : fallback;
+}
+
+function indexListOr(value: unknown, fallback: number[]): number[] {
+  if (!Array.isArray(value)) return fallback;
+  if (!value.every((item) => Number.isInteger(item))) return fallback;
+  return value;
 }
 
 function booleanOr(value: unknown, fallback: boolean): boolean {

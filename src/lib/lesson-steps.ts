@@ -69,10 +69,33 @@ export function learnedWordRows(session: SessionDef, course: Course): { word: st
   }));
 }
 
-export function practiceRounds(session: SessionDef): PracticeItem[] {
+export function shuffledReviewOrder(length: number, random: () => number = Math.random): number[] {
+  const order = Array.from({ length }, (_, index) => index);
+  for (let index = length - 1; index > 0; index -= 1) {
+    const swap = Math.floor(random() * (index + 1));
+    const current = order[index];
+    order[index] = order[swap]!;
+    order[swap] = current!;
+  }
+  return order;
+}
+
+export function isReviewOrder(order: unknown, length: number): order is number[] {
+  if (length < 1) return Array.isArray(order) && order.length === 0;
+  if (!Array.isArray(order) || order.length !== length) return false;
+  const seen = new Set<number>();
+  for (const value of order) {
+    if (!Number.isInteger(value) || value < 0 || value >= length || seen.has(value)) return false;
+    seen.add(value);
+  }
+  return true;
+}
+
+export function practiceRounds(session: SessionDef, reviewOrder?: readonly number[]): PracticeItem[] {
   const items = wordPracticeItems(session);
   if (!items.length) return [];
-  return [...items, ...[...items].reverse()];
+  const order = isReviewOrder(reviewOrder, items.length) ? reviewOrder : items.map((_, index) => index);
+  return [...items, ...order.map((index) => items[index]!)];
 }
 
 export function learnNote(session: SessionDef, form: string, course: Course): string | undefined {

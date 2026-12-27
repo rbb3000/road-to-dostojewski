@@ -159,5 +159,6 @@ export type ProgressState = {
   solvedDay: number | null;
   closeIndex: number;
   practiceIndex: number;
+  reviewOrder: number[];
   reviewClearedOn: string | null;
 };

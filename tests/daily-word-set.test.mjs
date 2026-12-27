@@ -35,9 +35,15 @@ test("jede Lektion lernt, prüft und wiederholt die Wörter aus dem Eröffnungst
       words,
       `Tag ${session.day}: Fragen nutzen nicht die Tageswörter`,
     );
+    const rounds = practiceRounds(session);
     assert.deepEqual(
-      practiceRounds(session).map((item) => item.speak),
-      [...words, ...[...words].reverse()],
+      rounds.slice(0, words.length).map((item) => item.speak),
+      words,
+      `Tag ${session.day}: erste Fragerunde folgt nicht den Tageswörtern`,
+    );
+    assert.deepEqual(
+      [...rounds.slice(words.length).map((item) => item.speak)].sort(),
+      [...words].sort(),
       `Tag ${session.day}: Wiederholung der Tageswörter fehlt`,
     );
     const rows = learnedWordRows(session, course);
