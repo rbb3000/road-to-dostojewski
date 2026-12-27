@@ -4,7 +4,8 @@ import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
-import { normalizeKey, transliterate } from "@/lib/cyrillic";
+import { normalizeKey } from "@/lib/cyrillic";
+import { pronounce } from "@/lib/pronounce";
 import { LETTER_SOUNDS, soundChoices } from "@/lib/letters";
 import { hasCyrillic } from "@/lib/russian";
 import {
@@ -446,7 +447,7 @@ function WordTable({
                   }}
                 >
                   <span className="word-ru">{row.word}</span>
-                  {showTranslit ? <span className="phonetic">{transliterate(row.word)}</span> : null}
+                  {showTranslit ? <span className="phonetic">{pronounce(row.word)}</span> : null}
                 </button>
               </td>
               <td className="note">{row.meaning}</td>
@@ -645,7 +646,7 @@ function ChoiceLabel({
   return (
     <span className="word-stack">
       <span className="word-ru">{text}</span>
-      <span className="phonetic">{transliterate(text)}</span>
+      <span className="phonetic">{pronounce(text)}</span>
     </span>
   );
 }

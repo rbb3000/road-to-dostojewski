@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { transliterate } from "../src/lib/cyrillic.ts";
+import { pronounce } from "../src/lib/pronounce.ts";
 import { lessonSteps, practiceRounds, previousLessonPlace } from "../src/lib/lesson-steps.ts";
 import { emptyProgress, normalizeProgress, phoneticsOn, STORAGE_KEY, withPhonetics } from "../src/lib/progress.ts";
 
@@ -24,11 +24,16 @@ test("gespeicherte Umschrift bleibt über Lektionen erhalten", () => {
   assert.equal(emptyProgress().translitOn, false);
 });
 
-test("die Umschrift bleibt eine einheitliche Lernerschreibweise", () => {
-  assert.equal(transliterate("Алексей"), "Aleksej");
-  assert.equal(transliterate("Карамазов"), "Karamasow");
-  assert.equal(transliterate("Федорович"), "Fedorowitsch");
-  assert.equal(transliterate("был"), "byl");
+test("die Lautschrift zeigt die Aussprache, nicht nur die Buchstaben", () => {
+  assert.equal(pronounce("еще"), "jeschtschó");
+  assert.equal(pronounce("ещё"), "jeschtschó");
+  assert.equal(pronounce("своей"), "swajéj");
+  assert.equal(pronounce("припоминаемого"), "pripaminájemawa");
+  assert.equal(pronounce("Алексей"), "Aljeksjéj");
+  assert.equal(pronounce("Федорович"), "Fjódarawitsch");
+  assert.equal(pronounce("день"), "djén'");
+  assert.equal(pronounce("свое"), "swajó");
+  assert.equal(pronounce("своем"), "swajóm");
 });
 
 test("Zurück geht in einem Fragenblock nur eine Übung zurück", () => {

@@ -1,7 +1,8 @@
 "use client";
 
 import { useMemo, useState, type MouseEvent } from "react";
-import { introducedSet, isCyrillicLetter, normalizeKey, transliterate } from "@/lib/cyrillic";
+import { introducedSet, isCyrillicLetter, normalizeKey } from "@/lib/cyrillic";
+import { pronounce } from "@/lib/pronounce";
 import { hasCyrillic, speakableWord, splitRussianSentences } from "@/lib/russian";
 import {
   listenUtterance,
@@ -63,7 +64,7 @@ export function RussianText({
               const spoken = speakableWord(token);
               const wordKey = `${sentenceIndex}:${tokenIndex}`;
               const marked = Boolean(spoken && selectedMarks?.includes(spoken));
-              const phonetic = showTranslit && spoken ? transliterate(spoken) : "";
+              const phonetic = showTranslit && spoken ? pronounce(spoken) : "";
               return (
                 <button
                   key={tokenIndex}
