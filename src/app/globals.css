@@ -55,9 +55,12 @@ button.quiet { background: transparent; }
 .lesson-head-tools {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
   gap: 8px;
   flex: none;
   margin-left: auto;
+  max-width: 100%;
 }
 .hear-sentence {
   flex: none;
@@ -120,7 +123,8 @@ button.quiet { background: transparent; }
   max-width: 100%;
 }
 .word-ru { color: var(--ink); }
-.phonetic {
+.phonetic,
+.word-gloss {
   display: block;
   margin-top: 1px;
   font-family: system-ui, sans-serif;
@@ -129,6 +133,12 @@ button.quiet { background: transparent; }
   font-weight: 400;
   color: var(--muted);
   letter-spacing: 0.01em;
+}
+.word-gloss {
+  max-width: 6.4rem;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  text-align: center;
 }
 .pale { color: var(--pale); }
 .word { text-decoration: underline; text-decoration-color: transparent; }

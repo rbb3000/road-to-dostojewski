@@ -142,6 +142,7 @@ export type ProgressState = {
   introduced: string[];
   translitOn: boolean;
   showTranslit: boolean;
+  wordGlossOn: boolean;
   cards: Card[];
   confusions: string[];
   romanUnit: string;

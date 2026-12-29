@@ -4,6 +4,7 @@ import { useMemo, useState, type MouseEvent } from "react";
 import { introducedSet, isCyrillicLetter, normalizeKey } from "@/lib/cyrillic";
 import { pronounce } from "@/lib/pronounce";
 import { hasCyrillic, speakableWord, splitRussianSentences } from "@/lib/russian";
+import { wordGloss } from "@/lib/word-gloss";
 import {
   listenUtterance,
   liveRussianVoice,
@@ -24,6 +25,7 @@ export function RussianText({
   introduced,
   glossary,
   showTranslit,
+  showWordGloss = false,
   markTargets,
   selectedMarks,
   onToggleMark,
@@ -35,6 +37,7 @@ export function RussianText({
   introduced: string[];
   glossary: Glossary;
   showTranslit: boolean;
+  showWordGloss?: boolean;
   markTargets?: string[];
   selectedMarks?: string[];
   onToggleMark?: (word: string) => void;
@@ -63,7 +66,7 @@ export function RussianText({
         return (
           <p
             key={`${sentenceIndex}-${sentence}`}
-            className={showTranslit ? "ru-line ru-sentence with-phonetic" : "ru-line ru-sentence"}
+            className={showTranslit || showWordGloss ? "ru-line ru-sentence with-phonetic" : "ru-line ru-sentence"}
             lang="ru"
             data-hear="sentence"
             onClick={() => {
@@ -76,11 +79,13 @@ export function RussianText({
               const wordKey = `${sentenceIndex}:${tokenIndex}`;
               const marked = Boolean(spoken && selectedMarks?.includes(spoken));
               const phonetic = showTranslit && spoken ? pronounce(spoken, sentence, occurrenceOf(tokens, tokenIndex, spoken)) : "";
+              const meaning = showWordGloss && spoken ? wordGloss(spoken, glossary) : "";
+              const stacked = Boolean(phonetic || meaning);
               return (
                 <button
                   key={tokenIndex}
                   type="button"
-                  className={`word${marked ? " marked" : ""}${phonetic ? " word-stack" : ""}`}
+                  className={`word${marked ? " marked" : ""}${stacked ? " word-stack" : ""}`}
                   data-hear="word"
                   onClick={(event: MouseEvent<HTMLButtonElement>) => {
                     event.stopPropagation();
@@ -107,6 +112,7 @@ export function RussianText({
                     ))}
                   </span>
                   {phonetic ? <span className="phonetic">{phonetic}</span> : null}
+                  {meaning ? <span className="word-gloss" lang="de">{meaning}</span> : null}
                 </button>
               );
             })}

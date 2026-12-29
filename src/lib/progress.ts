@@ -22,6 +22,7 @@ export function emptyProgress(): ProgressState {
     introduced: [],
     translitOn: false,
     showTranslit: false,
+    wordGlossOn: false,
     cards: [],
     confusions: [],
     romanUnit: "book-1-ch-1",
@@ -52,6 +53,7 @@ export function normalizeProgress(value: unknown): ProgressState {
     introduced: arrayOr(parsed.introduced, empty.introduced),
     translitOn: phoneticsFromSaved(parsed, empty.translitOn),
     showTranslit: phoneticsFromSaved(parsed, empty.showTranslit),
+    wordGlossOn: booleanOr(parsed.wordGlossOn, empty.wordGlossOn),
     cards: arrayOr(parsed.cards, empty.cards),
     confusions: arrayOr(parsed.confusions, empty.confusions),
     romanUnit: typeof parsed.romanUnit === "string" ? parsed.romanUnit : empty.romanUnit,
@@ -90,6 +92,7 @@ export function replayProgress(progress: ProgressState, day: number, today = tod
     step: 0,
     showTranslit: progress.showTranslit,
     translitOn: progress.translitOn,
+    wordGlossOn: progress.wordGlossOn,
     solvedDay: null,
     closeIndex: 0,
     practiceIndex: 0,
@@ -184,6 +187,14 @@ export function phoneticsOn(progress: Pick<ProgressState, "translitOn" | "showTr
 
 export function withPhonetics<T extends ProgressState>(progress: T, on: boolean): T {
   return { ...progress, translitOn: on, showTranslit: on };
+}
+
+export function wordGlossOn(progress: Pick<ProgressState, "wordGlossOn">): boolean {
+  return Boolean(progress.wordGlossOn);
+}
+
+export function withWordGloss<T extends ProgressState>(progress: T, on: boolean): T {
+  return { ...progress, wordGlossOn: on };
 }
 
 function phoneticsFromSaved(parsed: Partial<ProgressState>, fallback: boolean): boolean {

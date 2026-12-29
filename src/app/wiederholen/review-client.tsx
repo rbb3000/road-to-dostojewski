@@ -5,7 +5,7 @@ import { useProgress } from "@/components/ProgressProvider";
 import { speak } from "@/components/RussianText";
 import { ChoiceButtons, LessonHead, prepareCard, ReviewPrompt } from "@/app/intro-lesson";
 import { isLongRussianText } from "@/lib/lesson-steps";
-import { dueCards, phoneticsOn, scheduleCard, todayIso, withPhonetics } from "@/lib/progress";
+import { dueCards, phoneticsOn, scheduleCard, todayIso, withPhonetics, withWordGloss, wordGlossOn } from "@/lib/progress";
 import { syncReviewCards } from "@/lib/review";
 import type { Course } from "@/lib/types";
 
@@ -46,6 +46,8 @@ export function ReviewClient({ course }: { course: Course }) {
               label={`${due.length} fällig`}
               phoneticsOn={phoneticsOn(progress)}
               onTogglePhonetics={() => setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)))}
+              wordGlossOn={wordGlossOn(progress)}
+              onToggleWordGloss={() => setProgress((prev) => withWordGloss(prev, !wordGlossOn(prev)))}
               speakText={prepared.prompt}
               hearLabel="Text hören"
               hearKind="source-sentence"
@@ -62,6 +64,7 @@ export function ReviewClient({ course }: { course: Course }) {
               setMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
             }
             showTranslit={phoneticsOn(progress)}
+            showWordGloss={longPassage && wordGlossOn(progress)}
             resetKey={card.id}
             passageDe={passageDe}
           />

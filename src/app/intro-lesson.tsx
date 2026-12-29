@@ -34,6 +34,8 @@ import {
   todayIso,
   upsertMissedCheck,
   withPhonetics,
+  withWordGloss,
+  wordGlossOn,
 } from "@/lib/progress";
 import type { Card, CloseCheck, Course, PracticeItem, ProgressState, SessionDef, Span } from "@/lib/types";
 
@@ -77,6 +79,7 @@ export function IntroLesson({
   const [feedback, setFeedback] = useState<string | null>(null);
   const solved = progress.solvedDay === session.day;
   const showPhonetics = phoneticsOn(progress);
+  const showWordGloss = wordGlossOn(progress);
   const placeRef = useRef({
     step: progress.step,
     practiceIndex: progress.practiceIndex,
@@ -152,6 +155,10 @@ export function IntroLesson({
 
   function togglePhonetics() {
     setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)));
+  }
+
+  function toggleWordGloss() {
+    setProgress((prev) => withWordGloss(prev, !wordGlossOn(prev)));
   }
 
   function finishSession() {
@@ -268,6 +275,8 @@ export function IntroLesson({
         label={`Tag ${session.day}${session.chapter ? ` · Kapitel ${session.chapter}` : ""} · ${session.title}`}
         phoneticsOn={showPhonetics}
         onTogglePhonetics={togglePhonetics}
+        wordGlossOn={showWordGloss}
+        onToggleWordGloss={toggleWordGloss}
         speakText={
           step.kind === "opening"
             ? sessionOpeningSpeech(session, texts)
@@ -288,6 +297,7 @@ export function IntroLesson({
           course={course}
           introduced={introduced}
           showTranslit={showPhonetics}
+          showWordGloss={showWordGloss}
         />
       ) : null}
 
@@ -345,7 +355,7 @@ export function IntroLesson({
       ) : null}
 
       {step.kind === "source" ? (
-        <SourceView session={session} texts={texts} course={course} introduced={introduced} showTranslit={showPhonetics} />
+        <SourceView session={session} texts={texts} course={course} introduced={introduced} showTranslit={showPhonetics} showWordGloss={showWordGloss} />
       ) : null}
 
       {step.kind === "close" && check ? (
@@ -363,6 +373,7 @@ export function IntroLesson({
             setMarks((prev) => (prev.includes(word) ? prev.filter((item) => item !== word) : [...prev, word]))
           }
           showTranslit={showPhonetics}
+          showWordGloss={showWordGloss}
         />
       ) : null}
 
@@ -407,6 +418,7 @@ function CloseView({
   onChoice,
   onToggleMark,
   showTranslit,
+  showWordGloss,
 }: {
   check: CloseCheck;
   checkIndex: number;
@@ -419,6 +431,7 @@ function CloseView({
   onChoice: (value: string) => void;
   onToggleMark: (word: string) => void;
   showTranslit: boolean;
+  showWordGloss: boolean;
 }) {
   const learning = check.learningTextId
     ? course.learningTexts.find((item) => item.id === check.learningTextId)
@@ -435,6 +448,7 @@ function CloseView({
           introduced={introduced}
           glossary={course.glossary}
           showTranslit={showTranslit}
+          showWordGloss={showWordGloss && check.show === "source"}
           fadeUnknown={false}
           markTargets={check.kind === "mark" ? check.targets : undefined}
           selectedMarks={marks}
@@ -724,12 +738,14 @@ function SourceView({
   course,
   introduced,
   showTranslit,
+  showWordGloss,
 }: {
   session: SessionDef;
   texts: Record<string, string>;
   course: Course;
   introduced: string[];
   showTranslit: boolean;
+  showWordGloss: boolean;
 }) {
   const titleSpan = session.sourceSpans.find((span) => span.paragraphId.endsWith(":title"));
   const otherSpans = session.sourceSpans.filter((span) => span !== titleSpan);
@@ -745,6 +761,7 @@ function SourceView({
             introduced={introduced}
             glossary={course.glossary}
             showTranslit={showTranslit}
+            showWordGloss={showWordGloss}
             fadeUnknown={false}
             resetKey={`${session.day}:${titleSpan.paragraphId}:${titleSpan.start}`}
           />
@@ -760,6 +777,7 @@ function SourceView({
               introduced={introduced}
               glossary={course.glossary}
               showTranslit={showTranslit}
+              showWordGloss={showWordGloss}
               fadeUnknown={false}
               resetKey={`${session.day}:${span.paragraphId}:${span.start}:${index}`}
             />
@@ -915,6 +933,7 @@ export function ReviewPrompt({
   marks,
   onToggleMark,
   showTranslit = false,
+  showWordGloss = false,
   resetKey,
   passageDe,
 }: {
@@ -924,6 +943,7 @@ export function ReviewPrompt({
   marks: string[];
   onToggleMark: (word: string) => void;
   showTranslit?: boolean;
+  showWordGloss?: boolean;
   resetKey?: string | number;
   passageDe?: string;
 }) {
@@ -938,6 +958,7 @@ export function ReviewPrompt({
               introduced={introduced}
               glossary={course.glossary}
               showTranslit={showTranslit}
+              showWordGloss={showWordGloss}
               fadeUnknown={false}
               markTargets={prepared.kind === "mark" ? prepared.targets : undefined}
               selectedMarks={marks}
@@ -978,6 +999,8 @@ export function LessonHead({
   label,
   phoneticsOn: on,
   onTogglePhonetics,
+  wordGlossOn: glossOn = false,
+  onToggleWordGloss,
   speakText,
   hearLabel = "Text hören",
   hearKind = "source-sentence",
@@ -986,6 +1009,8 @@ export function LessonHead({
   label: string;
   phoneticsOn: boolean;
   onTogglePhonetics: () => void;
+  wordGlossOn?: boolean;
+  onToggleWordGloss?: () => void;
   speakText?: string;
   hearLabel?: string;
   hearKind?: string;
@@ -1007,6 +1032,18 @@ export function LessonHead({
               <path d="M4 9.2v5.6h3.4L12 19V5L7.4 9.2H4zm10.2 2.8a3.2 3.2 0 0 0-1.6-2.8v5.6a3.2 3.2 0 0 0 1.6-2.8zm-1.6-6.3v1.7a5 5 0 0 1 0 9.2v1.7a6.7 6.7 0 0 0 0-12.6z" />
             </svg>
             <span>Hören</span>
+          </button>
+        ) : null}
+        {speakText && onToggleWordGloss ? (
+          <button
+            type="button"
+            className="phonetic-switch"
+            role="switch"
+            aria-checked={glossOn}
+            aria-label="Wörtlich"
+            onClick={onToggleWordGloss}
+          >
+            Wörtlich
           </button>
         ) : null}
         <button

@@ -5,7 +5,7 @@ import { LessonHead } from "@/app/intro-lesson";
 import { RussianText } from "@/components/RussianText";
 import { useProgress } from "@/components/ProgressProvider";
 import { isLongRussianText } from "@/lib/lesson-steps";
-import { phoneticsOn, withPhonetics } from "@/lib/progress";
+import { phoneticsOn, withPhonetics, withWordGloss, wordGlossOn } from "@/lib/progress";
 import type { Course } from "@/lib/types";
 
 export function RomanReader({
@@ -47,6 +47,8 @@ export function RomanReader({
         label={heading}
         phoneticsOn={phoneticsOn(progress)}
         onTogglePhonetics={() => setProgress((prev) => withPhonetics(prev, !phoneticsOn(prev)))}
+        wordGlossOn={wordGlossOn(progress)}
+        onToggleWordGloss={() => setProgress((prev) => withWordGloss(prev, !wordGlossOn(prev)))}
         speakText={speakWhole}
         hearLabel="Text hören"
         hearKind="source-sentence"
@@ -62,6 +64,7 @@ export function RomanReader({
               introduced={progress.introduced}
               glossary={glossary}
               showTranslit={phoneticsOn(progress)}
+              showWordGloss={Boolean(speakWhole) && wordGlossOn(progress)}
               fadeUnknown={false}
               resetKey={paragraph.id}
             />

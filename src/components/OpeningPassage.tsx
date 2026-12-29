@@ -10,12 +10,14 @@ export function OpeningPassage({
   course,
   introduced,
   showTranslit,
+  showWordGloss,
 }: {
   session: SessionDef;
   texts: Record<string, string>;
   course: Course;
   introduced: string[];
   showTranslit: boolean;
+  showWordGloss: boolean;
 }) {
   return (
     <div className="stack">
@@ -26,6 +28,7 @@ export function OpeningPassage({
           introduced={introduced}
           glossary={course.glossary}
           showTranslit={showTranslit}
+          showWordGloss={showWordGloss}
           fadeUnknown={false}
           resetKey={`${session.day}:${span.paragraphId}:${span.start}`}
         />
