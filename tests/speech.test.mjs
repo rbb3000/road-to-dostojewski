@@ -2,11 +2,25 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   listenUtterance,
+  OPENING_SPEECH_RATE,
   pickRussianVoice,
+  SPEECH_RATE,
   usesSystemLanguageVoice,
   waitForRussianVoices,
   waitForVoices,
 } from "../src/lib/speech.ts";
+import { readFileSync } from "node:fs";
+
+test("die Eröffnung wird halb so schnell gesprochen wie ein Worttipp", () => {
+  assert.equal(SPEECH_RATE, 1);
+  assert.equal(OPENING_SPEECH_RATE, SPEECH_RATE * 0.5);
+  const speech = readFileSync(new URL("../src/components/RussianText.tsx", import.meta.url), "utf8");
+  assert.match(speech, /export function speak\(text: string, rate\?: number\)/);
+  assert.match(speech, /if \(typeof rate === "number"\) utter\.rate = rate;/);
+  const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
+  assert.match(intro, /hearRate=\{step\.kind === "opening" \? OPENING_SPEECH_RATE : undefined\}/);
+  assert.equal(intro.includes("hearRate={OPENING_SPEECH_RATE}"), false);
+});
 
 test("Hören spricht nur den Buchstaben oder das Wort", () => {
   assert.equal(listenUtterance("А"), "а");

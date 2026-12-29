@@ -12,6 +12,7 @@ import {
   PRE_ROLL_MS,
   readVoices,
   SPEECH_LANG,
+  SPEECH_RATE,
   usesSystemLanguageVoice,
   waitForRussianVoices,
 } from "@/lib/speech";
@@ -176,7 +177,7 @@ let speakGeneration = 0;
 let heldUtterances: SpeechSynthesisUtterance[] = [];
 let pendingTimers: number[] = [];
 
-export function speak(text: string) {
+export function speak(text: string, rate?: number) {
   const synth = speechSynth();
   if (!synth) return;
   const spoken = listenUtterance(text);
@@ -186,12 +187,12 @@ export function speak(text: string) {
   startPreRoll(synth);
   const voices = readVoices(synth);
   if (usesSystemLanguageVoice() || pickRussianVoice(voices)) {
-    scheduleWord(synth, spoken, voices, generation);
+    scheduleWord(synth, spoken, voices, generation, rate);
     return;
   }
   void waitForRussianVoices(synth).then((ready) => {
     if (generation !== speakGeneration) return;
-    scheduleWord(synth, spoken, ready, generation);
+    scheduleWord(synth, spoken, ready, generation, rate);
   });
 }
 
@@ -217,10 +218,11 @@ function scheduleWord(
   spoken: string,
   voices: ReturnType<typeof readVoices>,
   generation: number,
+  rate?: number,
 ) {
   schedule(PRE_ROLL_MS, () => {
     if (generation !== speakGeneration) return;
-    speakNow(synth, spoken, voices, generation);
+    speakNow(synth, spoken, voices, generation, rate);
   });
 }
 
@@ -229,10 +231,12 @@ function speakNow(
   spoken: string,
   voices: ReturnType<typeof readVoices>,
   generation: number,
+  rate?: number,
 ) {
   try {
     const utter = new SpeechSynthesisUtterance(spoken);
     utter.lang = SPEECH_LANG;
+    if (typeof rate === "number") utter.rate = rate;
     assignListenVoice(utter, synth, voices);
     heldUtterances.push(utter);
     let rolled = false;
@@ -250,7 +254,8 @@ function speakNow(
     utter.onend = finish;
     utter.onerror = finish;
     synth.speak(utter);
-    schedule(Math.max(POST_ROLL_MS, spoken.length * 280) + PRE_ROLL_MS, finish);
+    const playbackRate = typeof rate === "number" && rate > 0 ? rate : SPEECH_RATE;
+    schedule(Math.max(POST_ROLL_MS, spoken.length * 280) / playbackRate + PRE_ROLL_MS, finish);
   } catch {
     // Speech can fail if the engine is unavailable; the lesson stays usable.
   }

@@ -4,6 +4,8 @@ const SINGLE_LETTER = /^[А-Яа-яЁё]$/;
 export const SPEECH_LANG = "ru-RU";
 export const PRE_ROLL_MS = 220;
 export const POST_ROLL_MS = 180;
+export const SPEECH_RATE = 1;
+export const OPENING_SPEECH_RATE = SPEECH_RATE * 0.5;
 
 export type VoiceLike = {
   name: string;

@@ -3,6 +3,7 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
+import { OPENING_SPEECH_RATE } from "@/lib/speech";
 import { useProgress } from "@/components/ProgressProvider";
 import { normalizeKey } from "@/lib/cyrillic";
 import { pronounce } from "@/lib/pronounce";
@@ -276,6 +277,7 @@ export function IntroLesson({
         }
         hearLabel={step.kind === "opening" ? "Eröffnung hören" : "Text hören"}
         hearKind={step.kind === "opening" ? "opening-sentence" : "source-sentence"}
+        hearRate={step.kind === "opening" ? OPENING_SPEECH_RATE : undefined}
       />
       <h1>{repeatingWords ? "Wiederholen" : step.title}</h1>
 
@@ -979,6 +981,7 @@ export function LessonHead({
   speakText,
   hearLabel = "Text hören",
   hearKind = "source-sentence",
+  hearRate,
 }: {
   label: string;
   phoneticsOn: boolean;
@@ -986,6 +989,7 @@ export function LessonHead({
   speakText?: string;
   hearLabel?: string;
   hearKind?: string;
+  hearRate?: number;
 }) {
   return (
     <div className="lesson-head">
@@ -997,7 +1001,7 @@ export function LessonHead({
             className="hear-sentence"
             aria-label={hearLabel}
             data-hear={hearKind}
-            onClick={() => speak(speakText)}
+            onClick={() => speak(speakText, hearRate)}
           >
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
               <path d="M4 9.2v5.6h3.4L12 19V5L7.4 9.2H4zm10.2 2.8a3.2 3.2 0 0 0-1.6-2.8v5.6a3.2 3.2 0 0 0 1.6-2.8zm-1.6-6.3v1.7a5 5 0 0 1 0 9.2v1.7a6.7 6.7 0 0 0 0-12.6z" />

@@ -74,7 +74,8 @@ test("jede Buch-I-Eröffnung hat einen Hörschalter für den ganzen russischen T
   assert.match(intro, /step\.kind === "opening"\s*\n\s*\? sessionOpeningSpeech\(session, texts\)/);
   assert.equal(intro.includes("session.day === 1 && step.kind === \"opening\""), false);
   assert.match(intro, /hearKind=\{step\.kind === "opening" \? "opening-sentence" : "source-sentence"\}/);
-  assert.match(intro, /speak\(speakText\)/);
+  assert.match(intro, /speak\(speakText, hearRate\)/);
+  assert.match(intro, /hearRate=\{step\.kind === "opening" \? OPENING_SPEECH_RATE : undefined\}/);
   assert.match(intro, /hearLabel=\{step\.kind === "opening" \? "Eröffnung hören" : "Text hören"\}/);
   assert.match(intro.slice(intro.indexOf("export function LessonHead"), intro.indexOf("function rotate")), /Hören/);
   for (const session of course.sessions) {
