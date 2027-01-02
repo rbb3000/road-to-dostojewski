@@ -6,6 +6,27 @@ export const PRE_ROLL_MS = 220;
 export const POST_ROLL_MS = 180;
 export const SPEECH_RATE = 1;
 export const OPENING_SPEECH_RATE = SPEECH_RATE * 0.5;
+export const SPEECH_RATE_MIN = 0.1;
+export const SPEECH_RATE_MAX = 10;
+export const HEAR_SPEED_KEY = "karamasow-hear-speed-v1";
+
+export const HEAR_SPEEDS = [
+  { id: "sehr-langsam", label: "sehr langsam" },
+  { id: "langsam", label: "langsam" },
+  { id: "mittel", label: "mittel" },
+  { id: "schnell", label: "schnell" },
+] as const;
+
+export type HearSpeed = (typeof HEAR_SPEEDS)[number]["id"];
+
+export const DEFAULT_HEAR_SPEED: HearSpeed = "mittel";
+
+const HEAR_SPEED_FACTOR: Record<HearSpeed, number> = {
+  "sehr-langsam": 0.4,
+  langsam: 0.7,
+  mittel: 1,
+  schnell: 2,
+};
 
 export type VoiceLike = {
   name: string;
@@ -20,6 +41,48 @@ export type SpeechEnv = {
   platform?: string;
   maxTouchPoints?: number;
 };
+
+export function isHearSpeed(value: unknown): value is HearSpeed {
+  return HEAR_SPEEDS.some((speed) => speed.id === value);
+}
+
+export function clampSpeechRate(rate: number): number {
+  if (!Number.isFinite(rate)) return SPEECH_RATE;
+  return Math.min(SPEECH_RATE_MAX, Math.max(SPEECH_RATE_MIN, rate));
+}
+
+export function hearSpeechRate(speed: HearSpeed, currentHearRate: number): number {
+  const mittel = clampSpeechRate(currentHearRate);
+  return clampSpeechRate(mittel * HEAR_SPEED_FACTOR[speed]);
+}
+
+export function hearSpeechRates(currentHearRate: number): Record<HearSpeed, number> {
+  return {
+    "sehr-langsam": hearSpeechRate("sehr-langsam", currentHearRate),
+    langsam: hearSpeechRate("langsam", currentHearRate),
+    mittel: hearSpeechRate("mittel", currentHearRate),
+    schnell: hearSpeechRate("schnell", currentHearRate),
+  };
+}
+
+export function loadHearSpeed(): HearSpeed {
+  if (typeof window === "undefined") return DEFAULT_HEAR_SPEED;
+  try {
+    const raw = window.localStorage.getItem(HEAR_SPEED_KEY);
+    return isHearSpeed(raw) ? raw : DEFAULT_HEAR_SPEED;
+  } catch {
+    return DEFAULT_HEAR_SPEED;
+  }
+}
+
+export function saveHearSpeed(speed: HearSpeed) {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(HEAR_SPEED_KEY, speed);
+  } catch {
+    // Keep the lesson usable if the browser blocks storage.
+  }
+}
 
 export function listenUtterance(text: string): string {
   const trimmed = text.trim().replace(/\s+/g, " ");

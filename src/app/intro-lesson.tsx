@@ -3,7 +3,16 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { OpeningPassage } from "@/components/OpeningPassage";
 import { RussianHear, RussianText, speak } from "@/components/RussianText";
-import { OPENING_SPEECH_RATE } from "@/lib/speech";
+import {
+  DEFAULT_HEAR_SPEED,
+  HEAR_SPEEDS,
+  OPENING_SPEECH_RATE,
+  SPEECH_RATE,
+  hearSpeechRate,
+  loadHearSpeed,
+  saveHearSpeed,
+  type HearSpeed,
+} from "@/lib/speech";
 import { useProgress } from "@/components/ProgressProvider";
 import { normalizeKey } from "@/lib/cyrillic";
 import { pronounce } from "@/lib/pronounce";
@@ -286,7 +295,7 @@ export function IntroLesson({
         }
         hearLabel={step.kind === "opening" ? "Eröffnung hören" : "Text hören"}
         hearKind={step.kind === "opening" ? "opening-sentence" : "source-sentence"}
-        hearRate={step.kind === "opening" ? OPENING_SPEECH_RATE : undefined}
+        hearBaseline={step.kind === "opening" ? OPENING_SPEECH_RATE : SPEECH_RATE}
       />
       <h1>{repeatingWords ? "Wiederholen" : step.title}</h1>
 
@@ -1004,7 +1013,7 @@ export function LessonHead({
   speakText,
   hearLabel = "Text hören",
   hearKind = "source-sentence",
-  hearRate,
+  hearBaseline = SPEECH_RATE,
 }: {
   label: string;
   phoneticsOn: boolean;
@@ -1014,25 +1023,19 @@ export function LessonHead({
   speakText?: string;
   hearLabel?: string;
   hearKind?: string;
-  hearRate?: number;
+  hearBaseline?: number;
 }) {
   return (
     <div className="lesson-head">
       <p className="muted">{label}</p>
       <div className="lesson-head-tools">
         {speakText ? (
-          <button
-            type="button"
-            className="hear-sentence"
-            aria-label={hearLabel}
-            data-hear={hearKind}
-            onClick={() => speak(speakText, hearRate)}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M4 9.2v5.6h3.4L12 19V5L7.4 9.2H4zm10.2 2.8a3.2 3.2 0 0 0-1.6-2.8v5.6a3.2 3.2 0 0 0 1.6-2.8zm-1.6-6.3v1.7a5 5 0 0 1 0 9.2v1.7a6.7 6.7 0 0 0 0-12.6z" />
-            </svg>
-            <span>Hören</span>
-          </button>
+          <HearSpeedControl
+            speakText={speakText}
+            hearLabel={hearLabel}
+            hearKind={hearKind}
+            hearBaseline={hearBaseline}
+          />
         ) : null}
         {speakText && onToggleWordGloss ? (
           <button
@@ -1057,6 +1060,85 @@ export function LessonHead({
           Umschrift
         </button>
       </div>
+    </div>
+  );
+}
+
+function HearSpeedControl({
+  speakText,
+  hearLabel,
+  hearKind,
+  hearBaseline,
+}: {
+  speakText: string;
+  hearLabel: string;
+  hearKind: string;
+  hearBaseline: number;
+}) {
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState(false);
+  const [speed, setSpeed] = useState<HearSpeed>(DEFAULT_HEAR_SPEED);
+
+  useEffect(() => {
+    setSpeed(loadHearSpeed());
+  }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointer = (event: PointerEvent) => {
+      if (!wrapRef.current?.contains(event.target as Node)) setOpen(false);
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("pointerdown", onPointer);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("pointerdown", onPointer);
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  function choose(next: HearSpeed) {
+    saveHearSpeed(next);
+    setSpeed(next);
+    setOpen(false);
+    speak(speakText, hearSpeechRate(next, hearBaseline));
+  }
+
+  return (
+    <div className="hear-speed" ref={wrapRef}>
+      <button
+        type="button"
+        className="hear-sentence"
+        aria-label={hearLabel}
+        aria-haspopup="menu"
+        aria-expanded={open}
+        data-hear={hearKind}
+        data-hear-speed={speed}
+        onClick={() => setOpen((value) => !value)}
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M4 9.2v5.6h3.4L12 19V5L7.4 9.2H4zm10.2 2.8a3.2 3.2 0 0 0-1.6-2.8v5.6a3.2 3.2 0 0 0 1.6-2.8zm-1.6-6.3v1.7a5 5 0 0 1 0 9.2v1.7a6.7 6.7 0 0 0 0-12.6z" />
+        </svg>
+        <span>Hören</span>
+      </button>
+      {open ? (
+        <div className="hear-speed-menu" role="menu" aria-label="Sprechtempo">
+          {HEAR_SPEEDS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              role="menuitemradio"
+              aria-checked={speed === item.id}
+              data-hear-speed-option={item.id}
+              onClick={() => choose(item.id)}
+            >
+              {item.label}
+            </button>
+          ))}
+        </div>
+      ) : null}
     </div>
   );
 }

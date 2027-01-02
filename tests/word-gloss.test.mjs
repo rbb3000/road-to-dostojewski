@@ -44,7 +44,7 @@ test("jede Lektionsstelle hat eine kurze deutsche Wortbedeutung", () => {
 });
 
 test("Wörtlich steht nur neben dem Hören-Knopf für einen langen Text", () => {
-  const head = intro.slice(intro.indexOf("export function LessonHead"), intro.indexOf("function rotate"));
+  const head = intro.slice(intro.indexOf("export function LessonHead"), intro.indexOf("function HearSpeedControl"));
   assert.match(head, /speakText && onToggleWordGloss/);
   assert.match(head, /Wörtlich/);
   assert.match(head, /aria-label="Wörtlich"/);

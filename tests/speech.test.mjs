@@ -1,10 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
+  DEFAULT_HEAR_SPEED,
+  HEAR_SPEEDS,
+  hearSpeechRates,
   listenUtterance,
   OPENING_SPEECH_RATE,
   pickRussianVoice,
   SPEECH_RATE,
+  SPEECH_RATE_MIN,
   usesSystemLanguageVoice,
   waitForRussianVoices,
   waitForVoices,
@@ -18,8 +22,43 @@ test("die Eröffnung wird halb so schnell gesprochen wie ein Worttipp", () => {
   assert.match(speech, /export function speak\(text: string, rate\?: number\)/);
   assert.match(speech, /if \(typeof rate === "number"\) utter\.rate = rate;/);
   const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
-  assert.match(intro, /hearRate=\{step\.kind === "opening" \? OPENING_SPEECH_RATE : undefined\}/);
-  assert.equal(intro.includes("hearRate={OPENING_SPEECH_RATE}"), false);
+  assert.match(intro, /hearBaseline=\{step\.kind === "opening" \? OPENING_SPEECH_RATE : SPEECH_RATE\}/);
+  assert.match(intro, /speak\(speakText, hearSpeechRate\(next, hearBaseline\)\)/);
+  assert.match(speech, /if \(spoken\) speak\(spoken\);/);
+  assert.equal(speech.includes("speak(spoken, "), false);
+});
+
+test("Hören bietet vier Tempi und behält das heutige Mittel", () => {
+  assert.deepEqual(
+    HEAR_SPEEDS.map((speed) => speed.label),
+    ["sehr langsam", "langsam", "mittel", "schnell"],
+  );
+  assert.equal(DEFAULT_HEAR_SPEED, "mittel");
+  const opening = hearSpeechRates(OPENING_SPEECH_RATE);
+  assert.equal(opening.mittel, OPENING_SPEECH_RATE);
+  assert.equal(opening.schnell, SPEECH_RATE);
+  assert.ok(opening.langsam < opening.mittel);
+  assert.ok(opening["sehr-langsam"] < opening.langsam);
+  assert.ok(opening.mittel - opening.langsam >= 0.1);
+  assert.ok(opening.langsam - opening["sehr-langsam"] >= 0.1);
+  assert.ok(opening["sehr-langsam"] >= SPEECH_RATE_MIN);
+  const source = hearSpeechRates(SPEECH_RATE);
+  assert.equal(source.mittel, SPEECH_RATE);
+  assert.equal(source.schnell, SPEECH_RATE * 2);
+  assert.ok(source.langsam < source.mittel);
+  assert.ok(source["sehr-langsam"] < source.langsam);
+  assert.ok(source["sehr-langsam"] >= SPEECH_RATE_MIN);
+  const intro = readFileSync(new URL("../src/app/intro-lesson.tsx", import.meta.url), "utf8");
+  const head = intro.slice(intro.indexOf("export function LessonHead"), intro.indexOf("function rotate"));
+  assert.match(head, /sehr langsam|HEAR_SPEEDS/);
+  assert.match(head, /aria-haspopup="menu"/);
+  assert.match(head, /data-hear-speed-option/);
+  const reader = readFileSync(new URL("../src/app/roman/[unit]/reader.tsx", import.meta.url), "utf8");
+  const review = readFileSync(new URL("../src/app/wiederholen/review-client.tsx", import.meta.url), "utf8");
+  assert.match(reader, /<LessonHead/);
+  assert.match(review, /<LessonHead/);
+  assert.equal(reader.includes("hearBaseline="), false);
+  assert.equal(review.includes("hearBaseline="), false);
 });
 
 test("Hören spricht nur den Buchstaben oder das Wort", () => {
